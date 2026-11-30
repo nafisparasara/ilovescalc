@@ -5,9 +5,8 @@
   "main": "worker.js",
   "compatibility_date": "2026-11-30",
   "assets": {
-    "directory": "./",
-    "binding": "ASSETS",
+    "directory": "./ilovescalc-production",
     "html_handling": "none",
-    "run_worker_first": true
+    "not_found_handling": "404-page"
   }
 }
