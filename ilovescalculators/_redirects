@@ -1,4 +1,1 @@
-# Force HTTPS and the preferred non-www host.
-http://www.ilovescalc.com/*  https://ilovescalc.com/:splat  301!
-https://www.ilovescalc.com/* https://ilovescalc.com/:splat  301!
-http://ilovescalc.com/*      https://ilovescalc.com/:splat  301!
+
