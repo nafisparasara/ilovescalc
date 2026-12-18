@@ -2,8 +2,3 @@
 http://www.ilovescalc.com/*  https://ilovescalc.com/:splat  301!
 https://www.ilovescalc.com/* https://ilovescalc.com/:splat  301!
 http://ilovescalc.com/*      https://ilovescalc.com/:splat  301!
-
-# Legacy .html calculator URLs permanently resolve to their clean canonical paths.
-/calculators/*.html  /calculators/:splat  301
-/pages/*.html        /pages/:splat        301
-/categories/*.html   /categories/:splat  301
