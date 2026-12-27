@@ -1,332 +1,1100 @@
 <!DOCTYPE html>
-
-<html data-site-root="../" class="scroll-smooth" lang="en">
+<html data-site-root="../" lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Auto Loan Monthly Payment Calculator — Free Online Calc | iLovesCalc</title>
-<meta content="Estimate monthly car loan payments, total interest, and payoff timeline across 36, 48, 60, or 72-month financing terms. Free online calculator with step-by-step formula, worked examples, and FAQs on iLovesCalc." name="description"/>
-<meta content="index, follow, max-snippet:-1, max-image-preview:large" name="robots"/>
-<meta content="#2563eb" name="theme-color"/>
-<link href="../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
-<link href="../assets/favicon.svg" rel="apple-touch-icon"/>
-<link href="https://ilovescalc.com/calculators/auto-loan-calculator" rel="canonical"/>
-<meta content="iLovesCalc" property="og:site_name"/>
-<meta content="website" property="og:type"/>
-<meta content="Auto Loan Monthly Payment Calculator — Free Online Calc | iLovesCalc" property="og:title"/>
-<meta content="Estimate monthly car loan payments, total interest, and payoff timeline across 36, 48, 60, or 72-month financing terms. Free online calculator with step-by-step formula, worked examples, and FAQs on iLovesCalc." property="og:description"/>
-<meta content="https://ilovescalc.com/calculators/auto-loan-calculator" property="og:url"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<meta content="Auto Loan Monthly Payment Calculator — Free Online Calc | iLovesCalc" name="twitter:title"/>
-<meta content="Estimate monthly car loan payments, total interest, and payoff timeline across 36, 48, 60, or 72-month financing terms. Free online calculator with step-by-step formula, worked examples, and FAQs on iLovesCalc." name="twitter:description"/>
-<script src="https://cdn.tailwindcss.com"></script>
-<link href="../assets/css/style.css" rel="stylesheet"/>
-<script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: { extend: { fontFamily: { sans: ['Inter', 'sans-serif'], display: ['Plus Jakarta Sans', 'sans-serif'] } } }
-    }
-  </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "name": "Auto Loan Monthly Payment Calculator",
-      "url": "https://ilovescalc.com/calculators/auto-loan-calculator",
-      "applicationCategory": "FinanceApplication",
-      "operatingSystem": "All",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://ilovescalc.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Finance Calculators",
-          "item": "https://ilovescalc.com/?category=Finance"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Auto Loan Monthly Payment Calculator",
-          "item": "https://ilovescalc.com/calculators/auto-loan-calculator"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Why do shorter auto loan terms save money?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Shorter terms usually qualify for lower APRs and pay down principal faster, reducing total interest."
-          }
-        }
-      ]
-    }
-  ]
-}
-  </script>
-<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1837084044524189"></script><script defer="True" src="../assets/js/directory.js"></script></head>
-<body class="bg-[#F8FAFC] dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased min-h-screen flex flex-col selection:bg-blue-100 selection:text-blue-900 transition-colors duration-200"><header class="site-header"><div class="header-inner"><a aria-label="iLovesCalc home" class="brand" href="../index"><span aria-hidden="true" class="brand-mark">ic</span><span><span class="brand-name">iLoves<span>Calc</span></span><span class="brand-tag">&nbsp;Accurate Calculators. Clear Answers.</span></span></a><div class="header-search"><input aria-label="Search calculators" id="site-search" placeholder="Search calculators and tools…" type="search"/><div class="search-results" hidden="" id="site-search-results"></div></div><div class="header-actions"><a class="hide-mobile" href="../pages/about">About</a><a class="hide-mobile" href="../pages/contact">Contact</a><button aria-label="Toggle color theme" id="theme-toggle" type="button">◐</button></div></div></header><nav aria-label="Calculator categories" class="category-nav"><div class="category-nav-inner"><a class="category-pill" href="../categories/finance">Finance</a><a class="category-pill" href="../categories/math">Math</a><a class="category-pill" href="../categories/health">Health</a><a class="category-pill" href="../categories/love">Love</a><a class="category-pill" href="../categories/converters">Converters</a><a class="category-pill" href="../categories/other">Other</a><button aria-expanded="false" id="history-toggle" style="margin-left:auto;flex:none;border:1px solid var(--line);border-radius:999px;background:var(--surface);padding:7px 13px;color:var(--muted);font-size:12px;font-weight:800" type="button">History</button></div></nav><aside hidden="" id="history-panel" style="position:absolute;right:22px;top:110px;z-index:70;width:min(360px,calc(100% - 28px));padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface);box-shadow:var(--shadow)"><div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><strong>Recent calculations</strong><button id="history-clear" style="font-size:11px;color:var(--blue);font-weight:800" type="button">Clear history</button></div><div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div></aside>
-<div aria-live="polite" class="fixed bottom-4 right-4 left-4 sm:left-auto z-50 hidden transform transition-all duration-300 translate-y-4 opacity-0" id="toast" role="status">
-<div class="flex items-center gap-3 bg-slate-900 dark:bg-slate-800 text-white px-4 py-3 rounded-2xl shadow-xl border border-slate-700 text-sm font-medium">
-<svg class="w-5 h-5 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
-<span id="toast-message">Action completed</span>
-</div>
-</div>
-<div class="fixed inset-0 z-50 hidden" id="mobile-menu-drawer">
-<div class="absolute inset-0 bg-slate-900/50 backdrop-blur-xs" onclick="toggleMobileMenu()"></div>
-<div class="absolute right-0 top-0 bottom-0 w-72 bg-white dark:bg-slate-900 shadow-2xl border-l border-slate-200 dark:border-slate-800 p-5 flex flex-col justify-between overflow-y-auto">
-<div class="space-y-4">
-<div class="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-slate-800">
-<span class="font-display font-extrabold text-lg">iLoves<span class="text-blue-600">Calc</span></span>
-<button aria-label="Close Menu" class="p-1.5 rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800" onclick="toggleMobileMenu()" type="button">✕</button>
-</div>
-<nav class="space-y-1 text-sm font-semibold">
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../index">Calculator directory</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/math">Math</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/finance">Finance</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/health">Health</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/love">Love</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/converters">Converters</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/other">Other</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/about">About</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/contact">Contact</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/privacy-policy">Privacy Policy</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/terms-and-conditions">Terms of Use</a>
-</nav>
-</div>
-<div class="pt-4 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-400">Browser-based tools • No Sign-Up</div>
-</div>
-</div>
-<main class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 lg:px-8 pt-5 sm:pt-6 pb-16">
-<nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-5 flex-wrap">
-<a class="hover:text-blue-600 transition" href="../index">Home</a>
-<span>/</span>
-<a class="hover:text-blue-600 transition" href="../categories/finance">Finance Calculators</a>
-<span>/</span>
-<span class="font-semibold text-slate-800 dark:text-slate-200">Auto Loan Monthly Payment Calculator</span>
-</nav>
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-<div class="lg:col-span-8 space-y-6">
-<div id="calculator-interactive-slot"></div>
-<article class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 sm:p-8 shadow-2xs space-y-7">
-<div>
-<h2 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white mb-2">Formula &amp; How the Calculation Works</h2>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-3">Calculates fixed monthly vehicle installments from net financed principal (P), monthly APR (r), and term in months (n).</p>
-<div class="p-4 rounded-2xl bg-slate-900 dark:bg-slate-950 text-blue-300 font-mono text-xs sm:text-sm overflow-x-auto border border-slate-800">Monthly Payment = [ P × r × (1+r)^n ] / [ (1+r)^n − 1 ]</div>
-<dl class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
-<div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
-<dt class="font-mono font-bold text-xs text-blue-600 dark:text-blue-400">P</dt>
-<dd class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">Net vehicle price after down payment and trade-in credit</dd>
-</div>
-<div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
-<dt class="font-mono font-bold text-xs text-blue-600 dark:text-blue-400">r</dt>
-<dd class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">Monthly auto loan interest rate (APR ÷ 12)</dd>
-</div>
-<div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
-<dt class="font-mono font-bold text-xs text-blue-600 dark:text-blue-400">n</dt>
-<dd class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">Financing term in months (36 to 72 months)</dd>
-</div>
-</dl>
-</div>
-<div class="pt-5 border-t border-slate-100 dark:border-slate-800 space-y-3">
-<h2 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white">Real-World Worked Examples</h2>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-<div class="p-4 sm:p-5 rounded-2xl bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200/80 dark:border-blue-800/60">
-<h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">$32,000 Auto Loan at 5.9% APR for 60 Months</h3>
-<p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 mt-1.5 leading-relaxed">Financing $32,000 over 60 months at 5.9% APR yields a $617.16 monthly payment and $5,029.60 in total interest.</p>
-</div>
-<div class="p-4 sm:p-5 rounded-2xl bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200/80 dark:border-blue-800/60">
-<h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">Comparing 48-Month vs. 72-Month Financing</h3>
-<p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 mt-1.5 leading-relaxed">Choosing 48 months instead of 72 months on a $30,000 loan at 6% APR saves over $2,050 in interest charges.</p>
-</div>
-</div>
-</div>
-<div class="pt-5 border-t border-slate-100 dark:border-slate-800">
-<h2 class="font-display font-bold text-lg text-slate-900 dark:text-white mb-2">About the Auto Loan Monthly Payment Calculator</h2>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">Compare dealer financing offers and credit union APR quotes before signing a vehicle purchase contract.</p>
-</div>
-<div class="pt-5 border-t border-slate-100 dark:border-slate-800">
-<h2 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white mb-3">Frequently Asked Questions (FAQ)</h2>
-<div class="space-y-2.5">
-<details class="group rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/40 p-4" open="">
-<summary class="font-semibold text-sm text-slate-900 dark:text-white cursor-pointer list-none flex items-center justify-between gap-2">
-<span>Why do shorter auto loan terms save money?</span>
-<span class="text-blue-600 dark:text-blue-400 font-bold group-open:rotate-45 transition-transform">+</span>
-</summary>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-2.5 leading-relaxed">Shorter terms usually qualify for lower APRs and pay down principal faster, reducing total interest.</p>
-</details>
-</div>
-</div>
-</article>
-</div>
-<aside class="lg:col-span-4 space-y-5 lg:sticky lg:top-24">
-<div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 shadow-2xs">
-<div class="flex items-center justify-between mb-3 pb-2 border-b border-slate-100 dark:border-slate-800">
-<h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">💵 Finance Calculators</h3>
-<span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-blue-50 dark:bg-blue-950 text-blue-700 dark:text-blue-300">10 Tools</span>
-</div>
-<div class="space-y-1.5">
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/mortgage-loan-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🏠</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Mortgage &amp; Loan Payment Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate monthly US mortgage principal &amp; interest (P&amp;I), total interest paid, amortization curve, and extra payment savings.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/401k-compound-interest-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">📈</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">401(k) &amp; Compound Interest Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Forecast long-term US 401(k), Roth IRA, and index fund wealth with monthly contributions, annual step-up raises, and compound growth charts.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/us-federal-income-tax-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🏛️</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">US Federal Income Tax &amp; Take-Home Pay Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate progressive US Federal income tax brackets, FICA payroll taxes (Social Security &amp; Medicare), effective tax rate, and net take-home pay.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-blue-600 text-white border-blue-600 shadow-xs" href="../calculators/auto-loan-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🚗</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Auto Loan Monthly Payment Calculator</div>
-<div class="text-[10px] truncate text-blue-100">Estimate monthly car loan payments, total interest, and payoff timeline across 36, 48, 60, or 72-month financing terms.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-white">Active</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/credit-card-payoff-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">💳</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Credit Card Debt Payoff Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate months to become debt-free and total interest saved when paying off high-APR credit card balances.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/savings-goal-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🏦</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">High-Yield Savings &amp; Emergency Fund Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate how quickly monthly deposits grow in an FDIC-insured High-Yield Savings Account (HYSA).</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/sales-tax-gst-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🧾</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Sales Tax &amp; Reverse VAT/GST Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate US state/local sales tax additions or reverse-extract pre-tax subtotal from any total receipt.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/discount-sale-price-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🏷️</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Discount &amp; Retail Markdown Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate final sale price and exact dollar savings on retail markdowns and promo codes.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/roi-investment-return-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">📊</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">ROI (Return on Investment) &amp; CAGR Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Measure total percentage Return on Investment (ROI) and net dollar profit or loss.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/simple-interest-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">💵</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Simple Interest &amp; Treasury Note Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Compute non-compounding simple interest for short-term notes, bridge loans, and Treasury bills.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-</div>
-</div>
-<div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 shadow-2xs">
-<h3 class="font-display font-bold text-xs uppercase tracking-wider text-slate-400 mb-3">Explore Other Categories</h3>
-<div class="flex flex-wrap gap-2">
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/math">📐 Math</a>
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/health">❤️ Health</a>
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/converters">🔄 Conversion</a>
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/other">🛠️ Utility</a>
-</div>
-</div>
-</aside>
-</div>
-</main>
-<div class="fixed inset-0 z-50 hidden" id="history-drawer">
-<div class="absolute inset-0 bg-slate-900/50 backdrop-blur-xs" onclick="toggleHistoryDrawer()"></div>
-<div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-white dark:bg-slate-900 shadow-2xl border-l border-slate-200 dark:border-slate-800 flex flex-col">
-<div class="p-5 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between">
-<div>
-<h3 class="font-display font-bold text-lg text-slate-900 dark:text-white">Saved Calculations</h3>
-<p class="text-xs text-slate-500">100% private in your browser's localStorage</p>
-</div>
-<button aria-label="Close Saved Calculations" class="p-2 rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800" onclick="toggleHistoryDrawer()" type="button">
-<svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
-</button>
-</div>
-<div class="flex-1 overflow-y-auto p-5 space-y-3" id="history-list"></div>
-<div class="p-4 border-t border-slate-100 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 flex justify-between items-center">
-<span class="text-xs text-slate-400">Stores up to 12 recent results</span>
-<button class="text-xs font-semibold text-rose-600 hover:text-rose-700" onclick="clearHistory()" type="button">Clear All</button>
-</div>
-</div>
-</div>
-<script src="../assets/js/calculators-data.js"></script>
-<script src="../assets/js/app.js"></script>
-<script>
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <title>Auto Loan Calculator – Monthly Car Payment, APR, Taxes &amp; Amortization | iLovesCalc</title>
+    <meta content="Free US auto loan calculator for monthly car payments, APR, sales tax, trade-in credit, down payment, extra principal payments, interactive charts, and CSV export." name="description" />
+    <meta content="index,follow,max-image-preview:large" name="robots" />
+    <meta content="#2457d6" name="theme-color" />
+    <link href="https://ilovescalc.com/calculators/auto-loan-calculator" rel="canonical" />
+    <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
+    <link href="../assets/css/style.css" rel="stylesheet" />
+    <link href="../assets/css/common.css" rel="stylesheet" />
+    <script defer="" src="../assets/js/directory.js"></script>
 
-    window.PAGE_TYPE = 'calculator';
-    window.ACTIVE_CATEGORY = "Finance";
-    const CURRENT_CALC = {"slug": "auto-loan-calculator", "name": "Auto Loan Monthly Payment Calculator", "shortName": "Auto Loan", "category": "Finance", "icon": "🚗", "engine": "loan", "desc": "Estimate monthly car loan payments, total interest, and payoff timeline across 36, 48, 60, or 72-month financing terms.", "formula": "Monthly Payment = [ P × r × (1+r)^n ] / [ (1+r)^n − 1 ]", "formulaExplanation": "Calculates fixed monthly vehicle installments from net financed principal (P), monthly APR (r), and term in months (n).", "formulaVars": [["P", "Net vehicle price after down payment and trade-in credit"], ["r", "Monthly auto loan interest rate (APR ÷ 12)"], ["n", "Financing term in months (36 to 72 months)"]], "examples": [{"title": "$32,000 Auto Loan at 5.9% APR for 60 Months", "text": "Financing $32,000 over 60 months at 5.9% APR yields a $617.16 monthly payment and $5,029.60 in total interest."}, {"title": "Comparing 48-Month vs. 72-Month Financing", "text": "Choosing 48 months instead of 72 months on a $30,000 loan at 6% APR saves over $2,050 in interest charges."}], "seoGuide": "Compare dealer financing offers and credit union APR quotes before signing a vehicle purchase contract.", "faqs": [{"q": "Why do shorter auto loan terms save money?", "a": "Shorter terms usually qualify for lower APRs and pay down principal faster, reducing total interest."}]};
-    window.onCurrencyUpdated = function() { mountCalculatorEngine(CURRENT_CALC); };
-    window.addEventListener('DOMContentLoaded', () => { mountCalculatorEngine(CURRENT_CALC); });
+    <meta content="iLovesCalc" property="og:site_name" />
+    <meta content="website" property="og:type" />
+    <meta content="Auto Loan Calculator – Monthly Car Payment, APR &amp; Amortization" property="og:title" />
+    <meta content="Calculate US monthly car payments with sales tax, trade-in credit, doc fees, extra payments, interactive charts, and CSV export." property="og:description" />
+    <meta content="https://ilovescalc.com/calculators/auto-loan-calculator" property="og:url" />
+    <meta content="summary_large_image" name="twitter:card" />
 
-  </script>
-<footer class="site-footer"><div class="footer-inner"><div class="footer-top"><div><h3>iLovesCalc</h3><p>Free online calculators built to make everyday numbers easier to understand. Explore clear inputs, transparent formulas and practical explanations.</p></div><div><h3>Explore calculators</h3><div class="footer-links"><a href="../categories/math">Math calculators</a><a href="../categories/finance">Finance calculators</a><a href="../categories/health">Health calculators</a><a href="../categories/love">Love calculators</a><a href="../categories/converters">Unit converters</a><a href="../categories/other">Other tools</a></div></div><div><h3>About &amp; policies</h3><div class="footer-links"><a href="../pages/about">About iLovesCalc</a><a href="../pages/contact">Contact</a><a href="../pages/privacy-policy">Privacy Policy</a><a href="../pages/terms-and-conditions">Terms of Use</a><a href="../sitemap.xml">XML Sitemap</a></div></div></div><div class="footer-bottom"><span>© 2026 iLovesCalc. All rights reserved.</span><span>Results are informational estimates. Verify important decisions independently.</span></div></div></footer></body>
+    <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebApplication",
+              "name": "Auto Loan Calculator",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Any",
+              "inLanguage": "en-US",
+              "url": "https://ilovescalc.com/calculators/auto-loan-calculator",
+              "description": "Free US auto loan calculator supporting vehicle price, down payment, trade-in credit, state sales tax, APR, 36-84 month terms, extra payments, interactive charts, and CSV export.",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ilovescalc.com/" },
+                { "@type": "ListItem", "position": 2, "name": "Finance", "item": "https://ilovescalc.com/categories/finance" },
+                { "@type": "ListItem", "position": 3, "name": "Auto Loan Calculator", "item": "https://ilovescalc.com/calculators/auto-loan-calculator" }
+              ]
+            },
+            {
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "How is a monthly auto loan payment calculated in the US?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Lenders use standard amortization: M = P * [r(1+r)^n] / [(1+r)^n - 1], where P is financed principal (price plus applicable taxes and fees minus down payment and trade-in), r is APR divided by 12, and n is total months."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How does trade-in value affect US sales tax on a car loan?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Many US states apply sales tax only to the net price after trade-in allowance, while some states (such as California) tax the full vehicle price regardless of trade-in, and others cap the deduction."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Why do 36- or 48-month auto loans usually cost less overall than 72- or 84-month loans?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Shorter terms reduce compounding time, lower negative-equity risk, and often qualify for more competitive APRs than extended 72- or 84-month financing."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Does paying extra principal each month lower my auto loan interest?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes. Extra monthly principal reduces the loan balance earlier, lowering future monthly interest accruals and shortening payoff time, provided the lender has no prepayment penalty."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+    </script>
+
+    <style>
+        .sc-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 336px;
+            gap: 24px;
+            align-items: start;
+            margin-bottom: 32px;
+        }
+
+        .sc-main-col {
+            min-width: 0;
+            font-size: 16px;
+            line-height: 1.65;
+        }
+
+        .al-shell {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 20px;
+            padding: 22px;
+            box-shadow: var(--shadow);
+        }
+
+        .al-grid-inputs {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 14px;
+        }
+
+        .al-field label {
+            display: block;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: var(--muted);
+            margin-bottom: 6px;
+        }
+
+        .al-field input,
+        .al-field select {
+            width: 100%;
+            height: 44px;
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            background: var(--paper);
+            color: var(--ink);
+            padding: 0 12px;
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .al-checkbox-wrap {
+            display: flex;
+            align-items: flex-end;
+            padding-bottom: 8px;
+        }
+
+            .al-checkbox-wrap label {
+                display: inline-flex;
+                align-items: center;
+                gap: 8px;
+                font-size: 13px;
+                font-weight: 700;
+                color: var(--ink);
+                cursor: pointer;
+            }
+
+        .al-kpis {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 12px;
+            margin-top: 18px;
+        }
+
+        .al-kpi {
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            padding: 14px;
+        }
+
+        .al-kpi-primary {
+            border-left: 4px solid var(--blue);
+        }
+
+        .al-kpi-label {
+            font-size: 11px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: var(--muted);
+        }
+
+        .al-kpi-val {
+            font-size: 20px;
+            font-weight: 800;
+            color: var(--ink);
+            margin-top: 4px;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .al-kpi-primary .al-kpi-val {
+            color: var(--blue);
+            font-size: 24px;
+        }
+
+        .al-kpi-sub {
+            font-size: 12px;
+            color: var(--muted);
+            margin-top: 4px;
+        }
+
+        .al-savings {
+            color: var(--green);
+            font-weight: 700;
+        }
+
+        .al-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 16px;
+        }
+
+        .al-btn-secondary {
+            border: 1px solid var(--line);
+            background: var(--paper);
+            color: var(--ink);
+            border-radius: 12px;
+            padding: 10px 16px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+            .al-btn-secondary:hover {
+                border-color: var(--blue);
+                color: var(--blue);
+            }
+
+        .al-chart-section {
+            margin-top: 22px;
+            padding-top: 18px;
+            border-top: 1px solid var(--line);
+        }
+
+        .al-chart-head {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 12px;
+        }
+
+            .al-chart-head h2 {
+                margin: 0;
+                font-size: 17px;
+            }
+
+        .al-chart-controls {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+            .al-chart-controls select {
+                border: 1px solid var(--line);
+                border-radius: 10px;
+                background: var(--paper);
+                color: var(--ink);
+                padding: 7px 10px;
+                font-size: 12px;
+                font-weight: 700;
+            }
+
+        .al-chart-wrap {
+            position: relative;
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            background: var(--paper);
+            padding: 10px;
+        }
+
+        .al-tooltip {
+            position: absolute;
+            pointer-events: none;
+            display: none;
+            z-index: 20;
+            background: #0f172a;
+            color: #f8fafc;
+            border: 1px solid #334155;
+            border-radius: 10px;
+            padding: 8px 11px;
+            font-size: 12px;
+            line-height: 1.45;
+            box-shadow: 0 10px 25px rgba(15, 23, 42, 0.25);
+            min-width: 175px;
+        }
+
+        .al-legend {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-top: 10px;
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--muted);
+        }
+
+        .al-dot {
+            display: inline-block;
+            width: 10px;
+            height: 10px;
+            border-radius: 999px;
+            margin-right: 6px;
+        }
+
+        .al-table-wrap {
+            overflow-x: auto;
+            margin-top: 12px;
+        }
+
+        .al-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+            font-variant-numeric: tabular-nums;
+        }
+
+            .al-table th,
+            .al-table td {
+                padding: 9px 12px;
+                border-bottom: 1px solid var(--line);
+                text-align: left;
+            }
+
+            .al-table th {
+                background: var(--paper);
+                font-weight: 700;
+            }
+
+        .al-row-active {
+            background: var(--soft);
+            font-weight: 700;
+        }
+
+        .al-formula-box {
+            background: #0f172a;
+            color: #bfdbfe;
+            border-radius: 14px;
+            padding: 14px 16px;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 13px;
+            overflow-x: auto;
+        }
+
+        .al-grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+            margin-top: 12px;
+        }
+
+        .al-card {
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 14px 16px;
+        }
+
+            .al-card strong {
+                display: block;
+                margin-bottom: 4px;
+                color: var(--ink);
+                font-size: 15px;
+            }
+
+            .al-card p {
+                margin: 0;
+                font-size: 14px;
+                color: var(--muted);
+                line-height: 1.55;
+            }
+
+        .al-faq-item {
+            border-top: 1px solid var(--line);
+            padding: 14px 0;
+        }
+
+            .al-faq-item:first-of-type {
+                border-top: 0;
+                padding-top: 4px;
+            }
+
+            .al-faq-item h3 {
+                margin: 0 0 6px;
+                font-size: 16px;
+                color: var(--ink);
+            }
+
+            .al-faq-item p {
+                margin: 0;
+                font-size: 15px;
+                line-height: 1.6;
+                color: var(--muted);
+            }
+
+        .al-notice {
+            margin-top: 16px;
+            padding-top: 14px;
+            border-top: 1px solid var(--line);
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+        }
+
+        @media (max-width: 960px) {
+            .sc-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .sc-sidebar {
+                position: static;
+            }
+
+            .al-kpis {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 680px) {
+            .al-grid-inputs,
+            .al-grid-2,
+            .al-kpis {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+    <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1837084044524189"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a aria-label="iLovesCalc home" class="brand" href="../index">
+                <span aria-hidden="true" class="brand-mark">ic</span>
+                <span>
+                    <span class="brand-name">iLoves<span>Calc</span></span>
+                    <span class="brand-tag">Accurate Calculators. Clear Answers.</span>
+                </span>
+            </a>
+            <div class="header-search">
+                <input aria-label="Search calculators" id="site-search" placeholder="Search calculators (e.g., Mortgage, BMI, APR)…" type="search" />
+                <div class="search-results" hidden="" id="site-search-results" role="listbox"></div>
+            </div>
+            <div class="header-actions">
+                <button aria-expanded="false" id="history-toggle" type="button">History</button>
+            </div>
+        </div>
+    </header>
+
+    <nav aria-label="Calculator categories" class="category-nav">
+        <div class="category-nav-inner">
+            <a class="category-pill is-active" href="../categories/finance">Finance</a>
+            <a class="category-pill" href="../categories/math">Math</a>
+            <a class="category-pill" href="../categories/health">Health</a>
+            <a class="category-pill" href="../categories/love">Love</a>
+            <a class="category-pill" href="../categories/converters">Converters</a>
+            <a class="category-pill" href="../categories/other">Other</a>
+        </div>
+    </nav>
+
+    <aside hidden="" id="history-panel" aria-label="Recent calculations">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+            <strong>Recent calculations</strong>
+            <button id="history-clear" type="button">Clear history</button>
+        </div>
+        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div>
+    </aside>
+
+    <main id="main-content" class="container">
+        <section class="page-hero">
+            <nav class="breadcrumbs" aria-label="Breadcrumb">
+                <a href="/">Home</a> <span aria-hidden="true">/</span>
+                <a href="../categories/finance">Finance</a> <span aria-hidden="true">/</span>
+                <span aria-current="page">Auto Loan Calculator</span>
+            </nav>
+            <h1>Auto Loan Calculator</h1>
+            <p>Estimate U.S. monthly car payments with state sales tax, trade-in credit, doc and registration fees, extra principal payments, 36–84 month comparisons, interactive charts, and CSV export.</p>
+        </section>
+
+        <div class="sc-layout">
+            <div class="sc-main-col">
+                <section aria-label="Interactive Auto Loan Calculator" class="al-shell" style="margin-bottom:20px;">
+                    <div class="al-grid-inputs">
+                        <div class="al-field">
+                            <label for="al-price">Vehicle Price (USD)</label>
+                            <input id="al-price" type="number" min="0" step="100" value="36000" inputmode="numeric" />
+                        </div>
+                        <div class="al-field">
+                            <label for="al-down">Down Payment (USD)</label>
+                            <input id="al-down" type="number" min="0" step="100" value="4000" inputmode="numeric" />
+                        </div>
+                        <div class="al-field">
+                            <label for="al-trade">Trade-In Value (USD)</label>
+                            <input id="al-trade" type="number" min="0" step="100" value="0" inputmode="numeric" />
+                        </div>
+                        <div class="al-field">
+                            <label for="al-tax">U.S. Sales Tax (%)</label>
+                            <input id="al-tax" type="number" min="0" max="20" step="0.1" value="7.0" inputmode="decimal" />
+                        </div>
+                        <div class="al-field">
+                            <label for="al-fees">Doc, Title &amp; Reg Fees ($)</label>
+                            <input id="al-fees" type="number" min="0" step="25" value="650" inputmode="numeric" />
+                        </div>
+                        <div class="al-field">
+                            <label for="al-apr">Interest Rate (APR %)</label>
+                            <input id="al-apr" type="number" min="0" max="35" step="0.1" value="6.35" inputmode="decimal" />
+                        </div>
+                        <div class="al-field">
+                            <label for="al-term">Loan Term (Months)</label>
+                            <select id="al-term">
+                                <option value="36">36 months (3 yrs)</option>
+                                <option value="48">48 months (4 yrs)</option>
+                                <option value="60" selected>60 months (5 yrs)</option>
+                                <option value="72">72 months (6 yrs)</option>
+                                <option value="84">84 months (7 yrs)</option>
+                            </select>
+                        </div>
+                        <div class="al-field">
+                            <label for="al-extra">Extra Monthly Payment ($)</label>
+                            <input id="al-extra" type="number" min="0" step="25" value="0" inputmode="numeric" />
+                        </div>
+                        <div class="al-checkbox-wrap">
+                            <label for="al-tax-credit">
+                                <input id="al-tax-credit" type="checkbox" checked />
+                                <span>U.S. trade-in sales tax credit</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="al-kpis" aria-live="polite">
+                        <div class="al-kpi al-kpi-primary">
+                            <div class="al-kpi-label">Est. Monthly Payment</div>
+                            <div id="al-out-monthly" class="al-kpi-val">$624.21</div>
+                            <div id="al-out-payoff" class="al-kpi-sub">Payoff: 60 months</div>
+                        </div>
+                        <div class="al-kpi">
+                            <div class="al-kpi-label">Financed Principal</div>
+                            <div id="al-out-principal" class="al-kpi-val">$35,170.00</div>
+                            <div id="al-out-tax-amt" class="al-kpi-sub">Sales tax: $2,520.00</div>
+                        </div>
+                        <div class="al-kpi">
+                            <div class="al-kpi-label">Total Interest</div>
+                            <div id="al-out-interest" class="al-kpi-val">$6,048.00</div>
+                            <div id="al-out-saved" class="al-kpi-sub al-savings">Extra savings: $0.00</div>
+                        </div>
+                        <div class="al-kpi">
+                            <div class="al-kpi-label">Total Loan Cost</div>
+                            <div id="al-out-total" class="al-kpi-val">$41,218.00</div>
+                            <div class="al-kpi-sub">Principal + interest</div>
+                        </div>
+                    </div>
+
+                    <div class="al-actions">
+                        <button id="al-copy-btn" class="btn-primary" style="height:40px;" type="button">Copy Summary</button>
+                        <button id="al-csv-btn" class="al-btn-secondary" type="button">Download CSV</button>
+                        <button id="al-reset-btn" class="al-btn-secondary" type="button">Reset</button>
+                        <span id="al-copy-status" role="status" aria-live="polite" style="font-size:12px;font-weight:700;color:var(--green);align-self:center;"></span>
+                    </div>
+
+                    <div class="al-chart-section">
+                        <div class="al-chart-head">
+                            <h2>Interactive Amortization &amp; Term Chart</h2>
+                            <div class="al-chart-controls">
+                                <label for="al-chart-mode" class="sr-only">Chart view filter</label>
+                                <select id="al-chart-mode">
+                                    <option value="balance">Remaining Balance vs. Cumulative Interest</option>
+                                    <option value="yearly">Yearly Principal vs. Interest</option>
+                                    <option value="terms">Compare Terms (Monthly Cost)</option>
+                                </select>
+                                <label for="al-term-filter" class="sr-only">Term group filter</label>
+                                <select id="al-term-filter">
+                                    <option value="all">All Terms (36–84m)</option>
+                                    <option value="short">Short Terms (36–48m)</option>
+                                    <option value="long">Long Terms (60–84m)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="al-chart-wrap">
+                            <canvas id="al-chart" width="760" height="290" aria-label="Interactive auto loan amortization chart" tabindex="0" style="width:100%;height:auto;display:block;border-radius:10px;"></canvas>
+                            <div id="al-tooltip" class="al-tooltip" role="tooltip"></div>
+                        </div>
+
+                        <div class="al-legend">
+                            <span><i class="al-dot" style="background:#2457d6;"></i>Balance / Principal</span>
+                            <span><i class="al-dot" style="background:#0f766e;"></i>Interest / Comparison</span>
+                        </div>
+                    </div>
+
+                    <div style="margin-top:22px;padding-top:18px;border-top:1px solid var(--line);">
+                        <h2 style="margin:0 0 8px;font-size:17px;">Side-by-Side U.S. Loan Term Comparison</h2>
+                        <div class="al-table-wrap">
+                            <table class="al-table">
+                                <thead>
+                                    <tr>
+                                        <th>Term</th>
+                                        <th>Monthly Payment</th>
+                                        <th>Total Interest</th>
+                                        <th>Total Cost</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="al-term-table"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="content-panel" style="margin-bottom:20px;">
+                    <h2>Auto Loan Amortization Formula &amp; Out-the-Door Math</h2>
+                    <p>In the United States, your monthly payment is calculated from the <strong>financed principal</strong>—not just the sticker price. Factor in state sales tax, dealer documentation, title and registration fees, down payment, and net trade-in credit.</p>
+                    <div class="al-formula-box">M = [ P × r × (1 + r)^n ] ÷ [ (1 + r)^n − 1 ]</div>
+                    <div class="al-grid-2">
+                        <div class="al-card">
+                            <h3>P (Financed Principal)</h3>
+                            <p>Vehicle Price + Sales Tax + Doc, Title &amp; Reg Fees − Down Payment − Trade-In Allowance.</p>
+                        </div>
+                        <div class="al-card">
+                            <h3>r &amp; n (Rate &amp; Months)</h3>
+                            <p><strong>r = APR ÷ 12 ÷ 100</strong> is the monthly interest rate; <strong>n</strong> is the total number of scheduled monthly payments.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="content-panel" style="margin-bottom:20px;">
+                    <h2>Real U.S. Financing Scenarios &amp; Rate Tips</h2>
+                    <p>Average U.S. auto loan APRs depend on credit tier, whether the car is new or used, and lender type (credit union, bank, or captive finance). Compare these common scenarios before negotiating at the dealership.</p>
+                    <div class="al-grid-2">
+                        <div class="al-card">
+                            <h3>New Car Buyer (Prime / Super-Prime)</h3>
+                            <p>Borrowing around $35,000–$44,000 on a 60-month term usually costs far less in total interest than stretching to 84 months—even when the APR difference looks small.</p>
+                        </div>
+                        <div class="al-card">
+                            <h3>Used Car Buyer (Higher APR Impact)</h3>
+                            <p>Used-vehicle APRs often run higher than new-car promos, so putting 15%–20% down or adding $100/month toward principal makes a noticeable dent in total interest.</p>
+                        </div>
+                        <div class="al-card">
+                            <h3>Trade-In Sales Tax Rules</h3>
+                            <p>Many U.S. states credit trade-in value against taxable price, while states like California tax the full purchase price—toggle <strong>U.S. trade-in sales tax credit</strong> to match your state.</p>
+                        </div>
+                        <div class="al-card">
+                            <h3>Pre-Approval Leverage</h3>
+                            <p>Getting a bank or credit union pre-approval first separates vehicle price negotiations from dealer financing markups and protects your out-the-door budget.</p>
+                        </div>
+                    </div>
+                    <div class="al-notice" role="note">
+                        <strong>Informational Notice:</strong> Estimates are for educational planning in USD. Confirm final APR, state taxes, trade-in credits, and payoff terms with your lender before signing.
+                    </div>
+                </section>
+
+                <section class="content-panel" aria-labelledby="al-faq-heading">
+                    <h2 id="al-faq-heading">Frequently Asked Questions</h2>
+                    <div class="al-faq-item">
+                        <h3>How is a monthly auto loan payment calculated in the U.S.?</h3>
+                        <p>Lenders use standard amortization based on financed principal (<strong>P</strong>), monthly rate (<strong>r = APR ÷ 12</strong>), and term length (<strong>n</strong>). Extra principal payments lower the balance earlier and cut total interest.</p>
+                    </div>
+                    <div class="al-faq-item">
+                        <h3>How does trade-in value affect U.S. sales tax on a car loan?</h3>
+                        <p>In states with full trade-in credit, sales tax applies to <strong>Price − Trade-In</strong>. Where credit is limited or unavailable (such as California), uncheck <strong>U.S. trade-in sales tax credit</strong> to model the tax more closely.</p>
+                    </div>
+                    <div class="al-faq-item">
+                        <h3>Should I pick a 60-, 72-, or 84-month auto loan?</h3>
+                        <p>Longer terms lower the monthly payment, but they increase total interest and keep you owing more than the car is worth for longer. Aim for a term that fits comfortably inside your monthly budget.</p>
+                    </div>
+                    <div class="al-faq-item">
+                        <h3>Does an extra monthly payment save money on every auto loan?</h3>
+                        <p>Most U.S. simple-interest auto loans allow extra principal payments without penalty, shortening payoff time and interest. Verify with your lender that extra amounts go directly to principal.</p>
+                    </div>
+                </section>
+            </div>
+
+            <aside class="sc-sidebar" aria-label="Related finance calculators">
+                <!-- After AdSense approval, add your live <ins class="adsbygoogle"> unit inside .sc-ad-wrap -->
+                <div class="sc-ad-wrap" data-ad-slot="sidebar-top" aria-label="Advertisement">
+                    <span class="sc-ad-label">Advertisement</span>
+                </div>
+
+                <section class="sc-rel-box" aria-label="Related Finance Calculators">
+                    <div class="sc-rel-header">Related Finance Calculators</div>
+                    <div class="sc-rel-grid">
+                        <a href="./mortgage-loan-calculator" title="Mortgage Calculator">Mortgage</a>
+                        <a href="./401k-compound-interest-calculator" title="401(k) &amp; Compound Interest">401(k) / Compound</a>
+                        <a href="./us-federal-income-tax-calculator" title="US Federal Income Tax">U.S. Tax</a>
+                        <a href="./credit-card-payoff-calculator" title="Credit Card Payoff">Credit Card Payoff</a>
+                        <a href="./sales-tax-gst-calculator" title="Sales Tax Calculator">Sales Tax</a>
+                        <a href="./savings-goal-calculator" title="High-Yield Savings">Savings Goal</a>
+                        <a href="./discount-sale-price-calculator" title="Discount Calculator">Discount</a>
+                        <a href="./roi-investment-return-calculator" title="ROI &amp; CAGR Calculator">ROI / CAGR</a>
+                        <a href="./simple-interest-calculator" title="Simple Interest">Simple Interest</a>
+                        <a href="../categories/finance" title="All Finance Calculators">More Finance →</a>
+                    </div>
+                    <div class="sc-rel-footer">
+                        <a href="../categories/finance">Finance</a> |
+                        <a href="../categories/health">Health</a> |
+                        <a href="../categories/math">Math</a> |
+                        <a href="../categories/converters">Converters</a> |
+                        <a href="../categories/love">Love</a> |
+                        <a href="../categories/other">Other</a>
+                    </div>
+                </section>
+            </aside>
+        </div>
+    </main>
+
+    <script>
+                (function () {
+                  const usd = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
+                  const usdExact = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' });
+                  const inputIds = ['al-price', 'al-down', 'al-trade', 'al-tax', 'al-fees', 'al-apr', 'al-term', 'al-extra', 'al-tax-credit'];
+                  const els = Object.fromEntries(inputIds.map((id) => [id, document.getElementById(id)]));
+                  const canvas = document.getElementById('al-chart');
+                  const ctx = canvas.getContext('2d');
+                  const tooltip = document.getElementById('al-tooltip');
+                  const chartModeEl = document.getElementById('al-chart-mode');
+                  const termFilterEl = document.getElementById('al-term-filter');
+                  const copyStatusEl = document.getElementById('al-copy-status');
+
+                  const HISTORY_KEY_V1 = 'ilovescalc_history_v1';
+                  const HISTORY_KEY_V2 = 'ilovescalc_history_v2';
+
+                  let lastSchedule = [];
+                  let lastPrincipal = 0;
+                  let lastApr = 0;
+                  let hoverTargets = [];
+                  let historyTimer = null;
+
+                  function saveHistory(summaryText) {
+                    try {
+                      const v1 = JSON.parse(localStorage.getItem(HISTORY_KEY_V1) || '[]');
+                      if (v1[0] !== summaryText) {
+                        v1.unshift(summaryText);
+                        localStorage.setItem(HISTORY_KEY_V1, JSON.stringify(v1.slice(0, 10)));
+                      }
+                      const v2 = JSON.parse(localStorage.getItem(HISTORY_KEY_V2) || '[]');
+                      v2.unshift({
+                        tool: 'Auto Loan Calculator',
+                        summary: summaryText,
+                        time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
+                      });
+                      localStorage.setItem(HISTORY_KEY_V2, JSON.stringify(v2.slice(0, 10)));
+                    } catch (e) {}
+                  }
+
+                  function calcPayment(principal, annualRate, months) {
+                    if (principal <= 0 || months <= 0) return 0;
+                    const r = annualRate / 100 / 12;
+                    if (r === 0) return principal / months;
+                    const f = Math.pow(1 + r, months);
+                    return (principal * r * f) / (f - 1);
+                  }
+
+                  function simulate(principal, annualRate, months, extraMonthly) {
+                    const r = annualRate / 100 / 12;
+                    const basePayment = calcPayment(principal, annualRate, months);
+                    let balance = principal;
+                    let cumInterest = 0;
+                    let count = 0;
+                    const rows = [];
+                    while (balance > 0.005 && count < 480) {
+                      count += 1;
+                      const interest = r === 0 ? 0 : balance * r;
+                      let payment = basePayment + extraMonthly;
+                      if (payment > balance + interest) payment = balance + interest;
+                      const principalPaid = payment - interest;
+                      balance = Math.max(0, balance - principalPaid);
+                      cumInterest += interest;
+                      rows.push({ month: count, payment, principalPaid, interest, balance, cumInterest });
+                    }
+                    return { basePayment, totalInterest: cumInterest, monthsUsed: count, rows };
+                  }
+
+                  function getFilteredTerms() {
+                    const filter = termFilterEl.value;
+                    if (filter === 'short') return [36, 48];
+                    if (filter === 'long') return [60, 72, 84];
+                    return [36, 48, 60, 72, 84];
+                  }
+
+                  function drawChart() {
+                    const dpr = window.devicePixelRatio || 1;
+                    const cssW = canvas.clientWidth || 760;
+                    const cssH = 290;
+                    canvas.width = Math.round(cssW * dpr);
+                    canvas.height = Math.round(cssH * dpr);
+                    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+                    ctx.clearRect(0, 0, cssW, cssH);
+                    hoverTargets = [];
+
+                    const pad = { top: 18, right: 16, bottom: 38, left: 68 };
+                    const plotW = Math.max(10, cssW - pad.left - pad.right);
+                    const plotH = Math.max(10, cssH - pad.top - pad.bottom);
+                    const mode = chartModeEl.value;
+
+                    ctx.strokeStyle = '#cbd5e1';
+                    ctx.lineWidth = 1;
+                    ctx.beginPath();
+                    ctx.moveTo(pad.left, pad.top);
+                    ctx.lineTo(pad.left, pad.top + plotH);
+                    ctx.lineTo(pad.left + plotW, pad.top + plotH);
+                    ctx.stroke();
+
+                    ctx.fillStyle = '#64748b';
+                    ctx.font = '11px Inter, system-ui, sans-serif';
+                    ctx.textAlign = 'right';
+
+                    if (mode === 'terms') {
+                      const terms = getFilteredTerms();
+                      const items = terms.map((m) => {
+                        const sim = simulate(lastPrincipal, lastApr, m, 0);
+                        return { label: m + 'm', payment: sim.basePayment, interest: sim.totalInterest };
+                      });
+                      const maxVal = Math.max(1, ...items.map((i) => i.payment));
+                      for (let g = 0; g <= 4; g += 1) {
+                        const val = (maxVal * g) / 4;
+                        const y = pad.top + plotH - (g / 4) * plotH;
+                        ctx.fillText(usd.format(val), pad.left - 8, y + 4);
+                      }
+                      const slotW = plotW / Math.max(1, items.length);
+                      items.forEach((item, idx) => {
+                        const barW = Math.min(54, slotW * 0.56);
+                        const x = pad.left + idx * slotW + (slotW - barW) / 2;
+                        const h = (item.payment / maxVal) * plotH;
+                        const y = pad.top + plotH - h;
+                        ctx.fillStyle = '#0f766e';
+                        ctx.fillRect(x, y, barW, h);
+                        ctx.fillStyle = '#334155';
+                        ctx.textAlign = 'center';
+                        ctx.fillText(item.label, x + barW / 2, pad.top + plotH + 18);
+                        ctx.textAlign = 'right';
+                        hoverTargets.push({
+                          x, y, w: barW, h,
+                          html: '<strong>' + item.label + ' Term</strong><br>Monthly: ' + usdExact.format(item.payment) + '<br>Total Interest: ' + usdExact.format(item.interest)
+                        });
+                      });
+                      return;
+                    }
+
+                    if (mode === 'yearly') {
+                      const years = [];
+                      for (let i = 0; i < lastSchedule.length; i += 12) {
+                        const slice = lastSchedule.slice(i, i + 12);
+                        const pSum = slice.reduce((a, r) => a + r.principalPaid, 0);
+                        const iSum = slice.reduce((a, r) => a + r.interest, 0);
+                        years.push({ label: 'Yr ' + (Math.floor(i / 12) + 1), pSum, iSum });
+                      }
+                      const maxVal = Math.max(1, ...years.map((y) => y.pSum + y.iSum));
+                      for (let g = 0; g <= 4; g += 1) {
+                        const val = (maxVal * g) / 4;
+                        const y = pad.top + plotH - (g / 4) * plotH;
+                        ctx.fillText(usd.format(val), pad.left - 8, y + 4);
+                      }
+                      const slotW = plotW / Math.max(1, years.length);
+                      years.forEach((yr, idx) => {
+                        const barW = Math.min(36, slotW * 0.62);
+                        const x = pad.left + idx * slotW + (slotW - barW) / 2;
+                        const pH = (yr.pSum / maxVal) * plotH;
+                        const iH = (yr.iSum / maxVal) * plotH;
+                        ctx.fillStyle = '#2457d6';
+                        ctx.fillRect(x, pad.top + plotH - pH, barW, pH);
+                        ctx.fillStyle = '#0f766e';
+                        ctx.fillRect(x, pad.top + plotH - pH - iH, barW, iH);
+                        ctx.fillStyle = '#334155';
+                        ctx.textAlign = 'center';
+                        ctx.fillText(yr.label, x + barW / 2, pad.top + plotH + 18);
+                        ctx.textAlign = 'right';
+                        hoverTargets.push({
+                          x, y: pad.top + plotH - pH - iH, w: barW, h: pH + iH,
+                          html: '<strong>' + yr.label + '</strong><br>Principal: ' + usdExact.format(yr.pSum) + '<br>Interest: ' + usdExact.format(yr.iSum)
+                        });
+                      });
+                      return;
+                    }
+
+                    const rows = lastSchedule.length ? lastSchedule : [{ month: 1, balance: 0, cumInterest: 0 }];
+                    const maxVal = Math.max(1, ...rows.map((r) => Math.max(r.balance, r.cumInterest)));
+                    for (let g = 0; g <= 4; g += 1) {
+                      const val = (maxVal * g) / 4;
+                      const y = pad.top + plotH - (g / 4) * plotH;
+                      ctx.fillText(usd.format(val), pad.left - 8, y + 4);
+                    }
+
+                    const drawSeries = (key, color) => {
+                      ctx.strokeStyle = color;
+                      ctx.lineWidth = 2.5;
+                      ctx.beginPath();
+                      rows.forEach((r, idx) => {
+                        const x = pad.left + (idx / Math.max(1, rows.length - 1)) * plotW;
+                        const y = pad.top + plotH - (r[key] / maxVal) * plotH;
+                        if (idx === 0) ctx.moveTo(x, y);
+                        else ctx.lineTo(x, y);
+                      });
+                      ctx.stroke();
+                    };
+
+                    drawSeries('balance', '#2457d6');
+                    drawSeries('cumInterest', '#0f766e');
+
+                    rows.forEach((r, idx) => {
+                      const x = pad.left + (idx / Math.max(1, rows.length - 1)) * plotW;
+                      hoverTargets.push({
+                        x: x - 8, y: pad.top, w: 16, h: plotH,
+                        html: '<strong>Month ' + r.month + '</strong><br>Balance: ' + usdExact.format(r.balance) + '<br>Cum. Interest: ' + usdExact.format(r.cumInterest)
+                      });
+                    });
+
+                    ctx.textAlign = 'center';
+                    ctx.fillStyle = '#334155';
+                    ctx.fillText('Month 1', pad.left, pad.top + plotH + 18);
+                    ctx.fillText('Month ' + rows.length, pad.left + plotW, pad.top + plotH + 18);
+                  }
+
+                  function render(recordHistory) {
+                    const price = Math.max(0, parseFloat(els['al-price'].value) || 0);
+                    const down = Math.max(0, parseFloat(els['al-down'].value) || 0);
+                    const trade = Math.max(0, parseFloat(els['al-trade'].value) || 0);
+                    const taxRate = Math.max(0, parseFloat(els['al-tax'].value) || 0);
+                    const fees = Math.max(0, parseFloat(els['al-fees'].value) || 0);
+                    const apr = Math.max(0, parseFloat(els['al-apr'].value) || 0);
+                    const term = parseInt(els['al-term'].value, 10) || 60;
+                    const extra = Math.max(0, parseFloat(els['al-extra'].value) || 0);
+                    const taxCredit = Boolean(els['al-tax-credit'].checked);
+
+                    const taxableBase = taxCredit ? Math.max(0, price - trade) : price;
+                    const salesTax = taxableBase * (taxRate / 100);
+                    const principal = Math.max(0, price + salesTax + fees - down - trade);
+
+                    const baseSim = simulate(principal, apr, term, 0);
+                    const activeSim = extra > 0 ? simulate(principal, apr, term, extra) : baseSim;
+                    const savedInterest = Math.max(0, baseSim.totalInterest - activeSim.totalInterest);
+                    const monthlyTotal = activeSim.basePayment + (extra > 0 ? extra : 0);
+
+                    lastSchedule = activeSim.rows;
+                    lastPrincipal = principal;
+                    lastApr = apr;
+
+                    document.getElementById('al-out-monthly').textContent = usdExact.format(monthlyTotal);
+                    document.getElementById('al-out-payoff').textContent = 'Payoff: ' + activeSim.monthsUsed + ' months';
+                    document.getElementById('al-out-principal').textContent = usdExact.format(principal);
+                    document.getElementById('al-out-tax-amt').textContent = 'Sales tax: ' + usdExact.format(salesTax);
+                    document.getElementById('al-out-interest').textContent = usdExact.format(activeSim.totalInterest);
+                    document.getElementById('al-out-saved').textContent = 'Extra savings: ' + usdExact.format(savedInterest);
+                    document.getElementById('al-out-total').textContent = usdExact.format(principal + activeSim.totalInterest);
+
+                    document.getElementById('al-term-table').innerHTML = getFilteredTerms().map((m) => {
+                      const sim = simulate(principal, apr, m, 0);
+                      const activeClass = m === term ? ' class="al-row-active"' : '';
+                      return '<tr' + activeClass + '>' +
+                        '<td>' + m + ' mo</td>' +
+                        '<td>' + usdExact.format(sim.basePayment) + '</td>' +
+                        '<td>' + usdExact.format(sim.totalInterest) + '</td>' +
+                        '<td>' + usdExact.format(principal + sim.totalInterest) + '</td>' +
+                        '</tr>';
+                    }).join('');
+
+                    drawChart();
+
+                    if (recordHistory) {
+                      clearTimeout(historyTimer);
+                      historyTimer = setTimeout(() => {
+                        saveHistory(usdExact.format(monthlyTotal) + '/mo on ' + usd.format(principal) + ' @ ' + apr + '% (' + term + 'm)');
+                      }, 700);
+                    }
+                  }
+
+                  canvas.addEventListener('mousemove', (e) => {
+                    const rect = canvas.getBoundingClientRect();
+                    const x = e.clientX - rect.left;
+                    const y = e.clientY - rect.top;
+                    const hit = hoverTargets.find((t) => x >= t.x && x <= t.x + t.w && y >= t.y && y <= t.y + t.h);
+                    if (!hit) {
+                      tooltip.style.display = 'none';
+                      return;
+                    }
+                    tooltip.innerHTML = hit.html;
+                    tooltip.style.display = 'block';
+                    tooltip.style.left = Math.min(rect.width - 195, Math.max(8, x + 12)) + 'px';
+                    tooltip.style.top = Math.max(8, y - 12) + 'px';
+                  });
+                  canvas.addEventListener('mouseleave', () => {
+                    tooltip.style.display = 'none';
+                  });
+
+                  inputIds.forEach((id) => els[id].addEventListener('input', () => render(true)));
+                  els['al-term'].addEventListener('change', () => render(true));
+                  els['al-tax-credit'].addEventListener('change', () => render(true));
+                  chartModeEl.addEventListener('change', drawChart);
+                  termFilterEl.addEventListener('change', () => render(false));
+                  window.addEventListener('resize', drawChart);
+
+                  document.getElementById('al-reset-btn').addEventListener('click', () => {
+                    els['al-price'].value = '36000';
+                    els['al-down'].value = '4000';
+                    els['al-trade'].value = '0';
+                    els['al-tax'].value = '7.0';
+                    els['al-fees'].value = '650';
+                    els['al-apr'].value = '6.35';
+                    els['al-term'].value = '60';
+                    els['al-extra'].value = '0';
+                    els['al-tax-credit'].checked = true;
+                    chartModeEl.value = 'balance';
+                    termFilterEl.value = 'all';
+                    copyStatusEl.textContent = '';
+                    render(false);
+                  });
+
+                  document.getElementById('al-copy-btn').addEventListener('click', () => {
+                    const text = document.getElementById('al-out-monthly').textContent + '/mo | ' +
+                      document.getElementById('al-out-principal').textContent + ' principal | ' +
+                      document.getElementById('al-out-interest').textContent + ' interest';
+                    if (navigator.clipboard) {
+                      navigator.clipboard.writeText(text).then(() => {
+                        copyStatusEl.textContent = 'Copied summary!';
+                        setTimeout(() => { copyStatusEl.textContent = ''; }, 1500);
+                      }).catch(() => {});
+                    }
+                  });
+
+                  document.getElementById('al-csv-btn').addEventListener('click', () => {
+                    const csv = ['Month,Payment,Principal,Interest,RemainingBalance']
+                      .concat(lastSchedule.map((r) => [r.month, r.payment.toFixed(2), r.principalPaid.toFixed(2), r.interest.toFixed(2), r.balance.toFixed(2)].join(',')))
+                      .join('\n');
+                    const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+                    const url = URL.createObjectURL(blob);
+                    const a = document.createElement('a');
+                    a.href = url;
+                    a.download = 'auto-loan-amortization.csv';
+                    a.click();
+                    URL.revokeObjectURL(url);
+                  });
+
+                  render(false);
+                })();
+    </script>
+
+    <script defer="" src="../assets/js/special-tools.js"></script>
+    <footer class="ilc-footer" aria-label="Site footer">
+        <div class="ilc-footer-inner">
+            <div class="ilc-footer-grid">
+                <div>
+                    <a class="ilc-footer-brand" href="../index">
+                        <span class="ilc-footer-mark" aria-hidden="true">ic</span>
+                        <span>
+                            <span class="ilc-footer-title">iLoves<span>Calc</span></span><br />
+                            <span class="ilc-footer-sub">Accurate Calculators. Clear Answers.</span>
+                        </span>
+                    </a>
+                    <p class="ilc-footer-desc">Free, fast, and easy-to-use online calculators for your everyday needs.</p>
+                    <div class="ilc-footer-badge">
+                        <span class="us-flag">US</span>
+                        <span>Supports USD ($) &amp; U.S. Customary Units</span>
+                    </div>
+                </div>
+
+                <div>
+                    <h3>Popular U.S. Tools</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="./mortgage-loan-calculator">Mortgage Calculator</a></li>
+                        <li><a href="./auto-loan-calculator">Auto Loan / APR</a></li>
+                        <li><a href="./401k-compound-interest-calculator">Compound Interest</a></li>
+                        <li><a href="./bmi-calculator">BMI Calculator</a></li>
+                        <li><a href="./percentage-calculator">Percentage Calculator</a></li>
+                        <li><a href="../categories/converters">Unit Converter</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>Explore Categories</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="../categories/math">Math</a></li>
+                        <li><a href="../categories/finance">Finance</a></li>
+                        <li><a href="../categories/health">Health</a></li>
+                        <li><a href="../categories/converters">Converters</a></li>
+                        <li><a href="../categories/love">Love</a></li>
+                        <li><a href="../categories/other">Other Tools</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>About &amp; Policies</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="../pages/about">About iLovesCalc</a></li>
+                        <li><a href="../pages/contact">Contact Us</a></li>
+                        <li><a href="../pages/privacy-policy">Privacy Policy</a></li>
+                        <li><a href="../pages/terms-and-conditions">Terms of Use</a></li>
+                        <li><a href="../sitemap.xml">XML Sitemap</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="ilc-footer-bottom">
+                <span>© 2026 iLovesCalc. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+</body>
 </html>

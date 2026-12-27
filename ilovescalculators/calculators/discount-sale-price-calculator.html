@@ -1,328 +1,963 @@
 <!DOCTYPE html>
-
-<html data-site-root="../" class="scroll-smooth" lang="en">
+<html data-site-root="../" lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Discount &amp; Retail Markdown Calculator — Free Online Calc | iLovesCalc</title>
-<meta content="Calculate final sale price and exact dollar savings on retail markdowns and promo codes. Free online calculator with step-by-step formula, worked examples, and FAQs on iLovesCalc." name="description"/>
-<meta content="index, follow, max-snippet:-1, max-image-preview:large" name="robots"/>
-<meta content="#2563eb" name="theme-color"/>
-<link href="../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
-<link href="../assets/favicon.svg" rel="apple-touch-icon"/>
-<link href="https://ilovescalc.com/calculators/discount-sale-price-calculator" rel="canonical"/>
-<meta content="iLovesCalc" property="og:site_name"/>
-<meta content="website" property="og:type"/>
-<meta content="Discount &amp; Retail Markdown Calculator — Free Online Calc | iLovesCalc" property="og:title"/>
-<meta content="Calculate final sale price and exact dollar savings on retail markdowns and promo codes. Free online calculator with step-by-step formula, worked examples, and FAQs on iLovesCalc." property="og:description"/>
-<meta content="https://ilovescalc.com/calculators/discount-sale-price-calculator" property="og:url"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<meta content="Discount &amp; Retail Markdown Calculator — Free Online Calc | iLovesCalc" name="twitter:title"/>
-<meta content="Calculate final sale price and exact dollar savings on retail markdowns and promo codes. Free online calculator with step-by-step formula, worked examples, and FAQs on iLovesCalc." name="twitter:description"/>
-<script src="https://cdn.tailwindcss.com"></script>
-<link href="../assets/css/style.css" rel="stylesheet"/>
-<script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: { extend: { fontFamily: { sans: ['Inter', 'sans-serif'], display: ['Plus Jakarta Sans', 'sans-serif'] } } }
-    }
-  </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "name": "Discount & Retail Markdown Calculator",
-      "url": "https://ilovescalc.com/calculators/discount-sale-price-calculator",
-      "applicationCategory": "FinanceApplication",
-      "operatingSystem": "All",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://ilovescalc.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Finance Calculators",
-          "item": "https://ilovescalc.com/?category=Finance"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Discount & Retail Markdown Calculator",
-          "item": "https://ilovescalc.com/calculators/discount-sale-price-calculator"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "How do stacked discounts work?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "20% off followed by an extra 10% off equals 28% total off (0.80 × 0.90 = 0.72), not 30%."
-          }
-        }
-      ]
-    }
-  ]
-}
-  </script>
-<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1837084044524189"></script><script defer="True" src="../assets/js/directory.js"></script></head>
-<body class="bg-[#F8FAFC] dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased min-h-screen flex flex-col selection:bg-blue-100 selection:text-blue-900 transition-colors duration-200"><header class="site-header"><div class="header-inner"><a aria-label="iLovesCalc home" class="brand" href="../index"><span aria-hidden="true" class="brand-mark">ic</span><span><span class="brand-name">iLoves<span>Calc</span></span><span class="brand-tag">&nbsp;Accurate Calculators. Clear Answers.</span></span></a><div class="header-search"><input aria-label="Search calculators" id="site-search" placeholder="Search calculators and tools…" type="search"/><div class="search-results" hidden="" id="site-search-results"></div></div><div class="header-actions"><a class="hide-mobile" href="../pages/about">About</a><a class="hide-mobile" href="../pages/contact">Contact</a><button aria-label="Toggle color theme" id="theme-toggle" type="button">◐</button></div></div></header><nav aria-label="Calculator categories" class="category-nav"><div class="category-nav-inner"><a class="category-pill" href="../categories/finance">Finance</a><a class="category-pill" href="../categories/math">Math</a><a class="category-pill" href="../categories/health">Health</a><a class="category-pill" href="../categories/love">Love</a><a class="category-pill" href="../categories/converters">Converters</a><a class="category-pill" href="../categories/other">Other</a><button aria-expanded="false" id="history-toggle" style="margin-left:auto;flex:none;border:1px solid var(--line);border-radius:999px;background:var(--surface);padding:7px 13px;color:var(--muted);font-size:12px;font-weight:800" type="button">History</button></div></nav><aside hidden="" id="history-panel" style="position:absolute;right:22px;top:110px;z-index:70;width:min(360px,calc(100% - 28px));padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface);box-shadow:var(--shadow)"><div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><strong>Recent calculations</strong><button id="history-clear" style="font-size:11px;color:var(--blue);font-weight:800" type="button">Clear history</button></div><div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div></aside>
-<div aria-live="polite" class="fixed bottom-4 right-4 left-4 sm:left-auto z-50 hidden transform transition-all duration-300 translate-y-4 opacity-0" id="toast" role="status">
-<div class="flex items-center gap-3 bg-slate-900 dark:bg-slate-800 text-white px-4 py-3 rounded-2xl shadow-xl border border-slate-700 text-sm font-medium">
-<svg class="w-5 h-5 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
-<span id="toast-message">Action completed</span>
-</div>
-</div>
-<div class="fixed inset-0 z-50 hidden" id="mobile-menu-drawer">
-<div class="absolute inset-0 bg-slate-900/50 backdrop-blur-xs" onclick="toggleMobileMenu()"></div>
-<div class="absolute right-0 top-0 bottom-0 w-72 bg-white dark:bg-slate-900 shadow-2xl border-l border-slate-200 dark:border-slate-800 p-5 flex flex-col justify-between overflow-y-auto">
-<div class="space-y-4">
-<div class="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-slate-800">
-<span class="font-display font-extrabold text-lg">iLoves<span class="text-blue-600">Calc</span></span>
-<button aria-label="Close Menu" class="p-1.5 rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800" onclick="toggleMobileMenu()" type="button">✕</button>
-</div>
-<nav class="space-y-1 text-sm font-semibold">
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../index">Calculator directory</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/math">Math</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/finance">Finance</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/health">Health</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/love">Love</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/converters">Converters</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/other">Other</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/about">About</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/contact">Contact</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/privacy-policy">Privacy Policy</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/terms-and-conditions">Terms of Use</a>
-</nav>
-</div>
-<div class="pt-4 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-400">Browser-based tools • No Sign-Up</div>
-</div>
-</div>
-<main class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 lg:px-8 pt-5 sm:pt-6 pb-16">
-<nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-5 flex-wrap">
-<a class="hover:text-blue-600 transition" href="../index">Home</a>
-<span>/</span>
-<a class="hover:text-blue-600 transition" href="../categories/finance">Finance Calculators</a>
-<span>/</span>
-<span class="font-semibold text-slate-800 dark:text-slate-200">Discount &amp; Retail Markdown Calculator</span>
-</nav>
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-<div class="lg:col-span-8 space-y-6">
-<div id="calculator-interactive-slot"></div>
-<article class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 sm:p-8 shadow-2xs space-y-7">
-<div>
-<h2 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white mb-2">Formula &amp; How the Calculation Works</h2>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-3">Subtracts the percentage markdown from the original retail price to show exact dollars saved.</p>
-<div class="p-4 rounded-2xl bg-slate-900 dark:bg-slate-950 text-blue-300 font-mono text-xs sm:text-sm overflow-x-auto border border-slate-800">Sale Price = Original Price × (1 − Discount%/100)</div>
-<dl class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
-<div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
-<dt class="font-mono font-bold text-xs text-blue-600 dark:text-blue-400">Original Price</dt>
-<dd class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">MSRP or regular shelf price</dd>
-</div>
-<div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
-<dt class="font-mono font-bold text-xs text-blue-600 dark:text-blue-400">Discount %</dt>
-<dd class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">Promotional percentage off</dd>
-</div>
-</dl>
-</div>
-<div class="pt-5 border-t border-slate-100 dark:border-slate-800 space-y-3">
-<h2 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white">Real-World Worked Examples</h2>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-<div class="p-4 sm:p-5 rounded-2xl bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200/80 dark:border-blue-800/60">
-<h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">35% Off a $240 Jacket</h3>
-<p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 mt-1.5 leading-relaxed">35% off $240 saves $84.00, lowering the price to $156.00.</p>
-</div>
-<div class="p-4 sm:p-5 rounded-2xl bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200/80 dark:border-blue-800/60">
-<h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">20% Off a $1,500 Appliance</h3>
-<p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 mt-1.5 leading-relaxed">20% off $1,500 saves $300.00 for a $1,200.00 sale price.</p>
-</div>
-</div>
-</div>
-<div class="pt-5 border-t border-slate-100 dark:border-slate-800">
-<h2 class="font-display font-bold text-lg text-slate-900 dark:text-white mb-2">About the Discount &amp; Retail Markdown Calculator</h2>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">Verify retail sale discounts and wholesale markdowns in seconds.</p>
-</div>
-<div class="pt-5 border-t border-slate-100 dark:border-slate-800">
-<h2 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white mb-3">Frequently Asked Questions (FAQ)</h2>
-<div class="space-y-2.5">
-<details class="group rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/40 p-4" open="">
-<summary class="font-semibold text-sm text-slate-900 dark:text-white cursor-pointer list-none flex items-center justify-between gap-2">
-<span>How do stacked discounts work?</span>
-<span class="text-blue-600 dark:text-blue-400 font-bold group-open:rotate-45 transition-transform">+</span>
-</summary>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-2.5 leading-relaxed">20% off followed by an extra 10% off equals 28% total off (0.80 × 0.90 = 0.72), not 30%.</p>
-</details>
-</div>
-</div>
-</article>
-</div>
-<aside class="lg:col-span-4 space-y-5 lg:sticky lg:top-24">
-<div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 shadow-2xs">
-<div class="flex items-center justify-between mb-3 pb-2 border-b border-slate-100 dark:border-slate-800">
-<h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">💵 Finance Calculators</h3>
-<span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-blue-50 dark:bg-blue-950 text-blue-700 dark:text-blue-300">10 Tools</span>
-</div>
-<div class="space-y-1.5">
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/mortgage-loan-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🏠</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Mortgage &amp; Loan Payment Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate monthly US mortgage principal &amp; interest (P&amp;I), total interest paid, amortization curve, and extra payment savings.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/401k-compound-interest-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">📈</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">401(k) &amp; Compound Interest Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Forecast long-term US 401(k), Roth IRA, and index fund wealth with monthly contributions, annual step-up raises, and compound growth charts.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/us-federal-income-tax-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🏛️</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">US Federal Income Tax &amp; Take-Home Pay Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate progressive US Federal income tax brackets, FICA payroll taxes (Social Security &amp; Medicare), effective tax rate, and net take-home pay.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/auto-loan-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🚗</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Auto Loan Monthly Payment Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Estimate monthly car loan payments, total interest, and payoff timeline across 36, 48, 60, or 72-month financing terms.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/credit-card-payoff-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">💳</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Credit Card Debt Payoff Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate months to become debt-free and total interest saved when paying off high-APR credit card balances.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/savings-goal-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🏦</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">High-Yield Savings &amp; Emergency Fund Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate how quickly monthly deposits grow in an FDIC-insured High-Yield Savings Account (HYSA).</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/sales-tax-gst-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🧾</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Sales Tax &amp; Reverse VAT/GST Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate US state/local sales tax additions or reverse-extract pre-tax subtotal from any total receipt.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-blue-600 text-white border-blue-600 shadow-xs" href="../calculators/discount-sale-price-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🏷️</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Discount &amp; Retail Markdown Calculator</div>
-<div class="text-[10px] truncate text-blue-100">Calculate final sale price and exact dollar savings on retail markdowns and promo codes.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-white">Active</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/roi-investment-return-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">📊</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">ROI (Return on Investment) &amp; CAGR Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Measure total percentage Return on Investment (ROI) and net dollar profit or loss.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/simple-interest-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">💵</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Simple Interest &amp; Treasury Note Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Compute non-compounding simple interest for short-term notes, bridge loans, and Treasury bills.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-</div>
-</div>
-<div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 shadow-2xs">
-<h3 class="font-display font-bold text-xs uppercase tracking-wider text-slate-400 mb-3">Explore Other Categories</h3>
-<div class="flex flex-wrap gap-2">
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/math">📐 Math</a>
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/health">❤️ Health</a>
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/converters">🔄 Conversion</a>
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/other">🛠️ Utility</a>
-</div>
-</div>
-</aside>
-</div>
-</main>
-<div class="fixed inset-0 z-50 hidden" id="history-drawer">
-<div class="absolute inset-0 bg-slate-900/50 backdrop-blur-xs" onclick="toggleHistoryDrawer()"></div>
-<div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-white dark:bg-slate-900 shadow-2xl border-l border-slate-200 dark:border-slate-800 flex flex-col">
-<div class="p-5 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between">
-<div>
-<h3 class="font-display font-bold text-lg text-slate-900 dark:text-white">Saved Calculations</h3>
-<p class="text-xs text-slate-500">100% private in your browser's localStorage</p>
-</div>
-<button aria-label="Close Saved Calculations" class="p-2 rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800" onclick="toggleHistoryDrawer()" type="button">
-<svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
-</button>
-</div>
-<div class="flex-1 overflow-y-auto p-5 space-y-3" id="history-list"></div>
-<div class="p-4 border-t border-slate-100 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 flex justify-between items-center">
-<span class="text-xs text-slate-400">Stores up to 12 recent results</span>
-<button class="text-xs font-semibold text-rose-600 hover:text-rose-700" onclick="clearHistory()" type="button">Clear All</button>
-</div>
-</div>
-</div>
-<script src="../assets/js/calculators-data.js"></script>
-<script src="../assets/js/app.js"></script>
-<script>
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <title>Discount &amp; Retail Markdown Calculator – Free Online Calc | iLovesCalc</title>
+    <meta content="Calculate final sale price, stacked promo codes, exact dollar savings, and U.S. sales tax out-the-door totals with charts, worked examples, and FAQs." name="description" />
+    <meta content="index,follow,max-image-preview:large" name="robots" />
+    <meta content="#2457d6" name="theme-color" />
+    <link href="https://ilovescalc.com/calculators/discount-sale-price-calculator" rel="canonical" />
+    <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
+    <link href="../assets/css/style.css" rel="stylesheet" />
+    <link href="../assets/css/common.css" rel="stylesheet" />
+    <script defer="" src="../assets/js/directory.js"></script>
 
-    window.PAGE_TYPE = 'calculator';
-    window.ACTIVE_CATEGORY = "Finance";
-    const CURRENT_CALC = {"slug": "discount-sale-price-calculator", "name": "Discount & Retail Markdown Calculator", "shortName": "Discount Calculator", "category": "Finance", "icon": "🏷️", "engine": "discount", "desc": "Calculate final sale price and exact dollar savings on retail markdowns and promo codes.", "formula": "Sale Price = Original Price × (1 − Discount%/100)", "formulaExplanation": "Subtracts the percentage markdown from the original retail price to show exact dollars saved.", "formulaVars": [["Original Price", "MSRP or regular shelf price"], ["Discount %", "Promotional percentage off"]], "examples": [{"title": "35% Off a $240 Jacket", "text": "35% off $240 saves $84.00, lowering the price to $156.00."}, {"title": "20% Off a $1,500 Appliance", "text": "20% off $1,500 saves $300.00 for a $1,200.00 sale price."}], "seoGuide": "Verify retail sale discounts and wholesale markdowns in seconds.", "faqs": [{"q": "How do stacked discounts work?", "a": "20% off followed by an extra 10% off equals 28% total off (0.80 × 0.90 = 0.72), not 30%."}]};
-    window.onCurrencyUpdated = function() { mountCalculatorEngine(CURRENT_CALC); };
-    window.addEventListener('DOMContentLoaded', () => { mountCalculatorEngine(CURRENT_CALC); });
+    <meta content="iLovesCalc" property="og:site_name" />
+    <meta content="website" property="og:type" />
+    <meta content="Discount &amp; Retail Markdown Calculator" property="og:title" />
+    <meta content="Calculate final sale price and exact dollar savings on retail markdowns, stacked coupons, and promo codes." property="og:description" />
+    <meta content="https://ilovescalc.com/calculators/discount-sale-price-calculator" property="og:url" />
+    <meta content="summary_large_image" name="twitter:card" />
 
-  </script>
-<footer class="site-footer"><div class="footer-inner"><div class="footer-top"><div><h3>iLovesCalc</h3><p>Free online calculators built to make everyday numbers easier to understand. Explore clear inputs, transparent formulas and practical explanations.</p></div><div><h3>Explore calculators</h3><div class="footer-links"><a href="../categories/math">Math calculators</a><a href="../categories/finance">Finance calculators</a><a href="../categories/health">Health calculators</a><a href="../categories/love">Love calculators</a><a href="../categories/converters">Unit converters</a><a href="../categories/other">Other tools</a></div></div><div><h3>About &amp; policies</h3><div class="footer-links"><a href="../pages/about">About iLovesCalc</a><a href="../pages/contact">Contact</a><a href="../pages/privacy-policy">Privacy Policy</a><a href="../pages/terms-and-conditions">Terms of Use</a><a href="../sitemap.xml">XML Sitemap</a></div></div></div><div class="footer-bottom"><span>© 2026 iLovesCalc. All rights reserved.</span><span>Results are informational estimates. Verify important decisions independently.</span></div></div></footer></body>
+    <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebApplication",
+              "name": "Discount & Retail Markdown Calculator",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Any",
+              "inLanguage": "en-US",
+              "url": "https://ilovescalc.com/calculators/discount-sale-price-calculator",
+              "description": "Free U.S. retail discount and markdown calculator supporting stacked promo codes, dollar coupons, sales tax, and price breakdown charts.",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ilovescalc.com/" },
+                { "@type": "ListItem", "position": 2, "name": "Finance", "item": "https://ilovescalc.com/categories/finance" },
+                { "@type": "ListItem", "position": 3, "name": "Discount & Retail Markdown Calculator", "item": "https://ilovescalc.com/calculators/discount-sale-price-calculator" }
+              ]
+            },
+            {
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "How do stacked discounts work?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "20% off followed by an extra 10% off equals 28% total off (0.80 × 0.90 = 0.72), not 30%."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Is U.S. sales tax calculated before or after a discount?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "In most U.S. states, sales tax applies to the discounted selling price rather than the original MSRP, though manufacturer rebates may be taxed differently."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Does the order of a percentage promo and a dollar coupon matter?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes. Applying a percentage discount before a fixed dollar coupon usually lowers the taxable and final subtotal more than subtracting the coupon first."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What happens if discounts exceed 100% or inputs are zero?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Zero MSRP yields a $0 sale price; stacked markdowns are clamped at $0 so the calculator never reports a negative checkout total."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+    </script>
+
+    <style>
+        .sc-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 336px;
+            gap: 24px;
+            align-items: start;
+            margin-bottom: 32px;
+        }
+
+        .sc-main-col {
+            min-width: 0;
+            font-size: 16px;
+            line-height: 1.65;
+        }
+
+        .dc-shell {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 20px;
+            padding: 22px;
+            box-shadow: var(--shadow);
+            margin-bottom: 20px;
+        }
+
+        .dc-head {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 12px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .dc-badge {
+            display: inline-flex;
+            font-size: 11px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--blue);
+            background: var(--soft);
+            padding: 4px 10px;
+            border-radius: 999px;
+            margin-bottom: 6px;
+        }
+
+        .dc-title {
+            margin: 0;
+            font-size: clamp(20px, 2.4vw, 24px);
+            font-weight: 800;
+            color: var(--ink);
+        }
+
+        .dc-sub {
+            margin: 4px 0 0;
+            font-size: 13.5px;
+            color: var(--muted);
+        }
+
+        .dc-toolbar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            align-items: center;
+        }
+
+        .dc-btn {
+            height: 34px;
+            padding: 0 13px;
+            border-radius: 10px;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+            border: 1px solid var(--line);
+            background: var(--paper);
+            color: var(--ink);
+        }
+
+            .dc-btn:hover {
+                border-color: var(--blue);
+                color: var(--blue);
+            }
+
+            .dc-btn.primary {
+                background: var(--blue);
+                border-color: var(--blue);
+                color: #fff;
+            }
+
+        .dc-presets {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 14px 0;
+        }
+
+        .dc-preset-btn {
+            border: 1px solid var(--line);
+            background: var(--paper);
+            color: var(--ink);
+            border-radius: 999px;
+            padding: 6px 12px;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+            .dc-preset-btn:hover, .dc-preset-btn.is-active {
+                background: var(--soft);
+                border-color: var(--blue);
+                color: var(--blue);
+            }
+
+        .dc-body {
+            display: grid;
+            grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+            gap: 18px;
+            align-items: start;
+        }
+
+        .dc-inputs {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            padding: 16px;
+        }
+
+        .dc-field label {
+            display: block;
+            font-size: 11.5px;
+            font-weight: 800;
+            color: var(--muted);
+            margin-bottom: 5px;
+        }
+
+        .dc-input-wrap {
+            display: flex;
+            align-items: center;
+            height: 42px;
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            background: var(--surface);
+            padding: 0 11px;
+            gap: 6px;
+        }
+
+            .dc-input-wrap:focus-within {
+                border-color: var(--blue);
+            }
+
+        .dc-prefix, .dc-suffix {
+            font-size: 13px;
+            font-weight: 800;
+            color: var(--muted);
+            user-select: none;
+        }
+
+        .dc-input-wrap input {
+            width: 100%;
+            border: 0;
+            background: transparent;
+            color: var(--ink);
+            font-size: 14.5px;
+            font-weight: 700;
+            font-variant-numeric: tabular-nums;
+            outline: none;
+        }
+
+        .dc-results {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .dc-hero {
+            background: linear-gradient(135deg, rgba(36, 87, 214, 0.08), rgba(22, 163, 74, 0.09));
+            border: 1px solid rgba(36, 87, 214, 0.24);
+            border-radius: 16px;
+            padding: 16px;
+        }
+
+        .dc-hero-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .dc-hero span {
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--muted);
+        }
+
+        .dc-hero strong {
+            font-size: clamp(26px, 3.2vw, 34px);
+            font-weight: 800;
+            color: var(--blue);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .dc-save-pill {
+            display: inline-block;
+            margin-top: 8px;
+            font-size: 12px;
+            font-weight: 800;
+            color: #15803d;
+            background: rgba(22, 163, 74, 0.12);
+            padding: 4px 10px;
+            border-radius: 999px;
+        }
+
+        .dc-kpis {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px;
+        }
+
+        .dc-kpi {
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            padding: 12px 14px;
+        }
+
+            .dc-kpi span {
+                display: block;
+                font-size: 11px;
+                font-weight: 700;
+                color: var(--muted);
+            }
+
+            .dc-kpi strong {
+                display: block;
+                margin-top: 3px;
+                font-size: 17px;
+                font-weight: 800;
+                color: var(--ink);
+                font-variant-numeric: tabular-nums;
+            }
+
+            .dc-kpi.green strong {
+                color: #15803d;
+            }
+
+        .dc-chart-card {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: var(--shadow);
+            margin-bottom: 20px;
+        }
+
+        .dc-chart-head {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 12px;
+        }
+
+            .dc-chart-head h2 {
+                margin: 0;
+                font-size: 18px;
+                color: var(--ink);
+            }
+
+        .dc-canvas-wrap {
+            position: relative;
+            width: 100%;
+            height: 240px;
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            padding: 10px;
+        }
+
+            .dc-canvas-wrap canvas {
+                width: 100%;
+                height: 100%;
+                display: block;
+                cursor: crosshair;
+            }
+
+        .dc-tooltip {
+            position: absolute;
+            pointer-events: none;
+            display: none;
+            background: #0f172a;
+            color: #f8fafc;
+            border: 1px solid #334155;
+            border-radius: 10px;
+            padding: 8px 11px;
+            font-size: 11.5px;
+            line-height: 1.5;
+            box-shadow: 0 12px 26px rgba(2, 6, 23, 0.35);
+            z-index: 10;
+            white-space: nowrap;
+        }
+
+        .dc-formula-box {
+            background: #0f172a;
+            color: #bfdbfe;
+            border-radius: 14px;
+            padding: 14px 16px;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 13px;
+            overflow-x: auto;
+            margin: 10px 0 14px;
+        }
+
+        .dc-grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+        }
+
+        .dc-card {
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 14px 16px;
+        }
+
+            .dc-card strong {
+                display: block;
+                margin-bottom: 4px;
+                color: var(--ink);
+                font-size: 15px;
+            }
+
+            .dc-card p {
+                margin: 0;
+                font-size: 14px;
+                color: var(--muted);
+                line-height: 1.55;
+            }
+
+        .dc-table-wrap {
+            overflow-x: auto;
+            margin-top: 12px;
+        }
+
+        .dc-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+
+            .dc-table th, .dc-table td {
+                padding: 9px 12px;
+                border-bottom: 1px solid var(--line);
+                text-align: left;
+                font-variant-numeric: tabular-nums;
+            }
+
+            .dc-table th {
+                background: var(--paper);
+                color: var(--ink);
+                font-weight: 700;
+            }
+
+        .dc-faq-item {
+            border-top: 1px solid var(--line);
+            padding: 14px 0;
+        }
+
+            .dc-faq-item:first-of-type {
+                border-top: 0;
+                padding-top: 4px;
+            }
+
+            .dc-faq-item h3 {
+                margin: 0 0 6px;
+                font-size: 16px;
+                color: var(--ink);
+            }
+
+            .dc-faq-item p {
+                margin: 0;
+                font-size: 15px;
+                color: var(--muted);
+                line-height: 1.6;
+            }
+
+        @media (max-width: 960px) {
+            .sc-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .sc-sidebar {
+                position: static;
+            }
+        }
+
+        @media (max-width: 780px) {
+            .dc-body {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 540px) {
+            .dc-inputs, .dc-kpis, .dc-grid-2 {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+    <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1837084044524189"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a aria-label="iLovesCalc home" class="brand" href="../index">
+                <span aria-hidden="true" class="brand-mark">ic</span>
+                <span>
+                    <span class="brand-name">iLoves<span>Calc</span></span>
+                    <span class="brand-tag">Accurate Calculators. Clear Answers.</span>
+                </span>
+            </a>
+            <div class="header-search">
+                <input aria-label="Search calculators" id="site-search" placeholder="Search calculators (e.g., Mortgage, BMI, APR)…" type="search" />
+                <div class="search-results" hidden="" id="site-search-results" role="listbox"></div>
+            </div>
+            <div class="header-actions">
+                <button aria-expanded="false" id="history-toggle" type="button">History</button>
+            </div>
+        </div>
+    </header>
+
+    <nav aria-label="Calculator categories" class="category-nav">
+        <div class="category-nav-inner">
+            <a class="category-pill is-active" href="../categories/finance">Finance</a>
+            <a class="category-pill" href="../categories/math">Math</a>
+            <a class="category-pill" href="../categories/health">Health</a>
+            <a class="category-pill" href="../categories/love">Love</a>
+            <a class="category-pill" href="../categories/converters">Converters</a>
+            <a class="category-pill" href="../categories/other">Other</a>
+        </div>
+    </nav>
+
+    <aside hidden="" id="history-panel" aria-label="Recent calculations">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+            <strong>Recent calculations</strong>
+            <button id="history-clear" type="button">Clear history</button>
+        </div>
+        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div>
+    </aside>
+
+    <main id="main-content" class="container">
+        <section class="page-hero">
+            <nav class="breadcrumbs" aria-label="Breadcrumb">
+                <a href="../index">Home</a> <span aria-hidden="true">/</span>
+                <a href="../categories/finance">Finance</a> <span aria-hidden="true">/</span>
+                <span aria-current="page">Discount Calculator</span>
+            </nav>
+            <h1>Discount &amp; Sale Price Calculator</h1>
+            <p>Calculate your final sale price, stacked promo codes, total dollar savings, and out-the-door total with US sales tax.</p>
+        </section>
+
+        <div class="sc-layout">
+            <div class="sc-main-col">
+                <section aria-label="Interactive Discount Calculator" class="dc-shell">
+                    <div class="dc-head">
+                        <div>
+                            <span class="dc-badge">Shopping &amp; Coupons</span>
+                            <h2 class="dc-title">Sale Price, Promo &amp; Tax Estimator (USD)</h2>
+                            <p class="dc-sub">Stack a markdown %, extra promo code, dollar-off coupon, and state or local sales tax.</p>
+                        </div>
+                        <div class="dc-toolbar">
+                            <button type="button" class="dc-btn" id="dc-reset">Reset</button>
+                            <button type="button" class="dc-btn" id="dc-save">Save</button>
+                            <button type="button" class="dc-btn primary" id="dc-copy">Copy Results</button>
+                        </div>
+                    </div>
+
+                    <div class="dc-presets" role="group" aria-label="Quick discount presets">
+                        <button type="button" class="dc-preset-btn is-active" data-price="240" data-d1="35" data-d2="0" data-coupon="0" data-tax="7.25">35% Off $240</button>
+                        <button type="button" class="dc-preset-btn" data-price="1500" data-d1="20" data-d2="0" data-coupon="0" data-tax="6.5">20% Off $1,500</button>
+                        <button type="button" class="dc-preset-btn" data-price="180" data-d1="20" data-d2="10" data-coupon="0" data-tax="8.25">20% + 10% Stacked</button>
+                        <button type="button" class="dc-preset-btn" data-price="400" data-d1="40" data-d2="15" data-coupon="25" data-tax="0">40% + 15% + $25 Off</button>
+                    </div>
+
+                    <div id="calculator-interactive-slot">
+                        <div class="dc-body">
+                            <div class="dc-inputs">
+                                <div class="dc-field">
+                                    <label for="dc-price">Original Price (MSRP)</label>
+                                    <div class="dc-input-wrap">
+                                        <span class="dc-prefix">$</span>
+                                        <input type="number" id="dc-price" value="240" min="0" step="5" inputmode="decimal" />
+                                    </div>
+                                </div>
+                                <div class="dc-field">
+                                    <label for="dc-d1">Sale Discount</label>
+                                    <div class="dc-input-wrap">
+                                        <input type="number" id="dc-d1" value="35" min="0" max="100" step="1" inputmode="decimal" />
+                                        <span class="dc-suffix">%</span>
+                                    </div>
+                                </div>
+                                <div class="dc-field">
+                                    <label for="dc-d2">Extra Promo Code</label>
+                                    <div class="dc-input-wrap">
+                                        <input type="number" id="dc-d2" value="0" min="0" max="100" step="1" inputmode="decimal" />
+                                        <span class="dc-suffix">%</span>
+                                    </div>
+                                </div>
+                                <div class="dc-field">
+                                    <label for="dc-coupon">Dollar-Off Coupon</label>
+                                    <div class="dc-input-wrap">
+                                        <span class="dc-prefix">$</span>
+                                        <input type="number" id="dc-coupon" value="0" min="0" step="5" inputmode="decimal" />
+                                    </div>
+                                </div>
+                                <div class="dc-field dc-field-full">
+                                    <label for="dc-tax">Sales Tax Rate (Optional)</label>
+                                    <div class="dc-input-wrap">
+                                        <input type="number" id="dc-tax" value="7.25" min="0" max="20" step="0.25" inputmode="decimal" />
+                                        <span class="dc-suffix">%</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="dc-results" aria-live="polite">
+                                <div class="dc-hero">
+                                    <div class="dc-hero-row">
+                                        <span>Final Sale Price</span>
+                                        <strong id="dc-sale">$156.00</strong>
+                                    </div>
+                                    <div class="dc-save-pill" id="dc-save-pill">You save $84.00 (35.0% off)</div>
+                                </div>
+                                <div class="dc-kpis">
+                                    <div class="dc-kpi green"><span>Total Savings</span><strong id="dc-saved">$84.00</strong></div>
+                                    <div class="dc-kpi"><span>Effective Off</span><strong id="dc-eff">35.0%</strong></div>
+                                    <div class="dc-kpi"><span>Est. Sales Tax</span><strong id="dc-tax-amt">$11.31</strong></div>
+                                    <div class="dc-kpi"><span>Out-the-Door Total</span><strong id="dc-otd">$167.31</strong></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="dc-chart-card" aria-label="Price comparison bar chart">
+                    <div class="dc-chart-head">
+                        <h2>Price Comparison: MSRP vs. Sale vs. Out-the-Door</h2>
+                        <span id="dc-chart-sub" class="dc-chart-sub">Hover bars for exact USD</span>
+                    </div>
+                    <div class="dc-canvas-wrap">
+                        <canvas id="dc-chart" tabindex="0" aria-label="Bar chart comparing original MSRP, discounted sale price, and total with sales tax"></canvas>
+                        <div class="dc-tooltip" id="dc-tooltip" role="tooltip"></div>
+                    </div>
+                </section>
+
+                <section class="content-panel dc-panel-gap">
+                    <h2>How Stacked Discounts Are Calculated</h2>
+                    <p>Percentage markdowns multiply sequentially—not by adding them together—before subtracting any fixed dollar coupon and applying sales tax.</p>
+                    <div class="dc-formula-box">Sale Price = MSRP × (1 − d1/100) × (1 − d2/100) − Coupon</div>
+
+                    <div class="dc-table-wrap">
+                        <table class="dc-table" id="dc-matrix">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Discount Scenario</th>
+                                    <th scope="col">Sale Price</th>
+                                    <th scope="col">You Save</th>
+                                </tr>
+                            </thead>
+                            <tbody></tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section class="content-panel dc-panel-gap">
+                    <h2>Common Examples</h2>
+                    <div class="dc-grid-2">
+                        <div class="dc-card">
+                            <strong>35% Off a $240 Jacket</strong>
+                            <p>Saves <code>$84.00</code>, bringing the price to <code>$156.00</code> before sales tax.</p>
+                        </div>
+                        <div class="dc-card">
+                            <strong>20% Off a $1,500 Appliance</strong>
+                            <p>Saves <code>$300.00</code> for a <code>$1,200.00</code> sale price before tax.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="content-panel" aria-labelledby="dc-faq-heading">
+                    <h2 id="dc-faq-heading">Frequently Asked Questions</h2>
+                    <div class="dc-faq-item">
+                        <h3>How do stacked promo codes actually work?</h3>
+                        <p>20% off plus an extra 10% off equals <code>28%</code> off total (<code>0.80 × 0.90 = 0.72</code>), not 30%. The second discount applies to the already-reduced price.</p>
+                    </div>
+                    <div class="dc-faq-item">
+                        <h3>Is US sales tax charged before or after a discount?</h3>
+                        <p>In most states, sales tax applies to the discounted retail price—not the original MSRP—when the store lowers the price at checkout.</p>
+                    </div>
+                    <div class="dc-faq-item">
+                        <h3>Does the order of a percentage code and a dollar coupon matter?</h3>
+                        <p>Yes. Taking a percentage off before subtracting a fixed coupon (like <code>$25 off</code>) usually gives you a lower subtotal.</p>
+                    </div>
+                    <div class="dc-faq-item">
+                        <h3>Do manufacturer rebates change sales tax?</h3>
+                        <p>Often no. Mail-in or manufacturer rebates are typically taxed on the pre-rebate price in many states, whereas instant store coupons usually reduce the taxable amount.</p>
+                    </div>
+                </section>
+            </div>
+
+            <aside class="sc-sidebar" aria-label="Related finance calculators">
+                <section class="sc-rel-box">
+                    <div class="sc-rel-header">Related Finance Calculators</div>
+                    <div class="sc-rel-grid">
+                        <a href="./mortgage-loan-calculator">Mortgage Calc</a>
+                        <a href="./401k-compound-interest-calculator">401(k) Growth</a>
+                        <a href="./us-federal-income-tax-calculator">2026 US Tax</a>
+                        <a href="./auto-loan-calculator">Auto Loan / APR</a>
+                        <a href="./credit-card-payoff-calculator">Credit Card Payoff</a>
+                        <a href="./savings-goal-calculator">Savings Goal</a>
+                        <a href="./sales-tax-gst-calculator">Sales Tax</a>
+                        <a href="./roi-investment-return-calculator">ROI / CAGR</a>
+                        <a href="./simple-interest-calculator">Simple Interest</a>
+                        <a href="../categories/finance">More Finance →</a>
+                    </div>
+                    <div class="sc-rel-footer">
+                        <a href="../categories/finance">Finance</a> |
+                        <a href="../categories/math">Math</a> |
+                        <a href="../categories/health">Health</a> |
+                        <a href="../categories/converters">Converters</a> |
+                        <a href="../categories/love">Love</a> |
+                        <a href="../categories/other">Other</a>
+                    </div>
+                </section>
+            </aside>
+        </div>
+    </main>
+    <script src="../assets/js/calculators-data.js"></script>
+    <script src="../assets/js/app.js"></script>
+    <script>
+                        window.PAGE_TYPE = 'calculator';
+                        window.ACTIVE_CATEGORY = 'Finance';
+
+                        (function () {
+                          const DEFAULTS = { price: 240, d1: 35, d2: 0, coupon: 0, tax: 7.25 };
+                          let barsMeta = [];
+
+                          const fmtUSD = (n) => new Intl.NumberFormat('en-US', {
+                            style: 'currency', currency: 'USD', minimumFractionDigits: 2, maximumFractionDigits: 2
+                          }).format(Math.max(0, Number.isFinite(n) ? n : 0));
+
+                          function drawBars(items) {
+                            const canvas = document.getElementById('dc-chart');
+                            if (!canvas) return;
+                            const ctx = canvas.getContext('2d');
+                            const rect = canvas.getBoundingClientRect();
+                            const dpr = window.devicePixelRatio || 1;
+                            canvas.width = Math.max(1, Math.floor(rect.width * dpr));
+                            canvas.height = Math.max(1, Math.floor(rect.height * dpr));
+                            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+                            const w = rect.width, h = rect.height;
+                            ctx.clearRect(0, 0, w, h);
+
+                            const maxVal = Math.max(...items.map((x) => x.value), 10);
+                            const padL = 18, padR = 18, padT = 20, padB = 34;
+                            const plotW = Math.max(40, w - padL - padR);
+                            const plotH = Math.max(40, h - padT - padB);
+                            const slotW = plotW / items.length;
+                            const barW = Math.min(84, slotW * 0.56);
+
+                            barsMeta = [];
+                            ctx.font = '700 12px Inter, system-ui, sans-serif';
+                            ctx.textAlign = 'center';
+
+                            items.forEach((item, i) => {
+                              const bh = (Math.max(0, item.value) / maxVal) * plotH;
+                              const x = padL + i * slotW + (slotW - barW) / 2;
+                              const y = padT + (plotH - bh);
+
+                              ctx.fillStyle = item.color;
+                              ctx.beginPath();
+                              ctx.roundRect(x, y, barW, bh, [8, 8, 0, 0]);
+                              ctx.fill();
+
+                              ctx.fillStyle = '#0f172a';
+                              ctx.fillText(fmtUSD(item.value), x + barW / 2, Math.max(12, y - 6));
+
+                              ctx.fillStyle = '#64748b';
+                              ctx.fillText(item.label, x + barW / 2, padT + plotH + 10);
+
+                              barsMeta.push({ x, y, w: barW, h: bh, item });
+                            });
+                          }
+
+                          function bindHover() {
+                            const canvas = document.getElementById('dc-chart');
+                            const tip = document.getElementById('dc-tooltip');
+                            if (!canvas || !tip) return;
+                            canvas.addEventListener('mousemove', (e) => {
+                              const rect = canvas.getBoundingClientRect();
+                              const mx = e.clientX - rect.left;
+                              const my = e.clientY - rect.top;
+                              const hit = barsMeta.find((b) => mx >= b.x && mx <= b.x + b.w && my >= 0 && my <= rect.height);
+                              if (!hit) { tip.style.display = 'none'; return; }
+                              tip.innerHTML = `<strong>${hit.item.label}</strong><br>${fmtUSD(hit.item.value)}`;
+                              tip.style.display = 'block';
+                              tip.style.left = `${Math.min(rect.width - 130, Math.max(8, mx + 10))}px`;
+                              tip.style.top = '10px';
+                            });
+                            canvas.addEventListener('mouseleave', () => { tip.style.display = 'none'; });
+                          }
+
+                          function recalculate() {
+                            const price = Math.max(0, parseFloat(document.getElementById('dc-price')?.value) || 0);
+                            const d1 = Math.min(100, Math.max(0, parseFloat(document.getElementById('dc-d1')?.value) || 0));
+                            const d2 = Math.min(100, Math.max(0, parseFloat(document.getElementById('dc-d2')?.value) || 0));
+                            const coupon = Math.max(0, parseFloat(document.getElementById('dc-coupon')?.value) || 0);
+                            const taxRate = Math.max(0, parseFloat(document.getElementById('dc-tax')?.value) || 0);
+
+                            const afterD1 = price * (1 - d1 / 100);
+                            const afterD2 = afterD1 * (1 - d2 / 100);
+                            const salePrice = Math.max(0, afterD2 - coupon);
+                            const saved = Math.max(0, price - salePrice);
+                            const effPct = price > 0 ? (saved / price) * 100 : 0;
+                            const taxAmt = salePrice * (taxRate / 100);
+                            const otd = salePrice + taxAmt;
+
+                            document.getElementById('dc-sale').textContent = fmtUSD(salePrice);
+                            document.getElementById('dc-saved').textContent = fmtUSD(saved);
+                            document.getElementById('dc-eff').textContent = `${effPct.toFixed(1)}%`;
+                            document.getElementById('dc-tax-amt').textContent = fmtUSD(taxAmt);
+                            document.getElementById('dc-otd').textContent = fmtUSD(otd);
+                            document.getElementById('dc-save-pill').textContent = `You save ${fmtUSD(saved)} (${effPct.toFixed(1)}% effective off)`;
+
+                            drawBars([
+                              { label: 'MSRP', value: price, color: '#94a3b8' },
+                              { label: 'Sale Price', value: salePrice, color: '#2457d6' },
+                              { label: 'Savings', value: saved, color: '#16a34a' },
+                              { label: 'With Tax', value: otd, color: '#0f172a' }
+                            ]);
+
+                            const tbody = document.querySelector('#dc-matrix tbody');
+                            if (tbody) {
+                              const tiers = [10, 20, 30, 40, 50, 70];
+                              tbody.innerHTML = tiers.map((pct) => {
+                                const sp = Math.max(0, price * (1 - pct / 100) - coupon);
+                                return `<tr><td>${pct}% Off${coupon > 0 ? ` + $${coupon}` : ''}</td><td>${fmtUSD(sp)}</td><td>${fmtUSD(Math.max(0, price - sp))}</td></tr>`;
+                              }).join('');
+                            }
+                          }
+
+                          window.addEventListener('DOMContentLoaded', () => {
+                            bindHover();
+                            ['dc-price', 'dc-d1', 'dc-d2', 'dc-coupon', 'dc-tax'].forEach((id) => {
+                              document.getElementById(id)?.addEventListener('input', recalculate);
+                            });
+
+                            document.querySelectorAll('.dc-preset-btn').forEach((btn) => {
+                              btn.addEventListener('click', () => {
+                                document.querySelectorAll('.dc-preset-btn').forEach((b) => b.classList.remove('is-active'));
+                                btn.classList.add('is-active');
+                                document.getElementById('dc-price').value = btn.dataset.price;
+                                document.getElementById('dc-d1').value = btn.dataset.d1;
+                                document.getElementById('dc-d2').value = btn.dataset.d2;
+                                document.getElementById('dc-coupon').value = btn.dataset.coupon;
+                                document.getElementById('dc-tax').value = btn.dataset.tax;
+                                recalculate();
+                              });
+                            });
+
+                            document.getElementById('dc-reset')?.addEventListener('click', () => {
+                              document.getElementById('dc-price').value = DEFAULTS.price;
+                              document.getElementById('dc-d1').value = DEFAULTS.d1;
+                              document.getElementById('dc-d2').value = DEFAULTS.d2;
+                              document.getElementById('dc-coupon').value = DEFAULTS.coupon;
+                              document.getElementById('dc-tax').value = DEFAULTS.tax;
+                              recalculate();
+                            });
+
+                            document.getElementById('dc-save')?.addEventListener('click', () => {
+                              const entry = `Discount: ${document.getElementById('dc-sale').textContent} (Saved ${document.getElementById('dc-saved').textContent})`;
+                              try {
+                                const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
+                                list.unshift(entry);
+                                localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
+                              } catch (e) {}
+                              const btn = document.getElementById('dc-save');
+                              const prev = btn.textContent;
+                              btn.textContent = 'Saved!';
+                              setTimeout(() => { btn.textContent = prev; }, 1200);
+                            });
+
+                            document.getElementById('dc-copy')?.addEventListener('click', () => {
+                              const text = [
+                                `Sale: ${document.getElementById('dc-sale').textContent}`,
+                                `Saved: ${document.getElementById('dc-saved').textContent}`,
+                                `OTD: ${document.getElementById('dc-otd').textContent}`
+                              ].join(' | ');
+                              if (!navigator.clipboard) return;
+                              navigator.clipboard.writeText(text).then(() => {
+                                const btn = document.getElementById('dc-copy');
+                                const prev = btn.textContent;
+                                btn.textContent = 'Copied!';
+                                setTimeout(() => { btn.textContent = prev; }, 1200);
+                              }).catch(() => {});
+                            });
+
+                            window.addEventListener('resize', recalculate);
+                            recalculate();
+                          });
+                        })();
+    </script>
+
+    <footer class="ilc-footer" aria-label="Site footer">
+        <div class="ilc-footer-inner">
+            <div class="ilc-footer-grid">
+                <div>
+                    <a class="ilc-footer-brand" href="../index">
+                        <span class="ilc-footer-mark" aria-hidden="true">ic</span>
+                        <span>
+                            <span class="ilc-footer-title">iLoves<span>Calc</span></span><br />
+                            <span class="ilc-footer-sub">Accurate Calculators. Clear Answers.</span>
+                        </span>
+                    </a>
+                    <p class="ilc-footer-desc">Free, fast, and easy-to-use online calculators for your everyday needs.</p>
+                    <div class="ilc-footer-badge">
+                        <span class="us-flag">US</span>
+                        <span>Supports USD ($) &amp; U.S. Customary Units</span>
+                    </div>
+                </div>
+
+                <div>
+                    <h3>Popular U.S. Tools</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="./mortgage-loan-calculator">Mortgage Calculator</a></li>
+                        <li><a href="./auto-loan-calculator">Auto Loan / APR</a></li>
+                        <li><a href="./401k-compound-interest-calculator">Compound Interest</a></li>
+                        <li><a href="./bmi-calculator">BMI Calculator</a></li>
+                        <li><a href="./percentage-calculator">Percentage Calculator</a></li>
+                        <li><a href="../categories/converters">Unit Converter</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>Explore Categories</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="../categories/math">Math</a></li>
+                        <li><a href="../categories/finance">Finance</a></li>
+                        <li><a href="../categories/health">Health</a></li>
+                        <li><a href="../categories/converters">Converters</a></li>
+                        <li><a href="../categories/love">Love</a></li>
+                        <li><a href="../categories/other">Other Tools</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>About &amp; Policies</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="../pages/about">About iLovesCalc</a></li>
+                        <li><a href="../pages/contact">Contact Us</a></li>
+                        <li><a href="../pages/privacy-policy">Privacy Policy</a></li>
+                        <li><a href="../pages/terms-and-conditions">Terms of Use</a></li>
+                        <li><a href="../sitemap.xml">XML Sitemap</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="ilc-footer-bottom">
+                <span>© 2026 iLovesCalc. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+</body>
 </html>

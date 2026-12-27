@@ -1,288 +1,904 @@
 <!DOCTYPE html>
-
-<html data-site-root="../" class="scroll-smooth" lang="en">
+<html data-site-root="../" lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Daily Water &amp; Hydration Calculator — Free Online Calc | iLovesCalc</title>
-<meta content="Calculate recommended daily water intake in US fluid ounces (fl oz), cups, and liters based on weight and exercise. Free online calculator with step-by-step formula, worked examples, and FAQs on iLovesCalc." name="description"/>
-<meta content="index, follow, max-snippet:-1, max-image-preview:large" name="robots"/>
-<meta content="#2563eb" name="theme-color"/>
-<link href="../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
-<link href="../assets/favicon.svg" rel="apple-touch-icon"/>
-<link href="https://ilovescalc.com/calculators/daily-water-intake-calculator" rel="canonical"/>
-<meta content="iLovesCalc" property="og:site_name"/>
-<meta content="website" property="og:type"/>
-<meta content="Daily Water &amp; Hydration Calculator — Free Online Calc | iLovesCalc" property="og:title"/>
-<meta content="Calculate recommended daily water intake in US fluid ounces (fl oz), cups, and liters based on weight and exercise. Free online calculator with step-by-step formula, worked examples, and FAQs on iLovesCalc." property="og:description"/>
-<meta content="https://ilovescalc.com/calculators/daily-water-intake-calculator" property="og:url"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<meta content="Daily Water &amp; Hydration Calculator — Free Online Calc | iLovesCalc" name="twitter:title"/>
-<meta content="Calculate recommended daily water intake in US fluid ounces (fl oz), cups, and liters based on weight and exercise. Free online calculator with step-by-step formula, worked examples, and FAQs on iLovesCalc." name="twitter:description"/>
-<script src="https://cdn.tailwindcss.com"></script>
-<link href="../assets/css/style.css" rel="stylesheet"/>
-<script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: { extend: { fontFamily: { sans: ['Inter', 'sans-serif'], display: ['Plus Jakarta Sans', 'sans-serif'] } } }
-    }
-  </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "name": "Daily Water & Hydration Calculator",
-      "url": "https://ilovescalc.com/calculators/daily-water-intake-calculator",
-      "applicationCategory": "HealthApplication",
-      "operatingSystem": "All",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://ilovescalc.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Health Calculators",
-          "item": "https://ilovescalc.com/?category=Health"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Daily Water & Hydration Calculator",
-          "item": "https://ilovescalc.com/calculators/daily-water-intake-calculator"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "How many fluid ounces are in 1 US cup?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "1 US customary cup equals 8 fluid ounces."
-          }
-        }
-      ]
-    }
-  ]
-}
-  </script>
-<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1837084044524189"></script><script defer="True" src="../assets/js/directory.js"></script></head>
-<body class="bg-[#F8FAFC] dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased min-h-screen flex flex-col selection:bg-blue-100 selection:text-blue-900 transition-colors duration-200"><header class="site-header"><div class="header-inner"><a aria-label="iLovesCalc home" class="brand" href="../index"><span aria-hidden="true" class="brand-mark">ic</span><span><span class="brand-name">iLoves<span>Calc</span></span><span class="brand-tag">&nbsp;Accurate Calculators. Clear Answers.</span></span></a><div class="header-search"><input aria-label="Search calculators" id="site-search" placeholder="Search calculators and tools…" type="search"/><div class="search-results" hidden="" id="site-search-results"></div></div><div class="header-actions"><a class="hide-mobile" href="../pages/about">About</a><a class="hide-mobile" href="../pages/contact">Contact</a><button aria-label="Toggle color theme" id="theme-toggle" type="button">◐</button></div></div></header><nav aria-label="Calculator categories" class="category-nav"><div class="category-nav-inner"><a class="category-pill" href="../categories/finance">Finance</a><a class="category-pill" href="../categories/math">Math</a><a class="category-pill" href="../categories/health">Health</a><a class="category-pill" href="../categories/love">Love</a><a class="category-pill" href="../categories/converters">Converters</a><a class="category-pill" href="../categories/other">Other</a><button aria-expanded="false" id="history-toggle" style="margin-left:auto;flex:none;border:1px solid var(--line);border-radius:999px;background:var(--surface);padding:7px 13px;color:var(--muted);font-size:12px;font-weight:800" type="button">History</button></div></nav><aside hidden="" id="history-panel" style="position:absolute;right:22px;top:110px;z-index:70;width:min(360px,calc(100% - 28px));padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface);box-shadow:var(--shadow)"><div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><strong>Recent calculations</strong><button id="history-clear" style="font-size:11px;color:var(--blue);font-weight:800" type="button">Clear history</button></div><div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div></aside>
-<div aria-live="polite" class="fixed bottom-4 right-4 left-4 sm:left-auto z-50 hidden transform transition-all duration-300 translate-y-4 opacity-0" id="toast" role="status">
-<div class="flex items-center gap-3 bg-slate-900 dark:bg-slate-800 text-white px-4 py-3 rounded-2xl shadow-xl border border-slate-700 text-sm font-medium">
-<svg class="w-5 h-5 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
-<span id="toast-message">Action completed</span>
-</div>
-</div>
-<div class="fixed inset-0 z-50 hidden" id="mobile-menu-drawer">
-<div class="absolute inset-0 bg-slate-900/50 backdrop-blur-xs" onclick="toggleMobileMenu()"></div>
-<div class="absolute right-0 top-0 bottom-0 w-72 bg-white dark:bg-slate-900 shadow-2xl border-l border-slate-200 dark:border-slate-800 p-5 flex flex-col justify-between overflow-y-auto">
-<div class="space-y-4">
-<div class="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-slate-800">
-<span class="font-display font-extrabold text-lg">iLoves<span class="text-blue-600">Calc</span></span>
-<button aria-label="Close Menu" class="p-1.5 rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800" onclick="toggleMobileMenu()" type="button">✕</button>
-</div>
-<nav class="space-y-1 text-sm font-semibold">
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../index">Calculator directory</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/math">Math</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/finance">Finance</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/health">Health</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/love">Love</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/converters">Converters</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/other">Other</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/about">About</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/contact">Contact</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/privacy-policy">Privacy Policy</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/terms-and-conditions">Terms of Use</a>
-</nav>
-</div>
-<div class="pt-4 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-400">Browser-based tools • No Sign-Up</div>
-</div>
-</div>
-<main class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 lg:px-8 pt-5 sm:pt-6 pb-16">
-<nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-5 flex-wrap">
-<a class="hover:text-blue-600 transition" href="../index">Home</a>
-<span>/</span>
-<a class="hover:text-blue-600 transition" href="../categories/health">Health Calculators</a>
-<span>/</span>
-<span class="font-semibold text-slate-800 dark:text-slate-200">Daily Water &amp; Hydration Calculator</span>
-</nav>
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-<div class="lg:col-span-8 space-y-6">
-<div id="calculator-interactive-slot"></div>
-<article class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 sm:p-8 shadow-2xs space-y-7">
-<div>
-<h2 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white mb-2">Formula &amp; How the Calculation Works</h2>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-3">Starts with 0.5 fluid ounces per pound of body weight and adds 12 fl oz for every 30 minutes of exercise.</p>
-<div class="p-4 rounded-2xl bg-slate-900 dark:bg-slate-950 text-blue-300 font-mono text-xs sm:text-sm overflow-x-auto border border-slate-800">Daily Ounces = (Weight in lbs × 0.5) + (Workout Minutes ÷ 30 × 12)</div>
-<dl class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
-<div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
-<dt class="font-mono font-bold text-xs text-blue-600 dark:text-blue-400">Baseline</dt>
-<dd class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">0.5 fluid ounces per pound of body weight</dd>
-</div>
-<div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
-<dt class="font-mono font-bold text-xs text-blue-600 dark:text-blue-400">Exercise</dt>
-<dd class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">+12 fl oz per 30 minutes of physical activity</dd>
-</div>
-</dl>
-</div>
-<div class="pt-5 border-t border-slate-100 dark:border-slate-800 space-y-3">
-<h2 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white">Real-World Worked Examples</h2>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-<div class="p-4 sm:p-5 rounded-2xl bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200/80 dark:border-blue-800/60">
-<h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">160 lb Adult Exercising 45 Minutes</h3>
-<p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 mt-1.5 leading-relaxed">80 oz baseline + 18 oz workout hydration = 98 fl oz (~12.3 US cups or 2.9 liters) per day.</p>
-</div>
-<div class="p-4 sm:p-5 rounded-2xl bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200/80 dark:border-blue-800/60">
-<h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">140 lb Desk Worker (0 Workout Minutes)</h3>
-<p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 mt-1.5 leading-relaxed">140 × 0.5 = 70 fl oz (~8.8 US cups) daily.</p>
-</div>
-</div>
-</div>
-<div class="pt-5 border-t border-slate-100 dark:border-slate-800">
-<h2 class="font-display font-bold text-lg text-slate-900 dark:text-white mb-2">About the Daily Water &amp; Hydration Calculator</h2>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">Stay hydrated for optimal focus, digestion, and workout recovery.</p>
-</div>
-<div class="pt-5 border-t border-slate-100 dark:border-slate-800">
-<h2 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white mb-3">Frequently Asked Questions (FAQ)</h2>
-<div class="space-y-2.5">
-<details class="group rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/40 p-4" open="">
-<summary class="font-semibold text-sm text-slate-900 dark:text-white cursor-pointer list-none flex items-center justify-between gap-2">
-<span>How many fluid ounces are in 1 US cup?</span>
-<span class="text-blue-600 dark:text-blue-400 font-bold group-open:rotate-45 transition-transform">+</span>
-</summary>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-2.5 leading-relaxed">1 US customary cup equals 8 fluid ounces.</p>
-</details>
-</div>
-</div>
-</article>
-</div>
-<aside class="lg:col-span-4 space-y-5 lg:sticky lg:top-24">
-<div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 shadow-2xs">
-<div class="flex items-center justify-between mb-3 pb-2 border-b border-slate-100 dark:border-slate-800">
-<h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">❤️ Health Calculators</h3>
-<span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-blue-50 dark:bg-blue-950 text-blue-700 dark:text-blue-300">6 Tools</span>
-</div>
-<div class="space-y-1.5">
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/bmi-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">⚖️</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">BMI (Body Mass Index) Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate adult Body Mass Index using US Imperial (lbs, ft/in) units with CDC weight category and healthy weight range.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/calorie-bmr-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🔥</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Daily Calorie &amp; BMR (TDEE) Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Estimate Basal Metabolic Rate (Mifflin-St Jeor) and Total Daily Energy Expenditure (TDEE) for fat loss or muscle gain.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-blue-600 text-white border-blue-600 shadow-xs" href="../calculators/daily-water-intake-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">💧</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Daily Water &amp; Hydration Calculator</div>
-<div class="text-[10px] truncate text-blue-100">Calculate recommended daily water intake in US fluid ounces (fl oz), cups, and liters based on weight and exercise.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-white">Active</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/ideal-body-weight-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🩺</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Ideal Body Weight (Devine Formula) Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Estimate healthy target weight ranges by height using clinical medical reference formulas.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/target-heart-rate-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">❤️</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Target Heart Rate &amp; Zone 2 Cardio Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Compute maximum heart rate and Zone 2 aerobic fat-burn BPM ranges by age.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/daily-protein-intake-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🥗</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Daily Protein Intake Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate daily protein grams for general wellness, weight loss, or strength training.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-</div>
-</div>
-<div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 shadow-2xs">
-<h3 class="font-display font-bold text-xs uppercase tracking-wider text-slate-400 mb-3">Explore Other Categories</h3>
-<div class="flex flex-wrap gap-2">
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/finance">💵 Finance</a>
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/math">📐 Math</a>
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/converters">🔄 Conversion</a>
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/other">🛠️ Utility</a>
-</div>
-</div>
-</aside>
-</div>
-</main>
-<div class="fixed inset-0 z-50 hidden" id="history-drawer">
-<div class="absolute inset-0 bg-slate-900/50 backdrop-blur-xs" onclick="toggleHistoryDrawer()"></div>
-<div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-white dark:bg-slate-900 shadow-2xl border-l border-slate-200 dark:border-slate-800 flex flex-col">
-<div class="p-5 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between">
-<div>
-<h3 class="font-display font-bold text-lg text-slate-900 dark:text-white">Saved Calculations</h3>
-<p class="text-xs text-slate-500">100% private in your browser's localStorage</p>
-</div>
-<button aria-label="Close Saved Calculations" class="p-2 rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800" onclick="toggleHistoryDrawer()" type="button">
-<svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
-</button>
-</div>
-<div class="flex-1 overflow-y-auto p-5 space-y-3" id="history-list"></div>
-<div class="p-4 border-t border-slate-100 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 flex justify-between items-center">
-<span class="text-xs text-slate-400">Stores up to 12 recent results</span>
-<button class="text-xs font-semibold text-rose-600 hover:text-rose-700" onclick="clearHistory()" type="button">Clear All</button>
-</div>
-</div>
-</div>
-<script src="../assets/js/calculators-data.js"></script>
-<script src="../assets/js/app.js"></script>
-<script>
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <title>Daily Water &amp; Hydration Calculator – Free Online Calc | iLovesCalc</title>
+    <meta content="Calculate recommended daily water intake in US fluid ounces (fl oz), cups, bottles, and liters based on weight, workouts, and climate with FAQs." name="description" />
+    <meta content="index,follow,max-image-preview:large" name="robots" />
+    <meta content="#2457d6" name="theme-color" />
+    <link href="https://ilovescalc.com/calculators/daily-water-intake-calculator" rel="canonical" />
+    <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
+    <link href="../assets/css/style.css" rel="stylesheet" />
+    <link href="../assets/css/common.css" rel="stylesheet" />
+    <script defer="" src="../assets/js/directory.js"></script>
 
-    window.PAGE_TYPE = 'calculator';
-    window.ACTIVE_CATEGORY = "Health";
-    const CURRENT_CALC = {"slug": "daily-water-intake-calculator", "name": "Daily Water & Hydration Calculator", "shortName": "Water Intake", "category": "Health", "icon": "💧", "engine": "water", "desc": "Calculate recommended daily water intake in US fluid ounces (fl oz), cups, and liters based on weight and exercise.", "formula": "Daily Ounces = (Weight in lbs × 0.5) + (Workout Minutes ÷ 30 × 12)", "formulaExplanation": "Starts with 0.5 fluid ounces per pound of body weight and adds 12 fl oz for every 30 minutes of exercise.", "formulaVars": [["Baseline", "0.5 fluid ounces per pound of body weight"], ["Exercise", "+12 fl oz per 30 minutes of physical activity"]], "examples": [{"title": "160 lb Adult Exercising 45 Minutes", "text": "80 oz baseline + 18 oz workout hydration = 98 fl oz (~12.3 US cups or 2.9 liters) per day."}, {"title": "140 lb Desk Worker (0 Workout Minutes)", "text": "140 × 0.5 = 70 fl oz (~8.8 US cups) daily."}], "seoGuide": "Stay hydrated for optimal focus, digestion, and workout recovery.", "faqs": [{"q": "How many fluid ounces are in 1 US cup?", "a": "1 US customary cup equals 8 fluid ounces."}]};
-    window.onCurrencyUpdated = function() { mountCalculatorEngine(CURRENT_CALC); };
-    window.addEventListener('DOMContentLoaded', () => { mountCalculatorEngine(CURRENT_CALC); });
+    <meta content="iLovesCalc" property="og:site_name" />
+    <meta content="website" property="og:type" />
+    <meta content="Daily Water &amp; Hydration Calculator" property="og:title" />
+    <meta content="Calculate recommended daily water intake in US fluid ounces (fl oz), cups, and liters based on weight and exercise." property="og:description" />
+    <meta content="https://ilovescalc.com/calculators/daily-water-intake-calculator" property="og:url" />
+    <meta content="summary_large_image" name="twitter:card" />
 
-  </script>
-<footer class="site-footer"><div class="footer-inner"><div class="footer-top"><div><h3>iLovesCalc</h3><p>Free online calculators built to make everyday numbers easier to understand. Explore clear inputs, transparent formulas and practical explanations.</p></div><div><h3>Explore calculators</h3><div class="footer-links"><a href="../categories/math">Math calculators</a><a href="../categories/finance">Finance calculators</a><a href="../categories/health">Health calculators</a><a href="../categories/love">Love calculators</a><a href="../categories/converters">Unit converters</a><a href="../categories/other">Other tools</a></div></div><div><h3>About &amp; policies</h3><div class="footer-links"><a href="../pages/about">About iLovesCalc</a><a href="../pages/contact">Contact</a><a href="../pages/privacy-policy">Privacy Policy</a><a href="../pages/terms-and-conditions">Terms of Use</a><a href="../sitemap.xml">XML Sitemap</a></div></div></div><div class="footer-bottom"><span>© 2026 iLovesCalc. All rights reserved.</span><span>Results are informational estimates. Verify important decisions independently.</span></div></div></footer></body>
+    <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebApplication",
+              "name": "Daily Water & Hydration Calculator",
+              "applicationCategory": "HealthApplication",
+              "operatingSystem": "Any",
+              "inLanguage": "en-US",
+              "url": "https://ilovescalc.com/calculators/daily-water-intake-calculator",
+              "description": "Free U.S. daily water and hydration calculator supporting Imperial and Metric units, workout minutes, climate adjustments, bottle counts, and FAQs.",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ilovescalc.com/" },
+                { "@type": "ListItem", "position": 2, "name": "Health", "item": "https://ilovescalc.com/categories/health" },
+                { "@type": "ListItem", "position": 3, "name": "Daily Water & Hydration Calculator", "item": "https://ilovescalc.com/calculators/daily-water-intake-calculator" }
+              ]
+            },
+            {
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "How many fluid ounces are in 1 US cup?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "1 US customary cup equals 8 fluid ounces (about 236.6 mL)."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Does food and coffee count toward daily hydration?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes. Water-rich foods (fruits, vegetables, soups) and moderate coffee or tea contribute to total fluid balance, though plain water remains the easiest baseline."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How much extra water do workouts and hot weather require?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "A common rule of thumb adds ~12 fl oz per 30 minutes of exercise, plus extra fluids and electrolytes during prolonged heat or heavy sweating."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What if I enter 0 weight or 0 workout minutes?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Zero workout minutes yields your resting baseline alone; zero weight clamps outputs cleanly to 0 fl oz."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+    </script>
+
+    <style>
+        .sc-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 336px;
+            gap: 24px;
+            align-items: start;
+            margin-bottom: 32px;
+        }
+
+        .sc-main-col {
+            min-width: 0;
+            font-size: 16px;
+            line-height: 1.65;
+        }
+
+        .h2o-shell {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 20px;
+            padding: 22px;
+            box-shadow: var(--shadow);
+            margin-bottom: 20px;
+        }
+
+        .h2o-head {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 12px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .h2o-badge {
+            display: inline-flex;
+            font-size: 11px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--blue);
+            background: var(--soft);
+            padding: 4px 10px;
+            border-radius: 999px;
+            margin-bottom: 6px;
+        }
+
+        .h2o-title {
+            margin: 0;
+            font-size: clamp(20px, 2.4vw, 24px);
+            font-weight: 800;
+            color: var(--ink);
+        }
+
+        .h2o-sub {
+            margin: 4px 0 0;
+            font-size: 13.5px;
+            color: var(--muted);
+        }
+
+        .h2o-toolbar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            align-items: center;
+        }
+
+        .h2o-btn {
+            height: 34px;
+            padding: 0 13px;
+            border-radius: 10px;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+            border: 1px solid var(--line);
+            background: var(--paper);
+            color: var(--ink);
+        }
+
+            .h2o-btn:hover {
+                border-color: var(--blue);
+                color: var(--blue);
+            }
+
+            .h2o-btn.primary {
+                background: var(--blue);
+                border-color: var(--blue);
+                color: #fff;
+            }
+
+        .h2o-mode-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            margin: 14px 0;
+        }
+
+        .h2o-seg {
+            display: inline-flex;
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 3px;
+            gap: 3px;
+        }
+
+            .h2o-seg button {
+                border: 0;
+                background: transparent;
+                color: var(--muted);
+                font-size: 12px;
+                font-weight: 700;
+                padding: 6px 12px;
+                border-radius: 9px;
+                cursor: pointer;
+            }
+
+                .h2o-seg button.is-active {
+                    background: var(--blue);
+                    color: #fff;
+                }
+
+        .h2o-body {
+            display: grid;
+            grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+            gap: 18px;
+            align-items: start;
+        }
+
+        .h2o-inputs {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            padding: 16px;
+        }
+
+        .h2o-field label {
+            display: block;
+            font-size: 11.5px;
+            font-weight: 800;
+            color: var(--muted);
+            margin-bottom: 5px;
+        }
+
+        .h2o-input-wrap, .h2o-select {
+            display: flex;
+            align-items: center;
+            height: 42px;
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            background: var(--surface);
+            padding: 0 11px;
+            gap: 6px;
+        }
+
+            .h2o-input-wrap:focus-within {
+                border-color: var(--blue);
+            }
+
+        .h2o-suffix {
+            font-size: 12.5px;
+            font-weight: 800;
+            color: var(--muted);
+            user-select: none;
+        }
+
+        .h2o-input-wrap input {
+            width: 100%;
+            border: 0;
+            background: transparent;
+            color: var(--ink);
+            font-size: 14.5px;
+            font-weight: 700;
+            font-variant-numeric: tabular-nums;
+            outline: none;
+        }
+
+        .h2o-select {
+            width: 100%;
+            color: var(--ink);
+            font-size: 13.5px;
+            font-weight: 700;
+            outline: none;
+        }
+
+        .h2o-results {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .h2o-hero {
+            background: linear-gradient(135deg, rgba(36, 87, 214, 0.08), rgba(14, 165, 233, 0.12));
+            border: 1px solid rgba(36, 87, 214, 0.24);
+            border-radius: 16px;
+            padding: 16px;
+        }
+
+            .h2o-hero span {
+                display: block;
+                font-size: 12px;
+                font-weight: 700;
+                color: var(--muted);
+            }
+
+            .h2o-hero strong {
+                display: block;
+                margin-top: 4px;
+                font-size: clamp(26px, 3.2vw, 34px);
+                font-weight: 800;
+                color: var(--blue);
+                font-variant-numeric: tabular-nums;
+            }
+
+        .h2o-kpis {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px;
+        }
+
+        .h2o-kpi {
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            padding: 12px 14px;
+        }
+
+            .h2o-kpi span {
+                display: block;
+                font-size: 11px;
+                font-weight: 700;
+                color: var(--muted);
+            }
+
+            .h2o-kpi strong {
+                display: block;
+                margin-top: 3px;
+                font-size: 16px;
+                font-weight: 800;
+                color: var(--ink);
+                font-variant-numeric: tabular-nums;
+            }
+
+        .h2o-chart-card {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: var(--shadow);
+            margin-bottom: 20px;
+        }
+
+        .h2o-chart-head {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 12px;
+        }
+
+            .h2o-chart-head h2 {
+                margin: 0;
+                font-size: 18px;
+                color: var(--ink);
+            }
+
+        .h2o-canvas-wrap {
+            position: relative;
+            width: 100%;
+            height: 210px;
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            padding: 10px;
+        }
+
+            .h2o-canvas-wrap canvas {
+                width: 100%;
+                height: 100%;
+                display: block;
+                cursor: crosshair;
+            }
+
+        .h2o-tooltip {
+            position: absolute;
+            pointer-events: none;
+            display: none;
+            background: #0f172a;
+            color: #f8fafc;
+            border: 1px solid #334155;
+            border-radius: 10px;
+            padding: 8px 11px;
+            font-size: 11.5px;
+            line-height: 1.5;
+            box-shadow: 0 12px 26px rgba(2, 6, 23, 0.35);
+            z-index: 10;
+            white-space: nowrap;
+        }
+
+        .h2o-formula-box {
+            background: #0f172a;
+            color: #bfdbfe;
+            border-radius: 14px;
+            padding: 14px 16px;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 13px;
+            overflow-x: auto;
+            margin: 10px 0 14px;
+        }
+
+        .h2o-grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+        }
+
+        .h2o-card {
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 14px 16px;
+        }
+
+            .h2o-card strong {
+                display: block;
+                margin-bottom: 4px;
+                color: var(--ink);
+                font-size: 15px;
+            }
+
+            .h2o-card p {
+                margin: 0;
+                font-size: 14px;
+                color: var(--muted);
+                line-height: 1.55;
+            }
+
+        .h2o-faq-item {
+            border-top: 1px solid var(--line);
+            padding: 14px 0;
+        }
+
+            .h2o-faq-item:first-of-type {
+                border-top: 0;
+                padding-top: 4px;
+            }
+
+            .h2o-faq-item h3 {
+                margin: 0 0 6px;
+                font-size: 16px;
+                color: var(--ink);
+            }
+
+            .h2o-faq-item p {
+                margin: 0;
+                font-size: 15px;
+                color: var(--muted);
+                line-height: 1.6;
+            }
+
+        .h2o-note {
+            margin-top: 14px;
+            padding: 12px 14px;
+            border-radius: 12px;
+            background: var(--paper);
+            border: 1px solid var(--line);
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        @media (max-width: 960px) {
+            .sc-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .sc-sidebar {
+                position: static;
+            }
+        }
+
+        @media (max-width: 780px) {
+            .h2o-body {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 540px) {
+            .h2o-inputs, .h2o-kpis, .h2o-grid-2 {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+    <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1837084044524189"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a aria-label="iLovesCalc home" class="brand" href="../index">
+                <span aria-hidden="true" class="brand-mark">ic</span>
+                <span>
+                    <span class="brand-name">iLoves<span>Calc</span></span>
+                    <span class="brand-tag">Accurate Calculators. Clear Answers.</span>
+                </span>
+            </a>
+            <div class="header-search">
+                <input aria-label="Search calculators" id="site-search" placeholder="Search calculators (e.g., Mortgage, BMI, APR)…" type="search" />
+                <div class="search-results" hidden="" id="site-search-results" role="listbox"></div>
+            </div>
+            <div class="header-actions">
+                <button aria-expanded="false" id="history-toggle" type="button">History</button>
+            </div>
+        </div>
+    </header>
+
+    <nav aria-label="Calculator categories" class="category-nav">
+        <div class="category-nav-inner">
+            <a class="category-pill" href="../categories/finance">Finance</a>
+            <a class="category-pill" href="../categories/math">Math</a>
+            <a class="category-pill is-active" href="../categories/health">Health</a>
+            <a class="category-pill" href="../categories/love">Love</a>
+            <a class="category-pill" href="../categories/converters">Converters</a>
+            <a class="category-pill" href="../categories/other">Other</a>
+        </div>
+    </nav>
+
+    <aside hidden="" id="history-panel" aria-label="Recent calculations">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+            <strong>Recent calculations</strong>
+            <button id="history-clear" type="button">Clear history</button>
+        </div>
+        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div>
+    </aside>
+
+    <main id="main-content" class="container">
+        <section class="page-hero">
+            <nav class="breadcrumbs" aria-label="Breadcrumb">
+                <a href="../index">Home</a> <span aria-hidden="true">/</span>
+                <a href="../categories/health">Health</a> <span aria-hidden="true">/</span>
+                <span aria-current="page">Daily Water Intake Calculator</span>
+            </nav>
+            <h1>Daily Water Intake Calculator</h1>
+            <p>Find out how much water you should drink a day in ounces, cups, bottles, and liters based on your weight, workouts, and climate.</p>
+        </section>
+
+        <div class="sc-layout">
+            <div class="sc-main-col">
+                <section aria-label="Interactive Daily Water Intake Calculator" class="h2o-shell">
+                    <div class="h2o-head">
+                        <div>
+                            <span class="h2o-badge">Health &amp; Hydration</span>
+                            <h2 class="h2o-title">Calculate Your Daily Water Goal</h2>
+                            <p class="h2o-sub">Estimate your daily baseline plus extra fluids for workouts and hot weather.</p>
+                        </div>
+                        <div class="h2o-toolbar">
+                            <button type="button" class="h2o-btn" id="h2o-reset">Reset</button>
+                            <button type="button" class="h2o-btn" id="h2o-save">Save</button>
+                            <button type="button" class="h2o-btn primary" id="h2o-copy">Copy Results</button>
+                        </div>
+                    </div>
+
+                    <div class="h2o-mode-row">
+                        <div class="h2o-seg" role="group" aria-label="Measurement units">
+                            <button type="button" class="is-active" data-unit="imperial">US Units (lbs, fl oz)</button>
+                            <button type="button" data-unit="metric">Metric (kg, L)</button>
+                        </div>
+                    </div>
+
+                    <div id="calculator-interactive-slot">
+                        <div class="h2o-body">
+                            <div class="h2o-inputs">
+                                <div class="h2o-field">
+                                    <label for="h2o-weight" id="h2o-weight-label">Body Weight (lbs)</label>
+                                    <div class="h2o-input-wrap">
+                                        <input type="number" id="h2o-weight" value="160" min="0" max="900" step="1" inputmode="decimal" />
+                                        <span class="h2o-suffix" id="h2o-weight-unit">lbs</span>
+                                    </div>
+                                </div>
+                                <div class="h2o-field">
+                                    <label for="h2o-mins">Daily Exercise (min)</label>
+                                    <div class="h2o-input-wrap">
+                                        <input type="number" id="h2o-mins" value="45" min="0" max="600" step="5" inputmode="numeric" />
+                                        <span class="h2o-suffix">min</span>
+                                    </div>
+                                </div>
+                                <div class="h2o-field h2o-field-full">
+                                    <label for="h2o-climate">Climate / Weather</label>
+                                    <select class="h2o-select" id="h2o-climate">
+                                        <option value="0" selected>Mild / Indoor (0 fl oz)</option>
+                                        <option value="16">Warm / Humid (+16 fl oz)</option>
+                                        <option value="24">Hot / High Altitude / Heavy Sweat (+24 fl oz)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="h2o-results" aria-live="polite">
+                                <div class="h2o-hero">
+                                    <span>Daily Water Target</span>
+                                    <strong id="h2o-total">98 fl oz</strong>
+                                </div>
+                                <div class="h2o-kpis">
+                                    <div class="h2o-kpi"><span>US Cups (8 oz)</span><strong id="h2o-cups">12.3 cups</strong></div>
+                                    <div class="h2o-kpi"><span>Liters</span><strong id="h2o-liters">2.90 L</strong></div>
+                                    <div class="h2o-kpi"><span>16.9 oz Bottles</span><strong id="h2o-bottles">5.8 bottles</strong></div>
+                                    <div class="h2o-kpi"><span>Workout Add-On</span><strong id="h2o-workout">+18 fl oz</strong></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="h2o-chart-card" aria-label="Hydration breakdown chart">
+                    <div class="h2o-chart-head">
+                        <h2>Hydration Breakdown (fl oz)</h2>
+                        <span class="h2o-chart-hint">Hover bars for exact fl oz</span>
+                    </div>
+                    <div class="h2o-canvas-wrap">
+                        <canvas id="h2o-chart" tabindex="0" aria-label="Bar chart showing baseline water, exercise water, climate water, and total"></canvas>
+                        <div class="h2o-tooltip" id="h2o-tooltip" role="tooltip"></div>
+                    </div>
+                </section>
+
+                <section class="content-panel h2o-panel-gap">
+                    <h2>How Daily Water Intake Is Calculated</h2>
+                    <p>This calculator uses a simple guideline: drink half your body weight (in pounds) in fluid ounces each day, plus 12 fl oz for every 30 minutes of exercise and extra water for hot weather.</p>
+                    <div class="h2o-formula-box">Daily Ounces = (Weight in lbs × 0.5) + (Workout Minutes ÷ 30 × 12) + Climate Add-On</div>
+                    <div class="h2o-grid-2">
+                        <div class="h2o-card">
+                            <strong>Example: 160 lb Adult Working Out 45 Minutes</strong>
+                            <p><code>80 fl oz</code> baseline + <code>18 fl oz</code> for exercise = <code>98 fl oz/day</code> (about 12.3 cups or 2.90 L).</p>
+                        </div>
+                        <div class="h2o-card">
+                            <strong>Example: 140 lb Desk Worker (No Workout)</strong>
+                            <p><code>140 × 0.5 = 70 fl oz/day</code> (about 8.8 cups or 2.07 L).</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="content-panel" aria-labelledby="h2o-faq-heading">
+                    <h2 id="h2o-faq-heading">Frequently Asked Questions</h2>
+                    <div class="h2o-faq-item">
+                        <h3>How many ounces are in a cup of water?</h3>
+                        <p>One standard US cup equals <code>8 fluid ounces</code> (about 237 mL). A standard single-use water bottle is <code>16.9 fl oz</code> (500 mL).</p>
+                    </div>
+                    <div class="h2o-faq-item">
+                        <h3>Do food, coffee, and tea count toward daily water?</h3>
+                        <p>Yes. Water-rich foods (like fruits, veggies, and soups) and moderate coffee or tea count toward your daily fluid intake, though plain water is the easiest baseline.</p>
+                    </div>
+                    <div class="h2o-faq-item">
+                        <h3>How much extra water should I drink for workouts or heat?</h3>
+                        <p>A common rule of thumb is about <code>12 fl oz</code> for every 30 minutes of exercise. If you're sweating heavily in heat or humidity, add extra water and electrolytes.</p>
+                    </div>
+                    <div class="h2o-faq-item">
+                        <h3>Can you drink too much water?</h3>
+                        <p>It's rare, but drinking excessive amounts of plain water in a short time without electrolytes can dilute blood sodium levels. Spread your intake throughout the day and drink to thirst.</p>
+                    </div>
+                    <div class="h2o-note" role="note">
+                        <strong>Note:</strong> This is a general hydration guide, not medical advice. Your actual needs depend on your sweat rate, health conditions, and medications.
+                    </div>
+                </section>
+            </div>
+
+            <aside class="sc-sidebar" aria-label="Related health calculators">
+                <section class="sc-rel-box">
+                    <div class="sc-rel-header">Related Health Calculators</div>
+                    <div class="sc-rel-grid">
+                        <a href="./bmi-calculator">BMI Calculator</a>
+                        <a href="./calorie-bmr-calculator">Calorie &amp; TDEE</a>
+                        <a href="./ideal-body-weight-calculator">Ideal Weight</a>
+                        <a href="./target-heart-rate-calculator">Heart Rate Zones</a>
+                        <a href="./daily-protein-intake-calculator">Protein Intake</a>
+                        <a href="../categories/health">More Health →</a>
+                    </div>
+                    <div class="sc-rel-footer">
+                        <a href="../categories/finance">Finance</a> |
+                        <a href="../categories/math">Math</a> |
+                        <a href="../categories/health">Health</a> |
+                        <a href="../categories/converters">Converters</a> |
+                        <a href="../categories/love">Love</a> |
+                        <a href="../categories/other">Other</a>
+                    </div>
+                </section>
+            </aside>
+        </div>
+    </main>
+
+    <script src="../assets/js/calculators-data.js"></script>
+    <script src="../assets/js/app.js"></script>
+    <script>
+                window.PAGE_TYPE = 'calculator';
+                window.ACTIVE_CATEGORY = 'Health';
+
+                (function () {
+                  let unit = 'imperial';
+                  let barsMeta = [];
+
+                  function drawBars(items) {
+                    const canvas = document.getElementById('h2o-chart');
+                    if (!canvas) return;
+                    const ctx = canvas.getContext('2d');
+                    const rect = canvas.getBoundingClientRect();
+                    const dpr = window.devicePixelRatio || 1;
+                    canvas.width = Math.max(1, Math.floor(rect.width * dpr));
+                    canvas.height = Math.max(1, Math.floor(rect.height * dpr));
+                    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+                    const w = rect.width, h = rect.height;
+                    ctx.clearRect(0, 0, w, h);
+
+                    const maxVal = Math.max(...items.map((x) => x.value), 20);
+                    const padL = 16, padR = 16, padT = 20, padB = 30;
+                    const plotW = Math.max(40, w - padL - padR);
+                    const plotH = Math.max(40, h - padT - padB);
+                    const slotW = plotW / items.length;
+                    const barW = Math.min(84, slotW * 0.58);
+
+                    barsMeta = [];
+                    ctx.font = '700 11.5px Inter, system-ui, sans-serif';
+                    ctx.textAlign = 'center';
+
+                    items.forEach((item, i) => {
+                      const bh = (Math.max(0, item.value) / maxVal) * plotH;
+                      const x = padL + i * slotW + (slotW - barW) / 2;
+                      const y = padT + (plotH - bh);
+
+                      ctx.fillStyle = item.color;
+                      ctx.beginPath();
+                      ctx.roundRect(x, y, barW, bh, [8, 8, 0, 0]);
+                      ctx.fill();
+
+                      ctx.fillStyle = '#0f172a';
+                      ctx.fillText(`${Math.round(item.value)} oz`, x + barW / 2, Math.max(12, y - 6));
+
+                      ctx.fillStyle = '#64748b';
+                      ctx.fillText(item.label, x + barW / 2, padT + plotH + 10);
+
+                      barsMeta.push({ x, y, w: barW, h: bh, item });
+                    });
+                  }
+
+                  function bindHover() {
+                    const canvas = document.getElementById('h2o-chart');
+                    const tip = document.getElementById('h2o-tooltip');
+                    if (!canvas || !tip) return;
+                    canvas.addEventListener('mousemove', (e) => {
+                      const rect = canvas.getBoundingClientRect();
+                      const mx = e.clientX - rect.left;
+                      const my = e.clientY - rect.top;
+                      const hit = barsMeta.find((b) => mx >= b.x && mx <= b.x + b.w && my >= 0 && my <= rect.height);
+                      if (!hit) { tip.style.display = 'none'; return; }
+                      tip.innerHTML = `<strong>${hit.item.label}</strong><br>${hit.item.value.toFixed(1)} fl oz (${(hit.item.value * 0.0295735).toFixed(2)} L)`;
+                      tip.style.display = 'block';
+                      tip.style.left = `${Math.min(rect.width - 150, Math.max(8, mx + 10))}px`;
+                      tip.style.top = '10px';
+                    });
+                    canvas.addEventListener('mouseleave', () => { tip.style.display = 'none'; });
+                  }
+
+                  function recalculate() {
+                    const rawW = Math.max(0, parseFloat(document.getElementById('h2o-weight')?.value) || 0);
+                    const mins = Math.max(0, parseFloat(document.getElementById('h2o-mins')?.value) || 0);
+                    const climateOz = Math.max(0, parseFloat(document.getElementById('h2o-climate')?.value) || 0);
+
+                    const lbs = unit === 'imperial' ? rawW : rawW * 2.20462262;
+                    const baseOz = lbs * 0.5;
+                    const workoutOz = (mins / 30) * 12;
+                    const totalOz = rawW > 0 ? baseOz + workoutOz + climateOz : 0;
+
+                    const cups = totalOz / 8;
+                    const liters = totalOz * 0.0295735295;
+                    const bottles = totalOz / 16.9;
+
+                    document.getElementById('h2o-total').textContent = unit === 'imperial'
+                      ? `${Math.round(totalOz)} fl oz`
+                      : `${liters.toFixed(2)} L`;
+                    document.getElementById('h2o-cups').textContent = `${cups.toFixed(1)} cups`;
+                    document.getElementById('h2o-liters').textContent = `${liters.toFixed(2)} L`;
+                    document.getElementById('h2o-bottles').textContent = `${bottles.toFixed(1)} bottles`;
+                    document.getElementById('h2o-workout').textContent = `+${Math.round(workoutOz)} fl oz`;
+
+                    drawBars([
+                      { label: 'Baseline', value: baseOz, color: '#94a3b8' },
+                      { label: 'Workout', value: workoutOz, color: '#0ea5e9' },
+                      { label: 'Climate', value: climateOz, color: '#16a34a' },
+                      { label: 'Total', value: totalOz, color: '#2457d6' }
+                    ]);
+                  }
+
+                  window.addEventListener('DOMContentLoaded', () => {
+                    bindHover();
+                    ['h2o-weight', 'h2o-mins', 'h2o-climate'].forEach((id) => {
+                      document.getElementById(id)?.addEventListener('input', recalculate);
+                      document.getElementById(id)?.addEventListener('change', recalculate);
+                    });
+
+                    document.querySelectorAll('[data-unit]').forEach((btn) => {
+                      btn.addEventListener('click', () => {
+                        document.querySelectorAll('[data-unit]').forEach((b) => b.classList.remove('is-active'));
+                        btn.classList.add('is-active');
+                        const prevUnit = unit;
+                        unit = btn.dataset.unit || 'imperial';
+                        const input = document.getElementById('h2o-weight');
+                        const val = parseFloat(input.value) || 0;
+                        if (prevUnit !== unit) {
+                          input.value = unit === 'metric' ? (val * 0.45359237).toFixed(1) : Math.round(val * 2.20462262);
+                        }
+                        document.getElementById('h2o-weight-label').textContent = unit === 'imperial' ? 'Body Weight (lbs)' : 'Body Weight (kg)';
+                        document.getElementById('h2o-weight-unit').textContent = unit === 'imperial' ? 'lbs' : 'kg';
+                        recalculate();
+                      });
+                    });
+
+                    document.getElementById('h2o-reset')?.addEventListener('click', () => {
+                      unit = 'imperial';
+                      document.querySelectorAll('[data-unit]').forEach((b) => b.classList.toggle('is-active', b.dataset.unit === 'imperial'));
+                      document.getElementById('h2o-weight-label').textContent = 'Body Weight (lbs)';
+                      document.getElementById('h2o-weight-unit').textContent = 'lbs';
+                      document.getElementById('h2o-weight').value = 160;
+                      document.getElementById('h2o-mins').value = 45;
+                      document.getElementById('h2o-climate').value = '0';
+                      recalculate();
+                    });
+
+                    document.getElementById('h2o-save')?.addEventListener('click', () => {
+                      const entry = `Water: ${document.getElementById('h2o-total').textContent} (${document.getElementById('h2o-cups').textContent})`;
+                      try {
+                        const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
+                        list.unshift(entry);
+                        localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
+                      } catch (e) {}
+                      const btn = document.getElementById('h2o-save');
+                      const prev = btn.textContent;
+                      btn.textContent = 'Saved!';
+                      setTimeout(() => { btn.textContent = prev; }, 1200);
+                    });
+
+                    document.getElementById('h2o-copy')?.addEventListener('click', () => {
+                      const text = `Daily Water: ${document.getElementById('h2o-total').textContent} | ${document.getElementById('h2o-cups').textContent} | ${document.getElementById('h2o-liters').textContent} | ${document.getElementById('h2o-bottles').textContent}`;
+                      if (!navigator.clipboard) return;
+                      navigator.clipboard.writeText(text).then(() => {
+                        const btn = document.getElementById('h2o-copy');
+                        const prev = btn.textContent;
+                        btn.textContent = 'Copied!';
+                        setTimeout(() => { btn.textContent = prev; }, 1200);
+                      }).catch(() => {});
+                    });
+
+                    window.addEventListener('resize', recalculate);
+                    recalculate();
+                  });
+                })();
+    </script>
+
+    <footer class="ilc-footer" aria-label="Site footer">
+        <div class="ilc-footer-inner">
+            <div class="ilc-footer-grid">
+                <div>
+                    <a class="ilc-footer-brand" href="../index">
+                        <span class="ilc-footer-mark" aria-hidden="true">ic</span>
+                        <span>
+                            <span class="ilc-footer-title">iLoves<span>Calc</span></span><br />
+                            <span class="ilc-footer-sub">Accurate Calculators. Clear Answers.</span>
+                        </span>
+                    </a>
+                    <p class="ilc-footer-desc">Free, fast, and easy-to-use online calculators for your everyday needs.</p>
+                    <div class="ilc-footer-badge">
+                        <span class="us-flag">US</span>
+                        <span>Supports USD ($) &amp; U.S. Customary Units</span>
+                    </div>
+                </div>
+
+                <div>
+                    <h3>Popular U.S. Tools</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="./mortgage-loan-calculator">Mortgage Calculator</a></li>
+                        <li><a href="./auto-loan-calculator">Auto Loan / APR</a></li>
+                        <li><a href="./401k-compound-interest-calculator">Compound Interest</a></li>
+                        <li><a href="./bmi-calculator">BMI Calculator</a></li>
+                        <li><a href="./percentage-calculator">Percentage Calculator</a></li>
+                        <li><a href="../categories/converters">Unit Converter</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>Explore Categories</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="../categories/math">Math</a></li>
+                        <li><a href="../categories/finance">Finance</a></li>
+                        <li><a href="../categories/health">Health</a></li>
+                        <li><a href="../categories/converters">Converters</a></li>
+                        <li><a href="../categories/love">Love</a></li>
+                        <li><a href="../categories/other">Other Tools</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>About &amp; Policies</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="../pages/about">About iLovesCalc</a></li>
+                        <li><a href="../pages/contact">Contact Us</a></li>
+                        <li><a href="../pages/privacy-policy">Privacy Policy</a></li>
+                        <li><a href="../pages/terms-and-conditions">Terms of Use</a></li>
+                        <li><a href="../sitemap.xml">XML Sitemap</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="ilc-footer-bottom">
+                <span>© 2026 iLovesCalc. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+</body>
 </html>

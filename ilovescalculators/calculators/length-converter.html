@@ -1,288 +1,964 @@
 <!DOCTYPE html>
-
-<html data-site-root="../" class="scroll-smooth" lang="en">
+<html data-site-root="../" lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Length Converter (Feet, Inches, Miles, Meters, km) — Free Online Calc | iLovesCalc</title>
-<meta content="Convert US Customary feet and inches into meters, centimeters, and inches. Free online calculator with step-by-step formula, worked examples, and FAQs on iLovesCalc." name="description"/>
-<meta content="index, follow, max-snippet:-1, max-image-preview:large" name="robots"/>
-<meta content="#2563eb" name="theme-color"/>
-<link href="../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
-<link href="../assets/favicon.svg" rel="apple-touch-icon"/>
-<link href="https://ilovescalc.com/calculators/length-converter" rel="canonical"/>
-<meta content="iLovesCalc" property="og:site_name"/>
-<meta content="website" property="og:type"/>
-<meta content="Length Converter (Feet, Inches, Miles, Meters, km) — Free Online Calc | iLovesCalc" property="og:title"/>
-<meta content="Convert US Customary feet and inches into meters, centimeters, and inches. Free online calculator with step-by-step formula, worked examples, and FAQs on iLovesCalc." property="og:description"/>
-<meta content="https://ilovescalc.com/calculators/length-converter" property="og:url"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<meta content="Length Converter (Feet, Inches, Miles, Meters, km) — Free Online Calc | iLovesCalc" name="twitter:title"/>
-<meta content="Convert US Customary feet and inches into meters, centimeters, and inches. Free online calculator with step-by-step formula, worked examples, and FAQs on iLovesCalc." name="twitter:description"/>
-<script src="https://cdn.tailwindcss.com"></script>
-<link href="../assets/css/style.css" rel="stylesheet"/>
-<script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: { extend: { fontFamily: { sans: ['Inter', 'sans-serif'], display: ['Plus Jakarta Sans', 'sans-serif'] } } }
-    }
-  </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "name": "Length Converter (Feet, Inches, Miles, Meters, km)",
-      "url": "https://ilovescalc.com/calculators/length-converter",
-      "applicationCategory": "ConversionApplication",
-      "operatingSystem": "All",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://ilovescalc.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Converters",
-          "item": "https://ilovescalc.com/?category=Conversion"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Length Converter (Feet, Inches, Miles, Meters, km)",
-          "item": "https://ilovescalc.com/calculators/length-converter"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "How many feet are in 1 mile?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "5,280 feet (1,609.344 meters)."
-          }
-        }
-      ]
-    }
-  ]
-}
-  </script>
-<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1837084044524189"></script><script defer="True" src="../assets/js/directory.js"></script></head>
-<body class="bg-[#F8FAFC] dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased min-h-screen flex flex-col selection:bg-blue-100 selection:text-blue-900 transition-colors duration-200"><header class="site-header"><div class="header-inner"><a aria-label="iLovesCalc home" class="brand" href="../index"><span aria-hidden="true" class="brand-mark">ic</span><span><span class="brand-name">iLoves<span>Calc</span></span><span class="brand-tag">&nbsp;Accurate Calculators. Clear Answers.</span></span></a><div class="header-search"><input aria-label="Search calculators" id="site-search" placeholder="Search calculators and tools…" type="search"/><div class="search-results" hidden="" id="site-search-results"></div></div><div class="header-actions"><a class="hide-mobile" href="../pages/about">About</a><a class="hide-mobile" href="../pages/contact">Contact</a><button aria-label="Toggle color theme" id="theme-toggle" type="button">◐</button></div></div></header><nav aria-label="Calculator categories" class="category-nav"><div class="category-nav-inner"><a class="category-pill" href="../categories/finance">Finance</a><a class="category-pill" href="../categories/math">Math</a><a class="category-pill" href="../categories/health">Health</a><a class="category-pill" href="../categories/love">Love</a><a class="category-pill" href="../categories/converters">Converters</a><a class="category-pill" href="../categories/other">Other</a><button aria-expanded="false" id="history-toggle" style="margin-left:auto;flex:none;border:1px solid var(--line);border-radius:999px;background:var(--surface);padding:7px 13px;color:var(--muted);font-size:12px;font-weight:800" type="button">History</button></div></nav><aside hidden="" id="history-panel" style="position:absolute;right:22px;top:110px;z-index:70;width:min(360px,calc(100% - 28px));padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface);box-shadow:var(--shadow)"><div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><strong>Recent calculations</strong><button id="history-clear" style="font-size:11px;color:var(--blue);font-weight:800" type="button">Clear history</button></div><div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div></aside>
-<div aria-live="polite" class="fixed bottom-4 right-4 left-4 sm:left-auto z-50 hidden transform transition-all duration-300 translate-y-4 opacity-0" id="toast" role="status">
-<div class="flex items-center gap-3 bg-slate-900 dark:bg-slate-800 text-white px-4 py-3 rounded-2xl shadow-xl border border-slate-700 text-sm font-medium">
-<svg class="w-5 h-5 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
-<span id="toast-message">Action completed</span>
-</div>
-</div>
-<div class="fixed inset-0 z-50 hidden" id="mobile-menu-drawer">
-<div class="absolute inset-0 bg-slate-900/50 backdrop-blur-xs" onclick="toggleMobileMenu()"></div>
-<div class="absolute right-0 top-0 bottom-0 w-72 bg-white dark:bg-slate-900 shadow-2xl border-l border-slate-200 dark:border-slate-800 p-5 flex flex-col justify-between overflow-y-auto">
-<div class="space-y-4">
-<div class="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-slate-800">
-<span class="font-display font-extrabold text-lg">iLoves<span class="text-blue-600">Calc</span></span>
-<button aria-label="Close Menu" class="p-1.5 rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800" onclick="toggleMobileMenu()" type="button">✕</button>
-</div>
-<nav class="space-y-1 text-sm font-semibold">
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../index">Calculator directory</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/math">Math</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/finance">Finance</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/health">Health</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/love">Love</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/converters">Converters</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/other">Other</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/about">About</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/contact">Contact</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/privacy-policy">Privacy Policy</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/terms-and-conditions">Terms of Use</a>
-</nav>
-</div>
-<div class="pt-4 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-400">Browser-based tools • No Sign-Up</div>
-</div>
-</div>
-<main class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 lg:px-8 pt-5 sm:pt-6 pb-16">
-<nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-5 flex-wrap">
-<a class="hover:text-blue-600 transition" href="../index">Home</a>
-<span>/</span>
-<a class="hover:text-blue-600 transition" href="../categories/converters">Converters</a>
-<span>/</span>
-<span class="font-semibold text-slate-800 dark:text-slate-200">Length Converter (Feet, Inches, Miles, Meters, km)</span>
-</nav>
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-<div class="lg:col-span-8 space-y-6">
-<div id="calculator-interactive-slot"></div>
-<article class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 sm:p-8 shadow-2xs space-y-7">
-<div>
-<h2 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white mb-2">Formula &amp; How the Calculation Works</h2>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-3">Applies the exact international treaty conversion of 1 foot = 0.3048 meters (1 inch = 2.54 cm).</p>
-<div class="p-4 rounded-2xl bg-slate-900 dark:bg-slate-950 text-blue-300 font-mono text-xs sm:text-sm overflow-x-auto border border-slate-800">1 ft = 12 in = 0.3048 m (exact)</div>
-<dl class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
-<div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
-<dt class="font-mono font-bold text-xs text-blue-600 dark:text-blue-400">1 inch</dt>
-<dd class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">Exactly 2.54 centimeters</dd>
-</div>
-<div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
-<dt class="font-mono font-bold text-xs text-blue-600 dark:text-blue-400">1 foot</dt>
-<dd class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">12 inches = 0.3048 meters</dd>
-</div>
-</dl>
-</div>
-<div class="pt-5 border-t border-slate-100 dark:border-slate-800 space-y-3">
-<h2 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white">Real-World Worked Examples</h2>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-<div class="p-4 sm:p-5 rounded-2xl bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200/80 dark:border-blue-800/60">
-<h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">Converting 6 Feet 0 Inches to Meters</h3>
-<p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 mt-1.5 leading-relaxed">6 feet equals 72 inches, 1.8288 meters, or 182.88 cm.</p>
-</div>
-<div class="p-4 sm:p-5 rounded-2xl bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200/80 dark:border-blue-800/60">
-<h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">Converting 5 Feet 9 Inches</h3>
-<p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 mt-1.5 leading-relaxed">5′9″ equals 69 inches or 1.7526 meters.</p>
-</div>
-</div>
-</div>
-<div class="pt-5 border-t border-slate-100 dark:border-slate-800">
-<h2 class="font-display font-bold text-lg text-slate-900 dark:text-white mb-2">About the Length Converter (Feet, Inches, Miles, Meters, km)</h2>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">Accurate US Customary to Metric length conversions for height, engineering, and travel.</p>
-</div>
-<div class="pt-5 border-t border-slate-100 dark:border-slate-800">
-<h2 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white mb-3">Frequently Asked Questions (FAQ)</h2>
-<div class="space-y-2.5">
-<details class="group rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/40 p-4" open="">
-<summary class="font-semibold text-sm text-slate-900 dark:text-white cursor-pointer list-none flex items-center justify-between gap-2">
-<span>How many feet are in 1 mile?</span>
-<span class="text-blue-600 dark:text-blue-400 font-bold group-open:rotate-45 transition-transform">+</span>
-</summary>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-2.5 leading-relaxed">5,280 feet (1,609.344 meters).</p>
-</details>
-</div>
-</div>
-</article>
-</div>
-<aside class="lg:col-span-4 space-y-5 lg:sticky lg:top-24">
-<div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 shadow-2xs">
-<div class="flex items-center justify-between mb-3 pb-2 border-b border-slate-100 dark:border-slate-800">
-<h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">🔄 Converters</h3>
-<span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-blue-50 dark:bg-blue-950 text-blue-700 dark:text-blue-300">6 Tools</span>
-</div>
-<div class="space-y-1.5">
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-blue-600 text-white border-blue-600 shadow-xs" href="../calculators/length-converter">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">📏</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Length Converter (Feet, Inches, Miles, Meters, km)</div>
-<div class="text-[10px] truncate text-blue-100">Convert US Customary feet and inches into meters, centimeters, and inches.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-white">Active</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/weight-mass-converter">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🏋️</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Weight &amp; Mass Converter (lbs, oz, kg, grams)</div>
-<div class="text-[10px] truncate text-slate-400">Convert US pounds (lbs) and ounces (oz) to kilograms (kg) and grams (g).</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/temperature-converter">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🌡️</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Temperature Converter (°F, °C, Kelvin)</div>
-<div class="text-[10px] truncate text-slate-400">Convert US Fahrenheit (°F) to Celsius (°C) and Kelvin (K) for weather, baking, and science.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/digital-storage-converter">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">💾</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Digital Storage Converter (MB, GB, TB, GiB)</div>
-<div class="text-[10px] truncate text-slate-400">Convert gigabytes into megabytes, decimal terabytes (TB), and binary gibibytes (GiB).</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/speed-converter">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🚀</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Speed Converter (mph, km/h, m/s, knots)</div>
-<div class="text-[10px] truncate text-slate-400">Convert US miles per hour (mph) to kilometers per hour (km/h), meters per second, and knots.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/land-area-converter">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🏡</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Real Estate &amp; Land Area Converter (Sq Ft, Acres, Hectares)</div>
-<div class="text-[10px] truncate text-slate-400">Convert Square Feet (sq ft) into Acres, Square Yards, and Square Meters for US real estate.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-</div>
-</div>
-<div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 shadow-2xs">
-<h3 class="font-display font-bold text-xs uppercase tracking-wider text-slate-400 mb-3">Explore Other Categories</h3>
-<div class="flex flex-wrap gap-2">
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/finance">💵 Finance</a>
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/math">📐 Math</a>
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/health">❤️ Health</a>
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/other">🛠️ Utility</a>
-</div>
-</div>
-</aside>
-</div>
-</main>
-<div class="fixed inset-0 z-50 hidden" id="history-drawer">
-<div class="absolute inset-0 bg-slate-900/50 backdrop-blur-xs" onclick="toggleHistoryDrawer()"></div>
-<div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-white dark:bg-slate-900 shadow-2xl border-l border-slate-200 dark:border-slate-800 flex flex-col">
-<div class="p-5 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between">
-<div>
-<h3 class="font-display font-bold text-lg text-slate-900 dark:text-white">Saved Calculations</h3>
-<p class="text-xs text-slate-500">100% private in your browser's localStorage</p>
-</div>
-<button aria-label="Close Saved Calculations" class="p-2 rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800" onclick="toggleHistoryDrawer()" type="button">
-<svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
-</button>
-</div>
-<div class="flex-1 overflow-y-auto p-5 space-y-3" id="history-list"></div>
-<div class="p-4 border-t border-slate-100 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 flex justify-between items-center">
-<span class="text-xs text-slate-400">Stores up to 12 recent results</span>
-<button class="text-xs font-semibold text-rose-600 hover:text-rose-700" onclick="clearHistory()" type="button">Clear All</button>
-</div>
-</div>
-</div>
-<script src="../assets/js/calculators-data.js"></script>
-<script src="../assets/js/app.js"></script>
-<script>
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <title>Length Converter (Feet, Inches, Miles, Meters, km) – Free Online Calc | iLovesCalc</title>
+    <meta content="Convert U.S. feet, inches, miles, and yards to meters, centimeters, and kilometers with ft+in height mode, chart, and FAQs." name="description" />
+    <meta content="index,follow,max-image-preview:large" name="robots" />
+    <meta content="#2457d6" name="theme-color" />
+    <link href="https://ilovescalc.com/calculators/length-converter" rel="canonical" />
+    <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
+    <link href="../assets/css/style.css" rel="stylesheet" />
+    <link href="../assets/css/common.css" rel="stylesheet" />
+    <script defer="" src="../assets/js/directory.js"></script>
 
-    window.PAGE_TYPE = 'calculator';
-    window.ACTIVE_CATEGORY = "Converters";
-    const CURRENT_CALC = {"slug": "length-converter", "name": "Length Converter (Feet, Inches, Miles, Meters, km)", "shortName": "Length Converter", "category": "Converters", "badge": "US / Metric", "icon": "📏", "engine": "length", "desc": "Convert US Customary feet and inches into meters, centimeters, and inches.", "formula": "1 ft = 12 in = 0.3048 m (exact)", "formulaExplanation": "Applies the exact international treaty conversion of 1 foot = 0.3048 meters (1 inch = 2.54 cm).", "formulaVars": [["1 inch", "Exactly 2.54 centimeters"], ["1 foot", "12 inches = 0.3048 meters"]], "examples": [{"title": "Converting 6 Feet 0 Inches to Meters", "text": "6 feet equals 72 inches, 1.8288 meters, or 182.88 cm."}, {"title": "Converting 5 Feet 9 Inches", "text": "5′9″ equals 69 inches or 1.7526 meters."}], "seoGuide": "Accurate US Customary to Metric length conversions for height, engineering, and travel.", "faqs": [{"q": "How many feet are in 1 mile?", "a": "5,280 feet (1,609.344 meters)."}]};
-    window.onCurrencyUpdated = function() { mountCalculatorEngine(CURRENT_CALC); };
-    window.addEventListener('DOMContentLoaded', () => { mountCalculatorEngine(CURRENT_CALC); });
+    <meta content="iLovesCalc" property="og:site_name" />
+    <meta content="website" property="og:type" />
+    <meta content="Length Converter (Feet, Inches, Miles, Meters, km)" property="og:title" />
+    <meta content="Convert U.S. Customary feet, inches, and miles into meters, centimeters, and kilometers." property="og:description" />
+    <meta content="https://ilovescalc.com/calculators/length-converter" property="og:url" />
+    <meta content="summary_large_image" name="twitter:card" />
 
-  </script>
-<footer class="site-footer"><div class="footer-inner"><div class="footer-top"><div><h3>iLovesCalc</h3><p>Free online calculators built to make everyday numbers easier to understand. Explore clear inputs, transparent formulas and practical explanations.</p></div><div><h3>Explore calculators</h3><div class="footer-links"><a href="../categories/math">Math calculators</a><a href="../categories/finance">Finance calculators</a><a href="../categories/health">Health calculators</a><a href="../categories/love">Love calculators</a><a href="../categories/converters">Unit converters</a><a href="../categories/other">Other tools</a></div></div><div><h3>About &amp; policies</h3><div class="footer-links"><a href="../pages/about">About iLovesCalc</a><a href="../pages/contact">Contact</a><a href="../pages/privacy-policy">Privacy Policy</a><a href="../pages/terms-and-conditions">Terms of Use</a><a href="../sitemap.xml">XML Sitemap</a></div></div></div><div class="footer-bottom"><span>© 2026 iLovesCalc. All rights reserved.</span><span>Results are informational estimates. Verify important decisions independently.</span></div></div></footer></body>
+    <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebApplication",
+              "name": "Length Converter (Feet, Inches, Miles, Meters, km)",
+              "applicationCategory": "UtilitiesApplication",
+              "operatingSystem": "Any",
+              "inLanguage": "en-US",
+              "url": "https://ilovescalc.com/calculators/length-converter",
+              "description": "Free U.S. length converter supporting feet, inches, miles, yards, meters, centimeters, millimeters, and kilometers.",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ilovescalc.com/" },
+                { "@type": "ListItem", "position": 2, "name": "Converters", "item": "https://ilovescalc.com/categories/converters" },
+                { "@type": "ListItem", "position": 3, "name": "Length Converter (Feet, Inches, Miles, Meters, km)", "item": "https://ilovescalc.com/calculators/length-converter" }
+              ]
+            },
+            {
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "How many feet are in 1 mile?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "There are exactly 5,280 feet (1,760 yards or 1,609.344 meters) in 1 international mile."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What is the exact metric conversion for inches and feet?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "1 inch equals exactly 2.54 centimeters, and 1 foot (12 inches) equals exactly 0.3048 meters under the international yard and pound agreement."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Is there a difference between U.S. survey foot and international foot?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "For everyday height, construction, and travel, they are practically identical; the U.S. survey foot was retired for most federal surveying in favor of the international foot (0.3048 m)."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How should I read very small or very large converted lengths?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Extreme values may display in scientific notation (such as 1e-6 or 1e9) to preserve precision and avoid floating-point overflow in standard numeric displays."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+    </script>
+
+    <style>
+        .sc-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 336px;
+            gap: 24px;
+            align-items: start;
+            margin-bottom: 32px;
+        }
+
+        .sc-main-col {
+            min-width: 0;
+            font-size: 16px;
+            line-height: 1.65;
+        }
+
+        .ln-shell {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 20px;
+            padding: 22px;
+            box-shadow: var(--shadow);
+            margin-bottom: 20px;
+        }
+
+        .ln-head {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 12px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .ln-badge {
+            display: inline-flex;
+            font-size: 11px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--blue);
+            background: var(--soft);
+            padding: 4px 10px;
+            border-radius: 999px;
+            margin-bottom: 6px;
+        }
+
+        .ln-title {
+            margin: 0;
+            font-size: clamp(20px, 2.4vw, 24px);
+            font-weight: 800;
+            color: var(--ink);
+        }
+
+        .ln-sub {
+            margin: 4px 0 0;
+            font-size: 13.5px;
+            color: var(--muted);
+        }
+
+        .ln-toolbar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            align-items: center;
+        }
+
+        .ln-btn {
+            height: 34px;
+            padding: 0 13px;
+            border-radius: 10px;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+            border: 1px solid var(--line);
+            background: var(--paper);
+            color: var(--ink);
+        }
+
+            .ln-btn:hover {
+                border-color: var(--blue);
+                color: var(--blue);
+            }
+
+            .ln-btn.primary {
+                background: var(--blue);
+                border-color: var(--blue);
+                color: #fff;
+            }
+
+        .ln-mode-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            margin: 14px 0;
+        }
+
+        .ln-seg {
+            display: inline-flex;
+            flex-wrap: wrap;
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 3px;
+            gap: 3px;
+        }
+
+            .ln-seg button {
+                border: 0;
+                background: transparent;
+                color: var(--muted);
+                font-size: 12px;
+                font-weight: 700;
+                padding: 6px 11px;
+                border-radius: 9px;
+                cursor: pointer;
+            }
+
+                .ln-seg button.is-active {
+                    background: var(--blue);
+                    color: #fff;
+                }
+
+        .ln-body {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+            gap: 18px;
+            align-items: start;
+        }
+
+        .ln-inputs {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            padding: 16px;
+        }
+
+        .ln-field label {
+            display: block;
+            font-size: 11.5px;
+            font-weight: 800;
+            color: var(--muted);
+            margin-bottom: 5px;
+        }
+
+        .ln-input-wrap {
+            display: flex;
+            align-items: center;
+            height: 42px;
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            background: var(--surface);
+            padding: 0 11px;
+            gap: 6px;
+        }
+
+            .ln-input-wrap:focus-within {
+                border-color: var(--blue);
+            }
+
+            .ln-input-wrap input, .ln-input-wrap select {
+                width: 100%;
+                border: 0;
+                background: transparent;
+                color: var(--ink);
+                font-size: 14.5px;
+                font-weight: 700;
+                font-variant-numeric: tabular-nums;
+                outline: none;
+            }
+
+        .ln-span-2 {
+            grid-column: 1 / -1;
+        }
+
+        .ln-results {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .ln-hero {
+            background: linear-gradient(135deg, rgba(36, 87, 214, 0.08), rgba(14, 165, 233, 0.08));
+            border: 1px solid rgba(36, 87, 214, 0.24);
+            border-radius: 16px;
+            padding: 16px;
+        }
+
+            .ln-hero span {
+                display: block;
+                font-size: 12px;
+                font-weight: 700;
+                color: var(--muted);
+            }
+
+            .ln-hero strong {
+                display: block;
+                margin-top: 4px;
+                font-size: clamp(26px, 3.2vw, 34px);
+                font-weight: 800;
+                color: var(--blue);
+                font-variant-numeric: tabular-nums;
+            }
+
+        .ln-kpis {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 10px;
+        }
+
+        .ln-kpi {
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            padding: 11px 12px;
+        }
+
+            .ln-kpi span {
+                display: block;
+                font-size: 11px;
+                font-weight: 700;
+                color: var(--muted);
+            }
+
+            .ln-kpi strong {
+                display: block;
+                margin-top: 3px;
+                font-size: 14px;
+                font-weight: 800;
+                color: var(--ink);
+                font-variant-numeric: tabular-nums;
+            }
+
+        .ln-chart-card {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: var(--shadow);
+            margin-bottom: 20px;
+        }
+
+        .ln-chart-head {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 12px;
+        }
+
+            .ln-chart-head h2 {
+                margin: 0;
+                font-size: 18px;
+                color: var(--ink);
+            }
+
+        .ln-canvas-wrap {
+            position: relative;
+            width: 100%;
+            height: 200px;
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            padding: 10px;
+        }
+
+            .ln-canvas-wrap canvas {
+                width: 100%;
+                height: 100%;
+                display: block;
+                cursor: crosshair;
+            }
+
+        .ln-tooltip {
+            position: absolute;
+            pointer-events: none;
+            display: none;
+            background: #0f172a;
+            color: #f8fafc;
+            border: 1px solid #334155;
+            border-radius: 10px;
+            padding: 8px 11px;
+            font-size: 11.5px;
+            line-height: 1.5;
+            box-shadow: 0 12px 26px rgba(2, 6, 23, 0.35);
+            z-index: 10;
+            white-space: nowrap;
+        }
+
+        .ln-formula-box {
+            background: #0f172a;
+            color: #bfdbfe;
+            border-radius: 14px;
+            padding: 14px 16px;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 13px;
+            overflow-x: auto;
+            margin: 10px 0 14px;
+        }
+
+        .ln-grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+        }
+
+        .ln-card {
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 14px 16px;
+        }
+
+            .ln-card strong {
+                display: block;
+                margin-bottom: 4px;
+                color: var(--ink);
+                font-size: 15px;
+            }
+
+            .ln-card p {
+                margin: 0;
+                font-size: 14px;
+                color: var(--muted);
+                line-height: 1.55;
+            }
+
+        .ln-faq-item {
+            border-top: 1px solid var(--line);
+            padding: 14px 0;
+        }
+
+            .ln-faq-item:first-of-type {
+                border-top: 0;
+                padding-top: 4px;
+            }
+
+            .ln-faq-item h3 {
+                margin: 0 0 6px;
+                font-size: 16px;
+                color: var(--ink);
+            }
+
+            .ln-faq-item p {
+                margin: 0;
+                font-size: 15px;
+                color: var(--muted);
+                line-height: 1.6;
+            }
+
+        .ln-note {
+            margin-top: 14px;
+            padding: 12px 14px;
+            border-radius: 12px;
+            background: var(--paper);
+            border: 1px solid var(--line);
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        @media (max-width: 960px) {
+            .sc-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .sc-sidebar {
+                position: static;
+            }
+        }
+
+        @media (max-width: 780px) {
+            .ln-body {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 540px) {
+            .ln-inputs, .ln-kpis, .ln-grid-2 {
+                grid-template-columns: 1fr;
+            }
+
+            .ln-span-2 {
+                grid-column: auto;
+            }
+        }
+    </style>
+    <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1837084044524189"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a aria-label="iLovesCalc home" class="brand" href="../index">
+                <span aria-hidden="true" class="brand-mark">ic</span>
+                <span>
+                    <span class="brand-name">iLoves<span>Calc</span></span>
+                    <span class="brand-tag">Accurate Calculators. Clear Answers.</span>
+                </span>
+            </a>
+            <div class="header-search">
+                <input aria-label="Search calculators" id="site-search" placeholder="Search calculators (e.g., Mortgage, BMI, APR)…" type="search" />
+                <div class="search-results" hidden="" id="site-search-results" role="listbox"></div>
+            </div>
+            <div class="header-actions">
+                <button aria-expanded="false" id="history-toggle" type="button">History</button>
+            </div>
+        </div>
+    </header>
+
+    <nav aria-label="Calculator categories" class="category-nav">
+        <div class="category-nav-inner">
+            <a class="category-pill" href="../categories/finance">Finance</a>
+            <a class="category-pill" href="../categories/math">Math</a>
+            <a class="category-pill" href="../categories/health">Health</a>
+            <a class="category-pill" href="../categories/love">Love</a>
+            <a class="category-pill is-active" href="../categories/converters">Converters</a>
+            <a class="category-pill" href="../categories/other">Other</a>
+        </div>
+    </nav>
+
+    <aside hidden="" id="history-panel" aria-label="Recent calculations">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+            <strong>Recent calculations</strong>
+            <button id="history-clear" type="button">Clear history</button>
+        </div>
+        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div>
+    </aside>
+
+    <main id="main-content" class="container">
+        <section class="page-hero">
+            <nav class="breadcrumbs" aria-label="Breadcrumb">
+                <a href="../index">Home</a> <span aria-hidden="true">/</span>
+                <a href="../categories/converters">Converters</a> <span aria-hidden="true">/</span>
+                <span aria-current="page">Length Converter</span>
+            </nav>
+            <h1>Length &amp; Height Converter (ft, in, mi, m, km)</h1>
+            <p>Convert feet, inches, yards, and miles to meters, centimeters, millimeters, and kilometers—including feet-and-inches height.</p>
+        </section>
+
+        <div class="sc-layout">
+            <div class="sc-main-col">
+                <section aria-label="Interactive Length Converter" class="ln-shell">
+                    <div class="ln-head">
+                        <div>
+                            <span class="ln-badge">US &amp; Metric</span>
+                            <h2 class="ln-title">Convert Distance, Length &amp; Height</h2>
+                            <p class="ln-sub">Uses exact standards: 1 in = 2.54 cm, 1 ft = 0.3048 m, and 1 mi = 1,609.344 m.</p>
+                        </div>
+                        <div class="ln-toolbar">
+                            <button type="button" class="ln-btn" id="ln-swap">Swap Units</button>
+                            <button type="button" class="ln-btn" id="ln-reset">Reset</button>
+                            <button type="button" class="ln-btn" id="ln-save">Save</button>
+                            <button type="button" class="ln-btn primary" id="ln-copy">Copy Results</button>
+                        </div>
+                    </div>
+
+                    <div class="ln-mode-row">
+                        <div class="ln-seg" role="group" aria-label="Converter mode">
+                            <button type="button" class="is-active" data-mode="standard">Standard Unit</button>
+                            <button type="button" data-mode="ftin">Feet + Inches (Height)</button>
+                        </div>
+                    </div>
+
+                    <div id="calculator-interactive-slot">
+                        <div class="ln-body">
+                            <div class="ln-inputs" id="ln-std-inputs">
+                                <div class="ln-field ln-span-2">
+                                    <label for="ln-val">Length</label>
+                                    <div class="ln-input-wrap">
+                                        <input type="number" id="ln-val" value="6" step="any" inputmode="decimal" />
+                                    </div>
+                                </div>
+                                <div class="ln-field">
+                                    <label for="ln-from">From</label>
+                                    <div class="ln-input-wrap">
+                                        <select id="ln-from">
+                                            <option value="ft" selected>Feet (ft)</option>
+                                            <option value="in">Inches (in)</option>
+                                            <option value="yd">Yards (yd)</option>
+                                            <option value="mi">Miles (mi)</option>
+                                            <option value="m">Meters (m)</option>
+                                            <option value="cm">Centimeters (cm)</option>
+                                            <option value="mm">Millimeters (mm)</option>
+                                            <option value="km">Kilometers (km)</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="ln-field">
+                                    <label for="ln-to">To</label>
+                                    <div class="ln-input-wrap">
+                                        <select id="ln-to">
+                                            <option value="m" selected>Meters (m)</option>
+                                            <option value="ft">Feet (ft)</option>
+                                            <option value="in">Inches (in)</option>
+                                            <option value="yd">Yards (yd)</option>
+                                            <option value="mi">Miles (mi)</option>
+                                            <option value="cm">Centimeters (cm)</option>
+                                            <option value="mm">Millimeters (mm)</option>
+                                            <option value="km">Kilometers (km)</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="ln-inputs" id="ln-ftin-inputs" hidden>
+                                <div class="ln-field">
+                                    <label for="ln-ft">Feet</label>
+                                    <div class="ln-input-wrap">
+                                        <input type="number" id="ln-ft" value="5" min="0" step="1" inputmode="numeric" />
+                                    </div>
+                                </div>
+                                <div class="ln-field">
+                                    <label for="ln-in">Inches</label>
+                                    <div class="ln-input-wrap">
+                                        <input type="number" id="ln-in" value="9" step="any" inputmode="decimal" />
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="ln-results" aria-live="polite">
+                                <div class="ln-hero">
+                                    <span>Converted Length</span>
+                                    <strong id="ln-out">1.8288 m</strong>
+                                </div>
+                                <div class="ln-kpis">
+                                    <div class="ln-kpi"><span>Feet</span><strong id="ln-k-ft">6 ft</strong></div>
+                                    <div class="ln-kpi"><span>Inches</span><strong id="ln-k-in">72 in</strong></div>
+                                    <div class="ln-kpi"><span>Meters</span><strong id="ln-k-m">1.8288 m</strong></div>
+                                    <div class="ln-kpi"><span>Centimeters</span><strong id="ln-k-cm">182.88 cm</strong></div>
+                                    <div class="ln-kpi"><span>Miles</span><strong id="ln-k-mi">0.001136 mi</strong></div>
+                                    <div class="ln-kpi"><span>Kilometers</span><strong id="ln-k-km">0.001829 km</strong></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="ln-chart-card" aria-label="Length scale comparison chart">
+                    <div class="ln-chart-head">
+                        <h2>Unit Scale Comparison</h2>
+                        <span class="ln-chart-hint">Hover bars for exact values</span>
+                    </div>
+                    <div class="ln-canvas-wrap">
+                        <canvas id="ln-chart" tabindex="0" aria-label="Bar chart comparing length across units on a logarithmic scale"></canvas>
+                        <div class="ln-tooltip" id="ln-tooltip" role="tooltip"></div>
+                    </div>
+                </section>
+
+                <section class="content-panel ln-panel-gap">
+                    <h2>How Length Conversions Work</h2>
+                    <p>This converter uses exact international definitions: 1 inch = 2.54 cm, 1 foot = 0.3048 m, and 1 mile = 1,609.344 m.</p>
+                    <div class="ln-formula-box">1 in = 2.54 cm &nbsp;|&nbsp; 1 ft = 12 in = 0.3048 m &nbsp;|&nbsp; 1 yd = 3 ft = 0.9144 m &nbsp;|&nbsp; 1 mi = 5,280 ft = 1,609.344 m</div>
+                    <div class="ln-grid-2">
+                        <div class="ln-card">
+                            <strong>6 Feet to Meters</strong>
+                            <p><code>6 ft</code> = <code>72 in</code> = <code>1.8288 m</code> (<code>182.88 cm</code>).</p>
+                        </div>
+                        <div class="ln-card">
+                            <strong>5′9″ Height in Metric</strong>
+                            <p><code>5′9″</code> = <code>69 in</code> = <code>1.7526 m</code> (<code>175.26 cm</code>).</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="content-panel" aria-labelledby="ln-faq-heading">
+                    <h2 id="ln-faq-heading">Frequently Asked Questions</h2>
+                    <div class="ln-faq-item">
+                        <h3>How many feet are in a mile?</h3>
+                        <p>There are <code>5,280 feet</code> in 1 mile—equal to <code>1,760 yards</code> or <code>1,609.344 meters</code>.</p>
+                    </div>
+                    <div class="ln-faq-item">
+                        <h3>What's the exact metric conversion for inches and feet?</h3>
+                        <p><code>1 inch</code> is <code>2.54 cm</code>, and <code>1 foot</code> (12 inches) is <code>0.3048 m</code>.</p>
+                    </div>
+                    <div class="ln-faq-item">
+                        <h3>How do I convert feet and inches to centimeters for height?</h3>
+                        <p>Switch to <strong>Feet + Inches (Height)</strong> above, or multiply total inches by <code>2.54</code>. For example, <code>5′9″</code> is <code>69 × 2.54 = 175.26 cm</code>.</p>
+                    </div>
+                    <div class="ln-faq-item">
+                        <h3>Is there any difference between US survey feet and international feet?</h3>
+                        <p>For everyday height, home projects, and travel, they're virtually the same. Most US federal surveying has retired the legacy US survey foot in favor of the international foot (<code>0.3048 m</code>).</p>
+                    </div>
+                    <div class="ln-note" role="note">
+                        <strong>Note:</strong> For engineering blueprints, land surveys, or tight machining tolerances, confirm rounding rules and reference standards.
+                    </div>
+                </section>
+            </div>
+
+            <aside class="sc-sidebar" aria-label="Related converters">
+                <section class="sc-rel-box">
+                    <div class="sc-rel-header">Related Converters</div>
+                    <div class="sc-rel-grid">
+                        <a href="./weight-mass-converter">Weight &amp; Mass</a>
+                        <a href="./temperature-converter">Temperature</a>
+                        <a href="./digital-storage-converter">Digital Storage</a>
+                        <a href="./speed-converter">Speed Converter</a>
+                        <a href="./land-area-converter">Land Area</a>
+                        <a href="../categories/converters">More Converters →</a>
+                    </div>
+                    <div class="sc-rel-footer">
+                        <a href="../categories/finance">Finance</a> |
+                        <a href="../categories/math">Math</a> |
+                        <a href="../categories/health">Health</a> |
+                        <a href="../categories/converters">Converters</a> |
+                        <a href="../categories/love">Love</a> |
+                        <a href="../categories/other">Other</a>
+                    </div>
+                </section>
+            </aside>
+        </div>
+    </main>
+    <script src="../assets/js/calculators-data.js"></script>
+    <script src="../assets/js/app.js"></script>
+    <script>
+                window.PAGE_TYPE = 'calculator';
+                window.ACTIVE_CATEGORY = 'Converters';
+
+                (function () {
+                  let mode = 'standard';
+                  let barsMeta = [];
+
+                  const TO_M = {
+                    mm: 0.001,
+                    cm: 0.01,
+                    m: 1,
+                    km: 1000,
+                    in: 0.0254,
+                    ft: 0.3048,
+                    yd: 0.9144,
+                    mi: 1609.344
+                  };
+
+                  function fmt(n, unit) {
+                    if (!Number.isFinite(n)) return '—';
+                    const abs = Math.abs(n);
+                    const s = (abs !== 0 && (abs < 1e-4 || abs >= 1e9))
+                      ? n.toExponential(4)
+                      : Number(n.toPrecision(6)).toString();
+                    return unit ? `${s} ${unit}` : s;
+                  }
+
+                  function drawBars(items) {
+                    const canvas = document.getElementById('ln-chart');
+                    if (!canvas) return;
+                    const ctx = canvas.getContext('2d');
+                    const rect = canvas.getBoundingClientRect();
+                    const dpr = window.devicePixelRatio || 1;
+                    canvas.width = Math.max(1, Math.floor(rect.width * dpr));
+                    canvas.height = Math.max(1, Math.floor(rect.height * dpr));
+                    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+                    const w = rect.width, h = rect.height;
+                    ctx.clearRect(0, 0, w, h);
+
+                    const scores = items.map((x) => (x.val > 0 ? Math.log10(x.val + 1) : 0));
+                    const maxS = Math.max(...scores, 1);
+                    const padL = 16, padR = 16, padT = 20, padB = 30;
+                    const plotW = Math.max(40, w - padL - padR);
+                    const plotH = Math.max(40, h - padT - padB);
+                    const slotW = plotW / items.length;
+                    const barW = Math.min(82, slotW * 0.58);
+
+                    barsMeta = [];
+                    ctx.font = '700 11.5px Inter, system-ui, sans-serif';
+                    ctx.textAlign = 'center';
+
+                    items.forEach((item, i) => {
+                      const bh = (scores[i] / maxS) * plotH;
+                      const x = padL + i * slotW + (slotW - barW) / 2;
+                      const y = padT + (plotH - bh);
+
+                      ctx.fillStyle = item.color;
+                      ctx.beginPath();
+                      ctx.roundRect(x, y, barW, bh, [8, 8, 0, 0]);
+                      ctx.fill();
+
+                      ctx.fillStyle = '#0f172a';
+                      ctx.fillText(fmt(item.val, ''), x + barW / 2, Math.max(12, y - 6));
+
+                      ctx.fillStyle = '#64748b';
+                      ctx.fillText(item.unit, x + barW / 2, padT + plotH + 10);
+
+                      barsMeta.push({ x, y, w: barW, h: bh, item });
+                    });
+                  }
+
+                  function bindHover() {
+                    const canvas = document.getElementById('ln-chart');
+                    const tip = document.getElementById('ln-tooltip');
+                    if (!canvas || !tip) return;
+                    canvas.addEventListener('mousemove', (e) => {
+                      const rect = canvas.getBoundingClientRect();
+                      const mx = e.clientX - rect.left;
+                      const my = e.clientY - rect.top;
+                      const hit = barsMeta.find((b) => mx >= b.x && mx <= b.x + b.w && my >= 0 && my <= rect.height);
+                      if (!hit) { tip.style.display = 'none'; return; }
+                      tip.innerHTML = `<strong>${hit.item.label}</strong><br>${fmt(hit.item.val, hit.item.unit)}`;
+                      tip.style.display = 'block';
+                      tip.style.left = `${Math.min(rect.width - 150, Math.max(8, mx + 10))}px`;
+                      tip.style.top = '10px';
+                    });
+                    canvas.addEventListener('mouseleave', () => { tip.style.display = 'none'; });
+                  }
+
+                  function recalculate() {
+                    let meters = 0;
+                    let toUnit = document.getElementById('ln-to')?.value || 'm';
+
+                    if (mode === 'ftin') {
+                      const ft = Math.max(0, parseFloat(document.getElementById('ln-ft')?.value) || 0);
+                      const inch = parseFloat(document.getElementById('ln-in')?.value) || 0;
+                      meters = (ft * 12 + inch) * TO_M.in;
+                      toUnit = 'm';
+                    } else {
+                      const val = parseFloat(document.getElementById('ln-val')?.value) || 0;
+                      const fromUnit = document.getElementById('ln-from')?.value || 'ft';
+                      meters = val * (TO_M[fromUnit] || 1);
+                    }
+
+                    const outVal = meters / (TO_M[toUnit] || 1);
+                    document.getElementById('ln-out').textContent = fmt(outVal, toUnit);
+
+                    const ftVal = meters / TO_M.ft;
+                    const inVal = meters / TO_M.in;
+                    const cmVal = meters / TO_M.cm;
+                    const miVal = meters / TO_M.mi;
+                    const kmVal = meters / TO_M.km;
+
+                    document.getElementById('ln-k-ft').textContent = fmt(ftVal, 'ft');
+                    document.getElementById('ln-k-in').textContent = fmt(inVal, 'in');
+                    document.getElementById('ln-k-m').textContent = fmt(meters, 'm');
+                    document.getElementById('ln-k-cm').textContent = fmt(cmVal, 'cm');
+                    document.getElementById('ln-k-mi').textContent = fmt(miVal, 'mi');
+                    document.getElementById('ln-k-km').textContent = fmt(kmVal, 'km');
+
+                    drawBars([
+                      { label: 'Inches', unit: 'in', val: inVal, color: '#0ea5e9' },
+                      { label: 'Feet', unit: 'ft', val: ftVal, color: '#2457d6' },
+                      { label: 'Meters', unit: 'm', val: meters, color: '#16a34a' },
+                      { label: 'Centimeters', unit: 'cm', val: cmVal, color: '#f59e0b' }
+                    ]);
+                  }
+
+                  window.addEventListener('DOMContentLoaded', () => {
+                    bindHover();
+                    ['ln-val', 'ln-from', 'ln-to', 'ln-ft', 'ln-in'].forEach((id) => {
+                      document.getElementById(id)?.addEventListener('input', recalculate);
+                      document.getElementById(id)?.addEventListener('change', recalculate);
+                    });
+
+                    document.querySelectorAll('[data-mode]').forEach((btn) => {
+                      btn.addEventListener('click', () => {
+                        document.querySelectorAll('[data-mode]').forEach((b) => b.classList.remove('is-active'));
+                        btn.classList.add('is-active');
+                        mode = btn.dataset.mode || 'standard';
+                        document.getElementById('ln-std-inputs').style.display = mode === 'standard' ? 'grid' : 'none';
+                        document.getElementById('ln-ftin-inputs').style.display = mode === 'ftin' ? 'grid' : 'none';
+                        recalculate();
+                      });
+                    });
+
+                    document.getElementById('ln-swap')?.addEventListener('click', () => {
+                      const fromEl = document.getElementById('ln-from');
+                      const toEl = document.getElementById('ln-to');
+                      const tmp = fromEl.value;
+                      fromEl.value = toEl.value;
+                      toEl.value = tmp;
+                      recalculate();
+                    });
+
+                    document.getElementById('ln-reset')?.addEventListener('click', () => {
+                      mode = 'standard';
+                      document.querySelectorAll('[data-mode]').forEach((b) => b.classList.toggle('is-active', b.dataset.mode === 'standard'));
+                      document.getElementById('ln-std-inputs').style.display = 'grid';
+                      document.getElementById('ln-ftin-inputs').style.display = 'none';
+                      document.getElementById('ln-val').value = 6;
+                      document.getElementById('ln-from').value = 'ft';
+                      document.getElementById('ln-to').value = 'm';
+                      document.getElementById('ln-ft').value = 5;
+                      document.getElementById('ln-in').value = 9;
+                      recalculate();
+                    });
+
+                    document.getElementById('ln-save')?.addEventListener('click', () => {
+                      const entry = `Length: ${document.getElementById('ln-out').textContent} (${document.getElementById('ln-k-ft').textContent})`;
+                      try {
+                        const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
+                        list.unshift(entry);
+                        localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
+                      } catch (e) {}
+                      const btn = document.getElementById('ln-save');
+                      const prev = btn.textContent;
+                      btn.textContent = 'Saved!';
+                      setTimeout(() => { btn.textContent = prev; }, 1200);
+                    });
+
+                    document.getElementById('ln-copy')?.addEventListener('click', () => {
+                      const text = `${document.getElementById('ln-out').textContent} | ${document.getElementById('ln-k-ft').textContent} | ${document.getElementById('ln-k-cm').textContent}`;
+                      if (!navigator.clipboard) return;
+                      navigator.clipboard.writeText(text).then(() => {
+                        const btn = document.getElementById('ln-copy');
+                        const prev = btn.textContent;
+                        btn.textContent = 'Copied!';
+                        setTimeout(() => { btn.textContent = prev; }, 1200);
+                      }).catch(() => {});
+                    });
+
+                    window.addEventListener('resize', recalculate);
+                    recalculate();
+                  });
+                })();
+    </script>
+
+    <footer class="ilc-footer" aria-label="Site footer">
+        <div class="ilc-footer-inner">
+            <div class="ilc-footer-grid">
+                <div>
+                    <a class="ilc-footer-brand" href="../index">
+                        <span class="ilc-footer-mark" aria-hidden="true">ic</span>
+                        <span>
+                            <span class="ilc-footer-title">iLoves<span>Calc</span></span><br />
+                            <span class="ilc-footer-sub">Accurate Calculators. Clear Answers.</span>
+                        </span>
+                    </a>
+                    <p class="ilc-footer-desc">Free, fast, and easy-to-use online calculators for your everyday needs.</p>
+                    <div class="ilc-footer-badge">
+                        <span class="us-flag">US</span>
+                        <span>Supports USD ($) &amp; U.S. Customary Units</span>
+                    </div>
+                </div>
+
+                <div>
+                    <h3>Popular U.S. Tools</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="./mortgage-loan-calculator">Mortgage Calculator</a></li>
+                        <li><a href="./auto-loan-calculator">Auto Loan / APR</a></li>
+                        <li><a href="./401k-compound-interest-calculator">Compound Interest</a></li>
+                        <li><a href="./bmi-calculator">BMI Calculator</a></li>
+                        <li><a href="./percentage-calculator">Percentage Calculator</a></li>
+                        <li><a href="../categories/converters">Unit Converter</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>Explore Categories</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="../categories/math">Math</a></li>
+                        <li><a href="../categories/finance">Finance</a></li>
+                        <li><a href="../categories/health">Health</a></li>
+                        <li><a href="../categories/converters">Converters</a></li>
+                        <li><a href="../categories/love">Love</a></li>
+                        <li><a href="../categories/other">Other Tools</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>About &amp; Policies</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="../pages/about">About iLovesCalc</a></li>
+                        <li><a href="../pages/contact">Contact Us</a></li>
+                        <li><a href="../pages/privacy-policy">Privacy Policy</a></li>
+                        <li><a href="../pages/terms-and-conditions">Terms of Use</a></li>
+                        <li><a href="../sitemap.xml">XML Sitemap</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="ilc-footer-bottom">
+                <span>© 2026 iLovesCalc. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+</body>
 </html>

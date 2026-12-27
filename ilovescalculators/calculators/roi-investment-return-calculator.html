@@ -1,328 +1,1066 @@
 <!DOCTYPE html>
-
-<html data-site-root="../" class="scroll-smooth" lang="en">
+<html data-site-root="../" lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>ROI (Return on Investment) &amp; CAGR Calculator — Free Online Calc | iLovesCalc</title>
-<meta content="Measure total percentage Return on Investment (ROI) and net dollar profit or loss. Free online calculator with step-by-step formula, worked examples, and FAQs on iLovesCalc." name="description"/>
-<meta content="index, follow, max-snippet:-1, max-image-preview:large" name="robots"/>
-<meta content="#2563eb" name="theme-color"/>
-<link href="../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
-<link href="../assets/favicon.svg" rel="apple-touch-icon"/>
-<link href="https://ilovescalc.com/calculators/roi-investment-return-calculator" rel="canonical"/>
-<meta content="iLovesCalc" property="og:site_name"/>
-<meta content="website" property="og:type"/>
-<meta content="ROI (Return on Investment) &amp; CAGR Calculator — Free Online Calc | iLovesCalc" property="og:title"/>
-<meta content="Measure total percentage Return on Investment (ROI) and net dollar profit or loss. Free online calculator with step-by-step formula, worked examples, and FAQs on iLovesCalc." property="og:description"/>
-<meta content="https://ilovescalc.com/calculators/roi-investment-return-calculator" property="og:url"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<meta content="ROI (Return on Investment) &amp; CAGR Calculator — Free Online Calc | iLovesCalc" name="twitter:title"/>
-<meta content="Measure total percentage Return on Investment (ROI) and net dollar profit or loss. Free online calculator with step-by-step formula, worked examples, and FAQs on iLovesCalc." name="twitter:description"/>
-<script src="https://cdn.tailwindcss.com"></script>
-<link href="../assets/css/style.css" rel="stylesheet"/>
-<script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: { extend: { fontFamily: { sans: ['Inter', 'sans-serif'], display: ['Plus Jakarta Sans', 'sans-serif'] } } }
-    }
-  </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "name": "ROI (Return on Investment) & CAGR Calculator",
-      "url": "https://ilovescalc.com/calculators/roi-investment-return-calculator",
-      "applicationCategory": "FinanceApplication",
-      "operatingSystem": "All",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://ilovescalc.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Finance Calculators",
-          "item": "https://ilovescalc.com/?category=Finance"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "ROI (Return on Investment) & CAGR Calculator",
-          "item": "https://ilovescalc.com/calculators/roi-investment-return-calculator"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Can ROI be negative?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, when Final Value is less than Initial Cost, ROI shows the exact percentage loss."
-          }
-        }
-      ]
-    }
-  ]
-}
-  </script>
-<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1837084044524189"></script><script defer="True" src="../assets/js/directory.js"></script></head>
-<body class="bg-[#F8FAFC] dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased min-h-screen flex flex-col selection:bg-blue-100 selection:text-blue-900 transition-colors duration-200"><header class="site-header"><div class="header-inner"><a aria-label="iLovesCalc home" class="brand" href="../index"><span aria-hidden="true" class="brand-mark">ic</span><span><span class="brand-name">iLoves<span>Calc</span></span><span class="brand-tag">&nbsp;Accurate Calculators. Clear Answers.</span></span></a><div class="header-search"><input aria-label="Search calculators" id="site-search" placeholder="Search calculators and tools…" type="search"/><div class="search-results" hidden="" id="site-search-results"></div></div><div class="header-actions"><a class="hide-mobile" href="../pages/about">About</a><a class="hide-mobile" href="../pages/contact">Contact</a><button aria-label="Toggle color theme" id="theme-toggle" type="button">◐</button></div></div></header><nav aria-label="Calculator categories" class="category-nav"><div class="category-nav-inner"><a class="category-pill" href="../categories/finance">Finance</a><a class="category-pill" href="../categories/math">Math</a><a class="category-pill" href="../categories/health">Health</a><a class="category-pill" href="../categories/love">Love</a><a class="category-pill" href="../categories/converters">Converters</a><a class="category-pill" href="../categories/other">Other</a><button aria-expanded="false" id="history-toggle" style="margin-left:auto;flex:none;border:1px solid var(--line);border-radius:999px;background:var(--surface);padding:7px 13px;color:var(--muted);font-size:12px;font-weight:800" type="button">History</button></div></nav><aside hidden="" id="history-panel" style="position:absolute;right:22px;top:110px;z-index:70;width:min(360px,calc(100% - 28px));padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface);box-shadow:var(--shadow)"><div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><strong>Recent calculations</strong><button id="history-clear" style="font-size:11px;color:var(--blue);font-weight:800" type="button">Clear history</button></div><div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div></aside>
-<div aria-live="polite" class="fixed bottom-4 right-4 left-4 sm:left-auto z-50 hidden transform transition-all duration-300 translate-y-4 opacity-0" id="toast" role="status">
-<div class="flex items-center gap-3 bg-slate-900 dark:bg-slate-800 text-white px-4 py-3 rounded-2xl shadow-xl border border-slate-700 text-sm font-medium">
-<svg class="w-5 h-5 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
-<span id="toast-message">Action completed</span>
-</div>
-</div>
-<div class="fixed inset-0 z-50 hidden" id="mobile-menu-drawer">
-<div class="absolute inset-0 bg-slate-900/50 backdrop-blur-xs" onclick="toggleMobileMenu()"></div>
-<div class="absolute right-0 top-0 bottom-0 w-72 bg-white dark:bg-slate-900 shadow-2xl border-l border-slate-200 dark:border-slate-800 p-5 flex flex-col justify-between overflow-y-auto">
-<div class="space-y-4">
-<div class="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-slate-800">
-<span class="font-display font-extrabold text-lg">iLoves<span class="text-blue-600">Calc</span></span>
-<button aria-label="Close Menu" class="p-1.5 rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800" onclick="toggleMobileMenu()" type="button">✕</button>
-</div>
-<nav class="space-y-1 text-sm font-semibold">
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../index">Calculator directory</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/math">Math</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/finance">Finance</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/health">Health</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/love">Love</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/converters">Converters</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/other">Other</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/about">About</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/contact">Contact</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/privacy-policy">Privacy Policy</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/terms-and-conditions">Terms of Use</a>
-</nav>
-</div>
-<div class="pt-4 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-400">Browser-based tools • No Sign-Up</div>
-</div>
-</div>
-<main class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 lg:px-8 pt-5 sm:pt-6 pb-16">
-<nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-5 flex-wrap">
-<a class="hover:text-blue-600 transition" href="../index">Home</a>
-<span>/</span>
-<a class="hover:text-blue-600 transition" href="../categories/finance">Finance Calculators</a>
-<span>/</span>
-<span class="font-semibold text-slate-800 dark:text-slate-200">ROI (Return on Investment) &amp; CAGR Calculator</span>
-</nav>
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-<div class="lg:col-span-8 space-y-6">
-<div id="calculator-interactive-slot"></div>
-<article class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 sm:p-8 shadow-2xs space-y-7">
-<div>
-<h2 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white mb-2">Formula &amp; How the Calculation Works</h2>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-3">Divides net profit (Final Value minus Initial Cost) by Initial Cost and multiplies by 100.</p>
-<div class="p-4 rounded-2xl bg-slate-900 dark:bg-slate-950 text-blue-300 font-mono text-xs sm:text-sm overflow-x-auto border border-slate-800">ROI % = [ (Final Value − Initial Cost) ÷ Initial Cost ] × 100</div>
-<dl class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
-<div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
-<dt class="font-mono font-bold text-xs text-blue-600 dark:text-blue-400">Initial Cost</dt>
-<dd class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">Total capital invested including fees</dd>
-</div>
-<div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
-<dt class="font-mono font-bold text-xs text-blue-600 dark:text-blue-400">Final Value</dt>
-<dd class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">Ending valuation or sale proceeds</dd>
-</div>
-</dl>
-</div>
-<div class="pt-5 border-t border-slate-100 dark:border-slate-800 space-y-3">
-<h2 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white">Real-World Worked Examples</h2>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-<div class="p-4 sm:p-5 rounded-2xl bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200/80 dark:border-blue-800/60">
-<h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">$10,000 Investment Growing to $16,500</h3>
-<p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 mt-1.5 leading-relaxed">Net gain is $6,500, representing a +65.00% total ROI.</p>
-</div>
-<div class="p-4 sm:p-5 rounded-2xl bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200/80 dark:border-blue-800/60">
-<h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">$5,000 Ad Campaign Generating $12,500 Revenue</h3>
-<p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 mt-1.5 leading-relaxed">Net return is $7,500, or +150.00% ROI.</p>
-</div>
-</div>
-</div>
-<div class="pt-5 border-t border-slate-100 dark:border-slate-800">
-<h2 class="font-display font-bold text-lg text-slate-900 dark:text-white mb-2">About the ROI (Return on Investment) &amp; CAGR Calculator</h2>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">Compare investment efficiency across stocks, real estate, and business projects.</p>
-</div>
-<div class="pt-5 border-t border-slate-100 dark:border-slate-800">
-<h2 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white mb-3">Frequently Asked Questions (FAQ)</h2>
-<div class="space-y-2.5">
-<details class="group rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/40 p-4" open="">
-<summary class="font-semibold text-sm text-slate-900 dark:text-white cursor-pointer list-none flex items-center justify-between gap-2">
-<span>Can ROI be negative?</span>
-<span class="text-blue-600 dark:text-blue-400 font-bold group-open:rotate-45 transition-transform">+</span>
-</summary>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-2.5 leading-relaxed">Yes, when Final Value is less than Initial Cost, ROI shows the exact percentage loss.</p>
-</details>
-</div>
-</div>
-</article>
-</div>
-<aside class="lg:col-span-4 space-y-5 lg:sticky lg:top-24">
-<div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 shadow-2xs">
-<div class="flex items-center justify-between mb-3 pb-2 border-b border-slate-100 dark:border-slate-800">
-<h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">💵 Finance Calculators</h3>
-<span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-blue-50 dark:bg-blue-950 text-blue-700 dark:text-blue-300">10 Tools</span>
-</div>
-<div class="space-y-1.5">
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/mortgage-loan-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🏠</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Mortgage &amp; Loan Payment Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate monthly US mortgage principal &amp; interest (P&amp;I), total interest paid, amortization curve, and extra payment savings.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/401k-compound-interest-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">📈</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">401(k) &amp; Compound Interest Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Forecast long-term US 401(k), Roth IRA, and index fund wealth with monthly contributions, annual step-up raises, and compound growth charts.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/us-federal-income-tax-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🏛️</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">US Federal Income Tax &amp; Take-Home Pay Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate progressive US Federal income tax brackets, FICA payroll taxes (Social Security &amp; Medicare), effective tax rate, and net take-home pay.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/auto-loan-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🚗</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Auto Loan Monthly Payment Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Estimate monthly car loan payments, total interest, and payoff timeline across 36, 48, 60, or 72-month financing terms.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/credit-card-payoff-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">💳</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Credit Card Debt Payoff Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate months to become debt-free and total interest saved when paying off high-APR credit card balances.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/savings-goal-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🏦</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">High-Yield Savings &amp; Emergency Fund Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate how quickly monthly deposits grow in an FDIC-insured High-Yield Savings Account (HYSA).</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/sales-tax-gst-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🧾</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Sales Tax &amp; Reverse VAT/GST Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate US state/local sales tax additions or reverse-extract pre-tax subtotal from any total receipt.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/discount-sale-price-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🏷️</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Discount &amp; Retail Markdown Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate final sale price and exact dollar savings on retail markdowns and promo codes.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-blue-600 text-white border-blue-600 shadow-xs" href="../calculators/roi-investment-return-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">📊</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">ROI (Return on Investment) &amp; CAGR Calculator</div>
-<div class="text-[10px] truncate text-blue-100">Measure total percentage Return on Investment (ROI) and net dollar profit or loss.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-white">Active</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/simple-interest-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">💵</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Simple Interest &amp; Treasury Note Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Compute non-compounding simple interest for short-term notes, bridge loans, and Treasury bills.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-</div>
-</div>
-<div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 shadow-2xs">
-<h3 class="font-display font-bold text-xs uppercase tracking-wider text-slate-400 mb-3">Explore Other Categories</h3>
-<div class="flex flex-wrap gap-2">
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/math">📐 Math</a>
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/health">❤️ Health</a>
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/converters">🔄 Conversion</a>
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/other">🛠️ Utility</a>
-</div>
-</div>
-</aside>
-</div>
-</main>
-<div class="fixed inset-0 z-50 hidden" id="history-drawer">
-<div class="absolute inset-0 bg-slate-900/50 backdrop-blur-xs" onclick="toggleHistoryDrawer()"></div>
-<div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-white dark:bg-slate-900 shadow-2xl border-l border-slate-200 dark:border-slate-800 flex flex-col">
-<div class="p-5 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between">
-<div>
-<h3 class="font-display font-bold text-lg text-slate-900 dark:text-white">Saved Calculations</h3>
-<p class="text-xs text-slate-500">100% private in your browser's localStorage</p>
-</div>
-<button aria-label="Close Saved Calculations" class="p-2 rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800" onclick="toggleHistoryDrawer()" type="button">
-<svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
-</button>
-</div>
-<div class="flex-1 overflow-y-auto p-5 space-y-3" id="history-list"></div>
-<div class="p-4 border-t border-slate-100 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 flex justify-between items-center">
-<span class="text-xs text-slate-400">Stores up to 12 recent results</span>
-<button class="text-xs font-semibold text-rose-600 hover:text-rose-700" onclick="clearHistory()" type="button">Clear All</button>
-</div>
-</div>
-</div>
-<script src="../assets/js/calculators-data.js"></script>
-<script src="../assets/js/app.js"></script>
-<script>
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <title>ROI (Return on Investment) &amp; CAGR Calculator – Free Online Calc | iLovesCalc</title>
+    <meta content="Calculate total percentage ROI, CAGR, net dollar profit or loss, investment multiple (MOIC), and after-tax U.S. gains with interactive charts and FAQs." name="description" />
+    <meta content="index,follow,max-image-preview:large" name="robots" />
+    <meta content="#2457d6" name="theme-color" />
+    <link href="https://ilovescalc.com/calculators/roi-investment-return-calculator" rel="canonical" />
+    <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
+    <link href="../assets/css/style.css" rel="stylesheet" />
+    <link href="../assets/css/common.css" rel="stylesheet" />
+    <script defer="" src="../assets/js/directory.js"></script>
 
-    window.PAGE_TYPE = 'calculator';
-    window.ACTIVE_CATEGORY = "Finance";
-    const CURRENT_CALC = {"slug": "roi-investment-return-calculator", "name": "ROI (Return on Investment) & CAGR Calculator", "shortName": "ROI & CAGR", "category": "Finance", "icon": "📊", "engine": "roi", "desc": "Measure total percentage Return on Investment (ROI) and net dollar profit or loss.", "formula": "ROI % = [ (Final Value − Initial Cost) ÷ Initial Cost ] × 100", "formulaExplanation": "Divides net profit (Final Value minus Initial Cost) by Initial Cost and multiplies by 100.", "formulaVars": [["Initial Cost", "Total capital invested including fees"], ["Final Value", "Ending valuation or sale proceeds"]], "examples": [{"title": "$10,000 Investment Growing to $16,500", "text": "Net gain is $6,500, representing a +65.00% total ROI."}, {"title": "$5,000 Ad Campaign Generating $12,500 Revenue", "text": "Net return is $7,500, or +150.00% ROI."}], "seoGuide": "Compare investment efficiency across stocks, real estate, and business projects.", "faqs": [{"q": "Can ROI be negative?", "a": "Yes, when Final Value is less than Initial Cost, ROI shows the exact percentage loss."}]};
-    window.onCurrencyUpdated = function() { mountCalculatorEngine(CURRENT_CALC); };
-    window.addEventListener('DOMContentLoaded', () => { mountCalculatorEngine(CURRENT_CALC); });
+    <meta content="iLovesCalc" property="og:site_name" />
+    <meta content="website" property="og:type" />
+    <meta content="ROI (Return on Investment) &amp; CAGR Calculator" property="og:title" />
+    <meta content="Measure total percentage Return on Investment (ROI), CAGR, and net dollar profit or loss." property="og:description" />
+    <meta content="https://ilovescalc.com/calculators/roi-investment-return-calculator" property="og:url" />
+    <meta content="summary_large_image" name="twitter:card" />
 
-  </script>
-<footer class="site-footer"><div class="footer-inner"><div class="footer-top"><div><h3>iLovesCalc</h3><p>Free online calculators built to make everyday numbers easier to understand. Explore clear inputs, transparent formulas and practical explanations.</p></div><div><h3>Explore calculators</h3><div class="footer-links"><a href="../categories/math">Math calculators</a><a href="../categories/finance">Finance calculators</a><a href="../categories/health">Health calculators</a><a href="../categories/love">Love calculators</a><a href="../categories/converters">Unit converters</a><a href="../categories/other">Other tools</a></div></div><div><h3>About &amp; policies</h3><div class="footer-links"><a href="../pages/about">About iLovesCalc</a><a href="../pages/contact">Contact</a><a href="../pages/privacy-policy">Privacy Policy</a><a href="../pages/terms-and-conditions">Terms of Use</a><a href="../sitemap.xml">XML Sitemap</a></div></div></div><div class="footer-bottom"><span>© 2026 iLovesCalc. All rights reserved.</span><span>Results are informational estimates. Verify important decisions independently.</span></div></div></footer></body>
+    <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebApplication",
+              "name": "ROI (Return on Investment) & CAGR Calculator",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Any",
+              "inLanguage": "en-US",
+              "url": "https://ilovescalc.com/calculators/roi-investment-return-calculator",
+              "description": "Free U.S. ROI and CAGR calculator with fee adjustments, MOIC multiple, estimated capital gains snapshot, and interactive growth chart.",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ilovescalc.com/" },
+                { "@type": "ListItem", "position": 2, "name": "Finance", "item": "https://ilovescalc.com/categories/finance" },
+                { "@type": "ListItem", "position": 3, "name": "ROI (Return on Investment) & CAGR Calculator", "item": "https://ilovescalc.com/calculators/roi-investment-return-calculator" }
+              ]
+            },
+            {
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "Can ROI be negative?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes. When Final Value is less than Initial Cost (including fees), ROI is negative and shows the exact percentage loss."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "When should I use CAGR instead of total ROI?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Use CAGR when comparing investments held over different durations because it normalizes growth into a smoothed annual rate."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do U.S. capital gains taxes affect real ROI?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Taxable brokerage gains held over one year may face federal long-term capital gains rates (0%, 15%, or 20% plus any NIIT or state tax), reducing net after-tax ROI."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What happens with zero initial cost or extreme numbers?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Dividing by zero initial cost is undefined for percentage ROI; very large or fractional-year inputs can hit IEEE-754 floating-point precision or overflow limits."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+    </script>
+
+    <style>
+        .sc-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 336px;
+            gap: 24px;
+            align-items: start;
+            margin-bottom: 32px;
+        }
+
+        .sc-main-col {
+            min-width: 0;
+            font-size: 16px;
+            line-height: 1.65;
+        }
+
+        .roi-shell {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 20px;
+            padding: 22px;
+            box-shadow: var(--shadow);
+            margin-bottom: 20px;
+        }
+
+        .roi-head {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 12px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .roi-badge {
+            display: inline-flex;
+            font-size: 11px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--blue);
+            background: var(--soft);
+            padding: 4px 10px;
+            border-radius: 999px;
+            margin-bottom: 6px;
+        }
+
+        .roi-title {
+            margin: 0;
+            font-size: clamp(20px, 2.4vw, 24px);
+            font-weight: 800;
+            color: var(--ink);
+        }
+
+        .roi-sub {
+            margin: 4px 0 0;
+            font-size: 13.5px;
+            color: var(--muted);
+        }
+
+        .roi-toolbar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            align-items: center;
+        }
+
+        .roi-btn {
+            height: 34px;
+            padding: 0 13px;
+            border-radius: 10px;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+            border: 1px solid var(--line);
+            background: var(--paper);
+            color: var(--ink);
+        }
+
+            .roi-btn:hover {
+                border-color: var(--blue);
+                color: var(--blue);
+            }
+
+            .roi-btn.primary {
+                background: var(--blue);
+                border-color: var(--blue);
+                color: #fff;
+            }
+
+        .roi-presets {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 14px 0;
+        }
+
+        .roi-preset-btn {
+            border: 1px solid var(--line);
+            background: var(--paper);
+            color: var(--ink);
+            border-radius: 999px;
+            padding: 6px 12px;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+            .roi-preset-btn:hover, .roi-preset-btn.is-active {
+                background: var(--soft);
+                border-color: var(--blue);
+                color: var(--blue);
+            }
+
+        .roi-body {
+            display: grid;
+            grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+            gap: 18px;
+            align-items: start;
+        }
+
+        .roi-inputs {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            padding: 16px;
+        }
+
+        .roi-field label {
+            display: block;
+            font-size: 11.5px;
+            font-weight: 800;
+            color: var(--muted);
+            margin-bottom: 5px;
+        }
+
+        .roi-input-wrap {
+            display: flex;
+            align-items: center;
+            height: 42px;
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            background: var(--surface);
+            padding: 0 11px;
+            gap: 6px;
+        }
+
+            .roi-input-wrap:focus-within {
+                border-color: var(--blue);
+            }
+
+        .roi-prefix, .roi-suffix {
+            font-size: 13px;
+            font-weight: 800;
+            color: var(--muted);
+            user-select: none;
+        }
+
+        .roi-input-wrap input {
+            width: 100%;
+            border: 0;
+            background: transparent;
+            color: var(--ink);
+            font-size: 14.5px;
+            font-weight: 700;
+            font-variant-numeric: tabular-nums;
+            outline: none;
+        }
+
+        .roi-results {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .roi-hero {
+            background: linear-gradient(135deg, rgba(36, 87, 214, 0.08), rgba(22, 163, 74, 0.09));
+            border: 1px solid rgba(36, 87, 214, 0.24);
+            border-radius: 16px;
+            padding: 16px;
+        }
+
+        .roi-hero-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .roi-hero span {
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--muted);
+        }
+
+        .roi-hero strong {
+            font-size: clamp(26px, 3.2vw, 34px);
+            font-weight: 800;
+            color: var(--blue);
+            font-variant-numeric: tabular-nums;
+        }
+
+            .roi-hero strong.is-neg {
+                color: #dc2626;
+            }
+
+        .roi-sub-pill {
+            display: inline-block;
+            margin-top: 8px;
+            font-size: 12px;
+            font-weight: 800;
+            color: #15803d;
+            background: rgba(22, 163, 74, 0.12);
+            padding: 4px 10px;
+            border-radius: 999px;
+        }
+
+            .roi-sub-pill.is-neg {
+                color: #b91c1c;
+                background: rgba(220, 38, 38, 0.12);
+            }
+
+        .roi-kpis {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px;
+        }
+
+        .roi-kpi {
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            padding: 12px 14px;
+        }
+
+            .roi-kpi span {
+                display: block;
+                font-size: 11px;
+                font-weight: 700;
+                color: var(--muted);
+            }
+
+            .roi-kpi strong {
+                display: block;
+                margin-top: 3px;
+                font-size: 17px;
+                font-weight: 800;
+                color: var(--ink);
+                font-variant-numeric: tabular-nums;
+            }
+
+        .roi-chart-card {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: var(--shadow);
+            margin-bottom: 20px;
+        }
+
+        .roi-chart-head {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 12px;
+        }
+
+            .roi-chart-head h2 {
+                margin: 0;
+                font-size: 18px;
+                color: var(--ink);
+            }
+
+        .roi-canvas-wrap {
+            position: relative;
+            width: 100%;
+            height: 270px;
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            padding: 10px;
+        }
+
+            .roi-canvas-wrap canvas {
+                width: 100%;
+                height: 100%;
+                display: block;
+                cursor: crosshair;
+            }
+
+        .roi-tooltip {
+            position: absolute;
+            pointer-events: none;
+            display: none;
+            background: #0f172a;
+            color: #f8fafc;
+            border: 1px solid #334155;
+            border-radius: 10px;
+            padding: 8px 11px;
+            font-size: 11.5px;
+            line-height: 1.5;
+            box-shadow: 0 12px 26px rgba(2, 6, 23, 0.35);
+            z-index: 10;
+            white-space: nowrap;
+        }
+
+        .roi-legend {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-top: 10px;
+            font-size: 12px;
+            color: var(--muted);
+        }
+
+            .roi-legend span {
+                display: inline-flex;
+                align-items: center;
+                gap: 6px;
+                font-weight: 600;
+            }
+
+        .roi-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            display: inline-block;
+        }
+
+        .roi-formula-box {
+            background: #0f172a;
+            color: #bfdbfe;
+            border-radius: 14px;
+            padding: 14px 16px;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 13px;
+            overflow-x: auto;
+            margin: 10px 0 14px;
+        }
+
+        .roi-grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+        }
+
+        .roi-card {
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 14px 16px;
+        }
+
+            .roi-card strong {
+                display: block;
+                margin-bottom: 4px;
+                color: var(--ink);
+                font-size: 15px;
+            }
+
+            .roi-card p {
+                margin: 0;
+                font-size: 14px;
+                color: var(--muted);
+                line-height: 1.55;
+            }
+
+        .roi-table-wrap {
+            overflow-x: auto;
+            margin-top: 12px;
+        }
+
+        .roi-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+
+            .roi-table th, .roi-table td {
+                padding: 9px 12px;
+                border-bottom: 1px solid var(--line);
+                text-align: left;
+                font-variant-numeric: tabular-nums;
+            }
+
+            .roi-table th {
+                background: var(--paper);
+                color: var(--ink);
+                font-weight: 700;
+            }
+
+        .roi-faq-item {
+            border-top: 1px solid var(--line);
+            padding: 14px 0;
+        }
+
+            .roi-faq-item:first-of-type {
+                border-top: 0;
+                padding-top: 4px;
+            }
+
+            .roi-faq-item h3 {
+                margin: 0 0 6px;
+                font-size: 16px;
+                color: var(--ink);
+            }
+
+            .roi-faq-item p {
+                margin: 0;
+                font-size: 15px;
+                color: var(--muted);
+                line-height: 1.6;
+            }
+
+        @media (max-width: 960px) {
+            .sc-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .sc-sidebar {
+                position: static;
+            }
+        }
+
+        @media (max-width: 780px) {
+            .roi-body {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 540px) {
+            .roi-inputs, .roi-kpis, .roi-grid-2 {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+    <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1837084044524189"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a aria-label="iLovesCalc home" class="brand" href="../index">
+                <span aria-hidden="true" class="brand-mark">ic</span>
+                <span>
+                    <span class="brand-name">iLoves<span>Calc</span></span>
+                    <span class="brand-tag">Accurate Calculators. Clear Answers.</span>
+                </span>
+            </a>
+            <div class="header-search">
+                <input aria-label="Search calculators" id="site-search" placeholder="Search calculators (e.g., Mortgage, BMI, APR)…" type="search" />
+                <div class="search-results" hidden="" id="site-search-results" role="listbox"></div>
+            </div>
+            <div class="header-actions">
+                <button aria-expanded="false" id="history-toggle" type="button">History</button>
+            </div>
+        </div>
+    </header>
+
+    <nav aria-label="Calculator categories" class="category-nav">
+        <div class="category-nav-inner">
+            <a class="category-pill is-active" href="../categories/finance">Finance</a>
+            <a class="category-pill" href="../categories/math">Math</a>
+            <a class="category-pill" href="../categories/health">Health</a>
+            <a class="category-pill" href="../categories/love">Love</a>
+            <a class="category-pill" href="../categories/converters">Converters</a>
+            <a class="category-pill" href="../categories/other">Other</a>
+        </div>
+    </nav>
+
+    <aside hidden="" id="history-panel" aria-label="Recent calculations">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+            <strong>Recent calculations</strong>
+            <button id="history-clear" type="button">Clear history</button>
+        </div>
+        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div>
+    </aside>
+
+    <main id="main-content" class="container">
+        <section class="page-hero">
+            <nav class="breadcrumbs" aria-label="Breadcrumb">
+                <a href="../index">Home</a> <span aria-hidden="true">/</span>
+                <a href="../categories/finance">Finance</a> <span aria-hidden="true">/</span>
+                <span aria-current="page">ROI &amp; CAGR Calculator</span>
+            </nav>
+            <h1>ROI &amp; CAGR Calculator</h1>
+            <p>Calculate total return on investment (ROI), annualized growth (CAGR), net profit, return multiple, and estimated after-tax US gains.</p>
+        </section>
+
+        <div class="sc-layout">
+            <div class="sc-main-col">
+                <section aria-label="Interactive ROI and CAGR Calculator" class="roi-shell">
+                    <div class="roi-head">
+                        <div>
+                            <span class="roi-badge">Investments &amp; Returns</span>
+                            <h2 class="roi-title">Calculate ROI, CAGR &amp; After-Tax Gain (USD)</h2>
+                            <p class="roi-sub">Factor in trading fees, holding years, and an optional US capital gains tax estimate.</p>
+                        </div>
+                        <div class="roi-toolbar">
+                            <button type="button" class="roi-btn" id="roi-reset">Reset</button>
+                            <button type="button" class="roi-btn" id="roi-save">Save</button>
+                            <button type="button" class="roi-btn primary" id="roi-copy">Copy Results</button>
+                        </div>
+                    </div>
+
+                    <div class="roi-presets" role="group" aria-label="Quick investment presets">
+                        <button type="button" class="roi-preset-btn is-active" data-init="10000" data-final="16500" data-fees="100" data-yrs="5" data-tax="15">$10k → $16.5k (5Y)</button>
+                        <button type="button" class="roi-preset-btn" data-init="5000" data-final="12500" data-fees="0" data-yrs="1" data-tax="0">Ad Campaign (2.5x)</button>
+                        <button type="button" class="roi-preset-btn" data-init="25000" data-final="64800" data-fees="250" data-yrs="10" data-tax="15">Index Fund 10Y</button>
+                        <button type="button" class="roi-preset-btn" data-init="12000" data-final="9000" data-fees="50" data-yrs="2" data-tax="0">Loss (-25%)</button>
+                    </div>
+
+                    <div id="calculator-interactive-slot">
+                        <div class="roi-body">
+                            <div class="roi-inputs">
+                                <div class="roi-field">
+                                    <label for="roi-init">Starting Investment</label>
+                                    <div class="roi-input-wrap">
+                                        <span class="roi-prefix">$</span>
+                                        <input type="number" id="roi-init" value="10000" min="0" step="250" inputmode="decimal" />
+                                    </div>
+                                </div>
+                                <div class="roi-field">
+                                    <label for="roi-final">Ending Value</label>
+                                    <div class="roi-input-wrap">
+                                        <span class="roi-prefix">$</span>
+                                        <input type="number" id="roi-final" value="16500" min="0" step="250" inputmode="decimal" />
+                                    </div>
+                                </div>
+                                <div class="roi-field">
+                                    <label for="roi-fees">Fees &amp; Costs</label>
+                                    <div class="roi-input-wrap">
+                                        <span class="roi-prefix">$</span>
+                                        <input type="number" id="roi-fees" value="100" min="0" step="25" inputmode="decimal" />
+                                    </div>
+                                </div>
+                                <div class="roi-field">
+                                    <label for="roi-yrs">Holding Period</label>
+                                    <div class="roi-input-wrap">
+                                        <input type="number" id="roi-yrs" value="5" min="0.1" max="100" step="0.5" inputmode="decimal" />
+                                        <span class="roi-suffix">yrs</span>
+                                    </div>
+                                </div>
+                                <div class="roi-field roi-field-full">
+                                    <label for="roi-tax">Capital Gains Tax Rate (Optional)</label>
+                                    <div class="roi-input-wrap">
+                                        <input type="number" id="roi-tax" value="15" min="0" max="50" step="1" inputmode="decimal" />
+                                        <span class="roi-suffix">%</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="roi-results" aria-live="polite">
+                                <div class="roi-hero">
+                                    <div class="roi-hero-row">
+                                        <span>Total ROI</span>
+                                        <strong id="roi-pct">+63.37%</strong>
+                                    </div>
+                                    <div class="roi-sub-pill" id="roi-cagr-pill">CAGR: +10.33% / yr</div>
+                                </div>
+                                <div class="roi-kpis">
+                                    <div class="roi-kpi"><span>Net Profit / Loss</span><strong id="roi-net">+$6,400</strong></div>
+                                    <div class="roi-kpi"><span>Return Multiple</span><strong id="roi-moic">1.63x</strong></div>
+                                    <div class="roi-kpi"><span>Est. Tax on Gain</span><strong id="roi-tax-amt">$960</strong></div>
+                                    <div class="roi-kpi"><span>After-Tax Profit</span><strong id="roi-after-tax">+$5,440</strong></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="roi-alert" class="roi-alert" role="alert" hidden></div>
+                    </div>
+                </section>
+
+                <section class="roi-chart-card" aria-label="Growth curve comparison">
+                    <div class="roi-chart-head">
+                        <h2>Smoothed CAGR vs. Total Cost</h2>
+                        <span id="roi-chart-sub" class="roi-chart-sub">Hover to inspect yearly values</span>
+                    </div>
+                    <div class="roi-canvas-wrap">
+                        <canvas id="roi-chart" tabindex="0" aria-label="Line graph showing CAGR growth path versus total cost basis"></canvas>
+                        <div class="roi-tooltip" id="roi-tooltip" role="tooltip"></div>
+                    </div>
+                    <div class="roi-legend">
+                        <span><i class="roi-dot roi-dot--cagr" aria-hidden="true"></i>Smoothed CAGR Path</span>
+                        <span><i class="roi-dot roi-dot--basis" aria-hidden="true"></i>Total Cost</span>
+                    </div>
+                </section>
+
+                <section class="content-panel roi-panel-gap">
+                    <h2>ROI &amp; CAGR Formulas</h2>
+                    <p>ROI measures your overall percentage gain after fees, while CAGR smooths that growth into a steady annual rate so you can compare investments held for different lengths of time.</p>
+                    <div class="roi-formula-box">ROI % = [(Final − Cost) ÷ Cost] × 100 &nbsp;|&nbsp; CAGR = (Final ÷ Cost)^(1 ÷ Years) − 1</div>
+
+                    <div class="roi-table-wrap">
+                        <table class="roi-table" id="roi-schedule">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Year</th>
+                                    <th scope="col">Projected Value</th>
+                                    <th scope="col">Cumulative Gain</th>
+                                </tr>
+                            </thead>
+                            <tbody></tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section class="content-panel roi-panel-gap">
+                    <h2>Common Examples</h2>
+                    <div class="roi-grid-2">
+                        <div class="roi-card">
+                            <strong>$10,000 Growing to $16,500</strong>
+                            <p>After <code>$100</code> in fees over 5 years, net gain is <code>$6,400</code> (<code>+63.37%</code> ROI) and CAGR is about <code>10.33%/yr</code>.</p>
+                        </div>
+                        <div class="roi-card">
+                            <strong>$5,000 Ad Spend Returning $12,500</strong>
+                            <p>Delivers <code>$7,500</code> net profit (<code>+150.00%</code> ROI), or a <code>2.50x</code> gross return.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="content-panel" aria-labelledby="roi-faq-heading">
+                    <h2 id="roi-faq-heading">Frequently Asked Questions</h2>
+                    <div class="roi-faq-item">
+                        <h3>Can ROI be negative?</h3>
+                        <p>Yes. If your ending value plus fees is less than what you put in, ROI is negative and shows your percentage loss.</p>
+                    </div>
+                    <div class="roi-faq-item">
+                        <h3>When should I compare CAGR instead of total ROI?</h3>
+                        <p>Use CAGR whenever holding periods differ—for example, comparing a 2-year trade against a 10-year index fund.</p>
+                    </div>
+                    <div class="roi-faq-item">
+                        <h3>How do US capital gains taxes affect real returns?</h3>
+                        <p>In a taxable brokerage account, assets held over a year typically qualify for federal long-term capital gains rates (<code>0%</code>, <code>15%</code>, or <code>20%</code>), before any state tax or surtaxes.</p>
+                    </div>
+                    <div class="roi-faq-item">
+                        <h3>What happens if the starting investment is zero?</h3>
+                        <p>Percentage ROI divides by your starting cost, so a <code>$0</code> baseline can't produce a finite percentage return.</p>
+                    </div>
+                </section>
+            </div>
+
+            <aside class="sc-sidebar" aria-label="Related finance calculators">
+                <section class="sc-rel-box">
+                    <div class="sc-rel-header">Related Finance Calculators</div>
+                    <div class="sc-rel-grid">
+                        <a href="./mortgage-loan-calculator">Mortgage Calc</a>
+                        <a href="./401k-compound-interest-calculator">401(k) Growth</a>
+                        <a href="./us-federal-income-tax-calculator">2026 US Tax</a>
+                        <a href="./auto-loan-calculator">Auto Loan / APR</a>
+                        <a href="./credit-card-payoff-calculator">Credit Card Payoff</a>
+                        <a href="./savings-goal-calculator">Savings Goal</a>
+                        <a href="./sales-tax-gst-calculator">Sales Tax</a>
+                        <a href="./discount-sale-price-calculator">Discount Calc</a>
+                        <a href="./simple-interest-calculator">Simple Interest</a>
+                        <a href="../categories/finance">More Finance →</a>
+                    </div>
+                    <div class="sc-rel-footer">
+                        <a href="../categories/finance">Finance</a> |
+                        <a href="../categories/math">Math</a> |
+                        <a href="../categories/health">Health</a> |
+                        <a href="../categories/converters">Converters</a> |
+                        <a href="../categories/love">Love</a> |
+                        <a href="../categories/other">Other</a>
+                    </div>
+                </section>
+            </aside>
+        </div>
+    </main>
+    <script src="../assets/js/calculators-data.js"></script>
+    <script src="../assets/js/app.js"></script>
+    <script>
+                        window.PAGE_TYPE = 'calculator';
+                        window.ACTIVE_CATEGORY = 'Finance';
+
+                        (function () {
+                          const DEFAULTS = { init: 10000, final: 16500, fees: 100, yrs: 5, tax: 15 };
+                          let chartMeta = null;
+                          let hoverIdx = null;
+
+                          const fmtUSD = (n) => new Intl.NumberFormat('en-US', {
+                            style: 'currency', currency: 'USD', maximumFractionDigits: 0
+                          }).format(Math.abs(Number.isFinite(n) ? n : 0));
+
+                          const fmtSignedUSD = (n) => `${n < 0 ? '-' : n > 0 ? '+' : ''}${fmtUSD(n)}`;
+
+                          const fmtCompact = (n) => {
+                            const v = Math.max(0, Number(n) || 0);
+                            if (v >= 1000000) return `$${(v / 1000000).toFixed(1)}M`;
+                            if (v >= 1000) return `$${Math.round(v / 1000)}k`;
+                            return `$${Math.round(v)}`;
+                          };
+
+                          function drawChart(labels, pathVals, costVals) {
+                            const canvas = document.getElementById('roi-chart');
+                            if (!canvas) return;
+                            const ctx = canvas.getContext('2d');
+                            const rect = canvas.getBoundingClientRect();
+                            const dpr = window.devicePixelRatio || 1;
+                            canvas.width = Math.max(1, Math.floor(rect.width * dpr));
+                            canvas.height = Math.max(1, Math.floor(rect.height * dpr));
+                            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+                            const w = rect.width, h = rect.height;
+                            ctx.clearRect(0, 0, w, h);
+
+                            const maxLen = Math.max(labels.length, 2);
+                            const rawMax = Math.max(...pathVals, ...costVals, 100);
+                            const niceMax = Math.ceil(rawMax / 1000) * 1000 || rawMax;
+                            const padL = 62, padR = 18, padT = 16, padB = 32;
+                            const plotW = Math.max(40, w - padL - padR);
+                            const plotH = Math.max(40, h - padT - padB);
+
+                            ctx.font = '600 11px Inter, system-ui, sans-serif';
+                            ctx.textAlign = 'right';
+                            ctx.textBaseline = 'middle';
+                            for (let i = 0; i <= 4; i += 1) {
+                              const y = padT + (plotH * i) / 4;
+                              ctx.strokeStyle = 'rgba(148,163,184,0.22)';
+                              ctx.beginPath(); ctx.moveTo(padL, y); ctx.lineTo(w - padR, y); ctx.stroke();
+                              ctx.fillStyle = '#64748b';
+                              ctx.fillText(fmtCompact(niceMax * (1 - i / 4)), padL - 10, y);
+                            }
+
+                            ctx.textAlign = 'center';
+                            ctx.textBaseline = 'top';
+                            for (let i = 0; i < maxLen; i += 1) {
+                              const x = padL + (i / (maxLen - 1)) * plotW;
+                              ctx.fillStyle = '#64748b';
+                              ctx.fillText(labels[i] || '', x, padT + plotH + 8);
+                            }
+
+                            const toX = (i) => padL + (i / (maxLen - 1)) * plotW;
+                            const toY = (v) => padT + (1 - Math.min(Math.max(0, v), niceMax) / niceMax) * plotH;
+
+                            ctx.save();
+                            ctx.strokeStyle = '#94a3b8';
+                            ctx.lineWidth = 2;
+                            ctx.setLineDash([5, 4]);
+                            ctx.beginPath();
+                            costVals.forEach((v, i) => {
+                              const x = toX(i), y = toY(v);
+                              if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+                            });
+                            ctx.stroke();
+                            ctx.restore();
+
+                            const isNeg = pathVals[pathVals.length - 1] < costVals[costVals.length - 1];
+                            ctx.strokeStyle = isNeg ? '#dc2626' : '#2457d6';
+                            ctx.lineWidth = 2.6;
+                            ctx.beginPath();
+                            pathVals.forEach((v, i) => {
+                              const x = toX(i), y = toY(v);
+                              if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+                            });
+                            ctx.stroke();
+
+                            if (hoverIdx !== null) {
+                              const hx = toX(hoverIdx);
+                              ctx.strokeStyle = 'rgba(15,23,42,0.35)';
+                              ctx.beginPath(); ctx.moveTo(hx, padT); ctx.lineTo(hx, padT + plotH); ctx.stroke();
+                            }
+
+                            chartMeta = { labels, pathVals, costVals, padL, plotW, maxLen };
+                          }
+
+                          function bindHover() {
+                            const canvas = document.getElementById('roi-chart');
+                            const tip = document.getElementById('roi-tooltip');
+                            if (!canvas || !tip) return;
+                            canvas.addEventListener('mousemove', (e) => {
+                              if (!chartMeta) return;
+                              const rect = canvas.getBoundingClientRect();
+                              const mx = e.clientX - rect.left;
+                              const { labels, pathVals, costVals, padL, plotW, maxLen } = chartMeta;
+                              if (mx < padL || mx > padL + plotW) {
+                                hoverIdx = null; tip.style.display = 'none';
+                                drawChart(labels, pathVals, costVals);
+                                return;
+                              }
+                              const idx = Math.max(0, Math.min(maxLen - 1, Math.round(((mx - padL) / plotW) * (maxLen - 1))));
+                              hoverIdx = idx;
+                              tip.innerHTML = `<strong>${labels[idx]}</strong><br><span style="color:#93c5fd">Value:</span> ${fmtUSD(pathVals[idx])}<br><span style="color:#cbd5e1">Cost Basis:</span> ${fmtUSD(costVals[idx])}`;
+                              tip.style.display = 'block';
+                              tip.style.left = `${Math.min(rect.width - 144, Math.max(8, mx + 12))}px`;
+                              tip.style.top = '12px';
+                              drawChart(labels, pathVals, costVals);
+                            });
+                            canvas.addEventListener('mouseleave', () => {
+                              hoverIdx = null; tip.style.display = 'none';
+                              if (chartMeta) drawChart(chartMeta.labels, chartMeta.pathVals, chartMeta.costVals);
+                            });
+                          }
+
+                          function recalculate() {
+                            const init = Math.max(0, parseFloat(document.getElementById('roi-init')?.value) || 0);
+                            const finalVal = Math.max(0, parseFloat(document.getElementById('roi-final')?.value) || 0);
+                            const fees = Math.max(0, parseFloat(document.getElementById('roi-fees')?.value) || 0);
+                            const yrs = Math.max(0.1, parseFloat(document.getElementById('roi-yrs')?.value) || 1);
+                            const taxPct = Math.max(0, parseFloat(document.getElementById('roi-tax')?.value) || 0);
+
+                            const costBasis = init + fees;
+                            const alertEl = document.getElementById('roi-alert');
+                            const pctEl = document.getElementById('roi-pct');
+                            const pillEl = document.getElementById('roi-cagr-pill');
+
+                            if (costBasis <= 0) {
+                              alertEl.textContent = 'Initial cost plus fees must be greater than $0 to compute ROI and CAGR.';
+                              alertEl.style.display = 'block';
+                              return;
+                            }
+                            alertEl.style.display = 'none';
+
+                            const netGain = finalVal - costBasis;
+                            const roiPct = (netGain / costBasis) * 100;
+                            const moic = finalVal / costBasis;
+                            const cagr = (Math.pow(finalVal / costBasis, 1 / yrs) - 1) * 100;
+                            const taxAmt = netGain > 0 ? netGain * (taxPct / 100) : 0;
+                            const afterTax = netGain - taxAmt;
+                            const isNeg = netGain < 0;
+
+                            pctEl.textContent = `${roiPct >= 0 ? '+' : ''}${roiPct.toFixed(2)}%`;
+                            pctEl.classList.toggle('is-neg', isNeg);
+                            pillEl.textContent = `CAGR: ${cagr >= 0 ? '+' : ''}${cagr.toFixed(2)}% / yr`;
+                            pillEl.classList.toggle('is-neg', isNeg);
+
+                            document.getElementById('roi-net').textContent = fmtSignedUSD(netGain);
+                            document.getElementById('roi-moic').textContent = `${moic.toFixed(2)}x`;
+                            document.getElementById('roi-tax-amt').textContent = fmtUSD(taxAmt);
+                            document.getElementById('roi-after-tax').textContent = fmtSignedUSD(afterTax);
+
+                            const steps = Math.min(10, Math.max(1, Math.ceil(yrs)));
+                            const labels = [], pathVals = [], costVals = [];
+                            const tbody = document.querySelector('#roi-schedule tbody');
+                            if (tbody) tbody.innerHTML = '';
+
+                            for (let i = 0; i <= steps; i += 1) {
+                              const t = (yrs * i) / steps;
+                              const val = costBasis * Math.pow(1 + cagr / 100, t);
+                              const gain = val - costBasis;
+                              const lbl = `Yr ${t.toFixed(t % 1 === 0 ? 0 : 1)}`;
+                              labels.push(lbl);
+                              pathVals.push(val);
+                              costVals.push(costBasis);
+                              if (tbody && i > 0) {
+                                const tr = document.createElement('tr');
+                                tr.innerHTML = `<td>${lbl}</td><td>${fmtUSD(val)}</td><td>${fmtSignedUSD(gain)}</td>`;
+                                tbody.appendChild(tr);
+                              }
+                            }
+                            drawChart(labels, pathVals, costVals);
+                          }
+
+                          window.addEventListener('DOMContentLoaded', () => {
+                            bindHover();
+                            ['roi-init', 'roi-final', 'roi-fees', 'roi-yrs', 'roi-tax'].forEach((id) => {
+                              document.getElementById(id)?.addEventListener('input', recalculate);
+                            });
+
+                            document.querySelectorAll('.roi-preset-btn').forEach((btn) => {
+                              btn.addEventListener('click', () => {
+                                document.querySelectorAll('.roi-preset-btn').forEach((b) => b.classList.remove('is-active'));
+                                btn.classList.add('is-active');
+                                document.getElementById('roi-init').value = btn.dataset.init;
+                                document.getElementById('roi-final').value = btn.dataset.final;
+                                document.getElementById('roi-fees').value = btn.dataset.fees;
+                                document.getElementById('roi-yrs').value = btn.dataset.yrs;
+                                document.getElementById('roi-tax').value = btn.dataset.tax;
+                                recalculate();
+                              });
+                            });
+
+                            document.getElementById('roi-reset')?.addEventListener('click', () => {
+                              document.getElementById('roi-init').value = DEFAULTS.init;
+                              document.getElementById('roi-final').value = DEFAULTS.final;
+                              document.getElementById('roi-fees').value = DEFAULTS.fees;
+                              document.getElementById('roi-yrs').value = DEFAULTS.yrs;
+                              document.getElementById('roi-tax').value = DEFAULTS.tax;
+                              recalculate();
+                            });
+
+                            document.getElementById('roi-save')?.addEventListener('click', () => {
+                              const entry = `ROI: ${document.getElementById('roi-pct').textContent} (${document.getElementById('roi-net').textContent}, ${document.getElementById('roi-moic').textContent})`;
+                              try {
+                                const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
+                                list.unshift(entry);
+                                localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
+                              } catch (e) {}
+                              const btn = document.getElementById('roi-save');
+                              const prev = btn.textContent;
+                              btn.textContent = 'Saved!';
+                              setTimeout(() => { btn.textContent = prev; }, 1200);
+                            });
+
+                            document.getElementById('roi-copy')?.addEventListener('click', () => {
+                              const text = [
+                                `ROI: ${document.getElementById('roi-pct').textContent}`,
+                                document.getElementById('roi-cagr-pill').textContent,
+                                `Net: ${document.getElementById('roi-net').textContent}`,
+                                `MOIC: ${document.getElementById('roi-moic').textContent}`
+                              ].join(' | ');
+                              if (!navigator.clipboard) return;
+                              navigator.clipboard.writeText(text).then(() => {
+                                const btn = document.getElementById('roi-copy');
+                                const prev = btn.textContent;
+                                btn.textContent = 'Copied!';
+                                setTimeout(() => { btn.textContent = prev; }, 1200);
+                              }).catch(() => {});
+                            });
+
+                            window.addEventListener('resize', recalculate);
+                            recalculate();
+                          });
+                        })();
+    </script>
+
+    <footer class="ilc-footer" aria-label="Site footer">
+        <div class="ilc-footer-inner">
+            <div class="ilc-footer-grid">
+                <div>
+                    <a class="ilc-footer-brand" href="../index">
+                        <span class="ilc-footer-mark" aria-hidden="true">ic</span>
+                        <span>
+                            <span class="ilc-footer-title">iLoves<span>Calc</span></span><br />
+                            <span class="ilc-footer-sub">Accurate Calculators. Clear Answers.</span>
+                        </span>
+                    </a>
+                    <p class="ilc-footer-desc">Free, fast, and easy-to-use online calculators for your everyday needs.</p>
+                    <div class="ilc-footer-badge">
+                        <span class="us-flag">US</span>
+                        <span>Supports USD ($) &amp; U.S. Customary Units</span>
+                    </div>
+                </div>
+
+                <div>
+                    <h3>Popular U.S. Tools</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="./mortgage-loan-calculator">Mortgage Calculator</a></li>
+                        <li><a href="./auto-loan-calculator">Auto Loan / APR</a></li>
+                        <li><a href="./401k-compound-interest-calculator">Compound Interest</a></li>
+                        <li><a href="./bmi-calculator">BMI Calculator</a></li>
+                        <li><a href="./percentage-calculator">Percentage Calculator</a></li>
+                        <li><a href="../categories/converters">Unit Converter</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>Explore Categories</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="../categories/math">Math</a></li>
+                        <li><a href="../categories/finance">Finance</a></li>
+                        <li><a href="../categories/health">Health</a></li>
+                        <li><a href="../categories/converters">Converters</a></li>
+                        <li><a href="../categories/love">Love</a></li>
+                        <li><a href="../categories/other">Other Tools</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>About &amp; Policies</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="../pages/about">About iLovesCalc</a></li>
+                        <li><a href="../pages/contact">Contact Us</a></li>
+                        <li><a href="../pages/privacy-policy">Privacy Policy</a></li>
+                        <li><a href="../pages/terms-and-conditions">Terms of Use</a></li>
+                        <li><a href="../sitemap.xml">XML Sitemap</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="ilc-footer-bottom">
+                <span>© 2026 iLovesCalc. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+</body>
 </html>

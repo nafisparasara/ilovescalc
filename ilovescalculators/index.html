@@ -1,451 +1,877 @@
 <!DOCTYPE html>
-
-<html data-site-root="" lang="en">
+<html data-site-root="" lang="en-US">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width,initial-scale=1" name="viewport"/>
-<title>
-      Free Online Calculators for Math, Finance &amp; Everyday Life | iLovesCalc
-    </title>
-<meta content="Use free online calculators for math, U.S. finance, health estimates, unit conversions and everyday tasks. Clear formulas, practical examples and simple tools." name="description"/>
-<meta content="index,follow,max-image-preview:large" name="robots"/>
-<meta content="#2457d6" name="theme-color"/>
-<link href="https://ilovescalc.com/" rel="canonical"/>
-<link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
-<link href="assets/css/style.css" rel="stylesheet"/>
-<script defer="" src="assets/js/directory.js">
-</script>
-<meta content="iLovesCalc" property="og:site_name"/>
-<meta content="website" property="og:type"/>
-<meta content="Free Online Calculators website or Tool for Math, Finance &amp; Everyday Life | iLovesCalc" property="og:title"/>
-<meta content="Use free online calculators for math, U.S. finance, health estimates, unit conversions and everyday tasks. Clear formulas, practical examples and simple tools." property="og:description"/>
-<meta content="https://ilovescalc.com/" property="og:url"/>
-<meta content="summary" name="twitter:card"/>
-<script type="application/ld+json">
-      {"@context": "https://schema.org", "@type": "WebSite", "name": "iLovesCalc", "url": "https://ilovescalc.com/", "description": "Free online calculators for math, U.S. finance, health estimates, unit conversions and everyday tasks."}
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <title>Free Online Calculators for Math, U.S. Finance &amp; Everyday Life | iLovesCalc</title>
+    <meta content="Use free online calculators for math, U.S. finance, federal taxes, health estimates, unit conversions, and everyday tasks. Fast, private, clear formulas, and no sign-up." name="description" />
+    <meta content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1" name="robots" />
+    <meta content="#1d4ed8" name="theme-color" />
+    <link href="https://ilovescalc.com/" rel="canonical" />
+    <link href="assets/favicon.svg" rel="icon" type="image/svg+xml" />
+    <link href="assets/css/style.css" rel="stylesheet" />
+    <!-- <link href="assets/css/common.css" rel="stylesheet" /> -->
+    <script defer="" src="assets/js/directory.js"></script>
+
+    <meta content="iLovesCalc" property="og:site_name" />
+    <meta content="en_US" property="og:locale" />
+    <meta content="website" property="og:type" />
+    <meta content="Free Online Calculators for Math, U.S. Finance &amp; Everyday Life | iLovesCalc" property="og:title" />
+    <meta content="Fast, private U.S. online calculators for mortgage, federal tax, BMI, percentages, unit conversions, and everyday math." property="og:description" />
+    <meta content="https://ilovescalc.com/" property="og:url" />
+    <meta content="summary_large_image" name="twitter:card" />
+    <meta content="Free Online Calculators for Math, U.S. Finance &amp; Everyday Life | iLovesCalc" name="twitter:title" />
+    <meta content="Fast, private U.S. online calculators for mortgage, federal tax, BMI, percentages, unit conversions, and everyday math." name="twitter:description" />
+
+    <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebSite",
+              "name": "iLovesCalc",
+              "url": "https://ilovescalc.com/",
+              "inLanguage": "en-US",
+              "description": "Free online calculators for math, U.S. finance, health estimates, unit conversions, and everyday tasks.",
+              "potentialAction": {
+                "@type": "SearchAction",
+                "target": "https://ilovescalc.com/?q={search_term_string}",
+                "query-input": "required name=search_term_string"
+              }
+            },
+            {
+              "@type": "Organization",
+              "name": "iLovesCalc",
+              "url": "https://ilovescalc.com/",
+              "description": "Browser-based U.S. calculator suite built for speed, accuracy, and clear explanations."
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ilovescalc.com/" }
+              ]
+            },
+            {
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "Are all calculators on iLovesCalc completely free to use?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes. Every calculator on iLovesCalc is 100% free with no account registration, paywall, or usage limits."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Are my numbers stored or sent to a server?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "No. Calculations run directly inside your web browser. Optional history is saved locally on your own device and can be cleared anytime."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Do iLovesCalc tools support U.S. units and USD formatting?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes. Finance, tax, health, and converter tools default to U.S. dollars (USD) and U.S. customary units such as miles, MPG, lbs, ft/in, and Fahrenheit."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Should finance, tax, or health results replace professional advice?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "No. Calculator outputs are educational estimates based on standard formulas; confirm high-stakes decisions with a qualified CPA, lender, or clinician."
+                  }
+                }
+              ]
+            }
+          ]
+        }
     </script>
-<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1837084044524189">
-</script>
-<script defer="True" src="assets/js/directory.js"></script></head>
-<body><header class="site-header"><div class="header-inner"><a aria-label="iLovesCalc home" class="brand" href="index"><span aria-hidden="true" class="brand-mark">ic</span><span><span class="brand-name">iLoves<span>Calc</span></span><span class="brand-tag">&nbsp;Accurate Calculators. Clear Answers.</span></span></a><div class="header-search"><input aria-label="Search calculators" id="site-search" placeholder="Search calculators and tools…" type="search"/><div class="search-results" hidden="" id="site-search-results"></div></div><div class="header-actions"><a class="hide-mobile" href="pages/about">About</a><a class="hide-mobile" href="pages/contact">Contact</a><button aria-label="Toggle color theme" id="theme-toggle" type="button">◐</button></div></div></header><nav aria-label="Calculator categories" class="category-nav"><div class="category-nav-inner"><a class="category-pill" href="categories/finance">Finance</a><a class="category-pill" href="categories/math">Math</a><a class="category-pill" href="categories/health">Health</a><a class="category-pill" href="categories/love">Love</a><a class="category-pill" href="categories/converters">Converters</a><a class="category-pill" href="categories/other">Other</a><button aria-expanded="false" id="history-toggle" style="margin-left:auto;flex:none;border:1px solid var(--line);border-radius:999px;background:var(--surface);padding:7px 13px;color:var(--muted);font-size:12px;font-weight:800" type="button">History</button></div></nav><aside hidden="" id="history-panel" style="position:absolute;right:22px;top:110px;z-index:70;width:min(360px,calc(100% - 28px));padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface);box-shadow:var(--shadow)"><div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><strong>Recent calculations</strong><button id="history-clear" style="font-size:11px;color:var(--blue);font-weight:800" type="button">Clear history</button></div><div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div></aside>
+
+    <style>
+        /* High-Contrast Token Overrides (WCAG AA/AAA) */
+        :root {
+            --hc-ink: #0f172a;
+            --hc-body: #1e293b;
+            --hc-muted: #334155;
+            --hc-blue: #1d4ed8;
+            --hc-blue-dark: #1e3a8a;
+            --hc-soft-bg: #dbeafe;
+            --hc-soft-border: #93c5fd;
+            --hc-line: #cbd5e1;
+            --hc-paper: #f1f5f9;
+            --hc-surface: #ffffff;
+        }
+
+        body {
+            color: var(--hc-ink);
+        }
+
+        a:focus-visible,
+        button:focus-visible,
+        input:focus-visible {
+            outline: 3px solid var(--hc-blue);
+            outline-offset: 2px;
+        }
+
+        .skip-link {
+            position: absolute;
+            left: -9999px;
+            top: 0;
+            z-index: 1000;
+            background: var(--hc-blue-dark);
+            color: #ffffff;
+            padding: 10px 16px;
+            font-weight: 800;
+            text-decoration: none;
+        }
+
+            .skip-link:focus {
+                left: 12px;
+                top: 12px;
+                border-radius: 8px;
+            }
+
+        .hm-hero {
+            padding: 36px 0 28px;
+            text-align: center;
+        }
+
+        .hm-hero-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 14px;
+            border-radius: 999px;
+            background: var(--hc-soft-bg);
+            border: 1px solid var(--hc-soft-border);
+            color: var(--hc-blue-dark);
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            margin-bottom: 14px;
+        }
+
+        .hm-hero h1 {
+            margin: 0 auto;
+            max-width: 820px;
+            font-size: clamp(30px, 4.5vw, 46px);
+            line-height: 1.14;
+            font-weight: 800;
+            color: var(--hc-ink);
+            letter-spacing: -0.02em;
+        }
+
+            .hm-hero h1 span {
+                color: var(--hc-blue);
+            }
+
+        .hm-hero p {
+            margin: 14px auto 0;
+            max-width: 640px;
+            font-size: 16.5px;
+            line-height: 1.6;
+            color: var(--hc-muted);
+            font-weight: 500;
+        }
+
+        .hm-search-form {
+            display: flex;
+            gap: 8px;
+            max-width: 600px;
+            margin: 22px auto 14px;
+            background: var(--hc-surface);
+            border: 1.5px solid var(--hc-line);
+            border-radius: 16px;
+            padding: 6px;
+            box-shadow: 0 10px 24px -18px rgba(15, 23, 42, 0.35);
+        }
+
+            .hm-search-form input {
+                flex: 1;
+                border: 0;
+                background: transparent;
+                color: var(--hc-ink);
+                padding: 10px 14px;
+                font-size: 15px;
+                font-weight: 500;
+                outline: none;
+                min-width: 0;
+            }
+
+                .hm-search-form input::placeholder {
+                    color: #475569;
+                }
+
+            .hm-search-form button {
+                height: 44px;
+                padding: 0 22px;
+                border: 0;
+                border-radius: 12px;
+                background: var(--hc-blue);
+                color: #ffffff;
+                font-size: 14px;
+                font-weight: 800;
+                cursor: pointer;
+                white-space: nowrap;
+            }
+
+                .hm-search-form button:hover {
+                    background: var(--hc-blue-dark);
+                }
+
+        .hm-quick-chips {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 10px;
+        }
+
+        .hm-chip {
+            padding: 7px 14px;
+            border-radius: 999px;
+            font-size: 12.5px;
+            font-weight: 700;
+            background: var(--hc-surface);
+            border: 1.5px solid var(--hc-line);
+            color: var(--hc-ink);
+            text-decoration: none;
+            transition: all 0.15s ease;
+        }
+
+            .hm-chip:hover {
+                border-color: var(--hc-blue);
+                color: var(--hc-blue);
+                background: var(--hc-soft-bg);
+            }
+
+        .hm-stats {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 12px;
+            margin: 24px 0 8px;
+        }
+
+        .hm-stat {
+            background: var(--hc-surface);
+            border: 1.5px solid var(--hc-line);
+            border-radius: 16px;
+            padding: 14px 16px;
+            text-align: center;
+        }
+
+            .hm-stat strong {
+                display: block;
+                font-size: 21px;
+                font-weight: 800;
+                color: var(--hc-blue);
+            }
+
+            .hm-stat span {
+                font-size: 12.5px;
+                font-weight: 700;
+                color: var(--hc-muted);
+            }
+
+        .hm-mini-strip {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 16px;
+            margin: 24px 0;
+        }
+
+        .hm-mini-card {
+            background: var(--hc-surface);
+            border: 1.5px solid var(--hc-line);
+            border-radius: 18px;
+            padding: 18px 20px;
+            box-shadow: 0 8px 20px -16px rgba(15, 23, 42, 0.25);
+        }
+
+            .hm-mini-card h2 {
+                margin: 0 0 10px;
+                font-size: 15px;
+                font-weight: 800;
+                color: var(--hc-ink);
+            }
+
+        .hm-mini-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 8px;
+            color: var(--hc-body);
+            font-weight: 600;
+        }
+
+            .hm-mini-row input {
+                width: 96px;
+                height: 38px;
+                border: 1.5px solid #94a3b8;
+                border-radius: 10px;
+                background: #ffffff;
+                color: var(--hc-ink);
+                padding: 0 10px;
+                font-weight: 700;
+                font-variant-numeric: tabular-nums;
+            }
+
+        .hm-mini-out {
+            margin-left: auto;
+            font-size: 16px;
+            font-weight: 800;
+            color: var(--hc-blue);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .category-card p,
+        .tool-card p,
+        .section-heading p,
+        .content-panel p {
+            color: var(--hc-muted) !important;
+        }
+
+        .category-card small,
+        .tool-meta,
+        .section-heading a {
+            color: var(--hc-blue) !important;
+            font-weight: 800;
+        }
+
+        .hm-ad-banner {
+            margin: 24px 0;
+            display: flex;
+            justify-content: center;
+        }
+
+            .hm-ad-banner .sc-ad-wrap {
+                width: 100%;
+                max-width: 970px;
+                min-height: 96px;
+            }
+
+        .sc-ad-label {
+            color: #334155 !important;
+            font-weight: 700;
+        }
+
+        .hm-faq-item {
+            border-top: 1px solid var(--hc-line);
+            padding: 14px 0;
+        }
+
+            .hm-faq-item:first-of-type {
+                border-top: 0;
+                padding-top: 4px;
+            }
+
+            .hm-faq-item h3 {
+                margin: 0 0 6px;
+                font-size: 16px;
+                font-weight: 800;
+                color: var(--hc-ink);
+            }
+
+            .hm-faq-item p {
+                margin: 0;
+                font-size: 15px;
+                color: var(--hc-muted);
+                line-height: 1.6;
+            }
+
+        @media (max-width: 820px) {
+            .hm-stats {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .hm-mini-strip {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 540px) {
+            .hm-search-form {
+                flex-direction: column;
+            }
+
+                .hm-search-form button {
+                    width: 100%;
+                }
+        }
+    </style>
+    <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1837084044524189"></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a aria-label="iLovesCalc home" class="brand" href="index">
+                <span aria-hidden="true" class="brand-mark">ic</span>
+                <span>
+                    <span class="brand-name">iLoves<span>Calc</span></span>
+                    <span class="brand-tag">Accurate Calculators. Clear Answers.</span>
+                </span>
+            </a>
+            <div class="header-search">
+                <input aria-label="Search calculators" id="site-search" placeholder="Search calculators (e.g., Mortgage, BMI, APR)…" type="search" />
+                <div class="search-results" hidden="" id="site-search-results" role="listbox"></div>
+            </div>
+            <div class="header-actions">
+                <a class="hide-mobile" href="pages/about">About</a>
+                <a class="hide-mobile" href="pages/contact">Contact</a>
+                <button aria-expanded="false" id="history-toggle" type="button">History</button>
+            </div>
+        </div>
+    </header>
+
+    <nav aria-label="Calculator categories" class="category-nav">
+        <div class="category-nav-inner">
+            <a class="category-pill" href="categories/finance">Finance</a>
+            <a class="category-pill" href="categories/math">Math</a>
+            <a class="category-pill" href="categories/health">Health</a>
+            <a class="category-pill" href="categories/love">Love</a>
+            <a class="category-pill" href="categories/converters">Converters</a>
+            <a class="category-pill" href="categories/other">Other</a>
+        </div>
+    </nav>
+
+    <aside hidden="" id="history-panel" aria-label="Recent calculations">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+            <strong>Recent calculations</strong>
+            <button id="history-clear" type="button">Clear history</button>
+        </div>
+        <div id="history-items" style="margin-top:12px;font-size:12px;color:#334155">No saved calculations yet.</div>
+    </aside>
+
+    <main id="main-content">
+        <section class="hm-hero container">
+            <span class="hm-hero-eyebrow">Free U.S. Tools · Private in Browser · No Sign-Up</span>
+            <h1>Free Online Calculators for Math,<br /><span>U.S. Finance &amp; Everyday Life</span></h1>
+            <p>Use free online calculators for everyday math, personal finance, and more. Calculate mortgage payments, estimate federal income taxes, calculate percentages, check your BMI, convert units, and solve math problems with easy-to-follow formulas and examples.</p>
+
+            <div class="hm-quick-chips" aria-label="Popular quick links">
+                <a class="hm-chip" href="calculators/mortgage-loan-calculator">🏠 Mortgage</a>
+                <a class="hm-chip" href="calculators/us-federal-income-tax-calculator">🏛️ Federal Tax</a>
+                <a class="hm-chip" href="calculators/bmi-calculator">⚖️ BMI</a>
+                <a class="hm-chip" href="calculators/percentage-calculator">% Percentage</a>
+                <a class="hm-chip" href="calculators/tip-bill-splitter-calculator">🍽️ Tip &amp; Split</a>
+                <a class="hm-chip" href="calculators/trip-fuel-cost-calculator">⛽ Fuel Cost</a>
+            </div>
+
+            <div class="hm-stats" aria-label="Site highlights">
+                <div class="hm-stat"><strong>42+</strong><span>Free Calculators</span></div>
+                <div class="hm-stat"><strong>USD &amp; U.S.</strong><span>Customary Defaults</span></div>
+                <div class="hm-stat"><strong>100%</strong><span>Local &amp; Private</span></div>
+                <div class="hm-stat"><strong>0</strong><span>Sign-Ups Required</span></div>
+            </div>
+        </section>
+
+        <section class="container" aria-label="Instant mini calculators">
+            <div class="hm-mini-strip">
+                <div class="hm-mini-card">
+                    <h2>Quick Percentage (X% of Y)</h2>
+                    <div class="hm-mini-row">
+                        <input id="qm-pct" type="number" value="20" step="0.5" aria-label="Percentage" />
+                        <span>% of</span>
+                        <input id="qm-val" type="number" value="150" step="1" aria-label="Base value" />
+                        <span class="hm-mini-out" id="qm-pct-out">30.00</span>
+                    </div>
+                </div>
+                <div class="hm-mini-card">
+                    <h2>Quick Temperature (°F → °C)</h2>
+                    <div class="hm-mini-row">
+                        <input id="qm-f" type="number" value="72" step="1" aria-label="Fahrenheit" />
+                        <span>°F =</span>
+                        <span class="hm-mini-out" id="qm-c-out">22.2 °C</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section container">
+            <div class="section-heading">
+                <div>
+                    <h2>Browse Calculators by Category</h2>
+                </div>
+            </div>
+            <div class="category-grid">
+                <a class="category-card" href="categories/finance">
+                    <span aria-hidden="true" class="category-icon">$</span>
+                    <span>
+                        <h3>Finance</h3>
+                        <p>Calculate mortgage payments, estimate loan interest and APR, explore 401(k) growth, and estimate your take-home pay after taxes.</p>
+                        <small>10 tools &amp; calculators →</small>
+                    </span>
+                </a>
+                <a class="category-card" href="categories/math">
+                    <span aria-hidden="true" class="category-icon">∑</span>
+                    <span>
+                        <h3>Math</h3>
+                        <p>Solve math problems with calculators for ratios, proportions, quadratic equations, scientific calculations, and percentages.</p>
+                        <small>10 tools &amp; calculators →</small>
+                    </span>
+                </a>
+                <a class="category-card" href="categories/health">
+                    <span aria-hidden="true" class="category-icon">＋</span>
+                    <span>
+                        <h3>Health</h3>
+                        <p>BMI calculator, calorie calculator, water intake calculator, heart rate zone calculator, protein calculator, health and fitness calculators.</p>
+                        <small>6 tools &amp; calculators →</small>
+                    </span>
+                </a>
+                <a class="category-card" href="categories/love">
+                    <span aria-hidden="true" class="category-icon">♡</span>
+                    <span>
+                        <h3>Love</h3>
+                        <p>Love calculator, relationship compatibility, compatibility test, relationship quiz.</p>
+                        <small>2 tools &amp; calculators →</small>
+                    </span>
+                </a>
+                <a class="category-card" href="categories/converters">
+                    <span aria-hidden="true" class="category-icon">⇄</span>
+                    <span>
+                        <h3>Converters</h3>
+                        <p>Convert units easily with calculators for temperature, speed, length, weight, and area. Switch between U.S. customary and metric measurements in seconds.</p>
+                        <small>6 tools &amp; calculators →</small>
+                    </span>
+                </a>
+                <a class="category-card" href="categories/other">
+                    <span aria-hidden="true" class="category-icon">⋯</span>
+                    <span>
+                        <h3>Other</h3>
+                        <p>Date calculator, age calculator, password generator, word counter, gas cost calculator, tip calculator, and electricity cost calculator.</p>
+                        <small>8 tools &amp; calculators →</small>
+                    </span>
+                </a>
+            </div>
+        </section>
+
+        <div class="container hm-ad-banner">
+            <div class="sc-ad-wrap" data-ad-slot="home-mid">
+                <span class="sc-ad-label">Advertisement</span>
+            </div>
+        </div>
+
+        <section class="section container">
+            <div class="section-heading">
+                <div>
+                    <h2>Popular Calculators in the U.S.</h2>
+                    <p>Explore popular free online calculators for home expenses, taxes, math problems, and everyday calculations.</p>
+                </div>
+                <a href="categories/math">Browse all categories →</a>
+            </div>
+            <div class="tool-grid">
+                <a class="tool-card" href="calculators/mortgage-loan-calculator">
+                    <span aria-hidden="true" class="tool-icon">🏠</span>
+                    <span>
+                        <h3>Mortgage &amp; Loan Payment Calculator</h3>
+                        <p>Estimate your federal income taxes, tax bracket, Social Security and Medicare (FICA) taxes, effective tax rate, and take-home pay after taxes.</p>
+                        <span class="tool-meta">Open calculator →</span>
+                    </span>
+                </a>
+                <a class="tool-card" href="calculators/us-federal-income-tax-calculator">
+                    <span aria-hidden="true" class="tool-icon">🏛️</span>
+                    <span>
+                        <h3>US Federal Income Tax &amp; Take-Home Pay</h3>
+                        <p>Estimate your U.S. federal income tax, understand your tax bracket, calculate Social Security and Medicare (FICA) taxes, and see your estimated take-home pay after taxes.</p>
+                        <span class="tool-meta">Open calculator →</span>
+                    </span>
+                </a>
+                <a class="tool-card" href="calculators/percentage-calculator">
+                    <span aria-hidden="true" class="tool-icon">%</span>
+                    <span>
+                        <h3>Percentage Calculator (3-in-1 Solver)</h3>
+                        <p>Calculate a percentage of any number, find percentage change, and work out percentage increase or decrease between two values.</p>
+                        <span class="tool-meta">Open calculator →</span>
+                    </span>
+                </a>
+                <a class="tool-card" href="calculators/exponent-power-calculator">
+                    <span aria-hidden="true" class="tool-icon">⚡</span>
+                    <span>
+                        <h3>Exponent &amp; Power Calculator (xⁿ)</h3>
+                        <p>Calculate exponents, powers, squares, cubes, negative exponents, and fractional powers with ease. Find square roots, cube roots, nth roots, and scientific notation values using this free online exponent calculator and power calculator.</p>
+                        <span class="tool-meta">Open calculator →</span>
+                    </span>
+                </a>
+                <a class="tool-card" href="calculators/ratio-proportion-calculator">
+                    <span aria-hidden="true" class="tool-icon">⚖️</span>
+                    <span>
+                        <h3>Ratio &amp; Proportion Calculator</h3>
+                        <p>Simplify ratios, solve proportions, and find missing values in equivalent ratios. Calculate ratios, compare quantities, solve ratio problems, and scale recipes, images, or screen resolutions with this free online ratio and proportion calculator.</p>
+                        <span class="tool-meta">Open calculator →</span>
+                    </span>
+                </a>
+                <a class="tool-card" href="calculators/bmi-calculator">
+                    <span aria-hidden="true" class="tool-icon">⚖️</span>
+                    <span>
+                        <h3>BMI (Body Mass Index) Calculator</h3>
+                        <p>Calculate your adult Body Mass Index (BMI) using U.S. measurements, including weight in pounds (lbs) and height in feet and inches (ft/in). Check your BMI score, understand your weight category, and view standard BMI range guidance with this free online BMI calculator.</p>
+                        <span class="tool-meta">Open calculator →</span>
+                    </span>
+                </a>
+                <a class="tool-card" href="calculators/temperature-converter">
+                    <span aria-hidden="true" class="tool-icon">🌡️</span>
+                    <span>
+                        <h3>Temperature Converter (°F, °C, K)</h3>
+                        <p>Convert temperatures between Fahrenheit, Celsius, and Kelvin instantly. Easily convert Fahrenheit to Celsius, Celsius to Fahrenheit, and other temperature units for weather, cooking, science, and everyday use with this free online temperature converter.</p>
+                        <span class="tool-meta">Open calculator →</span>
+                    </span>
+                </a>
+                <a class="tool-card" href="calculators/speed-converter">
+                    <span aria-hidden="true" class="tool-icon">🚀</span>
+                    <span>
+                        <h3>Speed Converter (mph, km/h, knots)</h3>
+                        <p>Convert speed between miles per hour (mph), kilometers per hour (km/h), meters per second (m/s), and knots instantly. Easily convert mph to km/h, km/h to mph, and other speed units for driving, travel, aviation, and everyday use with this free online speed converter.</p>
+                        <span class="tool-meta">Open calculator →</span>
+                    </span>
+                </a>
+                <a class="tool-card" href="calculators/quadratic-equation-solver">
+                    <span aria-hidden="true" class="tool-icon">📐</span>
+                    <span>
+                        <h3>Quadratic Equation Solver</h3>
+                        <p>Solve quadratic equations and find real or complex roots instantly. Calculate the discriminant, determine the number of solutions, find vertex coordinates, and solve second-degree equations using the quadratic formula with this free online quadratic equation solver.</p>
+                        <span class="tool-meta">Open calculator →</span>
+                    </span>
+                </a>
+            </div>
+        </section>
+
+        <section class="section container">
+            <div class="section-heading">
+                <div>
+                    <h2>Everyday tools to explore</h2>
+                </div>
+            </div>
+            <!--<div class="tool-grid">
+        <a class="tool-card" href="calculators/basic-calculator">
+            <span aria-hidden="true" class="tool-icon">＋</span>
+            <span>
+                <h3>Basic Calculator</h3>
+                <p>A clean four-function calculator with keyboard support for everyday arithmetic.</p>
+                <span class="tool-meta">Open calculator →</span>
+            </span>
+        </a>
+        <a class="tool-card" href="calculators/scientific-calculator">
+            <span aria-hidden="true" class="tool-icon">ƒx</span>
+            <span>
+                <h3>Scientific Calculator</h3>
+                <p>Evaluate trig, log, exponential, and scientific expressions right in your browser.</p>
+                <span class="tool-meta">Open calculator →</span>
+            </span>
+        </a>
+        <a class="tool-card" href="calculators/password-generator">
+            <span aria-hidden="true" class="tool-icon">🔐</span>
+            <span>
+                <h3>Strong Password Generator</h3>
+                <p>Generate high-entropy passwords locally using Web Crypto API randomness.</p>
+                <span class="tool-meta">Open calculator →</span>
+            </span>
+        </a>
+        <a class="tool-card" href="calculators/word-character-counter">
+            <span aria-hidden="true" class="tool-icon">📝</span>
+            <span>
+                <h3>Word &amp; Character Counter</h3>
+                <p>Count words, characters, reading time, and Google meta description length live.</p>
+                <span class="tool-meta">Open calculator →</span>
+            </span>
+        </a>
+        <a class="tool-card" href="calculators/electricity-bill-cost-calculator">
+            <span aria-hidden="true" class="tool-icon">🔌</span>
+            <span>
+                <h3>Electricity &amp; kWh Cost Calculator</h3>
+                <p>Estimate monthly and annual appliance electric costs using U.S. $/kWh rates.</p>
+                <span class="tool-meta">Open calculator →</span>
+            </span>
+        </a>
+        <a class="tool-card" href="calculators/age-difference-calculator">
+            <span aria-hidden="true" class="tool-icon">Δ</span>
+            <span>
+                <h3>Age Difference Calculator</h3>
+                <p>Compare two dates of birth for exact years, months, days, and weeks apart.</p>
+                <span class="tool-meta">Open calculator →</span>
+            </span>
+        </a>
+    </div>-->
+
+            <div class="tool-grid">
+                <a class="tool-card" href="calculators/basic-calculator">
+                    <span aria-hidden="true" class="tool-icon">＋</span>
+                    <span>
+                        <h3>Basic Calculator</h3>
+                        <p>Perform everyday math with this free online calculator for addition, subtraction, multiplication, and division. Enjoy quick calculations with keyboard support.</p>
+                        <span class="tool-meta">Open calculator →</span>
+                    </span>
+                </a>
+
+                <a class="tool-card" href="calculators/scientific-calculator">
+                    <span aria-hidden="true" class="tool-icon">ƒx</span>
+                    <span>
+                        <h3>Scientific Calculator</h3>
+                        <p>Solve advanced math problems with trigonometry, logarithms, exponents, square roots, and scientific functions using this free online scientific calculator.</p>
+                        <span class="tool-meta">Open calculator →</span>
+                    </span>
+                </a>
+
+                <a class="tool-card" href="calculators/password-generator">
+                    <span aria-hidden="true" class="tool-icon">🔐</span>
+                    <span>
+                        <h3>Strong Password Generator</h3>
+                        <p>Create strong, random passwords with customizable length, uppercase and lowercase letters, numbers, and symbols. Generate secure passwords directly in your browser.</p>
+                        <span class="tool-meta">Open calculator →</span>
+                    </span>
+                </a>
+
+                <a class="tool-card" href="calculators/word-character-counter">
+                    <span aria-hidden="true" class="tool-icon">📝</span>
+                    <span>
+                        <h3>Word &amp; Character Counter</h3>
+                        <p>Count words, characters, sentences, and paragraphs instantly. Check reading time, character limits, and Google meta description length with this free online word counter.</p>
+                        <span class="tool-meta">Open calculator →</span>
+                    </span>
+                </a>
+
+                <a class="tool-card" href="calculators/electricity-bill-cost-calculator">
+                    <span aria-hidden="true" class="tool-icon">🔌</span>
+                    <span>
+                        <h3>Electricity &amp; kWh Cost Calculator</h3>
+                        <p>Calculate electricity costs using appliance wattage, daily usage, and your electricity rate. Estimate daily, monthly, and annual energy costs in U.S. dollars.</p>
+                        <span class="tool-meta">Open calculator →</span>
+                    </span>
+                </a>
+
+                <a class="tool-card" href="calculators/age-difference-calculator">
+                    <span aria-hidden="true" class="tool-icon">Δ</span>
+                    <span>
+                        <h3>Age Difference Calculator</h3>
+                        <p>Calculate the exact age difference between two people in years, months, weeks, and days. Compare birth dates easily with this free online age difference calculator.</p>
+                        <span class="tool-meta">Open calculator →</span>
+                    </span>
+                </a>
+            </div>
+
+        </section>
+
+        <section class="section container">
+            <div class="content-panel" style="margin-bottom:20px;">
+                <h2>Why U.S. users choose iLovesCalc</h2>
+                <p>Every tool pairs instant browser-side calculation with transparent formulas, worked examples, and clean mobile-first design. Most calculators default to U.S. dollars (USD) and U.S. customary units while supporting metric conversions where helpful.</p>
+            </div>
 
 
+            <div class="content-panel">
+                <h2>Frequently Asked Questions</h2>
 
-<main>
-<section class="hero container">
-<span class="eyebrow">
-          Free tools · Clear answers · No sign-up
-        </span>
-<h1>
-          Find the right calculator.
-          <br/>
-<span style="color:var(--blue)">
-            Understand the result.
-          </span>
-</h1>
-<p>
-          Explore practical online calculators for everyday math, personal finance, wellness estimates and unit conversions. Enter your numbers, see the result and learn how it is calculated.
-        </p>
-<form class="hero-search" id="hero-search-form">
-<input aria-label="Search all calculators" id="hero-search" placeholder="What do you want to calculate? Try “mortgage” or “percentage”" type="search"/>
-<button type="submit">
-            Find a calculator
-          </button>
-</form>
-<div class="trust-row">
-<span>
-            Free to use
-          </span>
-<span>
-            Works on mobile and desktop
-          </span>
-<span>
-            Clear formulas and assumptions
-          </span>
-</div>
-</section>
-<section class="section container">
-<div class="section-heading">
-<div>
-<h2>
-              Browse by category
-            </h2>
-<p>
-              Start with the topic that matches your question.
-            </p>
-</div>
-</div>
-<div class="category-grid">
-<a class="category-card" href="categories/finance">
-<span aria-hidden="true" class="category-icon">
-              $
-            </span>
-<span>
-<h3>
-                Finance
-              </h3>
-<p>
-                Plan payments, estimate interest, compare savings scenarios and explore common U.S. personal-finance calculations.
-              </p>
-<small>
-                10 tools &amp; calculators →
-              </small>
-</span>
-</a>
-<a class="category-card" href="categories/math">
-<span aria-hidden="true" class="category-icon">
-              ∑
-            </span>
-<span>
-<h3>
-                Math
-              </h3>
-<p>
-                Solve everyday arithmetic, algebra, powers, percentages, ratios and statistics with clear formulas.
-              </p>
-<small>
-                10 tools &amp; calculators →
-              </small>
-</span>
-</a>
-<a class="category-card" href="categories/health">
-<span aria-hidden="true" class="category-icon">
-              ＋
-            </span>
-<span>
-<h3>
-                Health
-              </h3>
-<p>
-                Explore general wellness estimates for body mass index, calories, hydration, heart-rate zones and protein intake.
-              </p>
-<small>
-                6 tools &amp; calculators →
-              </small>
-</span>
-</a>
-<a class="category-card" href="categories/love">
-<span aria-hidden="true" class="category-icon">
-              ♡
-            </span>
-<span>
-<h3>
-                Love
-              </h3>
-<p>
-                A small collection of lighthearted tools for relationship-themed calculations. Results are for entertainment only.
-              </p>
-<small>
-                2 tools &amp; calculators →
-              </small>
-</span>
-</a>
-<a class="category-card" href="categories/converters">
-<span aria-hidden="true" class="category-icon">
-              ⇄
-            </span>
-<span>
-<h3>
-                Converters
-              </h3>
-<p>
-                Convert common measurements between U.S. customary and metric units, including temperature, speed, length and weight.
-              </p>
-<small>
-                6 tools &amp; calculators →
-              </small>
-</span>
-</a>
-<a class="category-card" href="categories/other">
-<span aria-hidden="true" class="category-icon">
-              ⋯
-            </span>
-<span>
-<h3>
-                Other
-              </h3>
-<p>
-                Useful everyday tools for dates, text, secure password generation, travel costs and household energy estimates.
-              </p>
-<small>
-                8 tools &amp; calculators →
-              </small>
-</span>
-</a>
-</div>
-</section>
-<section class="section container">
-<div class="section-heading">
-<div>
-<h2>
-              Popular calculators
-            </h2>
-<p>
-              Frequently useful tools for common calculations.
-            </p>
-</div>
-<a href="categories/math">
-            Browse all categories →
-          </a>
-</div>
-<div class="tool-grid">
-<a class="tool-card" href="calculators/mortgage-loan-calculator">
-<span aria-hidden="true" class="tool-icon">
-              🏠
-            </span>
-<span>
-<h3>
-                Mortgage &amp; Loan Payment Calculator
-              </h3>
-<p>
-                Calculate monthly US mortgage principal &amp; interest (P&amp;I), total interest paid, amortization curve, and extra payment savings.
-              </p>
-<span class="tool-meta">
-                Open calculator →
-              </span>
-</span>
-</a>
-<a class="tool-card" href="calculators/percentage-calculator">
-<span aria-hidden="true" class="tool-icon">
-              %
-            </span>
-<span>
-<h3>
-                Percentage Calculator (3-in-1 Math Solver)
-              </h3>
-<p>
-                Calculate X% of Y and measure percentage increase or decrease between any two values.
-              </p>
-<span class="tool-meta">
-                Open calculator →
-              </span>
-</span>
-</a>
-<a class="tool-card" href="calculators/exponent-power-calculator">
-<span aria-hidden="true" class="tool-icon">
-              ⚡
-            </span>
-<span>
-<h3>
-                Exponent &amp; Power Calculator (xⁿ &amp; Roots Solver)
-              </h3>
-<p>
-                Calculate any base raised to an exponent (xⁿ), negative exponents, fractional roots, and scientific notation instantly.
-              </p>
-<span class="tool-meta">
-                Open calculator →
-              </span>
-</span>
-</a>
-<a class="tool-card" href="calculators/ratio-proportion-calculator">
-<span aria-hidden="true" class="tool-icon">
-              ⚖️
-            </span>
-<span>
-<h3>
-                Ratio &amp; Proportion Calculator (A:B = C:D Solver)
-              </h3>
-<p>
-                Solve proportions (A : B = C : D), simplify ratios to lowest integer terms, and scale screen resolutions or recipes.
-              </p>
-<span class="tool-meta">
-                Open calculator →
-              </span>
-</span>
-</a>
-<a class="tool-card" href="calculators/temperature-converter">
-<span aria-hidden="true" class="tool-icon">
-              🌡️
-            </span>
-<span>
-<h3>
-                Temperature Converter (°F, °C, Kelvin)
-              </h3>
-<p>
-                Convert US Fahrenheit (°F) to Celsius (°C) and Kelvin (K) for weather, baking, and science.
-              </p>
-<span class="tool-meta">
-                Open calculator →
-              </span>
-</span>
-</a>
-<a class="tool-card" href="calculators/us-federal-income-tax-calculator">
-<span aria-hidden="true" class="tool-icon">
-              🏛️
-            </span>
-<span>
-<h3>
-                US Federal Income Tax &amp; Take-Home Pay Calculator
-              </h3>
-<p>
-                Calculate progressive US Federal income tax brackets, FICA payroll taxes (Social Security &amp; Medicare), effective tax rate, and net take-home pay.
-              </p>
-<span class="tool-meta">
-                Open calculator →
-              </span>
-</span>
-</a>
-<a class="tool-card" href="calculators/bmi-calculator">
-<span aria-hidden="true" class="tool-icon">
-              ⚖️
-            </span>
-<span>
-<h3>
-                BMI (Body Mass Index) Calculator
-              </h3>
-<p>
-                Calculate adult Body Mass Index using US Imperial (lbs, ft/in) units with CDC weight category and healthy weight range.
-              </p>
-<span class="tool-meta">
-                Open calculator →
-              </span>
-</span>
-</a>
-<a class="tool-card" href="calculators/speed-converter">
-<span aria-hidden="true" class="tool-icon">
-              🚀
-            </span>
-<span>
-<h3>
-                Speed Converter (mph, km/h, m/s, knots)
-              </h3>
-<p>
-                Convert US miles per hour (mph) to kilometers per hour (km/h), meters per second, and knots.
-              </p>
-<span class="tool-meta">
-                Open calculator →
-              </span>
-</span>
-</a>
-<a class="tool-card" href="calculators/quadratic-equation-solver">
-<span aria-hidden="true" class="tool-icon">
-              📐
-            </span>
-<span>
-<h3>
-                Quadratic Equation Solver (ax² + bx + c = 0)
-              </h3>
-<p>
-                Solve any quadratic equation for real or complex roots, discriminant (Δ), and parabola vertex coordinates.
-              </p>
-<span class="tool-meta">
-                Open calculator →
-              </span>
-</span>
-</a>
-</div>
-</section>
-<section class="section container">
-<div class="section-heading">
-<div>
-<h2>
-              More tools to explore
-            </h2>
-<p>
-              New and specialist calculators for specific needs.
-            </p>
-</div>
-</div>
-<div class="tool-grid">
-<a class="tool-card" href="calculators/basic-calculator">
-<span aria-hidden="true" class="tool-icon">
-              ＋
-            </span>
-<span>
-<h3>
-                Basic Calculator
-              </h3>
-<p>
-                A clean four-function calculator for everyday arithmetic.
-              </p>
-<span class="tool-meta">
-                Open calculator →
-              </span>
-</span>
-</a>
-<a class="tool-card" href="calculators/scientific-calculator">
-<span aria-hidden="true" class="tool-icon">
-              ƒx
-            </span>
-<span>
-<h3>
-                Scientific Calculator
-              </h3>
-<p>
-                Evaluate trigonometric, logarithmic, exponential and scientific expressions.
-              </p>
-<span class="tool-meta">
-                Open calculator →
-              </span>
-</span>
-</a>
-<a class="tool-card" href="calculators/love-compatibility-calculator">
-<span aria-hidden="true" class="tool-icon">
-              ♡
-            </span>
-<span>
-<h3>
-                Love Compatibility Calculator
-              </h3>
-<p>
-                A playful name-based compatibility score for entertainment.
-              </p>
-<span class="tool-meta">
-                Open calculator →
-              </span>
-</span>
-</a>
-<a class="tool-card" href="calculators/love-percentage-calculator">
-<span aria-hidden="true" class="tool-icon">
-              %
-            </span>
-<span>
-<h3>
-                Love Percentage Calculator
-              </h3>
-<p>
-                Generate a lighthearted love percentage for two names.
-              </p>
-<span class="tool-meta">
-                Open calculator →
-              </span>
-</span>
-</a>
-<a class="tool-card" href="calculators/age-difference-calculator">
-<span aria-hidden="true" class="tool-icon">
-              Δ
-            </span>
-<span>
-<h3>
-                Age Difference Calculator
-              </h3>
-<p>
-                Compare two dates of birth and calculate the exact age gap.
-              </p>
-<span class="tool-meta">
-                Open calculator →
-              </span>
-</span>
-</a>
-</div>
-</section>
-<section class="section container">
-<div class="content-panel">
-<h2>
-            How to use iLovesCalc
-          </h2>
-<p>
-            Choose a calculator, enter the values requested and review the result. Where relevant, each calculator explains its formula, units and assumptions so you can understand what the number represents. For financial, tax and health-related tools, treat outputs as estimates and verify important decisions with a qualified professional or authoritative source.
-          </p>
-<h2>
-            Designed for clear, practical calculations
-          </h2>
-<p>
-            Many tools use U.S. customary units and U.S. dollar formatting by default, while selected converters support metric units too. Calculators are available to visitors worldwide; check local rules, rates and conventions before relying on a result.
-          </p>
-</div>
-</section>
-</main>
+                <div class="hm-faq-item">
+                    <h3>Are all calculators on iLovesCalc free to use?</h3>
+                    <p>Yes. All online calculators on iLovesCalc are completely free to use. No account, subscription, or payment is required, and there are no usage limits.</p>
+                </div>
 
-<footer class="site-footer"><div class="footer-inner"><div class="footer-top"><div><h3>iLovesCalc</h3><p>Free online calculators built to make everyday numbers easier to understand. Explore clear inputs, transparent formulas and practical explanations.</p></div><div><h3>Explore calculators</h3><div class="footer-links"><a href="categories/math">Math calculators</a><a href="categories/finance">Finance calculators</a><a href="categories/health">Health calculators</a><a href="categories/love">Love calculators</a><a href="categories/converters">Unit converters</a><a href="categories/other">Other tools</a></div></div><div><h3>About &amp; policies</h3><div class="footer-links"><a href="pages/about">About iLovesCalc</a><a href="pages/contact">Contact</a><a href="pages/privacy-policy">Privacy Policy</a><a href="pages/terms-and-conditions">Terms of Use</a><a href="sitemap.xml">XML Sitemap</a></div></div></div><div class="footer-bottom"><span>© 2026 iLovesCalc. All rights reserved.</span><span>Results are informational estimates. Verify important decisions independently.</span></div></div></footer></body>
+                <div class="hm-faq-item">
+                    <h3>Are my calculations and personal data stored or shared?</h3>
+                    <p>No. Calculations run directly in your web browser, so the numbers you enter are not sent to our servers. Optional calculation history is stored locally on your device and can be cleared anytime.</p>
+                </div>
+
+                <div class="hm-faq-item">
+                    <h3>Do iLovesCalc calculators support U.S. units and USD?</h3>
+                    <p>Yes. Our U.S. calculators support U.S. dollars (USD) and common measurements, including miles, miles per gallon (MPG), pounds (lbs), feet and inches (ft/in), and Fahrenheit (°F).</p>
+                </div>
+
+                <div class="hm-faq-item">
+                    <h3>Can I rely on calculator results for financial, tax, or health decisions?</h3>
+                    <p>Calculator results are estimates based on standard formulas and the information you provide. They are for general informational purposes and should not replace professional advice. Verify important financial, tax, and health information with a qualified CPA, financial professional, or healthcare provider.</p>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <script>
+                (function () {
+                  function runMiniPct() {
+                    const p = Number(document.getElementById('qm-pct')?.value) || 0;
+                    const v = Number(document.getElementById('qm-val')?.value) || 0;
+                    const out = document.getElementById('qm-pct-out');
+                    if (out) out.textContent = ((p / 100) * v).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+                  }
+                  function runMiniTemp() {
+                    const f = Number(document.getElementById('qm-f')?.value) || 0;
+                    const out = document.getElementById('qm-c-out');
+                    if (out) out.textContent = `${(((f - 32) * 5) / 9).toFixed(1)} °C`;
+                  }
+                  window.addEventListener('DOMContentLoaded', () => {
+                    ['qm-pct', 'qm-val'].forEach((id) => document.getElementById(id)?.addEventListener('input', runMiniPct));
+                    document.getElementById('qm-f')?.addEventListener('input', runMiniTemp);
+                    runMiniPct();
+                    runMiniTemp();
+                  });
+                })();
+    </script>
+
+    <footer class="ilc-footer" aria-label="Site footer">
+        <div class="ilc-footer-inner">
+            <div class="ilc-footer-grid">
+                <div>
+                    <a class="ilc-footer-brand" href="index">
+                        <span class="ilc-footer-mark" aria-hidden="true">ic</span>
+                        <span>
+                            <span class="ilc-footer-title">iLoves<span>Calc</span></span><br />
+                            <span class="ilc-footer-sub">Accurate Calculators. Clear Answers.</span>
+                        </span>
+                    </a>
+                    <p class="ilc-footer-desc">Free, fast, and easy-to-use online calculators for your everyday needs.</p>
+                    <div class="ilc-footer-badge">
+                        <span class="us-flag">US</span>
+                        <span>Supports USD ($) &amp; U.S. Customary Units</span>
+                    </div>
+                </div>
+
+                <div>
+                    <h3>Popular U.S. Tools</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="calculators/mortgage-loan-calculator">Mortgage Calculator</a></li>
+                        <li><a href="calculators/auto-loan-calculator">Auto Loan / APR</a></li>
+                        <li><a href="calculators/401k-compound-interest-calculator">Compound Interest</a></li>
+                        <li><a href="calculators/bmi-calculator">BMI Calculator</a></li>
+                        <li><a href="calculators/percentage-calculator">Percentage Calculator</a></li>
+                        <li><a href="categories/converters">Unit Converter</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>Explore Categories</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="categories/math">Math</a></li>
+                        <li><a href="categories/finance">Finance</a></li>
+                        <li><a href="categories/health">Health</a></li>
+                        <li><a href="categories/converters">Converters</a></li>
+                        <li><a href="categories/love">Love</a></li>
+                        <li><a href="categories/other">Other Tools</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>About &amp; Policies</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="pages/about">About iLovesCalc</a></li>
+                        <li><a href="pages/contact">Contact Us</a></li>
+                        <li><a href="pages/privacy-policy">Privacy Policy</a></li>
+                        <li><a href="pages/terms-and-conditions">Terms of Use</a></li>
+                        <li><a href="sitemap.xml">XML Sitemap</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="ilc-footer-bottom">
+                <span>© 2026 iLovesCalc. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+</body>
 </html>

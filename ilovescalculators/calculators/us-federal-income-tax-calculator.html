@@ -1,347 +1,975 @@
 <!DOCTYPE html>
-
-<html data-site-root="../" class="scroll-smooth" lang="en">
+<html data-site-root="../" lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>2025 US Federal Income Tax Calculator &amp; Take-Home Pay Estimate | iLovesCalc</title>
-<meta content="Estimate 2025 U.S. federal income tax and employee FICA on W-2 income. Uses 2025 tax brackets and standard deductions for Single or Married Filing Jointly; excludes state taxes, credits and many individual adjustments." name="description"/>
-<meta content="index, follow, max-snippet:-1, max-image-preview:large" name="robots"/>
-<meta content="#2563eb" name="theme-color"/>
-<link href="../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
-<link href="../assets/favicon.svg" rel="apple-touch-icon"/>
-<link href="https://ilovescalc.com/calculators/us-federal-income-tax-calculator" rel="canonical"/>
-<meta content="iLovesCalc" property="og:site_name"/>
-<meta content="website" property="og:type"/>
-<meta content="2025 US Federal Income Tax Calculator &amp; Take-Home Pay Estimate | iLovesCalc" property="og:title"/>
-<meta content="Estimate 2025 U.S. federal income tax and employee FICA on W-2 income. Uses 2025 tax brackets and standard deductions for Single or Married Filing Jointly; excludes state taxes, credits and many individual adjustments." property="og:description"/>
-<meta content="https://ilovescalc.com/calculators/us-federal-income-tax-calculator" property="og:url"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<meta content="2025 US Federal Income Tax Calculator &amp; Take-Home Pay Estimate | iLovesCalc" name="twitter:title"/>
-<meta content="Estimate 2025 U.S. federal income tax and employee FICA on W-2 income. Uses 2025 tax brackets and standard deductions for Single or Married Filing Jointly; excludes state taxes, credits and many individual adjustments." name="twitter:description"/>
-<script src="https://cdn.tailwindcss.com"></script>
-<link href="../assets/css/style.css" rel="stylesheet"/>
-<script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: { extend: { fontFamily: { sans: ['Inter', 'sans-serif'], display: ['Plus Jakarta Sans', 'sans-serif'] } } }
-    }
-  </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "name": "2025 US Federal Income Tax & Take-Home Pay Estimate",
-      "url": "https://ilovescalc.com/calculators/us-federal-income-tax-calculator",
-      "applicationCategory": "FinanceApplication",
-      "operatingSystem": "All",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://ilovescalc.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Finance Calculators",
-          "item": "https://ilovescalc.com/?category=Finance"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "2025 US Federal Income Tax & Take-Home Pay Estimate",
-          "item": "https://ilovescalc.com/calculators/us-federal-income-tax-calculator"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What is the difference between marginal and effective tax rates?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Your marginal rate is the percentage paid on your top dollar of taxable income; your effective tax rate is total tax divided by total gross income."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does this include FICA Social Security and Medicare taxes?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, both the 6.2% Social Security tax and 1.45% Medicare tax are calculated alongside federal income tax."
-          }
-        }
-      ]
-    }
-  ]
-}
-  </script>
-<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1837084044524189"></script><script defer="True" src="../assets/js/directory.js"></script></head>
-<body class="bg-[#F8FAFC] dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased min-h-screen flex flex-col selection:bg-blue-100 selection:text-blue-900 transition-colors duration-200"><header class="site-header"><div class="header-inner"><a aria-label="iLovesCalc home" class="brand" href="../index"><span aria-hidden="true" class="brand-mark">ic</span><span><span class="brand-name">iLoves<span>Calc</span></span><span class="brand-tag">&nbsp;Accurate Calculators. Clear Answers.</span></span></a><div class="header-search"><input aria-label="Search calculators" id="site-search" placeholder="Search calculators and tools…" type="search"/><div class="search-results" hidden="" id="site-search-results"></div></div><div class="header-actions"><a class="hide-mobile" href="../pages/about">About</a><a class="hide-mobile" href="../pages/contact">Contact</a><button aria-label="Toggle color theme" id="theme-toggle" type="button">◐</button></div></div></header><nav aria-label="Calculator categories" class="category-nav"><div class="category-nav-inner"><a class="category-pill" href="../categories/finance">Finance</a><a class="category-pill" href="../categories/math">Math</a><a class="category-pill" href="../categories/health">Health</a><a class="category-pill" href="../categories/love">Love</a><a class="category-pill" href="../categories/converters">Converters</a><a class="category-pill" href="../categories/other">Other</a><button aria-expanded="false" id="history-toggle" style="margin-left:auto;flex:none;border:1px solid var(--line);border-radius:999px;background:var(--surface);padding:7px 13px;color:var(--muted);font-size:12px;font-weight:800" type="button">History</button></div></nav><aside hidden="" id="history-panel" style="position:absolute;right:22px;top:110px;z-index:70;width:min(360px,calc(100% - 28px));padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface);box-shadow:var(--shadow)"><div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><strong>Recent calculations</strong><button id="history-clear" style="font-size:11px;color:var(--blue);font-weight:800" type="button">Clear history</button></div><div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div></aside>
-<div aria-live="polite" class="fixed bottom-4 right-4 left-4 sm:left-auto z-50 hidden transform transition-all duration-300 translate-y-4 opacity-0" id="toast" role="status">
-<div class="flex items-center gap-3 bg-slate-900 dark:bg-slate-800 text-white px-4 py-3 rounded-2xl shadow-xl border border-slate-700 text-sm font-medium">
-<svg class="w-5 h-5 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
-<span id="toast-message">Action completed</span>
-</div>
-</div>
-<div class="fixed inset-0 z-50 hidden" id="mobile-menu-drawer">
-<div class="absolute inset-0 bg-slate-900/50 backdrop-blur-xs" onclick="toggleMobileMenu()"></div>
-<div class="absolute right-0 top-0 bottom-0 w-72 bg-white dark:bg-slate-900 shadow-2xl border-l border-slate-200 dark:border-slate-800 p-5 flex flex-col justify-between overflow-y-auto">
-<div class="space-y-4">
-<div class="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-slate-800">
-<span class="font-display font-extrabold text-lg">iLoves<span class="text-blue-600">Calc</span></span>
-<button aria-label="Close Menu" class="p-1.5 rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800" onclick="toggleMobileMenu()" type="button">✕</button>
-</div>
-<nav class="space-y-1 text-sm font-semibold">
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../index">Calculator directory</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/math">Math</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/finance">Finance</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/health">Health</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/love">Love</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/converters">Converters</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/other">Other</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/about">About</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/contact">Contact</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/privacy-policy">Privacy Policy</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/terms-and-conditions">Terms of Use</a>
-</nav>
-</div>
-<div class="pt-4 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-400">Browser-based tools • No Sign-Up</div>
-</div>
-</div>
-<main class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 lg:px-8 pt-5 sm:pt-6 pb-16">
-<nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-5 flex-wrap">
-<a class="hover:text-blue-600 transition" href="../index">Home</a>
-<span>/</span>
-<a class="hover:text-blue-600 transition" href="../categories/finance">Finance Calculators</a>
-<span>/</span>
-<span class="font-semibold text-slate-800 dark:text-slate-200">2025 US Federal Income Tax Calculator</span>
-</nav>
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-<div class="lg:col-span-8 space-y-6">
-<div id="calculator-interactive-slot"></div>
-<article class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 sm:p-8 shadow-2xs space-y-7">
-<div>
-<h2 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white mb-2">Formula &amp; How the Calculation Works</h2>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-3">Subtract your Standard Deduction and pre-tax 401(k)/Traditional 401(k) contributions from gross pay to get Taxable Income. That amount is taxed progressively across federal brackets (10% to 37%), plus estimated employee FICA payroll taxes (Social Security and Medicare).</p>
-<div class="p-4 rounded-2xl bg-slate-900 dark:bg-slate-950 text-blue-300 font-mono text-xs sm:text-sm overflow-x-auto border border-slate-800">Taxable Income = Gross W-2 Income − Standard Deduction − Traditional 401(k)</div>
-<dl class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
-<div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
-<dt class="font-mono font-bold text-xs text-blue-600 dark:text-blue-400">Standard Deduction</dt>
-<dd class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">$15,750 (Single) or $31,500 (Married Filing Jointly)</dd>
-</div>
-<div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
-<dt class="font-mono font-bold text-xs text-blue-600 dark:text-blue-400">Progressive Brackets</dt>
-<dd class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">10%, 12%, 22%, 24%, 32%, 35%, and 37% marginal tiers</dd>
-</div>
-<div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
-<dt class="font-mono font-bold text-xs text-blue-600 dark:text-blue-400">FICA Taxes</dt>
-<dd class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">6.2% Social Security (up to wage cap) + 1.45% Medicare</dd>
-</div>
-</dl>
-</div>
-<div class="pt-5 border-t border-slate-100 dark:border-slate-800 space-y-3">
-<h2 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white">Real-World Worked Examples</h2>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-<div class="p-4 sm:p-5 rounded-2xl bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200/80 dark:border-blue-800/60">
-<h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">$95,000 Salary for a Single Filer</h3>
-<p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 mt-1.5 leading-relaxed">With $95,000 of W-2 wages, a $6,000 traditional 401(k) contribution and the $15,750 Single standard deduction, estimated taxable income is $73,250. Under the simplified 2025 assumptions, federal income tax is about $11,029, employee FICA is about $7,268 and estimated annual take-home after the 401(k) contribution is about $70,704 (about $5,892 per month).</p>
-</div>
-<div class="p-4 sm:p-5 rounded-2xl bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200/80 dark:border-blue-800/60">
-<h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">$160,000 Household Income (Married Filing Jointly)</h3>
-<p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 mt-1.5 leading-relaxed">With a $31,500 Married Filing Jointly standard deduction and a $12,000 traditional 401(k) deferral, $161,500 of W-2 wages produces $118,000 of estimated taxable income before other adjustments, within the 22% marginal bracket.</p>
-</div>
-</div>
-</div>
-<div class="pt-5 border-t border-slate-100 dark:border-slate-800">
-<h2 class="font-display font-bold text-lg text-slate-900 dark:text-white mb-2">About the 2025 US Federal Income Tax Calculator</h2>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">In the US progressive tax system, moving into a higher tax bracket only applies that higher rate to the dollars above the bracket threshold, never your entire salary.</p>
-</div>
-<div class="pt-5 border-t border-slate-100 dark:border-slate-800">
-<h2 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white mb-3">Frequently Asked Questions (FAQ)</h2>
-<div class="space-y-2.5">
-<details class="group rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/40 p-4" open="">
-<summary class="font-semibold text-sm text-slate-900 dark:text-white cursor-pointer list-none flex items-center justify-between gap-2">
-<span>What is the difference between marginal and effective tax rates?</span>
-<span class="text-blue-600 dark:text-blue-400 font-bold group-open:rotate-45 transition-transform">+</span>
-</summary>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-2.5 leading-relaxed">Your marginal rate is the percentage paid on your top dollar of taxable income; your effective tax rate is total tax divided by total gross income.</p>
-</details>
-<details class="group rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/40 p-4">
-<summary class="font-semibold text-sm text-slate-900 dark:text-white cursor-pointer list-none flex items-center justify-between gap-2">
-<span>Does this include FICA Social Security and Medicare taxes?</span>
-<span class="text-blue-600 dark:text-blue-400 font-bold group-open:rotate-45 transition-transform">+</span>
-</summary>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-2.5 leading-relaxed">Yes, both the 6.2% Social Security tax and 1.45% Medicare tax are calculated alongside federal income tax.</p>
-</details>
-</div>
-</div>
-</article>
-</div>
-<aside class="lg:col-span-4 space-y-5 lg:sticky lg:top-24">
-<div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 shadow-2xs">
-<div class="flex items-center justify-between mb-3 pb-2 border-b border-slate-100 dark:border-slate-800">
-<h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">💵 Finance Calculators</h3>
-<span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-blue-50 dark:bg-blue-950 text-blue-700 dark:text-blue-300">10 Tools</span>
-</div>
-<div class="space-y-1.5">
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/mortgage-loan-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🏠</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Mortgage &amp; Loan Payment Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate monthly US mortgage principal &amp; interest (P&amp;I), total interest paid, amortization curve, and extra payment savings.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/401k-compound-interest-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">📈</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">401(k) &amp; Compound Interest Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Forecast long-term US 401(k), Roth IRA, and index fund wealth with monthly contributions, annual step-up raises, and compound growth charts.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-blue-600 text-white border-blue-600 shadow-xs" href="../calculators/us-federal-income-tax-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🏛️</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">2025 US Federal Income Tax Calculator</div>
-<div class="text-[10px] truncate text-blue-100">Calculate progressive US Federal income tax brackets, FICA payroll taxes (Social Security &amp; Medicare), effective tax rate, and net take-home pay.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-white">Active</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/auto-loan-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🚗</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Auto Loan Monthly Payment Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Estimate monthly car loan payments, total interest, and payoff timeline across 36, 48, 60, or 72-month financing terms.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/credit-card-payoff-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">💳</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Credit Card Debt Payoff Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate months to become debt-free and total interest saved when paying off high-APR credit card balances.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/savings-goal-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🏦</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">High-Yield Savings &amp; Emergency Fund Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate how quickly monthly deposits grow in an FDIC-insured High-Yield Savings Account (HYSA).</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/sales-tax-gst-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🧾</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Sales Tax &amp; Reverse VAT/GST Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate US state/local sales tax additions or reverse-extract pre-tax subtotal from any total receipt.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/discount-sale-price-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🏷️</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Discount &amp; Retail Markdown Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate final sale price and exact dollar savings on retail markdowns and promo codes.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/roi-investment-return-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">📊</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">ROI (Return on Investment) &amp; CAGR Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Measure total percentage Return on Investment (ROI) and net dollar profit or loss.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/simple-interest-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">💵</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Simple Interest &amp; Treasury Note Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Compute non-compounding simple interest for short-term notes, bridge loans, and Treasury bills.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-</div>
-</div>
-<div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 shadow-2xs">
-<h3 class="font-display font-bold text-xs uppercase tracking-wider text-slate-400 mb-3">Explore Other Categories</h3>
-<div class="flex flex-wrap gap-2">
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/math">📐 Math</a>
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/health">❤️ Health</a>
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/converters">🔄 Conversion</a>
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/other">🛠️ Utility</a>
-</div>
-</div>
-</aside>
-</div>
-<div class="content-panel"><h2>Tax year and estimate scope</h2><p>This calculator models tax year 2025 for W-2 wages, using the 2025 federal income tax brackets, the standard deduction for Single or Married Filing Jointly, traditional 401(k) contributions and an estimated employee FICA calculation. It does not model Head of Household or Married Filing Separately, itemized deductions, tax credits, state or local taxes, Additional Medicare Tax, investment income, self-employment tax or every 2025 law change. Your actual tax liability and paycheck withholding may differ.</p><p>Verify current figures with the <a href="https://www.irs.gov/publications/p17" rel="noopener noreferrer" target="_blank">IRS Publication 17</a> and <a href="https://www.ssa.gov/oact/cola/cbb" rel="noopener noreferrer" target="_blank">Social Security wage base information</a>.</p></div></main>
-<div class="fixed inset-0 z-50 hidden" id="history-drawer">
-<div class="absolute inset-0 bg-slate-900/50 backdrop-blur-xs" onclick="toggleHistoryDrawer()"></div>
-<div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-white dark:bg-slate-900 shadow-2xl border-l border-slate-200 dark:border-slate-800 flex flex-col">
-<div class="p-5 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between">
-<div>
-<h3 class="font-display font-bold text-lg text-slate-900 dark:text-white">Saved Calculations</h3>
-<p class="text-xs text-slate-500">100% private in your browser's localStorage</p>
-</div>
-<button aria-label="Close Saved Calculations" class="p-2 rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800" onclick="toggleHistoryDrawer()" type="button">
-<svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
-</button>
-</div>
-<div class="flex-1 overflow-y-auto p-5 space-y-3" id="history-list"></div>
-<div class="p-4 border-t border-slate-100 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 flex justify-between items-center">
-<span class="text-xs text-slate-400">Stores up to 12 recent results</span>
-<button class="text-xs font-semibold text-rose-600 hover:text-rose-700" onclick="clearHistory()" type="button">Clear All</button>
-</div>
-</div>
-</div>
-<script src="../assets/js/calculators-data.js"></script>
-<script src="../assets/js/app.js"></script>
-<script>
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <title>2026 US Federal Income Tax Calculator &amp; Take-Home Pay Estimate | iLovesCalc</title>
+    <meta content="Estimate 2026 U.S. federal income tax, FICA payroll taxes, effective rate, paycheck schedules, and take-home pay on W-2 income with an interactive graph." name="description" />
+    <meta content="index,follow,max-image-preview:large" name="robots" />
+    <meta content="#2457d6" name="theme-color" />
+    <link href="https://ilovescalc.com/calculators/us-federal-income-tax-calculator" rel="canonical" />
+    <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
+    <link href="../assets/css/style.css" rel="stylesheet" />
+    <link href="../assets/css/common.css" rel="stylesheet" />
+    <script defer="" src="../assets/js/directory.js"></script>
 
-    window.PAGE_TYPE = 'calculator';
-    window.ACTIVE_CATEGORY = "Finance";
-    const CURRENT_CALC = {"slug": "us-federal-income-tax-calculator", "name": "2025 US Federal Income Tax & Take-Home Pay Estimate", "shortName": "2025 Federal Tax", "category": "Finance", "badge": "USA Tax", "icon": "🏛️", "engine": "ustax", "desc": "Calculate progressive US Federal income tax brackets, FICA payroll taxes (Social Security & Medicare), effective tax rate, and net take-home pay.", "formula": "Taxable Income = Gross W-2 Income − Standard Deduction − Traditional 401(k)", "formulaExplanation": "Subtract your Standard Deduction and pre-tax 401(k)/Traditional 401(k) contributions from gross pay to get Taxable Income. That amount is taxed progressively across federal brackets (10% to 37%), plus estimated employee FICA payroll taxes (Social Security and Medicare).", "formulaVars": [["Standard Deduction", "$15,750 (Single) or $31,500 (Married Filing Jointly)"], ["Progressive Brackets", "10%, 12%, 22%, 24%, 32%, 35%, and 37% marginal tiers"], ["FICA Taxes", "6.2% Social Security (up to wage cap) + 1.45% Medicare"]], "examples": [{"title": "$95,000 Salary for a Single Filer", "text": "With $95,000 of W-2 wages, a $6,000 traditional 401(k) contribution and the $15,750 Single standard deduction, estimated taxable income is $73,250. Under the simplified 2025 assumptions, federal income tax is about $11,029, employee FICA is about $7,268 and estimated annual take-home after the 401(k) contribution is about $70,704 (about $5,892 per month)."}, {"title": "$160,000 Household Income (Married Filing Jointly)", "text": "With a $31,500 Married Filing Jointly standard deduction and a $12,000 traditional 401(k) deferral, $161,500 of W-2 wages produces $118,000 of estimated taxable income before other adjustments, within the 22% marginal bracket."}], "seoGuide": "In the US progressive tax system, moving into a higher tax bracket only applies that higher rate to the dollars above the bracket threshold, never your entire salary.", "faqs": [{"q": "What is the difference between marginal and effective tax rates?", "a": "Your marginal rate is the percentage paid on your top dollar of taxable income; your effective tax rate is total tax divided by total gross income."}, {"q": "Does this include FICA Social Security and Medicare taxes?", "a": "Yes, both the 6.2% Social Security tax and 1.45% Medicare tax are calculated alongside federal income tax."}]};
-    window.onCurrencyUpdated = function() { mountCalculatorEngine(CURRENT_CALC); };
-    window.addEventListener('DOMContentLoaded', () => { mountCalculatorEngine(CURRENT_CALC); });
+    <meta content="iLovesCalc" property="og:site_name" />
+    <meta content="website" property="og:type" />
+    <meta content="2026 US Federal Income Tax Calculator &amp; Take-Home Pay Estimate" property="og:title" />
+    <meta content="Calculate progressive US Federal income tax brackets, FICA payroll taxes, effective tax rate, and net take-home pay." property="og:description" />
+    <meta content="https://ilovescalc.com/calculators/us-federal-income-tax-calculator" property="og:url" />
+    <meta content="summary_large_image" name="twitter:card" />
 
-  </script>
-<footer class="site-footer"><div class="footer-inner"><div class="footer-top"><div><h3>iLovesCalc</h3><p>Free online calculators built to make everyday numbers easier to understand. Explore clear inputs, transparent formulas and practical explanations.</p></div><div><h3>Explore calculators</h3><div class="footer-links"><a href="../categories/math">Math calculators</a><a href="../categories/finance">Finance calculators</a><a href="../categories/health">Health calculators</a><a href="../categories/love">Love calculators</a><a href="../categories/converters">Unit converters</a><a href="../categories/other">Other tools</a></div></div><div><h3>About &amp; policies</h3><div class="footer-links"><a href="../pages/about">About iLovesCalc</a><a href="../pages/contact">Contact</a><a href="../pages/privacy-policy">Privacy Policy</a><a href="../pages/terms-and-conditions">Terms of Use</a><a href="../sitemap.xml">XML Sitemap</a></div></div></div><div class="footer-bottom"><span>© 2026 iLovesCalc. All rights reserved.</span><span>Results are informational estimates. Verify important decisions independently.</span></div></div></footer></body>
+    <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebApplication",
+              "name": "2026 US Federal Income Tax & Take-Home Pay Estimate",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Any",
+              "inLanguage": "en-US",
+              "url": "https://ilovescalc.com/calculators/us-federal-income-tax-calculator",
+              "description": "Estimate 2026 U.S. federal income tax, employee FICA, marginal/effective rates, paycheck schedules, and take-home pay.",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ilovescalc.com/" },
+                { "@type": "ListItem", "position": 2, "name": "Finance", "item": "https://ilovescalc.com/categories/finance" },
+                { "@type": "ListItem", "position": 3, "name": "2026 US Federal Income Tax Calculator", "item": "https://ilovescalc.com/calculators/us-federal-income-tax-calculator" }
+              ]
+            },
+            {
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "What is the difference between marginal and effective tax rates?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Your marginal rate is the percentage paid on your top dollar of taxable income; your effective tax rate is total tax divided by total gross income."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Does this include FICA Social Security and Medicare taxes?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, both the 6.2% Social Security tax (up to the 2026 wage cap of $184,500) and 1.45% Medicare tax (plus 0.9% Additional Medicare above $200,000) are estimated alongside federal income tax."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do traditional 401(k) contributions affect federal taxable income?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Pre-tax traditional 401(k) deferrals reduce federal taxable income dollar-for-dollar, lowering current federal income tax withholding."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What taxes and credits are excluded from this estimate?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "This model excludes state and local income taxes, Head of Household and Married Filing Separately tables, itemized deductions, tax credits, investment income, and self-employment tax."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+    </script>
+
+    <style>
+        .sc-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 336px;
+            gap: 24px;
+            align-items: start;
+            margin-bottom: 32px;
+        }
+
+        .sc-main-col {
+            min-width: 0;
+            font-size: 16px;
+            line-height: 1.65;
+        }
+
+        .tx-shell {
+            background: var(--surface, #ffffff);
+            border: 1px solid var(--line, #dbe2f0);
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: var(--shadow, 0 10px 30px rgba(15, 23, 42, 0.06));
+        }
+
+        .tx-top-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 16px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid var(--line, #e2e8f0);
+        }
+
+        .tx-presets {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .tx-preset-btn {
+            border: 1px solid var(--line, #cbd5e1);
+            background: var(--paper, #f8fafc);
+            color: var(--ink, #0f172a);
+            border-radius: 999px;
+            padding: 6px 12px;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+            .tx-preset-btn:hover,
+            .tx-preset-btn.is-active {
+                background: var(--soft, #eff6ff);
+                border-color: var(--blue, #2457d6);
+                color: var(--blue, #2457d6);
+            }
+
+        .tx-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .ilc-tax-badge {
+            display: inline-flex;
+            align-items: center;
+            font-size: 11px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--blue, #2457d6);
+            background: rgba(36, 87, 214, 0.1);
+            padding: 4px 10px;
+            border-radius: 999px;
+            margin-bottom: 8px;
+        }
+
+        .ilc-tax-title {
+            margin: 0;
+            font-size: clamp(20px, 2.5vw, 24px);
+            font-weight: 800;
+            color: var(--ink, #0f172a);
+        }
+
+        .ilc-tax-sub {
+            margin: 6px 0 0;
+            font-size: 14px;
+            color: var(--muted, #475569);
+        }
+
+        .ilc-tax-save {
+            border: 1px solid var(--blue, #2457d6);
+            background: var(--blue, #2457d6);
+            color: #fff;
+            border-radius: 10px;
+            padding: 8px 14px;
+            font-size: 12.5px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .ilc-tax-copy {
+            border: 1px solid var(--line, #cbd5e1);
+            background: var(--paper, #f8fafc);
+            color: var(--ink, #0f172a);
+            border-radius: 10px;
+            padding: 8px 14px;
+            font-size: 12.5px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+            .ilc-tax-copy:hover {
+                border-color: var(--blue, #2457d6);
+                color: var(--blue, #2457d6);
+            }
+
+        .ilc-tax-body {
+            display: grid;
+            grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+            gap: 18px;
+            margin-top: 14px;
+        }
+
+        .ilc-tax-inputs {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            background: var(--paper, #f8fafc);
+            border: 1px solid var(--line, #e2e8f0);
+            border-radius: 16px;
+            padding: 16px;
+        }
+
+        .ilc-field label {
+            display: block;
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--ink, #0f172a);
+            margin-bottom: 6px;
+        }
+
+        .ilc-field input,
+        .ilc-field select {
+            width: 100%;
+            height: 44px;
+            border: 1px solid var(--line, #cbd5e1);
+            border-radius: 12px;
+            background: var(--surface, #fff);
+            color: var(--ink, #0f172a);
+            padding: 0 12px;
+            font-size: 15px;
+            font-weight: 700;
+            font-variant-numeric: tabular-nums;
+        }
+
+            .ilc-field input:focus,
+            .ilc-field select:focus {
+                outline: none;
+                border-color: var(--blue, #2457d6);
+            }
+
+        .ilc-tax-results {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .ilc-hero-kpi {
+            background: linear-gradient(135deg, rgba(36, 87, 214, 0.08), rgba(22, 163, 74, 0.08));
+            border: 1px solid rgba(36, 87, 214, 0.25);
+            border-radius: 16px;
+            padding: 16px 18px;
+        }
+
+            .ilc-hero-kpi span {
+                display: block;
+                font-size: 12px;
+                font-weight: 700;
+                color: var(--muted, #475569);
+            }
+
+            .ilc-hero-kpi strong {
+                display: block;
+                margin-top: 4px;
+                font-size: clamp(28px, 3.6vw, 36px);
+                font-weight: 800;
+                color: var(--blue, #2457d6);
+                font-variant-numeric: tabular-nums;
+            }
+
+        .ilc-kpi-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px;
+        }
+
+        .ilc-kpi-tile {
+            background: var(--paper, #f8fafc);
+            border: 1px solid var(--line, #e2e8f0);
+            border-radius: 14px;
+            padding: 12px 14px;
+        }
+
+            .ilc-kpi-tile span {
+                display: block;
+                font-size: 11.5px;
+                font-weight: 700;
+                color: var(--muted, #475569);
+            }
+
+            .ilc-kpi-tile strong {
+                display: block;
+                margin-top: 4px;
+                font-size: 18px;
+                font-weight: 800;
+                color: var(--ink, #0f172a);
+                font-variant-numeric: tabular-nums;
+            }
+
+            .ilc-kpi-tile.good strong {
+                color: #15803d;
+            }
+
+        .ilc-tax-note {
+            margin-top: 12px;
+            font-size: 12px;
+            color: var(--muted, #64748b);
+        }
+
+        .tx-chart-card {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: var(--shadow);
+            margin-bottom: 20px;
+        }
+
+        .tx-chart-head {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 12px;
+        }
+
+            .tx-chart-head h2 {
+                margin: 0;
+                font-size: 18px;
+                color: var(--ink);
+            }
+
+        .tx-mode-pills {
+            display: inline-flex;
+            gap: 6px;
+        }
+
+        .tx-mode-btn {
+            border: 1px solid var(--line);
+            background: var(--paper);
+            color: var(--ink);
+            border-radius: 999px;
+            padding: 5px 11px;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+            .tx-mode-btn.is-active {
+                background: var(--blue);
+                color: #fff;
+                border-color: var(--blue);
+            }
+
+        .tx-canvas-wrap {
+            position: relative;
+            width: 100%;
+            height: 255px;
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            padding: 10px;
+        }
+
+            .tx-canvas-wrap canvas {
+                width: 100%;
+                height: 100%;
+                display: block;
+            }
+
+        .tx-legend {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 10px;
+            font-size: 12px;
+            color: var(--muted);
+        }
+
+            .tx-legend span {
+                display: inline-flex;
+                align-items: center;
+                gap: 6px;
+                font-weight: 600;
+            }
+
+        .tx-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            display: inline-block;
+        }
+
+        .tx-paycheck-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 10px;
+            margin-top: 12px;
+        }
+
+        .tx-pc-card {
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 10px 12px;
+        }
+
+            .tx-pc-card span {
+                display: block;
+                font-size: 11px;
+                color: var(--muted);
+                font-weight: 700;
+            }
+
+            .tx-pc-card strong {
+                display: block;
+                margin-top: 2px;
+                font-size: 15px;
+                color: var(--ink);
+                font-variant-numeric: tabular-nums;
+            }
+
+        .tx-grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+        }
+
+        .tx-formula-box {
+            background: #0f172a;
+            color: #bfdbfe;
+            border-radius: 14px;
+            padding: 14px 16px;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 13px;
+            overflow-x: auto;
+            margin: 10px 0 14px;
+        }
+
+        .tx-card {
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 14px 16px;
+        }
+
+            .tx-card strong {
+                display: block;
+                margin-bottom: 4px;
+                color: var(--ink);
+                font-size: 15px;
+            }
+
+            .tx-card p {
+                margin: 0;
+                font-size: 14px;
+                color: var(--muted);
+                line-height: 1.55;
+            }
+
+        .tx-faq-item {
+            border-top: 1px solid var(--line);
+            padding: 14px 0;
+        }
+
+            .tx-faq-item:first-of-type {
+                border-top: 0;
+                padding-top: 4px;
+            }
+
+            .tx-faq-item h3 {
+                margin: 0 0 6px;
+                font-size: 16px;
+                color: var(--ink);
+            }
+
+            .tx-faq-item p {
+                margin: 0;
+                font-size: 15px;
+                color: var(--muted);
+                line-height: 1.6;
+            }
+
+        @media (max-width: 960px) {
+            .sc-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .sc-sidebar {
+                position: static;
+            }
+        }
+
+        @media (max-width: 780px) {
+            .ilc-tax-body {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 680px) {
+            .tx-grid-2, .tx-paycheck-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .ilc-kpi-grid, .tx-grid-2, .tx-paycheck-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+    <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1837084044524189"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a aria-label="iLovesCalc home" class="brand" href="../index">
+                <span aria-hidden="true" class="brand-mark">ic</span>
+                <span>
+                    <span class="brand-name">iLoves<span>Calc</span></span>
+                    <span class="brand-tag">Accurate Calculators. Clear Answers.</span>
+                </span>
+            </a>
+            <div class="header-search">
+                <input aria-label="Search calculators" id="site-search" placeholder="Search calculators (e.g., Mortgage, BMI, APR)…" type="search" />
+                <div class="search-results" hidden="" id="site-search-results" role="listbox"></div>
+            </div>
+            <div class="header-actions">
+                <button aria-expanded="false" id="history-toggle" type="button">History</button>
+            </div>
+        </div>
+    </header>
+
+    <nav aria-label="Calculator categories" class="category-nav">
+        <div class="category-nav-inner">
+            <a class="category-pill is-active" href="../categories/finance">Finance</a>
+            <a class="category-pill" href="../categories/math">Math</a>
+            <a class="category-pill" href="../categories/health">Health</a>
+            <a class="category-pill" href="../categories/love">Love</a>
+            <a class="category-pill" href="../categories/converters">Converters</a>
+            <a class="category-pill" href="../categories/other">Other</a>
+        </div>
+    </nav>
+
+    <aside hidden="" id="history-panel" aria-label="Recent calculations">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+            <strong>Recent calculations</strong>
+            <button id="history-clear" type="button">Clear history</button>
+        </div>
+        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div>
+    </aside>
+
+    <main id="main-content" class="container">
+        <section class="page-hero">
+            <nav class="breadcrumbs" aria-label="Breadcrumb">
+                <a href="../index">Home</a> <span aria-hidden="true">/</span>
+                <a href="../categories/finance">Finance</a> <span aria-hidden="true">/</span>
+                <span aria-current="page">2026 US Federal Income Tax Calculator</span>
+            </nav>
+            <h1>2026 US Federal Income Tax &amp; Take-Home Pay Calculator</h1>
+            <p>Estimate 2026 federal income tax, FICA payroll taxes, effective tax rate, and W-2 take-home pay by paycheck frequency.</p>
+        </section>
+
+        <div class="sc-layout">
+            <div class="sc-main-col">
+                <section aria-label="Interactive Federal Tax Calculator" class="tx-shell tx-panel-gap">
+                    <div class="tx-top-bar">
+                        <div class="tx-presets" role="group" aria-label="Quick US income presets">
+                            <button type="button" class="tx-preset-btn" data-inc="65000" data-k="4000" data-status="single">$65k Single</button>
+                            <button type="button" class="tx-preset-btn is-active" data-inc="95000" data-k="6000" data-status="single">$95k Single</button>
+                            <button type="button" class="tx-preset-btn" data-inc="165000" data-k="12000" data-status="married">$165k MFJ</button>
+                            <button type="button" class="tx-preset-btn" data-inc="240000" data-k="20000" data-status="married">$240k MFJ</button>
+                        </div>
+                        <div class="tx-actions">
+                            <button type="button" class="ilc-tax-copy" id="ilc-tax-copy-btn">Copy Summary</button>
+                            <button type="button" class="ilc-tax-save" id="ilc-tax-save-btn">Save Result</button>
+                        </div>
+                    </div>
+
+                    <div id="calculator-interactive-slot">
+                        <span class="ilc-tax-badge">2026 IRS Model</span>
+                        <h2 class="ilc-tax-title">Estimate Federal Tax &amp; Paycheck Net</h2>
+                        <p class="ilc-tax-sub">Models 2026 federal tax brackets, FICA (Social Security &amp; Medicare), effective rate, and take-home pay.</p>
+
+                        <div class="ilc-tax-body">
+                            <div class="ilc-tax-inputs">
+                                <div class="ilc-field">
+                                    <label for="tax-gross">2026 Gross W-2 Income (USD)</label>
+                                    <input type="number" id="tax-gross" value="95000" min="0" step="500" inputmode="decimal" />
+                                </div>
+                                <div class="ilc-field">
+                                    <label for="tax-status">Filing Status</label>
+                                    <select id="tax-status">
+                                        <option value="single" selected>Single ($16,100 Standard Deduction)</option>
+                                        <option value="married">Married Filing Jointly ($32,200 Standard Deduction)</option>
+                                    </select>
+                                </div>
+                                <div class="ilc-field">
+                                    <label for="tax-401k">Traditional 401(k) Contribution (2026 cap $24,500)</label>
+                                    <input type="number" id="tax-401k" value="6000" min="0" max="24500" step="250" inputmode="decimal" />
+                                </div>
+                            </div>
+
+                            <div class="ilc-tax-results" aria-live="polite">
+                                <div class="ilc-hero-kpi">
+                                    <span>Monthly Take-Home Pay</span>
+                                    <strong id="tax-net-monthly">$0/mo</strong>
+                                </div>
+                                <div class="ilc-kpi-grid">
+                                    <div class="ilc-kpi-tile">
+                                        <span>Federal Income Tax</span>
+                                        <strong id="tax-fed">$0</strong>
+                                    </div>
+                                    <div class="ilc-kpi-tile">
+                                        <span>FICA Tax (7.65%*)</span>
+                                        <strong id="tax-fica">$0</strong>
+                                    </div>
+                                    <div class="ilc-kpi-tile">
+                                        <span>Effective Tax Rate</span>
+                                        <strong id="tax-eff">0.0%</strong>
+                                    </div>
+                                    <div class="ilc-kpi-tile good">
+                                        <span>Annual Take-Home</span>
+                                        <strong id="tax-net-annual">$0</strong>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="ilc-tax-note">*Social Security is 6.2% up to the 2026 wage base ($184,500); Medicare is 1.45% (plus 0.9% Additional Medicare above $200k). Excludes state/local taxes and credits.</p>
+                    </div>
+                </section>
+
+                <section class="tx-chart-card" aria-label="Take-home and tax breakdown chart">
+                    <div class="tx-chart-head">
+                        <h2>Where Your Gross Pay Goes</h2>
+                        <div class="tx-mode-pills" role="group" aria-label="Paycheck period toggle">
+                            <button type="button" class="tx-mode-btn is-active" data-period="annual">Annual</button>
+                            <button type="button" class="tx-mode-btn" data-period="monthly">Monthly</button>
+                            <button type="button" class="tx-mode-btn" data-period="biweekly">Biweekly (26)</button>
+                        </div>
+                    </div>
+                    <div class="tx-canvas-wrap">
+                        <canvas id="tx-chart" aria-label="Stacked breakdown of take-home pay, federal tax, FICA, and 401(k)"></canvas>
+                    </div>
+                    <div class="tx-legend">
+                        <span><i class="tx-dot tx-dot--net" aria-hidden="true"></i>Take-Home Pay</span>
+                        <span><i class="tx-dot tx-dot--fed" aria-hidden="true"></i>Federal Tax</span>
+                        <span><i class="tx-dot tx-dot--fica" aria-hidden="true"></i>FICA (SS + Medicare)</span>
+                        <span><i class="tx-dot tx-dot--401k" aria-hidden="true"></i>Traditional 401(k)</span>
+                    </div>
+                    <div class="tx-paycheck-grid" id="tx-paychecks">
+                        <div class="tx-pc-card"><span>Annual Take-Home</span><strong id="pc-annual">—</strong></div>
+                        <div class="tx-pc-card"><span>Monthly (÷12)</span><strong id="pc-monthly">—</strong></div>
+                        <div class="tx-pc-card"><span>Biweekly (÷26)</span><strong id="pc-biweekly">—</strong></div>
+                        <div class="tx-pc-card"><span>Top Federal Bracket</span><strong id="pc-marg">—</strong></div>
+                    </div>
+                </section>
+
+                <section class="content-panel tx-panel-gap">
+                    <h2>How the 2026 Federal Estimate Works</h2>
+                    <p>Subtract your standard deduction and pre-tax Traditional 401(k) deferrals from gross W-2 pay to find taxable income. That amount is taxed across progressive brackets (10% to 37%), plus estimated employee FICA.</p>
+                    <div class="tx-formula-box">Taxable Income = Gross W-2 Income − Standard Deduction − Traditional 401(k)</div>
+                    <div class="tx-grid-2">
+                        <div class="tx-card">
+                            <strong>2026 Standard Deduction</strong>
+                            <p><code>$16,100</code> (Single) or <code>$32,200</code> (Married Filing Jointly).</p>
+                        </div>
+                        <div class="tx-card">
+                            <strong>Federal Brackets</strong>
+                            <p><code>10%</code>, <code>12%</code>, <code>22%</code>, <code>24%</code>, <code>32%</code>, <code>35%</code>, and <code>37%</code> marginal rates.</p>
+                        </div>
+                        <div class="tx-card">
+                            <strong>2026 FICA Payroll Taxes</strong>
+                            <p><code>6.2%</code> Social Security (up to <code>$184,500</code>) + <code>1.45%</code> Medicare (+0.9% over $200k).</p>
+                        </div>
+                        <div class="tx-card">
+                            <strong>401(k) Deferral Cap</strong>
+                            <p>2026 employee limit reference: <code>$24,500</code> (before any catch-up contributions).</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="content-panel tx-panel-gap">
+                    <h2>Tax Year &amp; What's Included</h2>
+                    <p>This models tax year 2026 W-2 wages using progressive federal brackets, the standard deduction for Single or Married Filing Jointly, traditional 401(k) contributions, and estimated employee FICA. It doesn't include Head of Household, Married Filing Separately, itemized deductions, tax credits, state/local income taxes, investment income, or self-employment tax.</p>
+                    <p>Double-check official rules with <a href="https://www.irs.gov/publications/p17" rel="noopener noreferrer" target="_blank">IRS Publication 17</a> and <a href="https://www.ssa.gov/oact/cola/cbb" rel="noopener noreferrer" target="_blank">Social Security wage base guidance</a>.</p>
+                </section>
+
+                <section class="content-panel" aria-labelledby="tx-faq-heading">
+                    <h2 id="tx-faq-heading">Frequently Asked Questions</h2>
+                    <div class="tx-faq-item">
+                        <h3>What's the difference between marginal and effective tax rates?</h3>
+                        <p>Your <strong>marginal rate</strong> applies to your last dollar of taxable income. Your <strong>effective rate</strong> is total tax divided by your gross pay.</p>
+                    </div>
+                    <div class="tx-faq-item">
+                        <h3>Does this include Social Security and Medicare taxes?</h3>
+                        <p>Yes—it estimates <code>6.2%</code> Social Security (up to the 2026 <code>$184,500</code> cap) and <code>1.45%</code> Medicare (plus <code>0.9%</code> above <code>$200,000</code>) alongside federal income tax.</p>
+                    </div>
+                    <div class="tx-faq-item">
+                        <h3>How do traditional 401(k) contributions lower federal tax?</h3>
+                        <p>Pre-tax contributions come off your gross pay before federal taxable income is calculated, trimming current federal withholding.</p>
+                    </div>
+                    <div class="tx-faq-item">
+                        <h3>What's left out of this estimate?</h3>
+                        <p>State and local taxes, Head of Household and Married Filing Separately tables, itemized deductions, tax credits, investment gains, and self-employment tax are excluded.</p>
+                    </div>
+                </section>
+            </div>
+
+            <aside class="sc-sidebar" aria-label="Related finance calculators">
+                <section class="sc-rel-box">
+                    <div class="sc-rel-header">Related Finance Calculators</div>
+                    <div class="sc-rel-grid">
+                        <a href="./mortgage-loan-calculator">Mortgage Calc</a>
+                        <a href="./401k-compound-interest-calculator">401(k) Growth</a>
+                        <a href="./auto-loan-calculator">Auto Loan / APR</a>
+                        <a href="./credit-card-payoff-calculator">Credit Card Payoff</a>
+                        <a href="./savings-goal-calculator">Savings Goal</a>
+                        <a href="./sales-tax-gst-calculator">Sales Tax</a>
+                        <a href="./discount-sale-price-calculator">Discount Calc</a>
+                        <a href="./roi-investment-return-calculator">ROI / CAGR</a>
+                        <a href="./simple-interest-calculator">Simple Interest</a>
+                        <a href="../categories/finance">More Finance →</a>
+                    </div>
+                    <div class="sc-rel-footer">
+                        <a href="../categories/finance">Finance</a> |
+                        <a href="../categories/math">Math</a> |
+                        <a href="../categories/health">Health</a> |
+                        <a href="../categories/converters">Converters</a> |
+                        <a href="../categories/love">Love</a> |
+                        <a href="../categories/other">Other</a>
+                    </div>
+                </section>
+            </aside>
+        </div>
+    </main>
+    <script src="../assets/js/calculators-data.js"></script>
+    <script src="../assets/js/app.js"></script>
+    <script>
+                        window.PAGE_TYPE = 'calculator';
+                        window.ACTIVE_CATEGORY = 'Finance';
+
+                        (function () {
+                          const grossEl = document.getElementById('tax-gross');
+                          const statusEl = document.getElementById('tax-status');
+                          const k401El = document.getElementById('tax-401k');
+                          const saveBtn = document.getElementById('ilc-tax-save-btn');
+                          const copyBtn = document.getElementById('ilc-tax-copy-btn');
+                          let activePeriod = 'annual';
+                          let latest = { gross: 95000, k401: 6000, fed: 0, fica: 0, annualNet: 0, eff: 0, marg: 0 };
+
+                          const fmtUSD = (n) => new Intl.NumberFormat('en-US', {
+                            style: 'currency', currency: 'USD', maximumFractionDigits: 0
+                          }).format(Math.max(0, n || 0));
+
+                          function calcFedTax2026(taxable, status) {
+                            const brackets = status === 'married'
+                              ? [[24800, 0.10], [100800, 0.12], [211400, 0.22], [403550, 0.24], [512450, 0.32], [768700, 0.35], [Infinity, 0.37]]
+                              : [[12400, 0.10], [50400, 0.12], [105700, 0.22], [201775, 0.24], [256225, 0.32], [640600, 0.35], [Infinity, 0.37]];
+                            let prev = 0, tax = 0, marg = 0.10;
+                            for (const [cap, rate] of brackets) {
+                              if (taxable <= prev) break;
+                              marg = rate;
+                              tax += (Math.min(taxable, cap) - prev) * rate;
+                              prev = cap;
+                            }
+                            return { tax, marg };
+                          }
+
+                          function drawChart() {
+                            const canvas = document.getElementById('tx-chart');
+                            if (!canvas) return;
+                            const ctx = canvas.getContext('2d');
+                            const rect = canvas.getBoundingClientRect();
+                            const dpr = window.devicePixelRatio || 1;
+                            canvas.width = Math.max(1, Math.floor(rect.width * dpr));
+                            canvas.height = Math.max(1, Math.floor(rect.height * dpr));
+                            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+                            const w = rect.width;
+                            const h = rect.height;
+                            ctx.clearRect(0, 0, w, h);
+
+                            const div = activePeriod === 'monthly' ? 12 : activePeriod === 'biweekly' ? 26 : 1;
+                            const parts = [
+                              { label: 'Take-Home', val: latest.annualNet / div, color: '#16a34a' },
+                              { label: 'Fed Tax', val: latest.fed / div, color: '#2457d6' },
+                              { label: 'FICA', val: latest.fica / div, color: '#f59e0b' },
+                              { label: '401(k)', val: latest.k401 / div, color: '#6366f1' }
+                            ];
+                            const total = Math.max(1, latest.gross / div);
+
+                            const padL = 18;
+                            const padR = 18;
+                            const barY = 24;
+                            const barH = 42;
+                            const barW = Math.max(40, w - padL - padR);
+
+                            let x = padL;
+                            parts.forEach((p) => {
+                              const segW = (p.val / total) * barW;
+                              ctx.fillStyle = p.color;
+                              ctx.fillRect(x, barY, segW, barH);
+                              x += segW;
+                            });
+
+                            const maxVal = Math.max(...parts.map((p) => p.val), 1);
+                            parts.forEach((p, idx) => {
+                              const y = 94 + idx * 34;
+                              ctx.fillStyle = '#334155';
+                              ctx.font = '600 12px Inter, system-ui, sans-serif';
+                              ctx.fillText(p.label, padL, y + 13);
+
+                              const trackX = padL + 84;
+                              const trackW = Math.max(60, w - trackX - 104);
+                              ctx.fillStyle = '#e2e8f0';
+                              ctx.fillRect(trackX, y + 2, trackW, 14);
+
+                              ctx.fillStyle = p.color;
+                              ctx.fillRect(trackX, y + 2, (p.val / maxVal) * trackW, 14);
+
+                              ctx.fillStyle = '#0f172a';
+                              ctx.font = '700 12px Inter, system-ui, sans-serif';
+                              ctx.fillText(fmtUSD(p.val), trackX + trackW + 10, y + 13);
+                            });
+                          }
+
+                          function updateTaxCard() {
+                            const gross = Math.max(0, parseFloat(grossEl.value) || 0);
+                            const status = statusEl.value;
+                            const k401 = Math.max(0, Math.min(gross, parseFloat(k401El.value) || 0));
+                            const stdDed = status === 'married' ? 32200 : 16100;
+                            const taxable = Math.max(0, gross - stdDed - k401);
+                            const { tax: fed, marg } = calcFedTax2026(taxable, status);
+                            const ss = Math.min(gross, 184500) * 0.062;
+                            const med = gross * 0.0145 + Math.max(0, gross - 200000) * 0.009;
+                            const fica = ss + med;
+                            const annualNet = Math.max(0, gross - k401 - fed - fica);
+                            const eff = gross > 0 ? ((fed + fica) / gross) * 100 : 0;
+
+                            latest = { gross, k401, fed, fica, annualNet, eff, marg };
+
+                            document.getElementById('tax-net-monthly').textContent = `${fmtUSD(annualNet / 12)}/mo`;
+                            document.getElementById('tax-fed').textContent = fmtUSD(fed);
+                            document.getElementById('tax-fica').textContent = fmtUSD(fica);
+                            document.getElementById('tax-eff').textContent = `${eff.toFixed(1)}%`;
+                            document.getElementById('tax-net-annual').textContent = fmtUSD(annualNet);
+
+                            document.getElementById('pc-annual').textContent = fmtUSD(annualNet);
+                            document.getElementById('pc-monthly').textContent = fmtUSD(annualNet / 12);
+                            document.getElementById('pc-biweekly').textContent = fmtUSD(annualNet / 26);
+                            document.getElementById('pc-marg').textContent = taxable > 0 ? `${(marg * 100).toFixed(0)}%` : '0%';
+
+                            drawChart();
+                          }
+
+                          [grossEl, k401El].forEach((el) => el.addEventListener('input', updateTaxCard));
+                          statusEl.addEventListener('change', updateTaxCard);
+
+                          document.querySelectorAll('.tx-mode-btn').forEach((btn) => {
+                            btn.addEventListener('click', () => {
+                              document.querySelectorAll('.tx-mode-btn').forEach((b) => b.classList.remove('is-active'));
+                              btn.classList.add('is-active');
+                              activePeriod = btn.dataset.period || 'annual';
+                              drawChart();
+                            });
+                          });
+
+                          document.querySelectorAll('.tx-preset-btn').forEach((btn) => {
+                            btn.addEventListener('click', () => {
+                              document.querySelectorAll('.tx-preset-btn').forEach((b) => b.classList.remove('is-active'));
+                              btn.classList.add('is-active');
+                              grossEl.value = btn.dataset.inc;
+                              k401El.value = btn.dataset.k;
+                              statusEl.value = btn.dataset.status;
+                              updateTaxCard();
+                            });
+                          });
+
+                          saveBtn?.addEventListener('click', () => {
+                            const summary = `2026 Tax (${statusEl.value}): Gross ${fmtUSD(latest.gross)} → Net ${fmtUSD(latest.annualNet)}/yr`;
+                            try {
+                              const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
+                              list.unshift(summary);
+                              localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
+                            } catch (e) {}
+                            const prev = saveBtn.textContent;
+                            saveBtn.textContent = 'Saved!';
+                            setTimeout(() => { saveBtn.textContent = prev; }, 1200);
+                          });
+
+                          copyBtn?.addEventListener('click', () => {
+                            const text = `Gross: ${fmtUSD(latest.gross)} | Fed Tax: ${fmtUSD(latest.fed)} | FICA: ${fmtUSD(latest.fica)} | Effective: ${latest.eff.toFixed(1)}% | Net: ${fmtUSD(latest.annualNet)}/yr (${fmtUSD(latest.annualNet / 12)}/mo)`;
+                            if (!navigator.clipboard) return;
+                            navigator.clipboard.writeText(text).then(() => {
+                              const prev = copyBtn.textContent;
+                              copyBtn.textContent = 'Copied!';
+                              setTimeout(() => { copyBtn.textContent = prev; }, 1200);
+                            }).catch(() => {});
+                          });
+
+                          window.addEventListener('resize', drawChart);
+                          updateTaxCard();
+                        })();
+    </script>
+
+    <footer class="ilc-footer" aria-label="Site footer">
+        <div class="ilc-footer-inner">
+            <div class="ilc-footer-grid">
+                <div>
+                    <a class="ilc-footer-brand" href="../index">
+                        <span class="ilc-footer-mark" aria-hidden="true">ic</span>
+                        <span>
+                            <span class="ilc-footer-title">iLoves<span>Calc</span></span><br />
+                            <span class="ilc-footer-sub">Accurate Calculators. Clear Answers.</span>
+                        </span>
+                    </a>
+                    <p class="ilc-footer-desc">Free, fast, and easy-to-use online calculators for your everyday needs.</p>
+                    <div class="ilc-footer-badge">
+                        <span class="us-flag">US</span>
+                        <span>Supports USD ($) &amp; U.S. Customary Units</span>
+                    </div>
+                </div>
+
+                <div>
+                    <h3>Popular U.S. Tools</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="./mortgage-loan-calculator">Mortgage Calculator</a></li>
+                        <li><a href="./auto-loan-calculator">Auto Loan / APR</a></li>
+                        <li><a href="./401k-compound-interest-calculator">Compound Interest</a></li>
+                        <li><a href="./bmi-calculator">BMI Calculator</a></li>
+                        <li><a href="./percentage-calculator">Percentage Calculator</a></li>
+                        <li><a href="../categories/converters">Unit Converter</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>Explore Categories</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="../categories/math">Math</a></li>
+                        <li><a href="../categories/finance">Finance</a></li>
+                        <li><a href="../categories/health">Health</a></li>
+                        <li><a href="../categories/converters">Converters</a></li>
+                        <li><a href="../categories/love">Love</a></li>
+                        <li><a href="../categories/other">Other Tools</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>About &amp; Policies</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="../pages/about">About iLovesCalc</a></li>
+                        <li><a href="../pages/contact">Contact Us</a></li>
+                        <li><a href="../pages/privacy-policy">Privacy Policy</a></li>
+                        <li><a href="../pages/terms-and-conditions">Terms of Use</a></li>
+                        <li><a href="../sitemap.xml">XML Sitemap</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="ilc-footer-bottom">
+                <span>© 2026 iLovesCalc. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+</body>
 </html>

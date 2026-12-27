@@ -1,3 +1,982 @@
 <!DOCTYPE html>
+<html data-site-root="../" lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <title>Basic Calculator – Free Online Math, Percentage &amp; Tip Calculator | iLovesCalc</title>
+    <meta content="Free online visual basic calculator for addition, subtraction, multiplication, division, memory keys, percentages, squares, and square roots for US everyday math." name="description" />
+    <meta content="index,follow,max-image-preview:large" name="robots" />
+    <meta content="#2457d6" name="theme-color" />
+    <link href="https://ilovescalc.com/calculators/basic-calculator" rel="canonical" />
+    <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
+    <link href="../assets/css/style.css" rel="stylesheet" />
+    <link href="../assets/css/common.css" rel="stylesheet" />
+    <script defer="" src="../assets/js/directory.js"></script>
 
-<html data-site-root="../" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Basic Calculator</title><meta content="Free online basic calculator for addition, subtraction, multiplication and division. Enter two numbers and see a clear result." name="description"/><meta content="index,follow,max-image-preview:large" name="robots"/><meta content="#2457d6" name="theme-color"/><link href="https://ilovescalc.com/calculators/basic-calculator" rel="canonical"/><link href="../assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="../assets/css/style.css" rel="stylesheet"><script defer="" src="../assets/js/directory.js"></script><meta content="iLovesCalc" property="og:site_name"/><meta content="website" property="og:type"/><meta content="Basic Calculator" property="og:title"/><meta content="Free online basic calculator for addition, subtraction, multiplication and division. Enter two numbers and see a clear result." property="og:description"/><meta content="https://ilovescalc.com/calculators/basic-calculator" property="og:url"/><meta content="summary" name="twitter:card"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Basic Calculator", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "url": "https://ilovescalc.com/calculators/basic-calculator", "description": "A clean four-function calculator for everyday arithmetic.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script><script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1837084044524189"></script></link></head><body><header class="site-header"><div class="header-inner"><a aria-label="iLovesCalc home" class="brand" href="../index"><span aria-hidden="true" class="brand-mark">ic</span><span><span class="brand-name">iLoves<span>Calc</span></span><span class="brand-tag">&nbsp;Accurate Calculators. Clear Answers.</span></span></a><div class="header-search"><input aria-label="Search calculators" id="site-search" placeholder="Search calculators and tools…" type="search"/><div class="search-results" hidden="" id="site-search-results"></div></div><div class="header-actions"><a class="hide-mobile" href="../pages/about">About</a><a class="hide-mobile" href="../pages/contact">Contact</a><button aria-label="Toggle color theme" id="theme-toggle" type="button">◐</button></div></div></header><nav aria-label="Calculator categories" class="category-nav"><div class="category-nav-inner"><a class="category-pill" href="../categories/finance">Finance</a><a class="category-pill" href="../categories/math">Math</a><a class="category-pill" href="../categories/health">Health</a><a class="category-pill" href="../categories/love">Love</a><a class="category-pill" href="../categories/converters">Converters</a><a class="category-pill" href="../categories/other">Other</a><button aria-expanded="false" id="history-toggle" style="margin-left:auto;flex:none;border:1px solid var(--line);border-radius:999px;background:var(--surface);padding:7px 13px;color:var(--muted);font-size:12px;font-weight:800" type="button">History</button></div></nav><aside hidden="" id="history-panel" style="position:absolute;right:22px;top:110px;z-index:70;width:min(360px,calc(100% - 28px));padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface);box-shadow:var(--shadow)"><div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><strong>Recent calculations</strong><button id="history-clear" style="font-size:11px;color:var(--blue);font-weight:800" type="button">Clear history</button></div><div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div></aside><main class="container"><section class="page-hero"><div class="breadcrumbs"><a href="../index">Home</a> / <a href="../categories/math">Math</a> / Basic Calculator</div><h1>Basic Calculator</h1><p>Free online basic calculator for addition, subtraction, multiplication and division. Enter two numbers and see a clear result.</p></section><section class="content-panel"><div class="tool-grid" style="grid-template-columns:repeat(2,minmax(0,1fr))"><label>First number<input id="basic-a" step="any" style="display:block;width:100%;margin-top:6px;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink)" type="number" value="24"/></label><label>Second number<input id="basic-b" step="any" style="display:block;width:100%;margin-top:6px;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink)" type="number" value="6"/></label></div><label style="display:block;margin-top:18px">Operation<select id="basic-op" style="display:block;width:100%;max-width:320px;margin-top:6px;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink)"><option value="add">Addition (+)</option><option value="sub">Subtraction (−)</option><option value="mul">Multiplication (×)</option><option value="div">Division (÷)</option></select></label><button class="btn-primary" id="basic-run" style="height:46px;margin-top:18px">Calculate</button><div id="basic-result" role="status" style="margin-top:18px;font-size:28px;font-weight:800;color:var(--blue)">30</div><p id="basic-steps">24 + 6 = 30</p><h2 style="margin-top:24px">Examples</h2><ul><li>Addition: 18 + 6 = 24</li><li>Subtraction: 18 − 6 = 12</li><li>Multiplication: 18 × 6 = 108</li><li>Division: 18 ÷ 6 = 3</li></ul></section><section class="content-panel"><h2>How this tool works</h2><p>Enter the requested values and select Calculate. Results update from the values you provide. Check units and input assumptions before using a result.</p></section></main><script defer="" src="../assets/js/special-tools.js"></script><footer class="site-footer"><div class="footer-inner"><div class="footer-top"><div><h3>iLovesCalc</h3><p>Free online calculators built to make everyday numbers easier to understand. Explore clear inputs, transparent formulas and practical explanations.</p></div><div><h3>Explore calculators</h3><div class="footer-links"><a href="../categories/math">Math calculators</a><a href="../categories/finance">Finance calculators</a><a href="../categories/health">Health calculators</a><a href="../categories/love">Love calculators</a><a href="../categories/converters">Unit converters</a><a href="../categories/other">Other tools</a></div></div><div><h3>About &amp; policies</h3><div class="footer-links"><a href="../pages/about">About iLovesCalc</a><a href="../pages/contact">Contact</a><a href="../pages/privacy-policy">Privacy Policy</a><a href="../pages/terms-and-conditions">Terms of Use</a><a href="../sitemap.xml">XML Sitemap</a></div></div></div><div class="footer-bottom"><span>© 2026 iLovesCalc. All rights reserved.</span><span>Results are informational estimates. Verify important decisions independently.</span></div></div></footer></body></html>
+    <meta content="iLovesCalc" property="og:site_name" />
+    <meta content="website" property="og:type" />
+    <meta content="Basic Calculator – Free Online Math &amp; Percentage Calculator" property="og:title" />
+    <meta content="Click or type to add, subtract, multiply, divide, and calculate percentages, sales tax, and restaurant tips." property="og:description" />
+    <meta content="https://ilovescalc.com/calculators/basic-calculator" property="og:url" />
+    <meta content="summary_large_image" name="twitter:card" />
+
+    <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebApplication",
+              "name": "Basic Calculator",
+              "applicationCategory": "UtilitiesApplication",
+              "operatingSystem": "Any",
+              "inLanguage": "en-US",
+              "url": "https://ilovescalc.com/calculators/basic-calculator",
+              "description": "Free visual four-function, memory, and percentage calculator for everyday US arithmetic, sales tax, discounts, and tips.",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ilovescalc.com/" },
+                { "@type": "ListItem", "position": 2, "name": "Math", "item": "https://ilovescalc.com/categories/math" },
+                { "@type": "ListItem", "position": 3, "name": "Basic Calculator", "item": "https://ilovescalc.com/calculators/basic-calculator" }
+              ]
+            },
+            {
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "How do I calculate sales tax or a restaurant tip on this calculator?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Enter the subtotal, press multiply (×), type the rate (such as 8.25 or 20), and tap % to see the tax or tip. Use + or − before % and = to add tax or subtract a discount directly."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Does this basic calculator follow PEMDAS order of operations?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Like standard handheld calculators, chained entries evaluate sequentially as each operator is pressed. For full parenthetical expressions, use our Scientific Calculator."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Can I use my computer keyboard with this calculator?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes. Type digits 0–9, decimal points, +, -, *, /, or %, press Enter for equals, Backspace to remove one digit, and Escape to clear."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do the MC, MR, M+, and M− memory keys work?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "M+ adds the current display to memory, M− subtracts it, MR recalls the stored value, and MC clears memory back to zero."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What are the rounding and overflow limits?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Results clean up IEEE-754 floating-point noise up to 10 significant decimal places, display up to 14 digits, and flag division by zero as Cannot divide by 0."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+    </script>
+
+    <style>
+        .sc-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 336px;
+            gap: 24px;
+            align-items: start;
+            margin-bottom: 32px;
+        }
+
+        .sc-main-col {
+            min-width: 0;
+            font-size: 16px;
+            line-height: 1.65;
+        }
+
+        .bc-calc-shell {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: var(--shadow);
+            max-width: 480px;
+            margin: 0 auto;
+        }
+
+        .bc-presets {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 10px;
+        }
+
+        .bc-preset-btn {
+            border: 1px solid var(--line);
+            background: var(--paper);
+            color: var(--ink);
+            border-radius: 999px;
+            padding: 5px 10px;
+            font-size: 11.5px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+            .bc-preset-btn:hover {
+                border-color: var(--blue);
+                background: var(--soft);
+                color: var(--blue);
+            }
+
+        .bc-display {
+            border: 2px solid var(--blue);
+            border-radius: 14px;
+            padding: 14px 16px;
+            text-align: right;
+            margin-bottom: 10px;
+            min-height: 98px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            word-break: break-all;
+            background: var(--paper);
+        }
+
+        .bc-expression {
+            font-size: 13px;
+            color: var(--muted);
+            min-height: 20px;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .bc-value {
+            font-size: clamp(30px, 5vw, 42px);
+            font-weight: 800;
+            color: var(--blue);
+            line-height: 1.15;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .bc-toolbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 10px;
+            font-size: 12.5px;
+        }
+
+        .bc-mem-row {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 8px;
+            margin-bottom: 10px;
+        }
+
+        .bc-mem-btn {
+            height: 36px;
+            border: 1px solid var(--line);
+            background: var(--paper);
+            color: var(--ink);
+            border-radius: 10px;
+            font-size: 12px;
+            font-weight: 800;
+            cursor: pointer;
+        }
+
+            .bc-mem-btn:hover {
+                border-color: var(--blue);
+                color: var(--blue);
+            }
+
+        .bc-copy-btn {
+            border: 1px solid var(--line);
+            background: var(--paper);
+            color: var(--blue);
+            border-radius: 8px;
+            padding: 6px 12px;
+            font-size: 12.5px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+            .bc-copy-btn:hover {
+                border-color: var(--blue);
+            }
+
+        .bc-keypad {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 10px;
+        }
+
+        .bc-btn {
+            height: 56px;
+            border-radius: 12px;
+            border: 1px solid var(--line);
+            background: var(--paper);
+            color: var(--ink);
+            font-size: 20px;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            user-select: none;
+        }
+
+            .bc-btn:hover {
+                border-color: var(--blue);
+                color: var(--blue);
+            }
+
+            .bc-btn:active {
+                transform: scale(0.96);
+            }
+
+        .bc-btn-fn {
+            background: var(--surface);
+            font-size: 15px;
+            font-weight: 800;
+        }
+
+        .bc-btn-op {
+            background: rgba(36, 87, 214, 0.1);
+            color: var(--blue);
+            border-color: rgba(36, 87, 214, 0.25);
+            font-size: 22px;
+        }
+
+        .bc-btn-clear {
+            color: #b91c1c;
+            background: rgba(185, 28, 28, 0.08);
+            border-color: rgba(185, 28, 28, 0.2);
+            font-size: 15px;
+            font-weight: 800;
+        }
+
+        .bc-btn-equals {
+            background: var(--blue);
+            color: #fff;
+            border-color: var(--blue);
+            font-size: 24px;
+        }
+
+        .bc-tape {
+            margin-top: 12px;
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 10px 12px;
+            font-size: 12px;
+            color: var(--muted);
+            max-height: 92px;
+            overflow-y: auto;
+        }
+
+        .bc-tape-item {
+            padding: 2px 0;
+            border-bottom: 1px dashed var(--line);
+            font-variant-numeric: tabular-nums;
+        }
+
+            .bc-tape-item:last-child {
+                border-bottom: 0;
+            }
+
+        .bc-kb-hint {
+            text-align: center;
+            font-size: 12.5px;
+            color: var(--muted);
+            margin-top: 10px;
+        }
+
+        .bc-example-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+            margin-top: 14px;
+        }
+
+        .bc-example-card {
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 14px 16px;
+        }
+
+            .bc-example-card strong {
+                display: block;
+                margin-bottom: 4px;
+                color: var(--ink);
+                font-size: 15px;
+            }
+
+            .bc-example-card p {
+                margin: 0;
+                font-size: 14px;
+                color: var(--muted);
+                line-height: 1.55;
+            }
+
+        .bc-shortcut-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 12px;
+            font-size: 14px;
+        }
+
+            .bc-shortcut-table th,
+            .bc-shortcut-table td {
+                border-bottom: 1px solid var(--line);
+                padding: 9px 10px;
+                text-align: left;
+            }
+
+            .bc-shortcut-table th {
+                color: var(--ink);
+                font-weight: 700;
+                background: var(--paper);
+            }
+
+        .bc-faq-item {
+            border-top: 1px solid var(--line);
+            padding: 14px 0;
+        }
+
+            .bc-faq-item:first-of-type {
+                border-top: 0;
+                padding-top: 4px;
+            }
+
+            .bc-faq-item h3 {
+                margin: 0 0 6px;
+                font-size: 16px;
+                color: var(--ink);
+            }
+
+            .bc-faq-item p {
+                margin: 0;
+                font-size: 15px;
+                color: var(--muted);
+                line-height: 1.6;
+            }
+
+        @media (max-width: 960px) {
+            .sc-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .sc-sidebar {
+                position: static;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .bc-calc-shell {
+                padding: 14px;
+            }
+
+            .bc-btn {
+                height: 52px;
+            }
+
+            .bc-example-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+    <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1837084044524189"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a aria-label="iLovesCalc home" class="brand" href="../index">
+                <span aria-hidden="true" class="brand-mark">ic</span>
+                <span>
+                    <span class="brand-name">iLoves<span>Calc</span></span>
+                    <span class="brand-tag">Accurate Calculators. Clear Answers.</span>
+                </span>
+            </a>
+            <div class="header-search">
+                <input aria-label="Search calculators" id="site-search" placeholder="Search calculators (e.g., Mortgage, BMI, APR)…" type="search" />
+                <div class="search-results" hidden="" id="site-search-results" role="listbox"></div>
+            </div>
+            <div class="header-actions">
+                <button aria-expanded="false" id="history-toggle" type="button">History</button>
+            </div>
+        </div>
+    </header>
+
+    <nav aria-label="Calculator categories" class="category-nav">
+        <div class="category-nav-inner">
+            <a class="category-pill" href="../categories/finance">Finance</a>
+            <a class="category-pill is-active" href="../categories/math">Math</a>
+            <a class="category-pill" href="../categories/health">Health</a>
+            <a class="category-pill" href="../categories/love">Love</a>
+            <a class="category-pill" href="../categories/converters">Converters</a>
+            <a class="category-pill" href="../categories/other">Other</a>
+        </div>
+    </nav>
+
+    <aside hidden="" id="history-panel" aria-label="Recent calculations">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+            <strong>Recent calculations</strong>
+            <button id="history-clear" type="button">Clear history</button>
+        </div>
+        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div>
+    </aside>
+
+    <main id="main-content" class="container">
+        <section class="page-hero">
+            <nav class="breadcrumbs" aria-label="Breadcrumb">
+                <a href="/">Home</a> <span aria-hidden="true">/</span>
+                <a href="../categories/math">Math</a> <span aria-hidden="true">/</span>
+                <span aria-current="page">Basic Calculator</span>
+            </nav>
+            <h1>Basic Calculator</h1>
+            <p>Fast online calculator for addition, subtraction, multiplication, division, memory keys, percentages, squares, and square roots—built for everyday U.S. math.</p>
+        </section>
+
+        <div class="sc-layout">
+            <div class="sc-main-col">
+                <section aria-label="Interactive Basic Calculator" style="margin-bottom:20px;">
+                    <div class="bc-calc-shell" id="bc-shell" role="application" aria-label="Four-function calculator">
+                        <div class="bc-presets" role="group" aria-label="Quick U.S. math shortcuts">
+                            <button type="button" class="bc-preset-btn" data-preset="tax">120 + 8.25% Tax</button>
+                            <button type="button" class="bc-preset-btn" data-preset="tip">64.50 × 20% Tip</button>
+                            <button type="button" class="bc-preset-btn" data-preset="disc">85 − 25% Off</button>
+                            <button type="button" class="bc-preset-btn" data-preset="split">2150 ÷ 3 Split</button>
+                        </div>
+
+                        <div class="bc-display" aria-live="polite">
+                            <div class="bc-expression" id="bc-expression">&nbsp;</div>
+                            <div class="bc-value" id="bc-display">0</div>
+                        </div>
+
+                        <div class="bc-toolbar">
+                            <span id="bc-mem-status" style="color:var(--muted);font-weight:700;">Memory: 0</span>
+                            <div style="display:flex;gap:6px;">
+                                <button class="bc-copy-btn" id="bc-tape-clear" type="button">Clear Tape</button>
+                                <button class="bc-copy-btn" id="bc-copy" type="button">Copy Result</button>
+                            </div>
+                        </div>
+
+                        <div class="bc-mem-row" role="group" aria-label="Memory keys">
+                            <button type="button" class="bc-mem-btn" data-mem="mc">MC</button>
+                            <button type="button" class="bc-mem-btn" data-mem="mr">MR</button>
+                            <button type="button" class="bc-mem-btn" data-mem="mplus">M+</button>
+                            <button type="button" class="bc-mem-btn" data-mem="mminus">M−</button>
+                        </div>
+
+                        <div class="bc-keypad">
+                            <button class="bc-btn bc-btn-clear" data-action="clear" type="button" aria-label="All clear">AC</button>
+                            <button class="bc-btn bc-btn-fn" data-action="backspace" type="button" aria-label="Backspace">⌫</button>
+                            <button class="bc-btn bc-btn-fn" data-action="percent" type="button" aria-label="Percent">%</button>
+                            <button class="bc-btn bc-btn-op" data-op="/" type="button" aria-label="Divide">÷</button>
+
+                            <button class="bc-btn" data-num="7" type="button">7</button>
+                            <button class="bc-btn" data-num="8" type="button">8</button>
+                            <button class="bc-btn" data-num="9" type="button">9</button>
+                            <button class="bc-btn bc-btn-op" data-op="*" type="button" aria-label="Multiply">×</button>
+
+                            <button class="bc-btn" data-num="4" type="button">4</button>
+                            <button class="bc-btn" data-num="5" type="button">5</button>
+                            <button class="bc-btn" data-num="6" type="button">6</button>
+                            <button class="bc-btn bc-btn-op" data-op="-" type="button" aria-label="Subtract">−</button>
+
+                            <button class="bc-btn" data-num="1" type="button">1</button>
+                            <button class="bc-btn" data-num="2" type="button">2</button>
+                            <button class="bc-btn" data-num="3" type="button">3</button>
+                            <button class="bc-btn bc-btn-op" data-op="+" type="button" aria-label="Add">+</button>
+
+                            <button class="bc-btn bc-btn-fn" data-action="negate" type="button" aria-label="Toggle positive or negative">+/−</button>
+                            <button class="bc-btn" data-num="0" type="button">0</button>
+                            <button class="bc-btn" data-action="decimal" type="button" aria-label="Decimal point">.</button>
+                            <button class="bc-btn bc-btn-equals" data-action="equals" type="button" aria-label="Equals">=</button>
+                        </div>
+
+                        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;">
+                            <button class="bc-btn bc-btn-fn" style="height:44px;font-size:14px;" data-action="sqrt" type="button">Square Root (√x)</button>
+                            <button class="bc-btn bc-btn-fn" style="height:44px;font-size:14px;" data-action="square" type="button">Square (x²)</button>
+                        </div>
+
+                        <div class="bc-tape" id="bc-tape" aria-label="Calculation tape">No tape entries yet.</div>
+                        <p class="bc-kb-hint">Keyboard: 0–9, +, −, ×, ÷, %, Enter (=), Backspace, Esc (AC)</p>
+                    </div>
+                </section>
+
+                <section class="content-panel" style="margin-bottom:20px;">
+                    <h2>Everyday U.S. Examples</h2>
+                    <p>Use quick percentage, memory, and division steps for receipts, budgets, and shared bills.</p>
+                    <div class="bc-example-grid">
+                        <div class="bc-example-card">
+                            <h3>Sales Tax</h3>
+                            <p>On a <strong>$120</strong> item at <strong>8.25%</strong> tax, press <strong>120 × 8.25 % =</strong> for <strong>$9.90</strong>, or <strong>120 + 8.25 % =</strong> for <strong>$129.90</strong>.</p>
+                        </div>
+                        <div class="bc-example-card">
+                            <h3>Restaurant Tip</h3>
+                            <p>For a <strong>20%</strong> tip on <strong>$64.50</strong>, enter <strong>64.50 × 20 % =</strong> to get <strong>$12.90</strong>.</p>
+                        </div>
+                        <div class="bc-example-card">
+                            <h3>Retail Discount</h3>
+                            <p>Take <strong>25%</strong> off <strong>$85</strong> with <strong>85 − 25 % =</strong> to get <strong>$63.75</strong>.</p>
+                        </div>
+                        <div class="bc-example-card">
+                            <h3>Rent Split</h3>
+                            <p>Divide <strong>$2,150</strong> monthly rent by <strong>3</strong> roommates with <strong>2150 ÷ 3 =</strong> to get <strong>$716.67</strong>.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="content-panel" style="margin-bottom:20px;">
+                    <h2>Keyboard Shortcuts &amp; Percentage Tips</h2>
+                    <p>Results are trimmed to clean decimal values (up to 10 decimal places) so repeating fractions stay readable on the screen.</p>
+                    <table class="bc-shortcut-table" aria-label="Keyboard shortcuts for Basic Calculator">
+                        <thead>
+                            <tr><th>Key</th><th>Action</th><th>Example</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>0–9 &amp; .</td><td>Enter numbers and decimals</td><td>64.50</td></tr>
+                            <tr><td>+, −, *, /</td><td>Add, subtract, multiply, divide</td><td>120 * 8.25 %</td></tr>
+                            <tr><td>Enter or =</td><td>Calculate the result</td><td>=</td></tr>
+                            <tr><td>Backspace</td><td>Delete the last digit</td><td>Fixes typos fast</td></tr>
+                            <tr><td>Esc</td><td>Reset calculator (AC)</td><td>Clears display</td></tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <section class="content-panel" aria-labelledby="bc-faq-heading">
+                    <h2 id="bc-faq-heading">Frequently Asked Questions</h2>
+                    <div class="bc-faq-item">
+                        <h3>How do I calculate sales tax or a tip?</h3>
+                        <p>Enter the subtotal, press <strong>×</strong>, type the percentage, and press <strong>%</strong>. To add tax or take a discount in one step, press <strong>+</strong> or <strong>−</strong> before <strong>%</strong> and <strong>=</strong>.</p>
+                    </div>
+                    <div class="bc-faq-item">
+                        <h3>Does this calculator follow PEMDAS order of operations?</h3>
+                        <p>Like most handheld calculators, it calculates step by step as you press each operator. For parentheses and scientific math, use the <a href="./scientific-calculator">Scientific Calculator</a>.</p>
+                    </div>
+                    <div class="bc-faq-item">
+                        <h3>Can I type numbers with my keyboard?</h3>
+                        <p>Yes. Digits <strong>0–9</strong>, <strong>.</strong>, <strong>+</strong>, <strong>-</strong>, <strong>*</strong>, <strong>/</strong>, <strong>%</strong>, <strong>Enter</strong>, <strong>Backspace</strong>, and <strong>Escape</strong> work whenever you are not typing in an input box.</p>
+                    </div>
+                    <div class="bc-faq-item">
+                        <h3>What do MC, MR, M+, and M− do?</h3>
+                        <p><strong>M+</strong> adds the current display to memory, <strong>M−</strong> subtracts it, <strong>MR</strong> brings back the saved number, and <strong>MC</strong> clears memory to zero.</p>
+                    </div>
+                    <div class="bc-faq-item">
+                        <h3>How are rounding and division by zero handled?</h3>
+                        <p>Calculations trim rounding noise up to 10 decimal places, fit up to 14 digits on screen, and display <strong>Cannot divide by 0</strong> if you divide by zero.</p>
+                    </div>
+                </section>
+            </div>
+
+            <aside class="sc-sidebar" aria-label="Related math calculators">
+                <div class="sc-ad-wrap" data-ad-slot="sidebar-top" aria-label="Advertisement">
+                    <span class="sc-ad-label">Advertisement</span>
+                </div>
+
+                <section class="sc-rel-box" aria-label="Related Math Calculators">
+                    <div class="sc-rel-header">Related Math Calculators</div>
+                    <div class="sc-rel-grid">
+                        <a href="./scientific-calculator" title="Scientific Calculator">Scientific Calc</a>
+                        <a href="./exponent-power-calculator" title="Exponent &amp; Power">Exponent (xⁿ)</a>
+                        <a href="./ratio-proportion-calculator" title="Ratio &amp; Proportion">Ratio Solver</a>
+                        <a href="./percentage-calculator" title="Percentage Calculator">Percentage</a>
+                        <a href="./quadratic-equation-solver" title="Quadratic Solver">Quadratic</a>
+                        <a href="./standard-deviation-statistics-calculator" title="Statistics">Statistics</a>
+                        <a href="./lcm-gcd-calculator" title="LCM &amp; GCD">LCM &amp; GCD</a>
+                        <a href="./area-volume-geometry-calculator" title="Geometry">Geometry</a>
+                        <a href="./random-number-generator" title="Random Generator">Random Gen</a>
+                        <a href="../categories/math" title="All Math Calculators">More Math →</a>
+                    </div>
+                    <div class="sc-rel-footer">
+                        <a href="../categories/finance">Finance</a> |
+                        <a href="../categories/health">Health</a> |
+                        <a href="../categories/math">Math</a> |
+                        <a href="../categories/converters">Converters</a> |
+                        <a href="../categories/love">Love</a> |
+                        <a href="../categories/other">Other</a>
+                    </div>
+                </section>
+            </aside>
+        </div>
+    </main>
+
+    <script src="../assets/js/calculators-data.js"></script>
+    <script src="../assets/js/app.js"></script>
+    <script defer="" src="../assets/js/special-tools.js"></script>
+    <script>
+                window.PAGE_TYPE = 'calculator';
+                window.ACTIVE_CATEGORY = 'Math';
+
+                (function () {
+                  const displayEl = document.getElementById('bc-display');
+                  const exprEl = document.getElementById('bc-expression');
+                  const copyBtn = document.getElementById('bc-copy');
+                  const tapeEl = document.getElementById('bc-tape');
+                  const tapeClearBtn = document.getElementById('bc-tape-clear');
+                  const memStatusEl = document.getElementById('bc-mem-status');
+                  const shell = document.getElementById('bc-shell');
+                  const HISTORY_KEY_V1 = 'ilovescalc_history_v1';
+                  const HISTORY_KEY_V2 = 'ilovescalc_history_v2';
+
+                  let currentInput = '0';
+                  let previousValue = null;
+                  let operator = null;
+                  let shouldResetInput = false;
+                  let memoryValue = 0;
+                  const tape = [];
+                  const opSymbol = { '+': '+', '-': '−', '*': '×', '/': '÷' };
+
+                  function formatNumber(val) {
+                    if (typeof val === 'string') return val;
+                    if (!Number.isFinite(val)) return 'Cannot divide by 0';
+                    const rounded = Math.round((val + Number.EPSILON) * 1e10) / 1e10;
+                    const str = rounded.toString();
+                    return str.length > 14 ? rounded.toPrecision(10).replace(/\.?0+$/, '') : str;
+                  }
+
+                  function renderTape() {
+                    if (!tapeEl) return;
+                    if (!tape.length) {
+                      tapeEl.textContent = 'No tape entries yet.';
+                      return;
+                    }
+                    tapeEl.innerHTML = tape
+                      .slice(0, 8)
+                      .map((line) => `<div class="bc-tape-item">${line}</div>`)
+                      .join('');
+                  }
+
+                  function updateMemStatus() {
+                    if (memStatusEl) memStatusEl.textContent = `Memory: ${formatNumber(memoryValue)}`;
+                  }
+
+                  function updateDisplay() {
+                    displayEl.textContent = currentInput;
+                    if (previousValue !== null && operator) {
+                      exprEl.textContent = `${formatNumber(previousValue)} ${opSymbol[operator]}`;
+                    } else if (!exprEl.textContent.trim()) {
+                      exprEl.innerHTML = '&nbsp;';
+                    }
+                  }
+
+                  function saveHistory(summaryText) {
+                    tape.unshift(summaryText);
+                    if (tape.length > 20) tape.pop();
+                    renderTape();
+                    try {
+                      const v1 = JSON.parse(localStorage.getItem(HISTORY_KEY_V1) || '[]');
+                      if (v1[0] !== summaryText) {
+                        v1.unshift(summaryText);
+                        localStorage.setItem(HISTORY_KEY_V1, JSON.stringify(v1.slice(0, 10)));
+                      }
+                      const v2 = JSON.parse(localStorage.getItem(HISTORY_KEY_V2) || '[]');
+                      v2.unshift({
+                        tool: 'Basic Calculator',
+                        summary: summaryText,
+                        time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
+                      });
+                      localStorage.setItem(HISTORY_KEY_V2, JSON.stringify(v2.slice(0, 10)));
+                    } catch (e) {}
+                  }
+
+                  function compute(a, b, op) {
+                    switch (op) {
+                      case '+': return a + b;
+                      case '-': return a - b;
+                      case '*': return a * b;
+                      case '/': return b === 0 ? Infinity : a / b;
+                      default: return b;
+                    }
+                  }
+
+                  function inputNumber(num) {
+                    if (currentInput === 'Cannot divide by 0' || currentInput === 'Invalid input' || shouldResetInput || currentInput === '0') {
+                      currentInput = num;
+                      shouldResetInput = false;
+                    } else if (currentInput.replace('-', '').length < 14) {
+                      currentInput += num;
+                    }
+                    updateDisplay();
+                  }
+
+                  function inputDecimal() {
+                    if (shouldResetInput || currentInput === 'Cannot divide by 0' || currentInput === 'Invalid input') {
+                      currentInput = '0.';
+                      shouldResetInput = false;
+                    } else if (!currentInput.includes('.')) {
+                      currentInput += '.';
+                    }
+                    updateDisplay();
+                  }
+
+                  function clearAll() {
+                    currentInput = '0';
+                    previousValue = null;
+                    operator = null;
+                    shouldResetInput = false;
+                    exprEl.innerHTML = '&nbsp;';
+                    updateDisplay();
+                  }
+
+                  function backspace() {
+                    if (shouldResetInput || currentInput === 'Cannot divide by 0' || currentInput === 'Invalid input') return;
+                    currentInput = currentInput.length > 1 ? currentInput.slice(0, -1) : '0';
+                    if (currentInput === '-') currentInput = '0';
+                    updateDisplay();
+                  }
+
+                  function toggleSign() {
+                    if (currentInput === '0' || currentInput === 'Cannot divide by 0' || currentInput === 'Invalid input') return;
+                    currentInput = currentInput.startsWith('-') ? currentInput.slice(1) : '-' + currentInput;
+                    updateDisplay();
+                  }
+
+                  function handlePercent() {
+                    const val = parseFloat(currentInput);
+                    if (Number.isNaN(val)) return;
+                    currentInput = formatNumber(previousValue !== null && (operator === '+' || operator === '-')
+                      ? (previousValue * val) / 100
+                      : val / 100);
+                    updateDisplay();
+                  }
+
+                  function handleSqrt() {
+                    const val = parseFloat(currentInput);
+                    if (Number.isNaN(val)) return;
+                    if (val < 0) {
+                      exprEl.textContent = `√(${val})`;
+                      currentInput = 'Invalid input';
+                    } else {
+                      const res = formatNumber(Math.sqrt(val));
+                      exprEl.textContent = `√(${val}) =`;
+                      currentInput = res;
+                      saveHistory(`√(${val}) = ${res}`);
+                    }
+                    shouldResetInput = true;
+                    updateDisplay();
+                  }
+
+                  function handleSquare() {
+                    const val = parseFloat(currentInput);
+                    if (Number.isNaN(val)) return;
+                    const res = formatNumber(val * val);
+                    exprEl.textContent = `${val}² =`;
+                    currentInput = res;
+                    saveHistory(`${val}² = ${res}`);
+                    shouldResetInput = true;
+                    updateDisplay();
+                  }
+
+                  function setOperator(nextOp) {
+                    const inputVal = parseFloat(currentInput);
+                    if (Number.isNaN(inputVal)) return;
+                    if (previousValue !== null && operator && !shouldResetInput) {
+                      const result = compute(previousValue, inputVal, operator);
+                      if (!Number.isFinite(result)) {
+                        currentInput = 'Cannot divide by 0';
+                        previousValue = null;
+                        operator = null;
+                        shouldResetInput = true;
+                        updateDisplay();
+                        return;
+                      }
+                      previousValue = result;
+                      currentInput = formatNumber(result);
+                    } else {
+                      previousValue = inputVal;
+                    }
+                    operator = nextOp;
+                    shouldResetInput = true;
+                    updateDisplay();
+                  }
+
+                  function evaluate() {
+                    if (previousValue === null || !operator) return;
+                    const rightVal = parseFloat(currentInput);
+                    if (Number.isNaN(rightVal)) return;
+                    const formatted = formatNumber(compute(previousValue, rightVal, operator));
+                    const fullExpr = `${formatNumber(previousValue)} ${opSymbol[operator]} ${formatNumber(rightVal)}`;
+                    exprEl.textContent = `${fullExpr} =`;
+                    currentInput = formatted;
+                    if (formatted !== 'Cannot divide by 0') saveHistory(`${fullExpr} = ${formatted}`);
+                    previousValue = null;
+                    operator = null;
+                    shouldResetInput = true;
+                    updateDisplay();
+                  }
+
+                  function handleMemory(action) {
+                    const val = parseFloat(currentInput);
+                    if (action === 'mc') {
+                      memoryValue = 0;
+                    } else if (action === 'mr') {
+                      currentInput = formatNumber(memoryValue);
+                      shouldResetInput = false;
+                      updateDisplay();
+                    } else if (action === 'mplus' && Number.isFinite(val)) {
+                      memoryValue += val;
+                    } else if (action === 'mminus' && Number.isFinite(val)) {
+                      memoryValue -= val;
+                    }
+                    updateMemStatus();
+                  }
+
+                  function applyPreset(key) {
+                    clearAll();
+                    if (key === 'tax') {
+                      previousValue = 120;
+                      operator = '+';
+                      currentInput = formatNumber((120 * 8.25) / 100);
+                      evaluate();
+                    } else if (key === 'tip') {
+                      previousValue = 64.5;
+                      operator = '*';
+                      currentInput = '0.2';
+                      evaluate();
+                    } else if (key === 'disc') {
+                      previousValue = 85;
+                      operator = '-';
+                      currentInput = formatNumber((85 * 25) / 100);
+                      evaluate();
+                    } else if (key === 'split') {
+                      previousValue = 2150;
+                      operator = '/';
+                      currentInput = '3';
+                      evaluate();
+                    }
+                  }
+
+                  shell.addEventListener('click', function (e) {
+                    const presetBtn = e.target.closest('button[data-preset]');
+                    if (presetBtn) return applyPreset(presetBtn.dataset.preset);
+
+                    const memBtn = e.target.closest('button[data-mem]');
+                    if (memBtn) return handleMemory(memBtn.dataset.mem);
+
+                    const btn = e.target.closest('button[data-num], button[data-op], button[data-action]');
+                    if (!btn) return;
+                    if (btn.dataset.num !== undefined) return inputNumber(btn.dataset.num);
+                    if (btn.dataset.op) return setOperator(btn.dataset.op);
+                    switch (btn.dataset.action) {
+                      case 'decimal': inputDecimal(); break;
+                      case 'clear': clearAll(); break;
+                      case 'backspace': backspace(); break;
+                      case 'negate': toggleSign(); break;
+                      case 'percent': handlePercent(); break;
+                      case 'sqrt': handleSqrt(); break;
+                      case 'square': handleSquare(); break;
+                      case 'equals': evaluate(); break;
+                    }
+                  });
+
+                  tapeClearBtn?.addEventListener('click', function () {
+                    tape.length = 0;
+                    renderTape();
+                  });
+
+                  copyBtn?.addEventListener('click', function () {
+                    if (!navigator.clipboard) return;
+                    navigator.clipboard.writeText(currentInput).then(() => {
+                      const prev = copyBtn.textContent;
+                      copyBtn.textContent = 'Copied!';
+                      setTimeout(() => { copyBtn.textContent = prev; }, 1200);
+                    }).catch(() => {});
+                  });
+
+                  document.addEventListener('keydown', function (e) {
+                    if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+                    if (/^[0-9]$/.test(e.key)) inputNumber(e.key);
+                    else if (e.key === '.') inputDecimal();
+                    else if (e.key === '+' || e.key === '-' || e.key === '*' || e.key === '/') {
+                      e.preventDefault();
+                      setOperator(e.key);
+                    } else if (e.key === '%') handlePercent();
+                    else if (e.key === 'Enter' || e.key === '=') {
+                      e.preventDefault();
+                      evaluate();
+                    } else if (e.key === 'Backspace') backspace();
+                    else if (e.key === 'Escape') clearAll();
+                  });
+
+                  updateMemStatus();
+                  renderTape();
+                  updateDisplay();
+                })();
+    </script>
+
+    <footer class="ilc-footer" aria-label="Site footer">
+        <div class="ilc-footer-inner">
+            <div class="ilc-footer-grid">
+                <div>
+                    <a class="ilc-footer-brand" href="../index">
+                        <span class="ilc-footer-mark" aria-hidden="true">ic</span>
+                        <span>
+                            <span class="ilc-footer-title">iLoves<span>Calc</span></span><br />
+                            <span class="ilc-footer-sub">Accurate Calculators. Clear Answers.</span>
+                        </span>
+                    </a>
+                    <p class="ilc-footer-desc">Free, fast, and easy-to-use online calculators for your everyday needs.</p>
+                    <div class="ilc-footer-badge">
+                        <span class="us-flag">US</span>
+                        <span>Supports USD ($) &amp; U.S. Customary Units</span>
+                    </div>
+                </div>
+
+                <div>
+                    <h3>Popular U.S. Tools</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="./mortgage-loan-calculator">Mortgage Calculator</a></li>
+                        <li><a href="./auto-loan-calculator">Auto Loan / APR</a></li>
+                        <li><a href="./401k-compound-interest-calculator">Compound Interest</a></li>
+                        <li><a href="./bmi-calculator">BMI Calculator</a></li>
+                        <li><a href="./percentage-calculator">Percentage Calculator</a></li>
+                        <li><a href="../categories/converters">Unit Converter</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>Explore Categories</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="../categories/math">Math</a></li>
+                        <li><a href="../categories/finance">Finance</a></li>
+                        <li><a href="../categories/health">Health</a></li>
+                        <li><a href="../categories/converters">Converters</a></li>
+                        <li><a href="../categories/love">Love</a></li>
+                        <li><a href="../categories/other">Other Tools</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>About &amp; Policies</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="../pages/about">About iLovesCalc</a></li>
+                        <li><a href="../pages/contact">Contact Us</a></li>
+                        <li><a href="../pages/privacy-policy">Privacy Policy</a></li>
+                        <li><a href="../pages/terms-and-conditions">Terms of Use</a></li>
+                        <li><a href="../sitemap.xml">XML Sitemap</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="ilc-footer-bottom">
+                <span>© 2026 iLovesCalc. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

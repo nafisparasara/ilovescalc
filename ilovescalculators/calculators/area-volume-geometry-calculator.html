@@ -1,308 +1,737 @@
 <!DOCTYPE html>
-
-<html data-site-root="../" class="scroll-smooth" lang="en">
+<html data-site-root="../" lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Area, Perimeter &amp; Circle Geometry Calculator — Free Online Calc | iLovesCalc</title>
-<meta content="Calculate rectangle square footage area, perimeter, and circle area for math and home projects. Free online calculator with step-by-step formula, worked examples, and FAQs on iLovesCalc." name="description"/>
-<meta content="index, follow, max-snippet:-1, max-image-preview:large" name="robots"/>
-<meta content="#2563eb" name="theme-color"/>
-<link href="../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
-<link href="../assets/favicon.svg" rel="apple-touch-icon"/>
-<link href="https://ilovescalc.com/calculators/area-volume-geometry-calculator" rel="canonical"/>
-<meta content="iLovesCalc" property="og:site_name"/>
-<meta content="website" property="og:type"/>
-<meta content="Area, Perimeter &amp; Circle Geometry Calculator — Free Online Calc | iLovesCalc" property="og:title"/>
-<meta content="Calculate rectangle square footage area, perimeter, and circle area for math and home projects. Free online calculator with step-by-step formula, worked examples, and FAQs on iLovesCalc." property="og:description"/>
-<meta content="https://ilovescalc.com/calculators/area-volume-geometry-calculator" property="og:url"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<meta content="Area, Perimeter &amp; Circle Geometry Calculator — Free Online Calc | iLovesCalc" name="twitter:title"/>
-<meta content="Calculate rectangle square footage area, perimeter, and circle area for math and home projects. Free online calculator with step-by-step formula, worked examples, and FAQs on iLovesCalc." name="twitter:description"/>
-<script src="https://cdn.tailwindcss.com"></script>
-<link href="../assets/css/style.css" rel="stylesheet"/>
-<script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: { extend: { fontFamily: { sans: ['Inter', 'sans-serif'], display: ['Plus Jakarta Sans', 'sans-serif'] } } }
-    }
-  </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "name": "Area, Perimeter & Circle Geometry Calculator",
-      "url": "https://ilovescalc.com/calculators/area-volume-geometry-calculator",
-      "applicationCategory": "MathApplication",
-      "operatingSystem": "All",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://ilovescalc.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Math Calculators",
-          "item": "https://ilovescalc.com/?category=Math"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Area, Perimeter & Circle Geometry Calculator",
-          "item": "https://ilovescalc.com/calculators/area-volume-geometry-calculator"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "How much extra flooring should I order for waste?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Add 10% overage to net room square footage for cuts and waste."
-          }
-        }
-      ]
-    }
-  ]
-}
-  </script>
-<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1837084044524189"></script><script defer="True" src="../assets/js/directory.js"></script></head>
-<body class="bg-[#F8FAFC] dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased min-h-screen flex flex-col selection:bg-blue-100 selection:text-blue-900 transition-colors duration-200"><header class="site-header"><div class="header-inner"><a aria-label="iLovesCalc home" class="brand" href="../index"><span aria-hidden="true" class="brand-mark">ic</span><span><span class="brand-name">iLoves<span>Calc</span></span><span class="brand-tag">&nbsp;Accurate Calculators. Clear Answers.</span></span></a><div class="header-search"><input aria-label="Search calculators" id="site-search" placeholder="Search calculators and tools…" type="search"/><div class="search-results" hidden="" id="site-search-results"></div></div><div class="header-actions"><a class="hide-mobile" href="../pages/about">About</a><a class="hide-mobile" href="../pages/contact">Contact</a><button aria-label="Toggle color theme" id="theme-toggle" type="button">◐</button></div></div></header><nav aria-label="Calculator categories" class="category-nav"><div class="category-nav-inner"><a class="category-pill" href="../categories/finance">Finance</a><a class="category-pill" href="../categories/math">Math</a><a class="category-pill" href="../categories/health">Health</a><a class="category-pill" href="../categories/love">Love</a><a class="category-pill" href="../categories/converters">Converters</a><a class="category-pill" href="../categories/other">Other</a><button aria-expanded="false" id="history-toggle" style="margin-left:auto;flex:none;border:1px solid var(--line);border-radius:999px;background:var(--surface);padding:7px 13px;color:var(--muted);font-size:12px;font-weight:800" type="button">History</button></div></nav><aside hidden="" id="history-panel" style="position:absolute;right:22px;top:110px;z-index:70;width:min(360px,calc(100% - 28px));padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface);box-shadow:var(--shadow)"><div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><strong>Recent calculations</strong><button id="history-clear" style="font-size:11px;color:var(--blue);font-weight:800" type="button">Clear history</button></div><div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div></aside>
-<div aria-live="polite" class="fixed bottom-4 right-4 left-4 sm:left-auto z-50 hidden transform transition-all duration-300 translate-y-4 opacity-0" id="toast" role="status">
-<div class="flex items-center gap-3 bg-slate-900 dark:bg-slate-800 text-white px-4 py-3 rounded-2xl shadow-xl border border-slate-700 text-sm font-medium">
-<svg class="w-5 h-5 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
-<span id="toast-message">Action completed</span>
-</div>
-</div>
-<div class="fixed inset-0 z-50 hidden" id="mobile-menu-drawer">
-<div class="absolute inset-0 bg-slate-900/50 backdrop-blur-xs" onclick="toggleMobileMenu()"></div>
-<div class="absolute right-0 top-0 bottom-0 w-72 bg-white dark:bg-slate-900 shadow-2xl border-l border-slate-200 dark:border-slate-800 p-5 flex flex-col justify-between overflow-y-auto">
-<div class="space-y-4">
-<div class="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-slate-800">
-<span class="font-display font-extrabold text-lg">iLoves<span class="text-blue-600">Calc</span></span>
-<button aria-label="Close Menu" class="p-1.5 rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800" onclick="toggleMobileMenu()" type="button">✕</button>
-</div>
-<nav class="space-y-1 text-sm font-semibold">
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../index">Calculator directory</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/math">Math</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/finance">Finance</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/health">Health</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/love">Love</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/converters">Converters</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/other">Other</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/about">About</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/contact">Contact</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/privacy-policy">Privacy Policy</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/terms-and-conditions">Terms of Use</a>
-</nav>
-</div>
-<div class="pt-4 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-400">Browser-based tools • No Sign-Up</div>
-</div>
-</div>
-<main class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 lg:px-8 pt-5 sm:pt-6 pb-16">
-<nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-5 flex-wrap">
-<a class="hover:text-blue-600 transition" href="../index">Home</a>
-<span>/</span>
-<a class="hover:text-blue-600 transition" href="../categories/math">Math Calculators</a>
-<span>/</span>
-<span class="font-semibold text-slate-800 dark:text-slate-200">Area, Perimeter &amp; Circle Geometry Calculator</span>
-</nav>
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-<div class="lg:col-span-8 space-y-6">
-<div id="calculator-interactive-slot"></div>
-<article class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 sm:p-8 shadow-2xs space-y-7">
-<div>
-<h2 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white mb-2">Formula &amp; How the Calculation Works</h2>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-3">Computes 2D surface area and boundary perimeter from length, width, or radius inputs.</p>
-<div class="p-4 rounded-2xl bg-slate-900 dark:bg-slate-950 text-blue-300 font-mono text-xs sm:text-sm overflow-x-auto border border-slate-800">Rectangle Area = L × W  |  Perimeter = 2(L + W)  |  Circle Area = πr²</div>
-<dl class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
-<div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
-<dt class="font-mono font-bold text-xs text-blue-600 dark:text-blue-400">L, W</dt>
-<dd class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">Length and width in feet, inches, or meters</dd>
-</div>
-<div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
-<dt class="font-mono font-bold text-xs text-blue-600 dark:text-blue-400">r</dt>
-<dd class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">Circle radius</dd>
-</div>
-</dl>
-</div>
-<div class="pt-5 border-t border-slate-100 dark:border-slate-800 space-y-3">
-<h2 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white">Real-World Worked Examples</h2>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-<div class="p-4 sm:p-5 rounded-2xl bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200/80 dark:border-blue-800/60">
-<h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">12 ft × 15 ft Room Flooring</h3>
-<p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 mt-1.5 leading-relaxed">Area = 180 sq ft of flooring; Perimeter = 54 linear feet of baseboard.</p>
-</div>
-<div class="p-4 sm:p-5 rounded-2xl bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200/80 dark:border-blue-800/60">
-<h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">Circular Patio with 10 ft Radius</h3>
-<p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 mt-1.5 leading-relaxed">Area = π × 10² = 314.16 sq ft.</p>
-</div>
-</div>
-</div>
-<div class="pt-5 border-t border-slate-100 dark:border-slate-800">
-<h2 class="font-display font-bold text-lg text-slate-900 dark:text-white mb-2">About the Area, Perimeter &amp; Circle Geometry Calculator</h2>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">Estimate room square footage, fencing, and geometry homework problems.</p>
-</div>
-<div class="pt-5 border-t border-slate-100 dark:border-slate-800">
-<h2 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white mb-3">Frequently Asked Questions (FAQ)</h2>
-<div class="space-y-2.5">
-<details class="group rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/40 p-4" open="">
-<summary class="font-semibold text-sm text-slate-900 dark:text-white cursor-pointer list-none flex items-center justify-between gap-2">
-<span>How much extra flooring should I order for waste?</span>
-<span class="text-blue-600 dark:text-blue-400 font-bold group-open:rotate-45 transition-transform">+</span>
-</summary>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-2.5 leading-relaxed">Add 10% overage to net room square footage for cuts and waste.</p>
-</details>
-</div>
-</div>
-</article>
-</div>
-<aside class="lg:col-span-4 space-y-5 lg:sticky lg:top-24">
-<div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 shadow-2xs">
-<div class="flex items-center justify-between mb-3 pb-2 border-b border-slate-100 dark:border-slate-800">
-<h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">📐 Math Calculators</h3>
-<span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-blue-50 dark:bg-blue-950 text-blue-700 dark:text-blue-300">8 Tools</span>
-</div>
-<div class="space-y-1.5">
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/exponent-power-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">⚡</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Exponent &amp; Power Calculator (xⁿ &amp; Roots Solver)</div>
-<div class="text-[10px] truncate text-slate-400">Calculate any base raised to an exponent (xⁿ), negative exponents, fractional roots, and scientific notation instantly.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/ratio-proportion-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">⚖️</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Ratio &amp; Proportion Calculator (A:B = C:D Solver)</div>
-<div class="text-[10px] truncate text-slate-400">Solve proportions (A : B = C : D), simplify ratios to lowest integer terms, and scale screen resolutions or recipes.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/percentage-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">%</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Percentage Calculator (3-in-1 Math Solver)</div>
-<div class="text-[10px] truncate text-slate-400">Calculate X% of Y and measure percentage increase or decrease between any two values.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/quadratic-equation-solver">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">📐</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Quadratic Equation Solver (ax² + bx + c = 0)</div>
-<div class="text-[10px] truncate text-slate-400">Solve any quadratic equation for real or complex roots, discriminant (Δ), and parabola vertex coordinates.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/standard-deviation-statistics-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">📉</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Mean, Median &amp; Standard Deviation Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Compute arithmetic mean, median, sample standard deviation, and sum from any list of numbers.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/lcm-gcd-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🔢</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">LCM &amp; GCD (GCF) Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Find the Least Common Multiple (LCM) and Greatest Common Factor/Divisor (GCF/GCD) using Euclid’s algorithm.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-blue-600 text-white border-blue-600 shadow-xs" href="../calculators/area-volume-geometry-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🧊</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Area, Perimeter &amp; Circle Geometry Calculator</div>
-<div class="text-[10px] truncate text-blue-100">Calculate rectangle square footage area, perimeter, and circle area for math and home projects.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-white">Active</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/random-number-generator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🎲</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Cryptographic Random Number Generator</div>
-<div class="text-[10px] truncate text-slate-400">Generate unbiased random integers within any Min–Max range powered by Web Crypto API.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-</div>
-</div>
-<div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 shadow-2xs">
-<h3 class="font-display font-bold text-xs uppercase tracking-wider text-slate-400 mb-3">Explore Other Categories</h3>
-<div class="flex flex-wrap gap-2">
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/finance">💵 Finance</a>
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/health">❤️ Health</a>
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/converters">🔄 Conversion</a>
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/other">🛠️ Utility</a>
-</div>
-</div>
-</aside>
-</div>
-</main>
-<div class="fixed inset-0 z-50 hidden" id="history-drawer">
-<div class="absolute inset-0 bg-slate-900/50 backdrop-blur-xs" onclick="toggleHistoryDrawer()"></div>
-<div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-white dark:bg-slate-900 shadow-2xl border-l border-slate-200 dark:border-slate-800 flex flex-col">
-<div class="p-5 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between">
-<div>
-<h3 class="font-display font-bold text-lg text-slate-900 dark:text-white">Saved Calculations</h3>
-<p class="text-xs text-slate-500">100% private in your browser's localStorage</p>
-</div>
-<button aria-label="Close Saved Calculations" class="p-2 rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800" onclick="toggleHistoryDrawer()" type="button">
-<svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
-</button>
-</div>
-<div class="flex-1 overflow-y-auto p-5 space-y-3" id="history-list"></div>
-<div class="p-4 border-t border-slate-100 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 flex justify-between items-center">
-<span class="text-xs text-slate-400">Stores up to 12 recent results</span>
-<button class="text-xs font-semibold text-rose-600 hover:text-rose-700" onclick="clearHistory()" type="button">Clear All</button>
-</div>
-</div>
-</div>
-<script src="../assets/js/calculators-data.js"></script>
-<script src="../assets/js/app.js"></script>
-<script>
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <title>Area, Perimeter &amp; Circle Geometry Calculator – Free Online Calc | iLovesCalc</title>
+    <meta content="Free US geometry calculator for square footage area, perimeter, diagonal, circle area, circumference, flooring waste overage, worked examples, and FAQs." name="description" />
+    <meta content="index,follow,max-image-preview:large" name="robots" />
+    <meta content="#2457d6" name="theme-color" />
+    <link href="https://ilovescalc.com/calculators/area-volume-geometry-calculator" rel="canonical" />
+    <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
+    <link href="../assets/css/style.css" rel="stylesheet" />
+    <link href="../assets/css/common.css" rel="stylesheet" />
+    <script defer="" src="../assets/js/directory.js"></script>
 
-    window.PAGE_TYPE = 'calculator';
-    window.ACTIVE_CATEGORY = "Math";
-    const CURRENT_CALC = {"slug": "area-volume-geometry-calculator", "name": "Area, Perimeter & Circle Geometry Calculator", "shortName": "Area & Geometry", "category": "Math", "icon": "🧊", "engine": "geometry", "desc": "Calculate rectangle square footage area, perimeter, and circle area for math and home projects.", "formula": "Rectangle Area = L × W  |  Perimeter = 2(L + W)  |  Circle Area = πr²", "formulaExplanation": "Computes 2D surface area and boundary perimeter from length, width, or radius inputs.", "formulaVars": [["L, W", "Length and width in feet, inches, or meters"], ["r", "Circle radius"]], "examples": [{"title": "12 ft × 15 ft Room Flooring", "text": "Area = 180 sq ft of flooring; Perimeter = 54 linear feet of baseboard."}, {"title": "Circular Patio with 10 ft Radius", "text": "Area = π × 10² = 314.16 sq ft."}], "seoGuide": "Estimate room square footage, fencing, and geometry homework problems.", "faqs": [{"q": "How much extra flooring should I order for waste?", "a": "Add 10% overage to net room square footage for cuts and waste."}]};
-    window.onCurrencyUpdated = function() { mountCalculatorEngine(CURRENT_CALC); };
-    window.addEventListener('DOMContentLoaded', () => { mountCalculatorEngine(CURRENT_CALC); });
+    <meta content="iLovesCalc" property="og:site_name" />
+    <meta content="website" property="og:type" />
+    <meta content="Area, Perimeter &amp; Circle Geometry Calculator" property="og:title" />
+    <meta content="Calculate rectangle square footage area, perimeter, and circle area for math and home projects." property="og:description" />
+    <meta content="https://ilovescalc.com/calculators/area-volume-geometry-calculator" property="og:url" />
+    <meta content="summary_large_image" name="twitter:card" />
 
-  </script>
-<footer class="site-footer"><div class="footer-inner"><div class="footer-top"><div><h3>iLovesCalc</h3><p>Free online calculators built to make everyday numbers easier to understand. Explore clear inputs, transparent formulas and practical explanations.</p></div><div><h3>Explore calculators</h3><div class="footer-links"><a href="../categories/math">Math calculators</a><a href="../categories/finance">Finance calculators</a><a href="../categories/health">Health calculators</a><a href="../categories/love">Love calculators</a><a href="../categories/converters">Unit converters</a><a href="../categories/other">Other tools</a></div></div><div><h3>About &amp; policies</h3><div class="footer-links"><a href="../pages/about">About iLovesCalc</a><a href="../pages/contact">Contact</a><a href="../pages/privacy-policy">Privacy Policy</a><a href="../pages/terms-and-conditions">Terms of Use</a><a href="../sitemap.xml">XML Sitemap</a></div></div></div><div class="footer-bottom"><span>© 2026 iLovesCalc. All rights reserved.</span><span>Results are informational estimates. Verify important decisions independently.</span></div></div></footer></body>
+    <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebApplication",
+              "name": "Area, Perimeter & Circle Geometry Calculator",
+              "applicationCategory": "MathApplication",
+              "operatingSystem": "Any",
+              "inLanguage": "en-US",
+              "url": "https://ilovescalc.com/calculators/area-volume-geometry-calculator",
+              "description": "Free online geometry calculator computing rectangle area, perimeter, diagonal, flooring overage, circle area, and circumference.",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ilovescalc.com/" },
+                { "@type": "ListItem", "position": 2, "name": "Math", "item": "https://ilovescalc.com/categories/math" },
+                { "@type": "ListItem", "position": 3, "name": "Area, Perimeter & Circle Geometry Calculator", "item": "https://ilovescalc.com/calculators/area-volume-geometry-calculator" }
+              ]
+            },
+            {
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "How much extra flooring should I order for waste?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Add 10% overage to net room square footage for standard cuts and waste, or 15% for diagonal layouts."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What is the difference between perimeter and circumference?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Perimeter is the total boundary of polygons such as rectangles, while circumference (2πr) is the boundary distance around a circle."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do you convert square feet to square yards or acres?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Divide square feet by 9 for square yards (carpet/mulch) and by 43,560 for acres (land parcels)."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Why is the rectangle diagonal helpful in construction?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Diagonal d = √(L² + W²) verifies square corners during framing, decking, and foundation layout."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+    </script>
+
+    <style>
+        .sc-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 336px;
+            gap: 24px;
+            align-items: start;
+            margin-bottom: 32px;
+        }
+
+        .sc-main-col {
+            min-width: 0;
+            font-size: 16px;
+            line-height: 1.65;
+        }
+
+        .gm-shell {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: var(--shadow);
+        }
+
+        .gm-top-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 14px;
+        }
+
+        .gm-presets {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .gm-preset-btn {
+            border: 1px solid var(--line);
+            background: var(--paper);
+            color: var(--ink);
+            border-radius: 999px;
+            padding: 6px 12px;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+            .gm-preset-btn:hover,
+            .gm-preset-btn.is-active {
+                background: var(--soft);
+                border-color: var(--blue);
+                color: var(--blue);
+            }
+
+        .gm-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .gm-sec-btn {
+            border: 1px solid var(--line);
+            background: var(--paper);
+            color: var(--ink);
+            border-radius: 10px;
+            padding: 8px 12px;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+            .gm-sec-btn:hover {
+                border-color: var(--blue);
+                color: var(--blue);
+            }
+
+        .gm-grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+        }
+
+        .gm-box {
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .gm-caption {
+            font-size: 11px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--blue);
+        }
+
+            .gm-caption.green {
+                color: var(--green);
+            }
+
+        .gm-inputs-2 {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px;
+        }
+
+        .gm-field label {
+            display: block;
+            font-size: 11px;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--muted);
+            margin-bottom: 4px;
+        }
+
+        .gm-field input {
+            width: 100%;
+            height: 42px;
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            background: var(--surface);
+            color: var(--ink);
+            padding: 0 12px;
+            font-size: 14px;
+            font-weight: 700;
+            font-variant-numeric: tabular-nums;
+        }
+
+            .gm-field input:focus {
+                border-color: var(--blue);
+                outline: none;
+            }
+
+        .gm-res-blue {
+            font-size: 16px;
+            font-weight: 800;
+            color: var(--blue);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .gm-res-green {
+            font-size: 16px;
+            font-weight: 800;
+            color: var(--green);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .gm-extra-strip {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 10px;
+            margin-top: 14px;
+        }
+
+        .gm-meta-card {
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 10px 12px;
+            font-size: 12px;
+            color: var(--muted);
+        }
+
+            .gm-meta-card strong {
+                display: block;
+                font-size: 14px;
+                color: var(--ink);
+                margin-top: 2px;
+                font-variant-numeric: tabular-nums;
+            }
+
+        .gm-formula-box {
+            background: #0f172a;
+            color: #bfdbfe;
+            border-radius: 14px;
+            padding: 14px 16px;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 13px;
+            overflow-x: auto;
+            margin: 10px 0 14px;
+        }
+
+        .gm-card {
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 14px 16px;
+        }
+
+            .gm-card strong {
+                display: block;
+                margin-bottom: 4px;
+                color: var(--ink);
+                font-size: 15px;
+            }
+
+            .gm-card p {
+                margin: 0;
+                font-size: 14px;
+                color: var(--muted);
+                line-height: 1.55;
+            }
+
+        .gm-table-wrap {
+            overflow-x: auto;
+            margin-top: 12px;
+        }
+
+        .gm-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+
+            .gm-table th,
+            .gm-table td {
+                padding: 9px 12px;
+                border-bottom: 1px solid var(--line);
+                text-align: left;
+            }
+
+            .gm-table th {
+                background: var(--paper);
+                color: var(--ink);
+                font-weight: 700;
+            }
+
+        .gm-faq-item {
+            border-top: 1px solid var(--line);
+            padding: 14px 0;
+        }
+
+            .gm-faq-item:first-of-type {
+                border-top: 0;
+                padding-top: 4px;
+            }
+
+            .gm-faq-item h3 {
+                margin: 0 0 6px;
+                font-size: 16px;
+                color: var(--ink);
+            }
+
+            .gm-faq-item p {
+                margin: 0;
+                font-size: 15px;
+                line-height: 1.6;
+                color: var(--muted);
+            }
+
+        @media (max-width: 960px) {
+            .sc-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .sc-sidebar {
+                position: static;
+            }
+        }
+
+        @media (max-width: 680px) {
+            .gm-grid-2,
+            .gm-inputs-2,
+            .gm-extra-strip {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+    <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1837084044524189"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a aria-label="iLovesCalc home" class="brand" href="../index">
+                <span aria-hidden="true" class="brand-mark">ic</span>
+                <span>
+                    <span class="brand-name">iLoves<span>Calc</span></span>
+                    <span class="brand-tag">Accurate Calculators. Clear Answers.</span>
+                </span>
+            </a>
+            <div class="header-search">
+                <input aria-label="Search calculators" id="site-search" placeholder="Search calculators (e.g., Mortgage, BMI, APR)…" type="search" />
+                <div class="search-results" hidden="" id="site-search-results" role="listbox"></div>
+            </div>
+            <div class="header-actions">
+                <button aria-expanded="false" id="history-toggle" type="button">History</button>
+            </div>
+        </div>
+    </header>
+
+    <nav aria-label="Calculator categories" class="category-nav">
+        <div class="category-nav-inner">
+            <a class="category-pill" href="../categories/finance">Finance</a>
+            <a class="category-pill is-active" href="../categories/math">Math</a>
+            <a class="category-pill" href="../categories/health">Health</a>
+            <a class="category-pill" href="../categories/love">Love</a>
+            <a class="category-pill" href="../categories/converters">Converters</a>
+            <a class="category-pill" href="../categories/other">Other</a>
+        </div>
+    </nav>
+
+    <aside hidden="" id="history-panel" aria-label="Recent calculations">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+            <strong>Recent calculations</strong>
+            <button id="history-clear" type="button">Clear history</button>
+        </div>
+        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div>
+    </aside>
+
+    <main id="main-content" class="container">
+        <section class="page-hero">
+            <nav class="breadcrumbs" aria-label="Breadcrumb">
+                <a href="/">Home</a> <span aria-hidden="true">/</span>
+                <a href="../categories/math">Math</a> <span aria-hidden="true">/</span>
+                <span aria-current="page">Area, Perimeter &amp; Circle Calculator</span>
+            </nav>
+            <h1>Area, Perimeter &amp; Circle Geometry Calculator</h1>
+            <p>Find rectangle square footage, perimeter, diagonal, 10% flooring waste, circle area, and circumference for U.S. math and home improvement projects.</p>
+        </section>
+
+        <div class="sc-layout">
+            <div class="sc-main-col">
+                <section aria-label="Interactive Geometry Calculator" class="gm-shell" style="margin-bottom:20px;">
+                    <div class="gm-top-bar">
+                        <div class="gm-presets" role="group" aria-label="Quick room and yard presets">
+                            <button type="button" class="gm-preset-btn is-active" data-l="15" data-w="12" data-r="10">15×12 Room</button>
+                            <button type="button" class="gm-preset-btn" data-l="40" data-w="20" data-r="6">40×20 Yard</button>
+                            <button type="button" class="gm-preset-btn" data-l="24" data-w="24" data-r="8">24×24 Garage</button>
+                            <button type="button" class="gm-preset-btn" data-l="10" data-w="8" data-r="12">10×8 Deck</button>
+                        </div>
+                        <div class="gm-actions">
+                            <button type="button" id="gm-swap" class="gm-sec-btn" aria-label="Swap length and width">Swap L ↔ W</button>
+                            <button type="button" id="gm-copy" class="btn-primary" style="height:34px;padding:0 14px;font-size:12px;">Copy Results</button>
+                        </div>
+                    </div>
+
+                    <div id="engine-error" role="alert" style="display:none;margin-bottom:12px;padding:10px 12px;border-radius:10px;background:#fef2f2;border:1px solid #fecaca;color:#b91c1c;font-size:12px;font-weight:700;"></div>
+
+                    <div id="calculator-interactive-slot"></div>
+                </section>
+
+                <section class="content-panel" style="margin-bottom:20px;">
+                    <h2>Formulas &amp; U.S. Project Conversions</h2>
+                    <p>Use rectangle area and perimeter for flooring, drywall, and fencing; use circle area and circumference for round patios, fire pits, and tables.</p>
+                    <div class="gm-formula-box">
+                        <strong>Rectangle:</strong> Area = L × W, Perimeter = 2(L + W), Diagonal = √(L² + W²) &nbsp;|&nbsp; <strong>Circle:</strong> Area = πr², Circumference = 2πr
+                    </div>
+
+                    <div class="gm-table-wrap">
+                        <table class="gm-table">
+                            <thead>
+                                <tr><th>Project Estimate</th><th>Formula</th><th>U.S. Rule of Thumb</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td><strong>Hardwood / Tile Order</strong></td><td>Area × 1.10</td><td>Add 10% for cuts &amp; waste (15% for diagonal)</td></tr>
+                                <tr><td><strong>Carpet / Mulch</strong></td><td>Area ÷ 9</td><td>Convert sq ft to sq yd</td></tr>
+                                <tr><td><strong>Baseboard / Fencing</strong></td><td>2 × (L + W)</td><td>Subtract door or gate openings</td></tr>
+                                <tr><td><strong>Land Size in Acres</strong></td><td>Area ÷ 43,560</td><td>Standard U.S. acre conversion</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section class="content-panel" style="margin-bottom:20px;">
+                    <h2>Real-World Examples</h2>
+                    <div class="gm-grid-2">
+                        <div class="gm-card">
+                            <h3>12 ft × 15 ft Room Flooring</h3>
+                            <p>Area = <strong>180 sq ft</strong>, Perimeter = <strong>54 linear ft</strong>, with 10% extra = <strong>198 sq ft</strong> to order.</p>
+                        </div>
+                        <div class="gm-card">
+                            <h3>Circular Patio (r = 10 ft)</h3>
+                            <p>Area = π × 10² = <strong>314.16 sq ft</strong>; Circumference = <strong>62.83 ft</strong> around the edge.</p>
+                        </div>
+                        <div class="gm-card">
+                            <h3>Squaring a Deck Frame</h3>
+                            <p>Measuring the diagonal <strong>√(L² + W²)</strong> confirms your corners are true 90° angles before fastening joists.</p>
+                        </div>
+                        <div class="gm-card">
+                            <h3>Converting to Square Yards</h3>
+                            <p>Divide <strong>180 sq ft</strong> by <strong>9</strong> to get <strong>20 sq yd</strong> when ordering carpet or bulk materials.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="content-panel" aria-labelledby="gm-faq-heading">
+                    <h2 id="gm-faq-heading">Frequently Asked Questions</h2>
+                    <div class="gm-faq-item">
+                        <h3>How much extra flooring should I order for waste?</h3>
+                        <p>Add <strong>10% extra</strong> to your room's net square footage for standard layouts, or <strong>15%</strong> for diagonal patterns and rooms with lots of corners.</p>
+                    </div>
+                    <div class="gm-faq-item">
+                        <h3>What is the difference between perimeter and circumference?</h3>
+                        <p>Perimeter is the distance around straight-sided shapes like rectangles, while circumference (<strong>2πr</strong>) is the distance around a circle.</p>
+                    </div>
+                    <div class="gm-faq-item">
+                        <h3>How do you convert square feet to square yards or acres?</h3>
+                        <p>Divide square feet by <strong>9</strong> for square yards (carpet or mulch) and by <strong>43,560</strong> for acres (land parcels).</p>
+                    </div>
+                    <div class="gm-faq-item">
+                        <h3>Why is the rectangle diagonal useful in construction?</h3>
+                        <p>Checking both diagonals with <strong>d = √(L² + W²)</strong> is the fastest way to make sure a deck, shed, or foundation is perfectly square.</p>
+                    </div>
+                </section>
+            </div>
+
+            <aside class="sc-sidebar" aria-label="Related math calculators">
+                <div class="sc-ad-wrap" data-ad-slot="sidebar-top" aria-label="Advertisement">
+                    <span class="sc-ad-label">Advertisement</span>
+                </div>
+
+                <section class="sc-rel-box" aria-label="Related Math Calculators">
+                    <div class="sc-rel-header">Related Math Calculators</div>
+                    <div class="sc-rel-grid">
+                        <a href="./scientific-calculator" title="Scientific Calculator">Scientific Calc</a>
+                        <a href="./basic-calculator" title="Basic Calculator">Basic Calc</a>
+                        <a href="./exponent-power-calculator" title="Exponent &amp; Power">Exponent (xⁿ)</a>
+                        <a href="./ratio-proportion-calculator" title="Ratio &amp; Proportion">Ratio Solver</a>
+                        <a href="./quadratic-equation-solver" title="Quadratic Solver">Quadratic</a>
+                        <a href="./percentage-calculator" title="Percentage Calculator">Percentage</a>
+                        <a href="./standard-deviation-statistics-calculator" title="Statistics">Statistics</a>
+                        <a href="./lcm-gcd-calculator" title="LCM &amp; GCD">LCM &amp; GCD</a>
+                        <a href="./random-number-generator" title="Random Generator">Random Gen</a>
+                        <a href="../categories/math" title="All Math Calculators">More Math →</a>
+                    </div>
+                    <div class="sc-rel-footer">
+                        <a href="../categories/finance">Finance</a> |
+                        <a href="../categories/health">Health</a> |
+                        <a href="../categories/math">Math</a> |
+                        <a href="../categories/converters">Converters</a> |
+                        <a href="../categories/love">Love</a> |
+                        <a href="../categories/other">Other</a>
+                    </div>
+                </section>
+            </aside>
+        </div>
+    </main>
+
+    <script src="../assets/js/calculators-data.js"></script>
+    <script src="../assets/js/app.js"></script>
+    <script defer="" src="../assets/js/special-tools.js"></script>
+    <script>
+                window.PAGE_TYPE = 'calculator';
+                window.ACTIVE_CATEGORY = 'Math';
+
+                (function () {
+                  const HISTORY_KEY_V1 = 'ilovescalc_history_v1';
+                  const HISTORY_KEY_V2 = 'ilovescalc_history_v2';
+
+                  function saveHistory(summaryText) {
+                    try {
+                      const v1 = JSON.parse(localStorage.getItem(HISTORY_KEY_V1) || '[]');
+                      if (v1[0] !== summaryText) {
+                        v1.unshift(summaryText);
+                        localStorage.setItem(HISTORY_KEY_V1, JSON.stringify(v1.slice(0, 10)));
+                      }
+                      const v2 = JSON.parse(localStorage.getItem(HISTORY_KEY_V2) || '[]');
+                      v2.unshift({
+                        tool: 'Area, Perimeter & Circle Geometry Calculator',
+                        summary: summaryText,
+                        time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
+                      });
+                      localStorage.setItem(HISTORY_KEY_V2, JSON.stringify(v2.slice(0, 10)));
+                    } catch (e) {}
+                  }
+
+                  function renderGeometryShell() {
+                    const slot = document.getElementById('calculator-interactive-slot');
+                    if (!slot) return;
+                    slot.innerHTML = `
+                      <div class="gm-grid-2">
+                        <div class="gm-box">
+                          <span class="gm-caption">Rectangle (L × W)</span>
+                          <div class="gm-inputs-2">
+                            <div class="gm-field"><label for="geo-l">Length (L)</label><input type="number" id="geo-l" value="15" step="any" /></div>
+                            <div class="gm-field"><label for="geo-w">Width (W)</label><input type="number" id="geo-w" value="12" step="any" /></div>
+                          </div>
+                          <div id="geo-rect" data-primary-result class="gm-res-blue">Area: 180 · Perimeter: 54</div>
+                        </div>
+                        <div class="gm-box">
+                          <span class="gm-caption green">Circle (Radius r)</span>
+                          <div class="gm-field"><label for="geo-r">Radius (r)</label><input type="number" id="geo-r" value="10" step="any" /></div>
+                          <div id="geo-circ" class="gm-res-green">Area: 314.16</div>
+                        </div>
+                      </div>
+
+                      <div class="gm-extra-strip">
+                        <div class="gm-meta-card"><span>Flooring Order (+10% Waste)</span><strong id="geo-waste">198.00 sq ft</strong></div>
+                        <div class="gm-meta-card"><span>Diagonal (√L²+W²)</span><strong id="geo-diag">19.21</strong></div>
+                        <div class="gm-meta-card"><span>Circle Circumference (2πr)</span><strong id="geo-circum">62.83</strong></div>
+                      </div>
+                    `;
+
+                    const lEl = document.getElementById('geo-l');
+                    const wEl = document.getElementById('geo-w');
+                    const rEl = document.getElementById('geo-r');
+                    const errEl = document.getElementById('engine-error');
+
+                    function updateExtras() {
+                      const l = parseFloat(lEl.value);
+                      const w = parseFloat(wEl.value);
+                      const r = parseFloat(rEl.value);
+                      const wasteEl = document.getElementById('geo-waste');
+                      const diagEl = document.getElementById('geo-diag');
+                      const circumEl = document.getElementById('geo-circum');
+                      if (wasteEl && diagEl) {
+                        if (Number.isFinite(l) && Number.isFinite(w) && l >= 0 && w >= 0) {
+                          const area = l * w;
+                          wasteEl.textContent = `${(area * 1.1).toFixed(2)} sq ft`;
+                          diagEl.textContent = Math.hypot(l, w).toFixed(2);
+                        } else {
+                          wasteEl.textContent = '—';
+                          diagEl.textContent = '—';
+                        }
+                      }
+                      if (circumEl) {
+                        circumEl.textContent = (Number.isFinite(r) && r >= 0)
+                          ? (2 * Math.PI * r).toFixed(2)
+                          : '—';
+                      }
+                    }
+
+                    function syncErrorVisibility() {
+                      if (!errEl) return;
+                      errEl.style.display = errEl.textContent.trim() ? 'block' : 'none';
+                    }
+
+                    function computeAndRecord(record) {
+                      if (typeof runGeo === 'function') runGeo();
+                      updateExtras();
+                      syncErrorVisibility();
+                      if (record && errEl && !errEl.textContent.trim()) {
+                        const rect = document.getElementById('geo-rect')?.textContent || '';
+                        const circ = document.getElementById('geo-circ')?.textContent || '';
+                        if (rect) saveHistory(`${rect} · Circle ${circ}`);
+                      }
+                    }
+
+                    [lEl, wEl, rEl].forEach((el) => el.addEventListener('input', () => computeAndRecord(true)));
+                    computeAndRecord(false);
+
+                    document.querySelectorAll('.gm-preset-btn').forEach((btn) => {
+                      btn.addEventListener('click', () => {
+                        document.querySelectorAll('.gm-preset-btn').forEach((b) => b.classList.remove('is-active'));
+                        btn.classList.add('is-active');
+                        lEl.value = btn.dataset.l;
+                        wEl.value = btn.dataset.w;
+                        rEl.value = btn.dataset.r;
+                        computeAndRecord(true);
+                      });
+                    });
+
+                    document.getElementById('gm-swap')?.addEventListener('click', () => {
+                      const tmp = lEl.value;
+                      lEl.value = wEl.value;
+                      wEl.value = tmp;
+                      computeAndRecord(true);
+                    });
+
+                    document.getElementById('gm-copy')?.addEventListener('click', () => {
+                      const text = [
+                        document.getElementById('geo-rect')?.textContent || '',
+                        `+10% Waste: ${document.getElementById('geo-waste')?.textContent || ''}`,
+                        `Diagonal: ${document.getElementById('geo-diag')?.textContent || ''}`,
+                        `Circle: ${document.getElementById('geo-circ')?.textContent || ''} · Circumference: ${document.getElementById('geo-circum')?.textContent || ''}`
+                      ].join(' | ');
+                      if (!navigator.clipboard) return;
+                      navigator.clipboard.writeText(text).then(() => {
+                        const copyBtn = document.getElementById('gm-copy');
+                        if (!copyBtn) return;
+                        const prev = copyBtn.textContent;
+                        copyBtn.textContent = 'Copied!';
+                        setTimeout(() => { copyBtn.textContent = prev; }, 1200);
+                      }).catch(() => {});
+                    });
+                  }
+
+                  if (document.readyState === 'loading') {
+                    document.addEventListener('DOMContentLoaded', renderGeometryShell);
+                  } else {
+                    renderGeometryShell();
+                  }
+                })();
+    </script>
+
+    <footer class="ilc-footer" aria-label="Site footer">
+        <div class="ilc-footer-inner">
+            <div class="ilc-footer-grid">
+                <div>
+                    <a class="ilc-footer-brand" href="../index">
+                        <span class="ilc-footer-mark" aria-hidden="true">ic</span>
+                        <span>
+                            <span class="ilc-footer-title">iLoves<span>Calc</span></span><br />
+                            <span class="ilc-footer-sub">Accurate Calculators. Clear Answers.</span>
+                        </span>
+                    </a>
+                    <p class="ilc-footer-desc">Free, fast, and easy-to-use online calculators for your everyday needs.</p>
+                    <div class="ilc-footer-badge">
+                        <span class="us-flag">US</span>
+                        <span>Supports USD ($) &amp; U.S. Customary Units</span>
+                    </div>
+                </div>
+
+                <div>
+                    <h3>Popular U.S. Tools</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="./mortgage-loan-calculator">Mortgage Calculator</a></li>
+                        <li><a href="./auto-loan-calculator">Auto Loan / APR</a></li>
+                        <li><a href="./401k-compound-interest-calculator">Compound Interest</a></li>
+                        <li><a href="./bmi-calculator">BMI Calculator</a></li>
+                        <li><a href="./percentage-calculator">Percentage Calculator</a></li>
+                        <li><a href="../categories/converters">Unit Converter</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>Explore Categories</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="../categories/math">Math</a></li>
+                        <li><a href="../categories/finance">Finance</a></li>
+                        <li><a href="../categories/health">Health</a></li>
+                        <li><a href="../categories/converters">Converters</a></li>
+                        <li><a href="../categories/love">Love</a></li>
+                        <li><a href="../categories/other">Other Tools</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>About &amp; Policies</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="../pages/about">About iLovesCalc</a></li>
+                        <li><a href="../pages/contact">Contact Us</a></li>
+                        <li><a href="../pages/privacy-policy">Privacy Policy</a></li>
+                        <li><a href="../pages/terms-and-conditions">Terms of Use</a></li>
+                        <li><a href="../sitemap.xml">XML Sitemap</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="ilc-footer-bottom">
+                <span>© 2026 iLovesCalc. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+</body>
 </html>

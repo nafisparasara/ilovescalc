@@ -1,366 +1,1508 @@
 <!DOCTYPE html>
-
-<html data-site-root="../" class="scroll-smooth" lang="en">
+<html data-site-root="../" lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Mortgage &amp; Loan Payment Calculator — Free Online Calc | iLovesCalc</title>
-<meta content="Calculate monthly US mortgage principal &amp; interest (P&amp;I), total interest paid, amortization curve, and extra payment savings. Free online calculator with step-by-step formula, worked examples, and FAQs on iLovesCalc." name="description"/>
-<meta content="index, follow, max-snippet:-1, max-image-preview:large" name="robots"/>
-<meta content="#2563eb" name="theme-color"/>
-<link href="../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
-<link href="../assets/favicon.svg" rel="apple-touch-icon"/>
-<link href="https://ilovescalc.com/calculators/mortgage-loan-calculator" rel="canonical"/>
-<meta content="iLovesCalc" property="og:site_name"/>
-<meta content="website" property="og:type"/>
-<meta content="Mortgage &amp; Loan Payment Calculator — Free Online Calc | iLovesCalc" property="og:title"/>
-<meta content="Calculate monthly US mortgage principal &amp; interest (P&amp;I), total interest paid, amortization curve, and extra payment savings. Free online calculator with step-by-step formula, worked examples, and FAQs on iLovesCalc." property="og:description"/>
-<meta content="https://ilovescalc.com/calculators/mortgage-loan-calculator" property="og:url"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<meta content="Mortgage &amp; Loan Payment Calculator — Free Online Calc | iLovesCalc" name="twitter:title"/>
-<meta content="Calculate monthly US mortgage principal &amp; interest (P&amp;I), total interest paid, amortization curve, and extra payment savings. Free online calculator with step-by-step formula, worked examples, and FAQs on iLovesCalc." name="twitter:description"/>
-<script src="https://cdn.tailwindcss.com"></script>
-<link href="../assets/css/style.css" rel="stylesheet"/>
-<script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: { extend: { fontFamily: { sans: ['Inter', 'sans-serif'], display: ['Plus Jakarta Sans', 'sans-serif'] } } }
-    }
-  </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "name": "Mortgage & Loan Payment Calculator",
-      "url": "https://ilovescalc.com/calculators/mortgage-loan-calculator",
-      "applicationCategory": "FinanceApplication",
-      "operatingSystem": "All",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://ilovescalc.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Finance Calculators",
-          "item": "https://ilovescalc.com/?category=Finance"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Mortgage & Loan Payment Calculator",
-          "item": "https://ilovescalc.com/calculators/mortgage-loan-calculator"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "How do extra monthly principal payments reduce mortgage interest?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Every extra dollar paid toward principal directly lowers your remaining loan balance, reducing the interest accrued in all subsequent months."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is PITI in a US mortgage payment?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "PITI stands for Principal, Interest, Property Taxes, and Homeowners Insurance. This calculator computes exact Principal & Interest (P&I)."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Should I choose a 15-year or 30-year fixed mortgage?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A 15-year mortgage typically carries a 0.50%–0.75% lower APR and cuts total interest by more than half, while a 30-year loan keeps required monthly payments lower."
-          }
-        }
-      ]
-    }
-  ]
-}
-  </script>
-<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1837084044524189"></script><script defer="True" src="../assets/js/directory.js"></script></head>
-<body class="bg-[#F8FAFC] dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased min-h-screen flex flex-col selection:bg-blue-100 selection:text-blue-900 transition-colors duration-200"><header class="site-header"><div class="header-inner"><a aria-label="iLovesCalc home" class="brand" href="../index"><span aria-hidden="true" class="brand-mark">ic</span><span><span class="brand-name">iLoves<span>Calc</span></span><span class="brand-tag">&nbsp;Accurate Calculators. Clear Answers.</span></span></a><div class="header-search"><input aria-label="Search calculators" id="site-search" placeholder="Search calculators and tools…" type="search"/><div class="search-results" hidden="" id="site-search-results"></div></div><div class="header-actions"><a class="hide-mobile" href="../pages/about">About</a><a class="hide-mobile" href="../pages/contact">Contact</a><button aria-label="Toggle color theme" id="theme-toggle" type="button">◐</button></div></div></header><nav aria-label="Calculator categories" class="category-nav"><div class="category-nav-inner"><a class="category-pill" href="../categories/finance">Finance</a><a class="category-pill" href="../categories/math">Math</a><a class="category-pill" href="../categories/health">Health</a><a class="category-pill" href="../categories/love">Love</a><a class="category-pill" href="../categories/converters">Converters</a><a class="category-pill" href="../categories/other">Other</a><button aria-expanded="false" id="history-toggle" style="margin-left:auto;flex:none;border:1px solid var(--line);border-radius:999px;background:var(--surface);padding:7px 13px;color:var(--muted);font-size:12px;font-weight:800" type="button">History</button></div></nav><aside hidden="" id="history-panel" style="position:absolute;right:22px;top:110px;z-index:70;width:min(360px,calc(100% - 28px));padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface);box-shadow:var(--shadow)"><div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><strong>Recent calculations</strong><button id="history-clear" style="font-size:11px;color:var(--blue);font-weight:800" type="button">Clear history</button></div><div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div></aside>
-<div aria-live="polite" class="fixed bottom-4 right-4 left-4 sm:left-auto z-50 hidden transform transition-all duration-300 translate-y-4 opacity-0" id="toast" role="status">
-<div class="flex items-center gap-3 bg-slate-900 dark:bg-slate-800 text-white px-4 py-3 rounded-2xl shadow-xl border border-slate-700 text-sm font-medium">
-<svg class="w-5 h-5 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
-<span id="toast-message">Action completed</span>
-</div>
-</div>
-<div class="fixed inset-0 z-50 hidden" id="mobile-menu-drawer">
-<div class="absolute inset-0 bg-slate-900/50 backdrop-blur-xs" onclick="toggleMobileMenu()"></div>
-<div class="absolute right-0 top-0 bottom-0 w-72 bg-white dark:bg-slate-900 shadow-2xl border-l border-slate-200 dark:border-slate-800 p-5 flex flex-col justify-between overflow-y-auto">
-<div class="space-y-4">
-<div class="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-slate-800">
-<span class="font-display font-extrabold text-lg">iLoves<span class="text-blue-600">Calc</span></span>
-<button aria-label="Close Menu" class="p-1.5 rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800" onclick="toggleMobileMenu()" type="button">✕</button>
-</div>
-<nav class="space-y-1 text-sm font-semibold">
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../index">Calculator directory</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/math">Math</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/finance">Finance</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/health">Health</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/love">Love</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/converters">Converters</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/other">Other</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/about">About</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/contact">Contact</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/privacy-policy">Privacy Policy</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/terms-and-conditions">Terms of Use</a>
-</nav>
-</div>
-<div class="pt-4 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-400">Browser-based tools • No Sign-Up</div>
-</div>
-</div>
-<main class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 lg:px-8 pt-5 sm:pt-6 pb-16">
-<nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-5 flex-wrap">
-<a class="hover:text-blue-600 transition" href="../index">Home</a>
-<span>/</span>
-<a class="hover:text-blue-600 transition" href="../categories/finance">Finance Calculators</a>
-<span>/</span>
-<span class="font-semibold text-slate-800 dark:text-slate-200">Mortgage &amp; Loan Payment Calculator</span>
-</nav>
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-<div class="lg:col-span-8 space-y-6">
-<div id="calculator-interactive-slot"></div>
-<article class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 sm:p-8 shadow-2xs space-y-7">
-<div>
-<h2 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white mb-2">Formula &amp; How the Calculation Works</h2>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-3">Your monthly payment (M) spreads the principal loan amount (P) and monthly compounded interest rate (r = APR ÷ 12) evenly across total monthly payments (n = Years × 12). Any extra monthly payment goes 100% toward reducing principal, shrinking future interest.</p>
-<div class="p-4 rounded-2xl bg-slate-900 dark:bg-slate-950 text-blue-300 font-mono text-xs sm:text-sm overflow-x-auto border border-slate-800">M = P × [ r(1 + r)^n ] / [ (1 + r)^n − 1 ]</div>
-<dl class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
-<div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
-<dt class="font-mono font-bold text-xs text-blue-600 dark:text-blue-400">M</dt>
-<dd class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">Monthly principal &amp; interest mortgage payment</dd>
-</div>
-<div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
-<dt class="font-mono font-bold text-xs text-blue-600 dark:text-blue-400">P</dt>
-<dd class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">Principal loan amount borrowed after down payment</dd>
-</div>
-<div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
-<dt class="font-mono font-bold text-xs text-blue-600 dark:text-blue-400">r</dt>
-<dd class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">Monthly periodic interest rate (Annual APR ÷ 12 ÷ 100)</dd>
-</div>
-<div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
-<dt class="font-mono font-bold text-xs text-blue-600 dark:text-blue-400">n</dt>
-<dd class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">Total number of monthly payments (Loan Years × 12)</dd>
-</div>
-</dl>
-</div>
-<div class="pt-5 border-t border-slate-100 dark:border-slate-800 space-y-3">
-<h2 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white">Real-World Worked Examples</h2>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-<div class="p-4 sm:p-5 rounded-2xl bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200/80 dark:border-blue-800/60">
-<h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">$400,000 30-Year Fixed US Mortgage at 6.50% APR</h3>
-<p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 mt-1.5 leading-relaxed">Buying a $500,000 home with 20% down ($100,000) leaves a $400,000 principal at 6.50% APR over 30 years (360 months). Monthly P&amp;I is $2,528.27 with $510,178 in total interest.</p>
-</div>
-<div class="p-4 sm:p-5 rounded-2xl bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200/80 dark:border-blue-800/60">
-<h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">Impact of Adding $200/Month Extra Principal</h3>
-<p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 mt-1.5 leading-relaxed">Adding $200/month extra toward principal on the same $400,000 loan cuts over 5.5 years (67 months) off the term and saves approximately $111,900 in interest.</p>
-</div>
-</div>
-</div>
-<div class="pt-5 border-t border-slate-100 dark:border-slate-800">
-<h2 class="font-display font-bold text-lg text-slate-900 dark:text-white mb-2">About the Mortgage &amp; Loan Payment Calculator</h2>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">In the United States, standard 15-year and 30-year fixed-rate mortgages amortize monthly. Modeling extra monthly principal payments with iLovesCalc helps homebuyers compare loan terms and visualize equity growth before locking a rate.</p>
-</div>
-<div class="pt-5 border-t border-slate-100 dark:border-slate-800">
-<h2 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white mb-3">Frequently Asked Questions (FAQ)</h2>
-<div class="space-y-2.5">
-<details class="group rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/40 p-4" open="">
-<summary class="font-semibold text-sm text-slate-900 dark:text-white cursor-pointer list-none flex items-center justify-between gap-2">
-<span>How do extra monthly principal payments reduce mortgage interest?</span>
-<span class="text-blue-600 dark:text-blue-400 font-bold group-open:rotate-45 transition-transform">+</span>
-</summary>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-2.5 leading-relaxed">Every extra dollar paid toward principal directly lowers your remaining loan balance, reducing the interest accrued in all subsequent months.</p>
-</details>
-<details class="group rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/40 p-4">
-<summary class="font-semibold text-sm text-slate-900 dark:text-white cursor-pointer list-none flex items-center justify-between gap-2">
-<span>What is PITI in a US mortgage payment?</span>
-<span class="text-blue-600 dark:text-blue-400 font-bold group-open:rotate-45 transition-transform">+</span>
-</summary>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-2.5 leading-relaxed">PITI stands for Principal, Interest, Property Taxes, and Homeowners Insurance. This calculator computes exact Principal &amp; Interest (P&amp;I).</p>
-</details>
-<details class="group rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/40 p-4">
-<summary class="font-semibold text-sm text-slate-900 dark:text-white cursor-pointer list-none flex items-center justify-between gap-2">
-<span>Should I choose a 15-year or 30-year fixed mortgage?</span>
-<span class="text-blue-600 dark:text-blue-400 font-bold group-open:rotate-45 transition-transform">+</span>
-</summary>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-2.5 leading-relaxed">A 15-year mortgage typically carries a 0.50%–0.75% lower APR and cuts total interest by more than half, while a 30-year loan keeps required monthly payments lower.</p>
-</details>
-</div>
-</div>
-</article>
-</div>
-<aside class="lg:col-span-4 space-y-5 lg:sticky lg:top-24">
-<div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 shadow-2xs">
-<div class="flex items-center justify-between mb-3 pb-2 border-b border-slate-100 dark:border-slate-800">
-<h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">💵 Finance Calculators</h3>
-<span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-blue-50 dark:bg-blue-950 text-blue-700 dark:text-blue-300">10 Tools</span>
-</div>
-<div class="space-y-1.5">
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-blue-600 text-white border-blue-600 shadow-xs" href="../calculators/mortgage-loan-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🏠</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Mortgage &amp; Loan Payment Calculator</div>
-<div class="text-[10px] truncate text-blue-100">Calculate monthly US mortgage principal &amp; interest (P&amp;I), total interest paid, amortization curve, and extra payment savings.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-white">Active</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/401k-compound-interest-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">📈</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">401(k) &amp; Compound Interest Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Forecast long-term US 401(k), Roth IRA, and index fund wealth with monthly contributions, annual step-up raises, and compound growth charts.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/us-federal-income-tax-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🏛️</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">US Federal Income Tax &amp; Take-Home Pay Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate progressive US Federal income tax brackets, FICA payroll taxes (Social Security &amp; Medicare), effective tax rate, and net take-home pay.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/auto-loan-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🚗</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Auto Loan Monthly Payment Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Estimate monthly car loan payments, total interest, and payoff timeline across 36, 48, 60, or 72-month financing terms.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/credit-card-payoff-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">💳</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Credit Card Debt Payoff Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate months to become debt-free and total interest saved when paying off high-APR credit card balances.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/savings-goal-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🏦</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">High-Yield Savings &amp; Emergency Fund Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate how quickly monthly deposits grow in an FDIC-insured High-Yield Savings Account (HYSA).</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/sales-tax-gst-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🧾</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Sales Tax &amp; Reverse VAT/GST Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate US state/local sales tax additions or reverse-extract pre-tax subtotal from any total receipt.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/discount-sale-price-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🏷️</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Discount &amp; Retail Markdown Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate final sale price and exact dollar savings on retail markdowns and promo codes.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/roi-investment-return-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">📊</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">ROI (Return on Investment) &amp; CAGR Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Measure total percentage Return on Investment (ROI) and net dollar profit or loss.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/simple-interest-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">💵</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Simple Interest &amp; Treasury Note Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Compute non-compounding simple interest for short-term notes, bridge loans, and Treasury bills.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-</div>
-</div>
-<div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 shadow-2xs">
-<h3 class="font-display font-bold text-xs uppercase tracking-wider text-slate-400 mb-3">Explore Other Categories</h3>
-<div class="flex flex-wrap gap-2">
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/math">📐 Math</a>
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/health">❤️ Health</a>
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/converters">🔄 Conversion</a>
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/other">🛠️ Utility</a>
-</div>
-</div>
-</aside>
-</div>
-</main>
-<div class="fixed inset-0 z-50 hidden" id="history-drawer">
-<div class="absolute inset-0 bg-slate-900/50 backdrop-blur-xs" onclick="toggleHistoryDrawer()"></div>
-<div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-white dark:bg-slate-900 shadow-2xl border-l border-slate-200 dark:border-slate-800 flex flex-col">
-<div class="p-5 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between">
-<div>
-<h3 class="font-display font-bold text-lg text-slate-900 dark:text-white">Saved Calculations</h3>
-<p class="text-xs text-slate-500">100% private in your browser's localStorage</p>
-</div>
-<button aria-label="Close Saved Calculations" class="p-2 rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800" onclick="toggleHistoryDrawer()" type="button">
-<svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
-</button>
-</div>
-<div class="flex-1 overflow-y-auto p-5 space-y-3" id="history-list"></div>
-<div class="p-4 border-t border-slate-100 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 flex justify-between items-center">
-<span class="text-xs text-slate-400">Stores up to 12 recent results</span>
-<button class="text-xs font-semibold text-rose-600 hover:text-rose-700" onclick="clearHistory()" type="button">Clear All</button>
-</div>
-</div>
-</div>
-<script src="../assets/js/calculators-data.js"></script>
-<script src="../assets/js/app.js"></script>
-<script>
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <title>US Mortgage &amp; Loan Payment Calculator with Charts, PITI, PMI &amp; Amortization | iLovesCalc</title>
+    <meta content="Free US mortgage payment calculator with interactive payment breakdown donut chart, yearly filtered payoff curve with live tooltips, PITI &amp; PMI auto-removal, 15- vs 30-year comparison table, and CSV amortization export." name="description" />
+    <meta content="mortgage calculator USA, US mortgage payment calculator with chart, 30 year fixed mortgage calculator, 15 year mortgage calculator, PITI calculator, PMI calculator, mortgage amortization chart, extra principal payment calculator" name="keywords" />
+    <meta content="index,follow,max-image-preview:large,max-snippet:-1" name="robots" />
+    <meta content="#2457d6" name="theme-color" />
+    <link href="https://ilovescalc.com/calculators/mortgage-loan-calculator" rel="canonical" />
+    <link href="https://ilovescalc.com/calculators/mortgage-loan-calculator" hreflang="en-US" rel="alternate" />
+    <link href="https://ilovescalc.com/calculators/mortgage-loan-calculator" hreflang="x-default" rel="alternate" />
+    <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
+    <link href="../assets/css/style.css" rel="stylesheet" />
+    <link href="../assets/css/common.css" rel="stylesheet" />
+    <script defer="" src="../assets/js/directory.js"></script>
 
-    window.PAGE_TYPE = 'calculator';
-    window.ACTIVE_CATEGORY = "Finance";
-    const CURRENT_CALC = {"slug": "mortgage-loan-calculator", "name": "Mortgage & Loan Payment Calculator", "shortName": "Mortgage & Loan", "category": "Finance", "badge": "Most Popular", "icon": "🏠", "engine": "loan", "desc": "Calculate monthly US mortgage principal & interest (P&I), total interest paid, amortization curve, and extra payment savings.", "formula": "M = P × [ r(1 + r)^n ] / [ (1 + r)^n − 1 ]", "formulaExplanation": "Your monthly payment (M) spreads the principal loan amount (P) and monthly compounded interest rate (r = APR ÷ 12) evenly across total monthly payments (n = Years × 12). Any extra monthly payment goes 100% toward reducing principal, shrinking future interest.", "formulaVars": [["M", "Monthly principal & interest mortgage payment"], ["P", "Principal loan amount borrowed after down payment"], ["r", "Monthly periodic interest rate (Annual APR ÷ 12 ÷ 100)"], ["n", "Total number of monthly payments (Loan Years × 12)"]], "examples": [{"title": "$400,000 30-Year Fixed US Mortgage at 6.50% APR", "text": "Buying a $500,000 home with 20% down ($100,000) leaves a $400,000 principal at 6.50% APR over 30 years (360 months). Monthly P&I is $2,528.27 with $510,178 in total interest."}, {"title": "Impact of Adding $200/Month Extra Principal", "text": "Adding $200/month extra toward principal on the same $400,000 loan cuts over 5.5 years (67 months) off the term and saves approximately $111,900 in interest."}], "seoGuide": "In the United States, standard 15-year and 30-year fixed-rate mortgages amortize monthly. Modeling extra monthly principal payments with iLovesCalc helps homebuyers compare loan terms and visualize equity growth before locking a rate.", "faqs": [{"q": "How do extra monthly principal payments reduce mortgage interest?", "a": "Every extra dollar paid toward principal directly lowers your remaining loan balance, reducing the interest accrued in all subsequent months."}, {"q": "What is PITI in a US mortgage payment?", "a": "PITI stands for Principal, Interest, Property Taxes, and Homeowners Insurance. This calculator computes exact Principal & Interest (P&I)."}, {"q": "Should I choose a 15-year or 30-year fixed mortgage?", "a": "A 15-year mortgage typically carries a 0.50%–0.75% lower APR and cuts total interest by more than half, while a 30-year loan keeps required monthly payments lower."}]};
-    window.onCurrencyUpdated = function() { mountCalculatorEngine(CURRENT_CALC); };
-    window.addEventListener('DOMContentLoaded', () => { mountCalculatorEngine(CURRENT_CALC); });
+    <meta content="iLovesCalc" property="og:site_name" />
+    <meta content="website" property="og:type" />
+    <meta content="US Mortgage &amp; Loan Payment Calculator with Charts &amp; PITI | iLovesCalc" property="og:title" />
+    <meta content="Calculate US monthly mortgage payments (P&amp;I, tax, insurance, PMI, HOA) with live tooltips, yearly chart filters, 15- vs 30-year comparisons, and CSV export." property="og:description" />
+    <meta content="https://ilovescalc.com/calculators/mortgage-loan-calculator" property="og:url" />
+    <meta content="en_US" property="og:locale" />
+    <meta content="summary" name="twitter:card" />
 
-  </script>
-<footer class="site-footer"><div class="footer-inner"><div class="footer-top"><div><h3>iLovesCalc</h3><p>Free online calculators built to make everyday numbers easier to understand. Explore clear inputs, transparent formulas and practical explanations.</p></div><div><h3>Explore calculators</h3><div class="footer-links"><a href="../categories/math">Math calculators</a><a href="../categories/finance">Finance calculators</a><a href="../categories/health">Health calculators</a><a href="../categories/love">Love calculators</a><a href="../categories/converters">Unit converters</a><a href="../categories/other">Other tools</a></div></div><div><h3>About &amp; policies</h3><div class="footer-links"><a href="../pages/about">About iLovesCalc</a><a href="../pages/contact">Contact</a><a href="../pages/privacy-policy">Privacy Policy</a><a href="../pages/terms-and-conditions">Terms of Use</a><a href="../sitemap.xml">XML Sitemap</a></div></div></div><div class="footer-bottom"><span>© 2026 iLovesCalc. All rights reserved.</span><span>Results are informational estimates. Verify important decisions independently.</span></div></div></footer></body>
+    <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebApplication",
+              "name": "US Mortgage & Loan Payment Calculator",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Any",
+              "url": "https://ilovescalc.com/calculators/mortgage-loan-calculator",
+              "description": "Free US mortgage and loan calculator with interactive payment breakdown donut chart, yearly filtered payoff curve with live hover tooltips, PITI, PMI auto-removal, extra principal savings, and amortization export.",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ilovescalc.com/" },
+                { "@type": "ListItem", "position": 2, "name": "Finance", "item": "https://ilovescalc.com/categories/finance" },
+                { "@type": "ListItem", "position": 3, "name": "Mortgage & Loan Payment Calculator", "item": "https://ilovescalc.com/calculators/mortgage-loan-calculator" }
+              ]
+            },
+            {
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "How do extra monthly principal payments reduce US mortgage interest?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Every extra dollar paid toward principal lowers your remaining loan balance immediately, reducing the interest charged in every subsequent month."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What is PITI + PMI in a US mortgage payment?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "PITI stands for Principal, Interest, Taxes (property tax escrow), and Insurance (homeowners insurance). Conventional loans with less than 20% down often include PMI until equity crosses 20%–22%."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "When does PMI drop off a conventional US mortgage?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Under the Homeowners Protection Act, lenders must generally terminate PMI automatically at 78% loan-to-value (LTV), and borrowers can typically request cancellation at 80% LTV."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Should I choose a 15-year or 30-year fixed mortgage?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "A 15-year fixed mortgage typically lowers total interest by more than half, while a 30-year fixed mortgage keeps required monthly payments lower for budget flexibility."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+    </script>
+
+    <style>
+        /* Header matching Basic Calculator reference */
+        /*.site-header .header-inner {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .site-header .brand-name {
+            font-size: 20px;
+        }
+
+        .site-header .brand-tag {
+            font-size: 13px;
+        }
+
+        .site-header .header-search {
+            position: relative;
+            flex: 1 1 460px;
+            max-width: 620px;
+        }
+
+        .site-header #site-search {
+            width: 100%;
+            height: 44px;
+            font-size: 15px;
+            border-radius: 12px;
+        }
+
+        .site-header .search-results {
+            position: absolute;
+            top: calc(100% + 8px);
+            left: 0;
+            right: 0;
+            max-height: 420px;
+            overflow-y: auto;
+            z-index: 90;
+            border-radius: 14px;
+            background: var(--surface);
+            border: 1px solid var(--line);
+            box-shadow: var(--shadow);
+        }
+
+        .site-header .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-left: auto;
+            flex: none;
+        }
+
+            .site-header .header-actions .hide-mobile {
+                display: none;
+            }
+
+        .site-header #history-toggle, .site-header #theme-toggle {
+            height: 40px;
+            padding: 0 14px;
+            border-radius: 10px;
+            border: 1px solid var(--line);
+            background: var(--surface);
+            color: #0552c1;
+            font-size: 14px;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            cursor: pointer;
+        }
+
+        .category-nav .category-pill {
+            font-size: 15px;
+        }
+
+        @media (max-width: 768px) {
+            .site-header .header-inner {
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+
+            .site-header .header-search {
+                order: 3;
+                flex: 1 1 100%;
+                max-width: 100%;
+            }
+
+            .site-header #site-search {
+                font-size: 16px;
+            }
+        }*/
+
+        /* Accessible keyboard focus everywhere */
+        a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, [tabindex]:focus-visible {
+            outline: 3px solid #0552c1;
+            outline-offset: 2px;
+        }
+
+        /* Exact Basic Calculator Layout */
+        .bc-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 336px;
+            gap: 24px;
+            align-items: start;
+            margin-bottom: 36px;
+        }
+
+        .bc-main-col {
+            min-width: 0;
+            font-size: 16px;
+            line-height: 1.65;
+        }
+
+        .bc-sidebar {
+            position: sticky;
+            top: 18px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        /* Collapsed until AdSense approval & live ad fill; no empty box */
+        .bc-ad-wrap {
+            display: none;
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            padding: 12px;
+            text-align: center;
+            box-shadow: var(--shadow);
+        }
+
+            .bc-ad-wrap.is-filled {
+                display: block;
+            }
+
+        .bc-ad-label {
+            display: block;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+            color: var(--muted);
+        }
+
+        /* Right-side Related Finance Calculators Box */
+        .bc-rel-box {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        .bc-rel-header {
+            background: var(--blue);
+            color: #fff;
+            padding: 11px 15px;
+            font-size: 15px;
+            font-weight: 800;
+        }
+
+        .bc-rel-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            padding: 10px 13px;
+            gap: 6px 14px;
+        }
+
+            .bc-rel-grid a {
+                color: var(--blue);
+                text-decoration: underline;
+                text-underline-offset: 2px;
+                font-size: 14px;
+                font-weight: 600;
+                padding: 4px 2px;
+                line-height: 1.35;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+
+                .bc-rel-grid a:hover {
+                    color: #0552c1;
+                }
+
+        .bc-rel-footer {
+            background: var(--paper);
+            border-top: 1px solid var(--line);
+            padding: 9px 12px;
+            text-align: center;
+            font-size: 12px;
+            line-height: 1.6;
+        }
+
+            .bc-rel-footer a {
+                color: var(--blue);
+                text-decoration: underline;
+                text-underline-offset: 2px;
+                font-weight: 600;
+                margin: 0 3px;
+                white-space: nowrap;
+            }
+
+        /* Content panels matching Basic Calculator */
+        .bc-main-col .content-panel {
+            margin-bottom: 20px;
+        }
+
+        .bc-main-col h2 {
+            font-size: clamp(20px, 2.4vw, 24px);
+            margin: 0 0 10px;
+            color: #0552c1;
+        }
+
+        .bc-main-col h3 {
+            font-size: 16.5px;
+            margin: 14px 0 6px;
+            color: #0552c1;
+        }
+
+        .bc-main-col p {
+            margin: 0 0 12px;
+            font-size: 15.5px;
+            line-height: 1.65;
+        }
+
+        .bc-example-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+            margin-top: 14px;
+        }
+
+        .bc-example-card {
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 14px 16px;
+        }
+
+            .bc-example-card strong {
+                display: block;
+                margin-bottom: 4px;
+                color: #0552c1;
+                font-size: 15px;
+            }
+
+            .bc-example-card p {
+                margin: 0;
+                font-size: 14px;
+                line-height: 1.55;
+            }
+
+        .bc-shortcut-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 12px;
+            font-size: 14px;
+        }
+
+            .bc-shortcut-table th, .bc-shortcut-table td {
+                border-bottom: 1px solid var(--line);
+                padding: 10px;
+                text-align: left;
+                font-variant-numeric: tabular-nums;
+            }
+
+            .bc-shortcut-table th {
+                color: #0552c1;
+                font-weight: 700;
+                background: var(--paper);
+            }
+
+        .bc-faq-item {
+            border-top: 1px solid var(--line);
+            padding: 14px 0;
+        }
+
+            .bc-faq-item:first-of-type {
+                border-top: 0;
+                padding-top: 4px;
+            }
+
+            .bc-faq-item h3 {
+                margin: 0 0 6px;
+                font-size: 16px;
+                color: #0552c1;
+            }
+
+            .bc-faq-item p {
+                margin: 0;
+                font-size: 15px;
+                line-height: 1.6;
+            }
+
+        /* Clean Mortgage Workbench & Interactive Charts */
+        .mtg-card {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            padding: 20px;
+            box-shadow: var(--shadow);
+            margin-bottom: 20px;
+        }
+
+        .mtg-presets {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 16px;
+        }
+
+        .mtg-preset-btn {
+            border: 1px solid var(--line);
+            background: var(--paper);
+            color: #0552c1;
+            border-radius: 8px;
+            padding: 7px 12px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+            .mtg-preset-btn:hover {
+                border-color: var(--blue);
+                background: rgba(36, 87, 214, 0.08);
+            }
+
+        .mtg-inputs {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 12px;
+        }
+
+        .mtg-field label {
+            display: block;
+            font-size: 13px;
+            font-weight: 700;
+            margin-bottom: 5px;
+            color: var(--ink);
+        }
+
+        .mtg-field input, .mtg-field select {
+            width: 100%;
+            height: 42px;
+            border-radius: 10px;
+            border: 1px solid var(--line);
+            background: var(--paper);
+            color: var(--ink);
+            padding: 0 11px;
+            font-size: 14.5px;
+            font-family: inherit;
+        }
+
+        .mtg-summary-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 10px;
+            margin-top: 16px;
+        }
+
+        .mtg-stat {
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 12px;
+        }
+
+            .mtg-stat span {
+                display: block;
+                font-size: 12px;
+                font-weight: 700;
+                color: var(--muted);
+            }
+
+            .mtg-stat strong {
+                display: block;
+                font-size: 20px;
+                font-weight: 800;
+                color: #0552c1;
+                margin-top: 3px;
+                font-variant-numeric: tabular-nums;
+            }
+
+        .mtg-toolbar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            margin-top: 14px;
+            font-size: 13.5px;
+            color: var(--muted);
+        }
+
+        .mtg-export-btn {
+            border: 1px solid var(--blue);
+            background: var(--blue);
+            color: #fff;
+            border-radius: 8px;
+            padding: 8px 14px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+            .mtg-export-btn:hover {
+                background: #0552c1;
+            }
+
+        /* Charts Grid + Yearly Filters + Floating Tooltips */
+        .mtg-charts-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr);
+            gap: 16px;
+            margin-top: 16px;
+        }
+
+        .mtg-chart-box {
+            position: relative;
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            padding: 14px;
+        }
+
+        .mtg-chart-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-bottom: 10px;
+        }
+
+        .mtg-chart-title {
+            font-size: 14px;
+            font-weight: 800;
+            color: #0552c1;
+            margin: 0;
+        }
+
+        .mtg-filter-group {
+            display: inline-flex;
+            flex-wrap: wrap;
+            gap: 4px;
+        }
+
+        .mtg-filter-btn {
+            border: 1px solid var(--line);
+            background: var(--surface);
+            color: var(--ink);
+            border-radius: 6px;
+            padding: 3px 8px;
+            font-size: 11.5px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+            .mtg-filter-btn.is-active {
+                background: var(--blue);
+                border-color: var(--blue);
+                color: #fff;
+            }
+
+            .mtg-filter-btn:hover:not(.is-active) {
+                border-color: var(--blue);
+                color: #0552c1;
+            }
+
+        .mtg-donut-wrap {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .mtg-donut-slice {
+            cursor: pointer;
+            transition: opacity 0.15s ease, stroke-width 0.15s ease;
+        }
+
+            .mtg-donut-slice:hover {
+                opacity: 0.92;
+                stroke-width: 26;
+            }
+
+        .mtg-legend {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            font-size: 13px;
+            min-width: 140px;
+        }
+
+        .mtg-legend-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .mtg-legend-left {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+        }
+
+        .mtg-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            flex: none;
+        }
+
+        .mtg-curve-wrap {
+            position: relative;
+        }
+
+        .mtg-curve-svg {
+            display: block;
+            width: 100%;
+            height: 170px;
+            cursor: crosshair;
+        }
+
+        .mtg-curve-legend {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            font-size: 12.5px;
+            margin-top: 8px;
+            color: var(--muted);
+        }
+
+            .mtg-curve-legend span {
+                display: inline-flex;
+                align-items: center;
+                gap: 6px;
+            }
+
+        .mtg-line-swatch {
+            width: 14px;
+            height: 3px;
+            border-radius: 2px;
+            display: inline-block;
+        }
+
+        .mtg-tooltip {
+            position: absolute;
+            pointer-events: none;
+            z-index: 20;
+            background: #0f172a;
+            color: #f8fafc;
+            border-radius: 10px;
+            padding: 8px 11px;
+            font-size: 12px;
+            line-height: 1.45;
+            box-shadow: 0 10px 25px rgba(15, 23, 42, 0.25);
+            min-width: 155px;
+            opacity: 0;
+            transform: translate(-50%, -108%);
+            transition: opacity 0.12s ease;
+        }
+
+            .mtg-tooltip.is-visible {
+                opacity: 1;
+            }
+
+            .mtg-tooltip strong {
+                color: #93c5fd;
+            }
+
+        .mtg-formula-box {
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 12px 14px;
+            font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+            font-size: 14px;
+            color: #0552c1;
+            margin: 10px 0 14px;
+            overflow-x: auto;
+        }
+
+        .mtg-var-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px;
+        }
+
+        .mtg-var-item {
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            padding: 10px 12px;
+            font-size: 14px;
+        }
+
+            .mtg-var-item strong {
+                color: #0552c1;
+            }
+
+        /* Reference-matched high-contrast Footer */
+        /*.ilc-footer {
+            background: #ffffff;
+            border-top: 1px solid #e2e8f0;
+            color: #475569;
+            margin-top: 48px;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .ilc-footer-inner {
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 44px 24px 28px;
+        }
+
+        .ilc-footer-grid {
+            display: grid;
+            grid-template-columns: minmax(250px, 1.35fr) repeat(3, minmax(150px, 1fr));
+            gap: 32px 36px;
+            align-items: start;
+        }
+
+        .ilc-footer-brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            margin-bottom: 12px;
+        }
+
+        .ilc-footer-mark {
+            width: 34px;
+            height: 34px;
+            border-radius: 8px;
+            background: #2457d6;
+            color: #ffffff;
+            font-weight: 800;
+            font-size: 15px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex: none;
+        }
+
+        .ilc-footer-title {
+            font-size: 18px;
+            font-weight: 800;
+            color: #0f172a;
+            line-height: 1.2;
+        }
+
+            .ilc-footer-title span {
+                color: #2457d6;
+            }
+
+        .ilc-footer-sub {
+            font-size: 12.5px;
+            color: #475569;
+            line-height: 1.3;
+        }
+
+        .ilc-footer-desc {
+            margin: 0 0 14px;
+            font-size: 14px;
+            color: #475569;
+            max-width: 310px;
+        }
+
+        .ilc-footer-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            font-size: 12.5px;
+            font-weight: 600;
+            color: #1e293b;
+            background: #f8fafc;
+            border: 1px solid #cbd5e1;
+            border-radius: 7px;
+            padding: 6px 10px;
+            margin-bottom: 12px;
+        }
+
+            .ilc-footer-badge .us-flag {
+                font-size: 11px;
+                font-weight: 800;
+                background: #1e3a8a;
+                color: #fff;
+                padding: 1px 5px;
+                border-radius: 4px;
+                letter-spacing: 0.04em;
+            }
+
+        .ilc-footer-email {
+            display: block;
+            font-size: 13.5px;
+            font-weight: 600;
+            color: #2457d6;
+            text-decoration: none;
+        }
+
+            .ilc-footer-email:hover {
+                text-decoration: underline;
+            }
+
+        .ilc-footer h3 {
+            margin: 0 0 14px;
+            font-size: 12.5px;
+            font-weight: 800;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: #0f172a;
+        }
+
+        .ilc-footer-links {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+        }
+
+            .ilc-footer-links a {
+                color: #334155;
+                text-decoration: none;
+                font-size: 14px;
+                font-weight: 500;
+            }
+
+                .ilc-footer-links a:hover, .ilc-footer-links a:focus-visible {
+                    color: #2457d6;
+                    text-decoration: underline;
+                    text-underline-offset: 3px;
+                }
+
+        .ilc-footer-bottom {
+            margin-top: 34px;
+            padding-top: 18px;
+            border-top: 1px solid #e2e8f0;
+            text-align: center;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px 24px;
+            font-size: 12.5px;
+            color: #475569;
+        }
+
+        :is([data-theme="dark"], .dark-theme, .theme-dark) .ilc-footer {
+            background: #0b1220;
+            border-top-color: #1e293b;
+            color: #cbd5e1;
+        }
+
+            :is([data-theme="dark"], .dark-theme, .theme-dark) .ilc-footer-title, :is([data-theme="dark"], .dark-theme, .theme-dark) .ilc-footer h3 {
+                color: #f8fafc;
+            }
+
+        :is([data-theme="dark"], .dark-theme, .theme-dark) .ilc-footer-sub, :is([data-theme="dark"], .dark-theme, .theme-dark) .ilc-footer-desc, :is([data-theme="dark"], .dark-theme, .theme-dark) .ilc-footer-bottom {
+            color: #94a3b8;
+        }
+
+        :is([data-theme="dark"], .dark-theme, .theme-dark) .ilc-footer-links a {
+            color: #cbd5e1;
+        }
+
+            :is([data-theme="dark"], .dark-theme, .theme-dark) .ilc-footer-links a:hover {
+                color: #93c5fd;
+            }
+
+        :is([data-theme="dark"], .dark-theme, .theme-dark) .ilc-footer-badge {
+            background: #111827;
+            border-color: #334155;
+            color: #e2e8f0;
+        }
+
+        :is([data-theme="dark"], .dark-theme, .theme-dark) .ilc-footer-bottom {
+            border-top-color: #1e293b;
+        }
+
+        @media (max-width: 960px) {
+            .bc-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .bc-sidebar {
+                position: static;
+            }
+
+            .mtg-inputs, .mtg-summary-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .mtg-charts-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .ilc-footer-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 600px) {
+            .bc-example-grid, .mtg-inputs, .mtg-summary-grid, .mtg-var-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .bc-rel-grid a {
+                white-space: normal;
+            }
+
+            .ilc-footer-inner {
+                padding: 34px 18px 24px;
+            }
+
+            .ilc-footer-grid {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+
+            .ilc-footer-bottom {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }*/
+    </style>
+
+    <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1837084044524189"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a aria-label="iLovesCalc home" class="brand" href="../index">
+                <span aria-hidden="true" class="brand-mark">ic</span>
+                <span><span class="brand-name">iLoves<span>Calc</span></span><span class="brand-tag">Accurate Calculators. Clear Answers.</span></span>
+            </a>
+            <div class="header-search">
+                <input aria-label="Search calculators" id="site-search" placeholder="Search calculators (e.g., Mortgage, BMI, APR)…" type="search" />
+                <div class="search-results" hidden="" id="site-search-results" role="listbox"></div>
+            </div>
+            <div class="header-actions">
+                <button aria-controls="history-panel" aria-expanded="false" id="history-toggle" type="button">History</button>
+            </div>
+        </div>
+    </header>
+
+    <nav aria-label="Calculator categories" class="category-nav">
+        <div class="category-nav-inner">
+            <a class="category-pill" href="../categories/finance">Finance</a>
+            <a class="category-pill" href="../categories/math">Math</a>
+            <a class="category-pill" href="../categories/health">Health</a>
+            <a class="category-pill" href="../categories/love">Love</a>
+            <a class="category-pill" href="../categories/converters">Converters</a>
+            <a class="category-pill" href="../categories/other">Other</a>
+        </div>
+    </nav>
+
+    <aside aria-label="Recent calculations" hidden="" id="history-panel" style="position:absolute;right:22px;top:72px;z-index:70;width:min(360px,calc(100% - 28px));padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface);box-shadow:var(--shadow)">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+            <strong>Recent calculations</strong>
+            <button id="history-clear" style="font-size:11px;color:var(--blue);font-weight:800" type="button">Clear history</button>
+        </div>
+        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div>
+    </aside>
+
+    <main id="main-content" class="container">
+        <section class="page-hero">
+            <nav class="breadcrumbs" aria-label="Breadcrumb">
+                <a href="../index">Home</a> <span aria-hidden="true">/</span>
+                <a href="../categories/finance">Finance</a> <span aria-hidden="true">/</span>
+                <span aria-current="page">Mortgage Calculator</span>
+            </nav>
+            <h1>Mortgage &amp; Loan Payment Calculator</h1>
+            <p>Estimate your monthly US mortgage payment (PITI &amp; PMI), see when PMI drops off, and calculate how extra principal cuts interest and payoff time.</p>
+        </section>
+
+        <div class="bc-layout">
+            <div class="bc-main-col">
+                <section aria-label="Interactive US Mortgage Calculator" class="mtg-card">
+                    <div class="mtg-presets" role="group" aria-label="Quick US mortgage scenarios">
+                        <button class="mtg-preset-btn" data-preset="sunbelt30" type="button">$450k 30-Yr (20% Down)</button>
+                        <button class="mtg-preset-btn" data-preset="starter30" type="button">$350k Low-Down (10%)</button>
+                        <button class="mtg-preset-btn" data-preset="fast15" type="button">$500k 15-Yr Fixed</button>
+                    </div>
+
+                    <div class="mtg-inputs">
+                        <div class="mtg-field">
+                            <label for="mtg-price">Home Price (USD)</label>
+                            <input id="mtg-price" min="25000" step="5000" type="number" value="500000" inputmode="decimal" />
+                        </div>
+                        <div class="mtg-field">
+                            <label for="mtg-down">Down Payment (USD)</label>
+                            <input id="mtg-down" min="0" step="5000" type="number" value="100000" inputmode="decimal" />
+                        </div>
+                        <div class="mtg-field">
+                            <label for="mtg-rate">Interest Rate (APR %)</label>
+                            <input id="mtg-rate" max="20" min="0.5" step="0.05" type="number" value="6.50" inputmode="decimal" />
+                        </div>
+                        <div class="mtg-field">
+                            <label for="mtg-term">Loan Term</label>
+                            <select id="mtg-term">
+                                <option selected value="30">30-Year Fixed</option>
+                                <option value="20">20-Year Fixed</option>
+                                <option value="15">15-Year Fixed</option>
+                                <option value="10">10-Year Fixed</option>
+                            </select>
+                        </div>
+                        <div class="mtg-field">
+                            <label for="mtg-tax">Property Tax (%/yr)</label>
+                            <input id="mtg-tax" max="5" min="0" step="0.05" type="number" value="1.15" inputmode="decimal" />
+                        </div>
+                        <div class="mtg-field">
+                            <label for="mtg-ins">Homeowners Insurance ($/yr)</label>
+                            <input id="mtg-ins" min="0" step="100" type="number" value="2100" inputmode="decimal" />
+                        </div>
+                        <div class="mtg-field">
+                            <label for="mtg-pmi">PMI Rate (%/yr, LTV &gt; 80%)</label>
+                            <input id="mtg-pmi" max="3" min="0" step="0.05" type="number" value="0.55" inputmode="decimal" />
+                        </div>
+                        <div class="mtg-field">
+                            <label for="mtg-hoa">HOA Dues ($/mo)</label>
+                            <input id="mtg-hoa" min="0" step="25" type="number" value="0" inputmode="decimal" />
+                        </div>
+                        <div class="mtg-field">
+                            <label for="mtg-extra">Extra Principal ($/mo)</label>
+                            <input id="mtg-extra" min="0" step="50" type="number" value="200" inputmode="decimal" />
+                        </div>
+                    </div>
+
+                    <div class="mtg-summary-grid" aria-live="polite">
+                        <div class="mtg-stat"><span>Est. Monthly Total</span><strong id="kpi-total-mo">$3,182</strong></div>
+                        <div class="mtg-stat"><span>Principal &amp; Interest</span><strong id="kpi-pi">$2,528</strong></div>
+                        <div class="mtg-stat"><span>Interest Saved</span><strong id="kpi-saved">$111,900</strong></div>
+                        <div class="mtg-stat"><span>Payoff Time</span><strong id="kpi-payoff">24.4 yrs</strong></div>
+                    </div>
+
+                    <div class="mtg-charts-grid">
+                        <div class="mtg-chart-box">
+                            <div class="mtg-chart-head">
+                                <h2 class="mtg-chart-title">Monthly Payment Breakdown</h2>
+                            </div>
+                            <div class="mtg-donut-wrap">
+                                <svg id="mtg-donut" width="150" height="150" viewBox="0 0 150 150" role="img" aria-label="Monthly mortgage payment breakdown donut chart"></svg>
+                                <div class="mtg-legend" id="mtg-donut-legend"></div>
+                            </div>
+                        </div>
+
+                        <div class="mtg-chart-box">
+                            <div class="mtg-chart-head">
+                                <h2 class="mtg-chart-title">Balance &amp; Payoff Curve</h2>
+                                <div class="mtg-filter-group" role="group" aria-label="Filter chart years">
+                                    <button class="mtg-filter-btn" data-years="5" type="button">5Y</button>
+                                    <button class="mtg-filter-btn" data-years="10" type="button">10Y</button>
+                                    <button class="mtg-filter-btn" data-years="15" type="button">15Y</button>
+                                    <button class="mtg-filter-btn" data-years="20" type="button">20Y</button>
+                                    <button class="mtg-filter-btn is-active" data-years="all" type="button">All</button>
+                                </div>
+                            </div>
+                            <div class="mtg-curve-wrap" id="mtg-curve-wrap">
+                                <svg class="mtg-curve-svg" id="mtg-curve" viewBox="0 0 420 170" role="img" aria-label="Interactive mortgage balance payoff curve chart" tabindex="0"></svg>
+                                <div class="mtg-tooltip" id="mtg-curve-tooltip" role="tooltip"></div>
+                            </div>
+                            <div class="mtg-curve-legend">
+                                <span><i class="mtg-line-swatch mtg-swatch--base" aria-hidden="true"></i> Standard Term</span>
+                                <span><i class="mtg-line-swatch mtg-swatch--extra" aria-hidden="true"></i> With Extra Principal</span>
+                                <span class="mtg-curve-hint">Hover chart for details</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mtg-toolbar">
+                        <span id="mtg-breakdown-line">Breakdown: P&amp;I $2,528 • Tax $479 • Ins $175 • PMI $0 • HOA $0</span>
+                        <button class="mtg-export-btn" id="export-amort-csv" type="button">Download Amortization CSV</button>
+                    </div>
+                </section>
+
+                <section class="content-panel">
+                    <h2>15-Year vs. 20-Year vs. 30-Year Fixed Comparison</h2>
+                    <p>Compare your monthly principal and interest (P&amp;I) payment against total lifetime interest using the loan amount and APR above.</p>
+                    <div class="bc-table-wrap">
+                        <table class="bc-shortcut-table">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Loan Term</th>
+                                    <th scope="col">Monthly P&amp;I</th>
+                                    <th scope="col">Total Interest</th>
+                                    <th scope="col">Total Paid (P&amp;I)</th>
+                                </tr>
+                            </thead>
+                            <tbody id="mtg-term-table"></tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section class="content-panel">
+                    <h2>Common US Mortgage Scenarios</h2>
+                    <p>See how down payments, escrow, PMI cancellation, and extra payments play out before you lock a rate.</p>
+                    <div class="bc-example-grid">
+                        <div class="bc-example-card">
+                            <strong>$400,000 30-Year Fixed (6.50% APR)</strong>
+                            <p>On a $500,000 home with 20% down ($100,000), monthly P&amp;I is about $2,528 with $0 PMI and roughly $510,178 in total interest.</p>
+                        </div>
+                        <div class="bc-example-card">
+                            <strong>Adding $200/Month Extra Principal</strong>
+                            <p>Putting $200 extra toward principal each month on that $400,000 loan shaves off about 5.6 years and saves over $111,000 in interest.</p>
+                        </div>
+                        <div class="bc-example-card">
+                            <strong>10% Down Conventional Loan with PMI</strong>
+                            <p>On a $420,000 home with $42,000 down (90% LTV), private mortgage insurance usually applies until your balance reaches 78%–80% of home value.</p>
+                        </div>
+                        <div class="bc-example-card">
+                            <strong>15-Year Fixed Refinance</strong>
+                            <p>Moving a $350,000 balance from 30 years to 15 years raises the monthly payment, but typically cuts total interest by more than half.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="content-panel">
+                    <h2>How US Mortgage Payments &amp; Amortization Work</h2>
+                    <p>Your monthly principal and interest payment (<strong>M</strong>) spreads the loan amount (<strong>P</strong>) and monthly interest rate (<strong>r</strong> = APR ÷ 12) evenly across <strong>n</strong> monthly payments.</p>
+                    <div class="mtg-formula-box">M = P × [ r(1 + r)^n ] / [ (1 + r)^n − 1 ]</div>
+                    <div class="mtg-var-grid">
+                        <div class="mtg-var-item"><strong>M</strong> — Monthly principal &amp; interest (P&amp;I) before taxes and insurance</div>
+                        <div class="mtg-var-item"><strong>P</strong> — Loan principal (Home Price − Down Payment)</div>
+                        <div class="mtg-var-item"><strong>r</strong> — Monthly rate (Annual APR ÷ 12 ÷ 100)</div>
+                        <div class="mtg-var-item"><strong>n</strong> — Total payments (Loan Years × 12)</div>
+                    </div>
+                    <h3>Terms Every US Homebuyer Should Know</h3>
+                    <p><strong>PITI &amp; Escrow:</strong> Most lenders bundle property taxes and homeowners insurance into a monthly escrow payment so tax and insurance bills are paid automatically.</p>
+                    <p><strong>28/36 Rule of Thumb:</strong> Many lenders prefer housing costs at or below 28% of gross monthly income, and total recurring debt at or below 36%.</p>
+                </section>
+
+                <section class="content-panel" aria-labelledby="mtg-faq-heading">
+                    <h2 id="mtg-faq-heading">Frequently Asked Questions</h2>
+                    <div class="bc-faq-item">
+                        <h3>How do extra monthly principal payments lower mortgage interest?</h3>
+                        <p>Extra principal reduces your remaining balance right away, so every future month's interest charge is calculated on a smaller number.</p>
+                    </div>
+                    <div class="bc-faq-item">
+                        <h3>What does PITI + PMI mean?</h3>
+                        <p>PITI stands for Principal, Interest, Taxes, and Insurance. If you put less than 20% down on a conventional loan, lenders usually add Private Mortgage Insurance (PMI) until you build enough equity.</p>
+                    </div>
+                    <div class="bc-faq-item">
+                        <h3>When does PMI drop off a conventional mortgage?</h3>
+                        <p>Under the US Homeowners Protection Act, servicers generally must auto-cancel PMI at 78% loan-to-value (LTV), and you can often request removal earlier at 80% LTV.</p>
+                    </div>
+                    <div class="bc-faq-item">
+                        <h3>Is a 15-year or 30-year fixed mortgage better?</h3>
+                        <p>A 15-year loan usually has a lower rate and cuts lifetime interest sharply, while a 30-year loan gives you breathing room with a smaller required monthly payment.</p>
+                    </div>
+                </section>
+            </div>
+
+            <aside class="bc-sidebar" aria-label="Related finance calculators">
+                <section class="bc-rel-box">
+                    <div class="bc-rel-header">Related Finance Calculators</div>
+                    <div class="bc-rel-grid">
+                        <a href="./mortgage-loan-calculator">Mortgage Loan</a>
+                        <a href="./401k-compound-interest-calculator">401(k) Growth</a>
+                        <a href="./us-federal-income-tax-calculator">Federal Tax</a>
+                        <a href="./auto-loan-calculator">Auto Loan</a>
+                        <a href="./credit-card-payoff-calculator">Debt Payoff</a>
+                        <a href="./savings-goal-calculator">Savings Goal</a>
+                        <a href="./sales-tax-gst-calculator">Sales Tax</a>
+                        <a href="./discount-sale-price-calculator">Discounts</a>
+                        <a href="./roi-investment-return-calculator">ROI &amp; CAGR</a>
+                        <a href="./simple-interest-calculator">Simple Interest</a>
+                    </div>
+                    <div class="bc-rel-footer">
+                        <a href="../categories/finance">Finance</a> |
+                        <a href="../categories/health">Health</a> |
+                        <a href="../categories/math">Math</a> |
+                        <a href="../categories/converters">Converters</a> |
+                        <a href="../categories/love">Love</a> |
+                        <a href="../categories/other">Other</a>
+                    </div>
+                </section>
+            </aside>
+        </div>
+    </main>
+    <script>
+            (function () {
+              let lastScheduleRows = [];
+              let filterYears = 'all';
+              let currentCurveState = null;
+              const usd = (v) => '$' + Math.round(v).toLocaleString('en-US');
+
+              function calcPI(principal, ratePct, years) {
+                const r = Math.max(0, ratePct) / 100 / 12;
+                const n = Math.max(1, Math.round(years * 12));
+                return r === 0 ? principal / n : (principal * r * Math.pow(1 + r, n)) / (Math.pow(1 + r, n) - 1);
+              }
+
+              function renderDonut(segments) {
+                const svg = document.getElementById('mtg-donut');
+                const legend = document.getElementById('mtg-donut-legend');
+                const total = segments.reduce((s, x) => s + x.value, 0) || 1;
+                const radius = 56, cx = 75, cy = 75, circ = 2 * Math.PI * radius;
+                let offset = 0;
+
+                const slices = segments.filter(s => s.value > 0).map(seg => {
+                  const frac = seg.value / total;
+                  const dash = frac * circ;
+                  const pct = Math.round(frac * 100);
+                  const circle = `<circle class="mtg-donut-slice" cx="${cx}" cy="${cy}" r="${radius}" fill="none" stroke="${seg.color}" stroke-width="22" stroke-dasharray="${dash} ${circ - dash}" stroke-dashoffset="${-offset}" transform="rotate(-90 ${cx} ${cy})" data-label="${seg.label}" data-val="${usd(seg.value)}" data-pct="${pct}%"></circle>`;
+                  offset += dash;
+                  return circle;
+                }).join('');
+
+                svg.innerHTML = `${slices}<text id="donut-center-top" x="${cx}" y="${cy - 4}" text-anchor="middle" font-size="11" font-weight="700" fill="#475569">TOTAL/MO</text><text id="donut-center-val" x="${cx}" y="${cy + 14}" text-anchor="middle" font-size="15" font-weight="800" fill="#0552c1">${usd(total)}</text>`;
+
+                svg.querySelectorAll('.mtg-donut-slice').forEach(el => {
+                  el.addEventListener('mouseenter', () => {
+                    document.getElementById('donut-center-top').textContent = `${el.dataset.label} (${el.dataset.pct})`;
+                    document.getElementById('donut-center-val').textContent = el.dataset.val;
+                  });
+                  el.addEventListener('mouseleave', () => {
+                    document.getElementById('donut-center-top').textContent = 'TOTAL/MO';
+                    document.getElementById('donut-center-val').textContent = usd(total);
+                  });
+                });
+
+                legend.innerHTML = segments.map(seg =>
+                  `<div class="mtg-legend-row"><span class="mtg-legend-left"><i class="mtg-dot" style="background:${seg.color}"></i>${seg.label}</span><strong>${usd(seg.value)}</strong></div>`
+                ).join('');
+              }
+
+              function renderCurve(baseByYear, extraByYear, principal, termYears) {
+                const svg = document.getElementById('mtg-curve');
+                const maxYr = filterYears === 'all' ? termYears : Math.min(termYears, Number(filterYears));
+                const W = 420, H = 170, padL = 50, padR = 14, padT = 16, padB = 26;
+                const plotW = W - padL - padR, plotH = H - padT - padB;
+                const maxVal = Math.max(1, principal);
+
+                const baseFiltered = baseByYear.filter(p => p.y <= maxYr);
+                const extraFiltered = extraByYear.filter(p => p.y <= maxYr);
+
+                const toX = (yr) => padL + (yr / Math.max(1, maxYr)) * plotW;
+                const toY = (val) => padT + plotH - (val / maxVal) * plotH;
+                const pathOf = (pts) => pts.map((p, i) => `${i === 0 ? 'M' : 'L'}${toX(p.y).toFixed(1)},${toY(p.b).toFixed(1)}`).join(' ');
+                const areaOf = (pts) => pts.length ? `${pathOf(pts)} L${toX(pts[pts.length - 1].y).toFixed(1)},${toY(0).toFixed(1)} L${toX(pts[0].y).toFixed(1)},${toY(0).toFixed(1)} Z` : '';
+
+                const yTicks = [0, 0.5, 1].map(f => {
+                  const y = toY(maxVal * f);
+                  const lbl = f === 0 ? '$0' : '$' + Math.round((maxVal * f) / 1000) + 'k';
+                  return `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="#cbd5e1" stroke-dasharray="3 3"/><text x="${padL - 7}" y="${y + 4}" text-anchor="end" font-size="10.5" fill="#475569">${lbl}</text>`;
+                }).join('');
+
+                const midYr = Math.round(maxYr / 2);
+                const xTicks = [...new Set([0, midYr, maxYr])].map(yr =>
+                  `<text x="${toX(yr)}" y="${H - 7}" text-anchor="middle" font-size="10.5" fill="#475569">Yr ${yr}</text>`
+                ).join('');
+
+                svg.innerHTML = `<defs>
+                    <linearGradient id="mtgGrad" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#2457d6" stop-opacity="0.22"/>
+                      <stop offset="100%" stop-color="#2457d6" stop-opacity="0.02"/>
+                    </linearGradient>
+                  </defs>
+                  ${yTicks}${xTicks}
+                  <path d="${areaOf(extraFiltered)}" fill="url(#mtgGrad)"/>
+                  <path d="${pathOf(baseFiltered)}" fill="none" stroke="#64748b" stroke-width="2.2" stroke-dasharray="5 3"/>
+                  <path d="${pathOf(extraFiltered)}" fill="none" stroke="#2457d6" stroke-width="2.8"/>
+                  <line id="mtg-crosshair" x1="0" y1="${padT}" x2="0" y2="${padT + plotH}" stroke="#0552c1" stroke-width="1.2" stroke-dasharray="3 2" opacity="0"/>
+                  <circle id="mtg-dot-base" cx="0" cy="0" r="4.5" fill="#64748b" stroke="#fff" stroke-width="1.5" opacity="0"/>
+                  <circle id="mtg-dot-extra" cx="0" cy="0" r="5" fill="#2457d6" stroke="#fff" stroke-width="1.5" opacity="0"/>`;
+
+                currentCurveState = { baseByYear, extraByYear, maxYr, toX, toY, padL, plotW, W, H };
+              }
+
+              function showCurveTooltipAtYear(targetYr) {
+                if (!currentCurveState) return;
+                const { baseByYear, extraByYear, maxYr, toX, toY, W } = currentCurveState;
+                const yr = Math.max(0, Math.min(maxYr, Math.round(targetYr)));
+                const basePt = baseByYear.find(p => p.y === yr) || baseByYear[baseByYear.length - 1];
+                const extraPt = extraByYear.find(p => p.y === yr) || { y: yr, b: 0 };
+                const diff = Math.max(0, basePt.b - extraPt.b);
+
+                const cx = toX(yr);
+                const cross = document.getElementById('mtg-crosshair');
+                const dotBase = document.getElementById('mtg-dot-base');
+                const dotExtra = document.getElementById('mtg-dot-extra');
+                const tip = document.getElementById('mtg-curve-tooltip');
+                if (!cross || !tip) return;
+
+                cross.setAttribute('x1', cx); cross.setAttribute('x2', cx); cross.setAttribute('opacity', '1');
+                dotBase.setAttribute('cx', cx); dotBase.setAttribute('cy', toY(basePt.b)); dotBase.setAttribute('opacity', '1');
+                dotExtra.setAttribute('cx', cx); dotExtra.setAttribute('cy', toY(extraPt.b)); dotExtra.setAttribute('opacity', '1');
+
+                const svgRect = document.getElementById('mtg-curve').getBoundingClientRect();
+                const leftPct = (cx / W) * 100;
+                tip.style.left = `${Math.max(18, Math.min(82, leftPct))}%`;
+                tip.style.top = `${Math.max(40, (toY(extraPt.b) / 170) * svgRect.height)}px`;
+                tip.innerHTML = `<strong>Year ${yr}</strong><br/>Standard: ${usd(basePt.b)}<br/>Extra Pay: ${usd(extraPt.b)}<br/>Balance Gap: ${usd(diff)}`;
+                tip.classList.add('is-visible');
+              }
+
+              function hideCurveTooltip() {
+                document.getElementById('mtg-crosshair')?.setAttribute('opacity', '0');
+                document.getElementById('mtg-dot-base')?.setAttribute('opacity', '0');
+                document.getElementById('mtg-dot-extra')?.setAttribute('opacity', '0');
+                document.getElementById('mtg-curve-tooltip')?.classList.remove('is-visible');
+              }
+
+              function updateMortgageWorkbench() {
+                const price = Math.max(1, Number(document.getElementById('mtg-price').value) || 0);
+                const down = Math.max(0, Math.min(price, Number(document.getElementById('mtg-down').value) || 0));
+                const principal = Math.max(0, price - down);
+                const rate = Math.max(0, Number(document.getElementById('mtg-rate').value) || 0);
+                const years = Math.max(1, Number(document.getElementById('mtg-term').value) || 30);
+                const taxPct = Math.max(0, Number(document.getElementById('mtg-tax').value) || 0);
+                const insYr = Math.max(0, Number(document.getElementById('mtg-ins').value) || 0);
+                const pmiRate = Math.max(0, Number(document.getElementById('mtg-pmi').value) || 0);
+                const hoa = Math.max(0, Number(document.getElementById('mtg-hoa').value) || 0);
+                const extra = Math.max(0, Number(document.getElementById('mtg-extra').value) || 0);
+
+                const r = rate / 100 / 12;
+                const n = years * 12;
+                const basePI = calcPI(principal, rate, years);
+
+                let bal0 = principal, int0 = 0;
+                const baseByYear = [{ y: 0, b: principal }];
+                for (let m = 1; m <= n; m++) {
+                  const i = bal0 * r;
+                  int0 += i;
+                  bal0 = Math.max(0, bal0 - Math.min(bal0, basePI - i));
+                  if (m % 12 === 0) baseByYear.push({ y: m / 12, b: bal0 });
+                }
+
+                let bal1 = principal, int1 = 0, months = 0;
+                const extraByYear = [{ y: 0, b: principal }];
+                const rows = [];
+                while (bal1 > 0.01 && months < n * 2) {
+                  months++;
+                  const i = bal1 * r;
+                  const pmiMo = ((bal1 / price) > 0.80 && pmiRate > 0) ? (principal * (pmiRate / 100)) / 12 : 0;
+                  const pPaid = Math.min(bal1, (basePI - i) + extra);
+                  bal1 = Math.max(0, bal1 - pPaid);
+                  int1 += i;
+                  if (months % 12 === 0 || bal1 === 0) {
+                    extraByYear.push({ y: Math.ceil(months / 12), b: bal1 });
+                    rows.push({ year: Math.ceil(months / 12), month: months, pPaid: pPaid.toFixed(2), i: i.toFixed(2), pmiMo: pmiMo.toFixed(2), bal1: bal1.toFixed(2) });
+                  }
+                }
+                lastScheduleRows = rows;
+
+                const taxMo = (price * (taxPct / 100)) / 12;
+                const insMo = insYr / 12;
+                const pmiMo = (principal / price) > 0.80 ? (principal * (pmiRate / 100)) / 12 : 0;
+                const totalMo = basePI + taxMo + insMo + pmiMo + hoa;
+
+                document.getElementById('kpi-total-mo').textContent = usd(totalMo);
+                document.getElementById('kpi-pi').textContent = usd(basePI);
+                document.getElementById('kpi-saved').textContent = usd(Math.max(0, int0 - int1));
+                document.getElementById('kpi-payoff').textContent = (months / 12).toFixed(1) + ' yrs';
+                document.getElementById('mtg-breakdown-line').textContent =
+                  `Breakdown: P&I ${usd(basePI)} • Tax ${usd(taxMo)} • Ins ${usd(insMo)} • PMI ${usd(pmiMo)} • HOA ${usd(hoa)}`;
+
+                renderDonut([
+                  { label: 'P&I', value: basePI, color: '#2457d6' },
+                  { label: 'Tax', value: taxMo, color: '#0f766e' },
+                  { label: 'Ins', value: insMo, color: '#d97706' },
+                  { label: 'PMI', value: pmiMo, color: '#dc2626' },
+                  { label: 'HOA', value: hoa, color: '#64748b' }
+                ]);
+                renderCurve(baseByYear, extraByYear, principal, years);
+
+                document.getElementById('mtg-term-table').innerHTML = [15, 20, 30].map(yr => {
+                  const pi = calcPI(principal, rate, yr);
+                  const totalPaid = pi * yr * 12;
+                  return `<tr><td><strong>${yr}-Year Fixed</strong></td><td>${usd(pi)}/mo</td><td>${usd(Math.max(0, totalPaid - principal))}</td><td>${usd(totalPaid)}</td></tr>`;
+                }).join('');
+              }
+
+              function initAdAutoHide() {
+                // document.querySelectorAll('[data-ad-slot]').forEach((wrap) => {
+                //   const ins = wrap.querySelector('ins.adsbygoogle');
+                //   if (!ins) return;
+                //   try { (adsbygoogle = window.adsbygoogle || []).push({}); } catch (_) {}
+                //   const sync = () => {
+                //     const filled = ins.getAttribute('data-ad-status') === 'filled' && ins.getBoundingClientRect().height > 20;
+                //     wrap.classList.toggle('is-filled', filled);
+                //     if (filled) wrap.removeAttribute('aria-hidden');
+                //     else wrap.setAttribute('aria-hidden', 'true');
+                //   };
+                //   setTimeout(sync, 1800);
+                //   setTimeout(sync, 4500);
+                // });
+              }
+
+              window.addEventListener('DOMContentLoaded', () => {
+                ['mtg-price', 'mtg-down', 'mtg-rate', 'mtg-term', 'mtg-tax', 'mtg-ins', 'mtg-pmi', 'mtg-hoa', 'mtg-extra']
+                  .forEach((id) => document.getElementById(id)?.addEventListener('input', updateMortgageWorkbench));
+
+                document.querySelectorAll('.mtg-filter-btn').forEach(btn => {
+                  btn.addEventListener('click', () => {
+                    filterYears = btn.dataset.years;
+                    document.querySelectorAll('.mtg-filter-btn').forEach(b => b.classList.toggle('is-active', b === btn));
+                    hideCurveTooltip();
+                    updateMortgageWorkbench();
+                  });
+                });
+
+                const curveSvg = document.getElementById('mtg-curve');
+                let kbYear = 0;
+                curveSvg.addEventListener('mousemove', (e) => {
+                  if (!currentCurveState) return;
+                  const rect = curveSvg.getBoundingClientRect();
+                  const xSvg = ((e.clientX - rect.left) / rect.width) * currentCurveState.W;
+                  const frac = (xSvg - currentCurveState.padL) / currentCurveState.plotW;
+                  kbYear = Math.max(0, Math.min(currentCurveState.maxYr, Math.round(frac * currentCurveState.maxYr)));
+                  showCurveTooltipAtYear(kbYear);
+                });
+                curveSvg.addEventListener('mouseleave', hideCurveTooltip);
+                curveSvg.addEventListener('keydown', (e) => {
+                  if (!currentCurveState) return;
+                  if (e.key === 'ArrowRight') { kbYear = Math.min(currentCurveState.maxYr, kbYear + 1); showCurveTooltipAtYear(kbYear); }
+                  if (e.key === 'ArrowLeft') { kbYear = Math.max(0, kbYear - 1); showCurveTooltipAtYear(kbYear); }
+                });
+                curveSvg.addEventListener('blur', hideCurveTooltip);
+
+                const presets = {
+                  sunbelt30: { price: 450000, down: 90000, rate: 6.50, term: 30, tax: 1.25, ins: 2200, pmi: 0.55, hoa: 75, extra: 150 },
+                  starter30: { price: 350000, down: 35000, rate: 6.25, term: 30, tax: 1.10, ins: 1800, pmi: 0.65, hoa: 0, extra: 100 },
+                  fast15: { price: 500000, down: 100000, rate: 5.75, term: 15, tax: 1.20, ins: 2100, pmi: 0, hoa: 0, extra: 0 }
+                };
+
+                document.querySelectorAll('[data-preset]').forEach((btn) => {
+                  btn.addEventListener('click', () => {
+                    const p = presets[btn.dataset.preset];
+                    if (!p) return;
+                    Object.entries({ 'mtg-price': p.price, 'mtg-down': p.down, 'mtg-rate': p.rate, 'mtg-term': p.term, 'mtg-tax': p.tax, 'mtg-ins': p.ins, 'mtg-pmi': p.pmi, 'mtg-hoa': p.hoa, 'mtg-extra': p.extra })
+                      .forEach(([id, v]) => { const el = document.getElementById(id); if (el) el.value = v; });
+                    updateMortgageWorkbench();
+                  });
+                });
+
+                document.getElementById('export-amort-csv')?.addEventListener('click', () => {
+                  const csv = 'Year,Month,PrincipalPaid,InterestPaid,PMI,EndingBalance\n' +
+                    lastScheduleRows.map((r) => `${r.year},${r.month},${r.pPaid},${r.i},${r.pmiMo},${r.bal1}`).join('\n');
+                  const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+                  const url = URL.createObjectURL(blob);
+                  const a = document.createElement('a');
+                  a.href = url; a.download = 'us-mortgage-amortization.csv'; a.click();
+                  URL.revokeObjectURL(url);
+                });
+
+                document.addEventListener('keydown', (e) => {
+                  if (e.key === 'Escape') {
+                    document.getElementById('history-panel')?.setAttribute('hidden', '');
+                    document.getElementById('history-toggle')?.setAttribute('aria-expanded', 'false');
+                    hideCurveTooltip();
+                  }
+                });
+
+                updateMortgageWorkbench();
+                initAdAutoHide();
+              });
+            })();
+    </script>
+    <script defer="" src="../assets/js/special-tools.js"></script>
+
+    <footer class="ilc-footer" aria-label="Site footer">
+        <div class="ilc-footer-inner">
+            <div class="ilc-footer-grid">
+                <div>
+                    <a class="ilc-footer-brand" href="../index">
+                        <span class="ilc-footer-mark" aria-hidden="true">ic</span>
+                        <span><span class="ilc-footer-title">iLoves<span>Calc</span></span><br /><span class="ilc-footer-sub">Accurate Calculators. Clear Answers.</span></span>
+                    </a>
+                    <p class="ilc-footer-desc">Free, fast, and easy-to-use online calculators for your everyday needs.</p>
+                    <div class="ilc-footer-badge"><span class="us-flag">US</span><span>Supports USD ($) &amp; U.S. Customary Units</span></div>
+                    <a class="ilc-footer-email" href="mailto:support@ilovescalc.com">support@ilovescalc.com</a>
+                </div>
+                <div>
+                    <h3>Popular U.S. Tools</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="./mortgage-loan-calculator">Mortgage Calculator</a></li>
+                        <li><a href="./auto-loan-calculator">Auto Loan / APR</a></li>
+                        <li><a href="./401k-compound-interest-calculator">Compound Interest</a></li>
+                        <li><a href="./bmi-calculator">BMI Calculator</a></li>
+                        <li><a href="./percentage-calculator">Percentage Calculator</a></li>
+                        <li><a href="../categories/converters">Unit Converter</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Explore Categories</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="../categories/math">Math</a></li>
+                        <li><a href="../categories/finance">Finance</a></li>
+                        <li><a href="../categories/health">Health</a></li>
+                        <li><a href="../categories/converters">Converters</a></li>
+                        <li><a href="../categories/love">Love</a></li>
+                        <li><a href="../categories/other">Other Tools</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>About &amp; Policies</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="../pages/about">About iLovesCalc</a></li>
+                        <li><a href="../pages/contact">Contact Us</a></li>
+                        <li><a href="../pages/privacy-policy">Privacy Policy</a></li>
+                        <li><a href="../pages/terms-and-conditions">Terms of Use</a></li>
+                        <li><a href="../sitemap.xml">XML Sitemap</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="ilc-footer-bottom">
+                <span>© 2026 iLovesCalc. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+</body>
 </html>

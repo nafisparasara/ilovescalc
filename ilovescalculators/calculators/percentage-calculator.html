@@ -1,308 +1,758 @@
 <!DOCTYPE html>
-
-<html data-site-root="../" class="scroll-smooth" lang="en">
+<html data-site-root="../" lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Percentage Calculator (3-in-1 Math Solver) — Free Online Calc | iLovesCalc</title>
-<meta content="Calculate X% of Y and measure percentage increase or decrease between any two values. Free online calculator with step-by-step formula, worked examples, and FAQs on iLovesCalc." name="description"/>
-<meta content="index, follow, max-snippet:-1, max-image-preview:large" name="robots"/>
-<meta content="#2563eb" name="theme-color"/>
-<link href="../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
-<link href="../assets/favicon.svg" rel="apple-touch-icon"/>
-<link href="https://ilovescalc.com/calculators/percentage-calculator" rel="canonical"/>
-<meta content="iLovesCalc" property="og:site_name"/>
-<meta content="website" property="og:type"/>
-<meta content="Percentage Calculator (3-in-1 Math Solver) — Free Online Calc | iLovesCalc" property="og:title"/>
-<meta content="Calculate X% of Y and measure percentage increase or decrease between any two values. Free online calculator with step-by-step formula, worked examples, and FAQs on iLovesCalc." property="og:description"/>
-<meta content="https://ilovescalc.com/calculators/percentage-calculator" property="og:url"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<meta content="Percentage Calculator (3-in-1 Math Solver) — Free Online Calc | iLovesCalc" name="twitter:title"/>
-<meta content="Calculate X% of Y and measure percentage increase or decrease between any two values. Free online calculator with step-by-step formula, worked examples, and FAQs on iLovesCalc." name="twitter:description"/>
-<script src="https://cdn.tailwindcss.com"></script>
-<link href="../assets/css/style.css" rel="stylesheet"/>
-<script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: { extend: { fontFamily: { sans: ['Inter', 'sans-serif'], display: ['Plus Jakarta Sans', 'sans-serif'] } } }
-    }
-  </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "name": "Percentage Calculator (3-in-1 Math Solver)",
-      "url": "https://ilovescalc.com/calculators/percentage-calculator",
-      "applicationCategory": "MathApplication",
-      "operatingSystem": "All",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://ilovescalc.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Math Calculators",
-          "item": "https://ilovescalc.com/?category=Math"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Percentage Calculator (3-in-1 Math Solver)",
-          "item": "https://ilovescalc.com/calculators/percentage-calculator"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Why does a 20% loss require a 25% gain to recover?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A 20% drop on $100 leaves $80, and $20 is 25% of the new $80 base."
-          }
-        }
-      ]
-    }
-  ]
-}
-  </script>
-<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1837084044524189"></script><script defer="True" src="../assets/js/directory.js"></script></head>
-<body class="bg-[#F8FAFC] dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased min-h-screen flex flex-col selection:bg-blue-100 selection:text-blue-900 transition-colors duration-200"><header class="site-header"><div class="header-inner"><a aria-label="iLovesCalc home" class="brand" href="../index"><span aria-hidden="true" class="brand-mark">ic</span><span><span class="brand-name">iLoves<span>Calc</span></span><span class="brand-tag">&nbsp;Accurate Calculators. Clear Answers.</span></span></a><div class="header-search"><input aria-label="Search calculators" id="site-search" placeholder="Search calculators and tools…" type="search"/><div class="search-results" hidden="" id="site-search-results"></div></div><div class="header-actions"><a class="hide-mobile" href="../pages/about">About</a><a class="hide-mobile" href="../pages/contact">Contact</a><button aria-label="Toggle color theme" id="theme-toggle" type="button">◐</button></div></div></header><nav aria-label="Calculator categories" class="category-nav"><div class="category-nav-inner"><a class="category-pill" href="../categories/finance">Finance</a><a class="category-pill" href="../categories/math">Math</a><a class="category-pill" href="../categories/health">Health</a><a class="category-pill" href="../categories/love">Love</a><a class="category-pill" href="../categories/converters">Converters</a><a class="category-pill" href="../categories/other">Other</a><button aria-expanded="false" id="history-toggle" style="margin-left:auto;flex:none;border:1px solid var(--line);border-radius:999px;background:var(--surface);padding:7px 13px;color:var(--muted);font-size:12px;font-weight:800" type="button">History</button></div></nav><aside hidden="" id="history-panel" style="position:absolute;right:22px;top:110px;z-index:70;width:min(360px,calc(100% - 28px));padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface);box-shadow:var(--shadow)"><div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><strong>Recent calculations</strong><button id="history-clear" style="font-size:11px;color:var(--blue);font-weight:800" type="button">Clear history</button></div><div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div></aside>
-<div aria-live="polite" class="fixed bottom-4 right-4 left-4 sm:left-auto z-50 hidden transform transition-all duration-300 translate-y-4 opacity-0" id="toast" role="status">
-<div class="flex items-center gap-3 bg-slate-900 dark:bg-slate-800 text-white px-4 py-3 rounded-2xl shadow-xl border border-slate-700 text-sm font-medium">
-<svg class="w-5 h-5 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
-<span id="toast-message">Action completed</span>
-</div>
-</div>
-<div class="fixed inset-0 z-50 hidden" id="mobile-menu-drawer">
-<div class="absolute inset-0 bg-slate-900/50 backdrop-blur-xs" onclick="toggleMobileMenu()"></div>
-<div class="absolute right-0 top-0 bottom-0 w-72 bg-white dark:bg-slate-900 shadow-2xl border-l border-slate-200 dark:border-slate-800 p-5 flex flex-col justify-between overflow-y-auto">
-<div class="space-y-4">
-<div class="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-slate-800">
-<span class="font-display font-extrabold text-lg">iLoves<span class="text-blue-600">Calc</span></span>
-<button aria-label="Close Menu" class="p-1.5 rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800" onclick="toggleMobileMenu()" type="button">✕</button>
-</div>
-<nav class="space-y-1 text-sm font-semibold">
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../index">Calculator directory</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/math">Math</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/finance">Finance</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/health">Health</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/love">Love</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/converters">Converters</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/other">Other</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/about">About</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/contact">Contact</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/privacy-policy">Privacy Policy</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/terms-and-conditions">Terms of Use</a>
-</nav>
-</div>
-<div class="pt-4 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-400">Browser-based tools • No Sign-Up</div>
-</div>
-</div>
-<main class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 lg:px-8 pt-5 sm:pt-6 pb-16">
-<nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-5 flex-wrap">
-<a class="hover:text-blue-600 transition" href="../index">Home</a>
-<span>/</span>
-<a class="hover:text-blue-600 transition" href="../categories/math">Math Calculators</a>
-<span>/</span>
-<span class="font-semibold text-slate-800 dark:text-slate-200">Percentage Calculator (3-in-1 Math Solver)</span>
-</nav>
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-<div class="lg:col-span-8 space-y-6">
-<div id="calculator-interactive-slot"></div>
-<article class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 sm:p-8 shadow-2xs space-y-7">
-<div>
-<h2 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white mb-2">Formula &amp; How the Calculation Works</h2>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-3">Converts a percentage into a decimal (P ÷ 100) to find parts of a whole, or divides the difference between New and Old values by the original value.</p>
-<div class="p-4 rounded-2xl bg-slate-900 dark:bg-slate-950 text-blue-300 font-mono text-xs sm:text-sm overflow-x-auto border border-slate-800">Part = (P ÷ 100) × Whole  |  % Change = [ (New − Old) ÷ |Old| ] × 100</div>
-<dl class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
-<div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
-<dt class="font-mono font-bold text-xs text-blue-600 dark:text-blue-400">P</dt>
-<dd class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">Percentage rate</dd>
-</div>
-<div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
-<dt class="font-mono font-bold text-xs text-blue-600 dark:text-blue-400">Old / New</dt>
-<dd class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">Initial and final values for growth or decline</dd>
-</div>
-</dl>
-</div>
-<div class="pt-5 border-t border-slate-100 dark:border-slate-800 space-y-3">
-<h2 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white">Real-World Worked Examples</h2>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-<div class="p-4 sm:p-5 rounded-2xl bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200/80 dark:border-blue-800/60">
-<h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">Finding 20% of $450</h3>
-<p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 mt-1.5 leading-relaxed">(20 ÷ 100) × 450 = $90.00.</p>
-</div>
-<div class="p-4 sm:p-5 rounded-2xl bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200/80 dark:border-blue-800/60">
-<h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">Portfolio Growth from $42,000 to $51,240</h3>
-<p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 mt-1.5 leading-relaxed">((51,240 − 42,000) ÷ 42,000) × 100 = +22.00% gain.</p>
-</div>
-</div>
-</div>
-<div class="pt-5 border-t border-slate-100 dark:border-slate-800">
-<h2 class="font-display font-bold text-lg text-slate-900 dark:text-white mb-2">About the Percentage Calculator (3-in-1 Math Solver)</h2>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">Fast percentage math for grades, discounts, financial returns, and data analysis.</p>
-</div>
-<div class="pt-5 border-t border-slate-100 dark:border-slate-800">
-<h2 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white mb-3">Frequently Asked Questions (FAQ)</h2>
-<div class="space-y-2.5">
-<details class="group rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/40 p-4" open="">
-<summary class="font-semibold text-sm text-slate-900 dark:text-white cursor-pointer list-none flex items-center justify-between gap-2">
-<span>Why does a 20% loss require a 25% gain to recover?</span>
-<span class="text-blue-600 dark:text-blue-400 font-bold group-open:rotate-45 transition-transform">+</span>
-</summary>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-2.5 leading-relaxed">A 20% drop on $100 leaves $80, and $20 is 25% of the new $80 base.</p>
-</details>
-</div>
-</div>
-</article>
-</div>
-<aside class="lg:col-span-4 space-y-5 lg:sticky lg:top-24">
-<div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 shadow-2xs">
-<div class="flex items-center justify-between mb-3 pb-2 border-b border-slate-100 dark:border-slate-800">
-<h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">📐 Math Calculators</h3>
-<span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-blue-50 dark:bg-blue-950 text-blue-700 dark:text-blue-300">8 Tools</span>
-</div>
-<div class="space-y-1.5">
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/exponent-power-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">⚡</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Exponent &amp; Power Calculator (xⁿ &amp; Roots Solver)</div>
-<div class="text-[10px] truncate text-slate-400">Calculate any base raised to an exponent (xⁿ), negative exponents, fractional roots, and scientific notation instantly.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/ratio-proportion-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">⚖️</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Ratio &amp; Proportion Calculator (A:B = C:D Solver)</div>
-<div class="text-[10px] truncate text-slate-400">Solve proportions (A : B = C : D), simplify ratios to lowest integer terms, and scale screen resolutions or recipes.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-blue-600 text-white border-blue-600 shadow-xs" href="../calculators/percentage-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">%</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Percentage Calculator (3-in-1 Math Solver)</div>
-<div class="text-[10px] truncate text-blue-100">Calculate X% of Y and measure percentage increase or decrease between any two values.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-white">Active</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/quadratic-equation-solver">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">📐</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Quadratic Equation Solver (ax² + bx + c = 0)</div>
-<div class="text-[10px] truncate text-slate-400">Solve any quadratic equation for real or complex roots, discriminant (Δ), and parabola vertex coordinates.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/standard-deviation-statistics-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">📉</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Mean, Median &amp; Standard Deviation Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Compute arithmetic mean, median, sample standard deviation, and sum from any list of numbers.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/lcm-gcd-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🔢</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">LCM &amp; GCD (GCF) Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Find the Least Common Multiple (LCM) and Greatest Common Factor/Divisor (GCF/GCD) using Euclid’s algorithm.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/area-volume-geometry-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🧊</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Area, Perimeter &amp; Circle Geometry Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate rectangle square footage area, perimeter, and circle area for math and home projects.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/random-number-generator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🎲</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Cryptographic Random Number Generator</div>
-<div class="text-[10px] truncate text-slate-400">Generate unbiased random integers within any Min–Max range powered by Web Crypto API.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-</div>
-</div>
-<div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 shadow-2xs">
-<h3 class="font-display font-bold text-xs uppercase tracking-wider text-slate-400 mb-3">Explore Other Categories</h3>
-<div class="flex flex-wrap gap-2">
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/finance">💵 Finance</a>
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/health">❤️ Health</a>
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/converters">🔄 Conversion</a>
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/other">🛠️ Utility</a>
-</div>
-</div>
-</aside>
-</div>
-</main>
-<div class="fixed inset-0 z-50 hidden" id="history-drawer">
-<div class="absolute inset-0 bg-slate-900/50 backdrop-blur-xs" onclick="toggleHistoryDrawer()"></div>
-<div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-white dark:bg-slate-900 shadow-2xl border-l border-slate-200 dark:border-slate-800 flex flex-col">
-<div class="p-5 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between">
-<div>
-<h3 class="font-display font-bold text-lg text-slate-900 dark:text-white">Saved Calculations</h3>
-<p class="text-xs text-slate-500">100% private in your browser's localStorage</p>
-</div>
-<button aria-label="Close Saved Calculations" class="p-2 rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800" onclick="toggleHistoryDrawer()" type="button">
-<svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
-</button>
-</div>
-<div class="flex-1 overflow-y-auto p-5 space-y-3" id="history-list"></div>
-<div class="p-4 border-t border-slate-100 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 flex justify-between items-center">
-<span class="text-xs text-slate-400">Stores up to 12 recent results</span>
-<button class="text-xs font-semibold text-rose-600 hover:text-rose-700" onclick="clearHistory()" type="button">Clear All</button>
-</div>
-</div>
-</div>
-<script src="../assets/js/calculators-data.js"></script>
-<script src="../assets/js/app.js"></script>
-<script>
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <title>Percentage Calculator (3-in-1 Math Solver) – Free Online Calc | iLovesCalc</title>
+    <meta content="Free US percentage calculator for X% of Y, percentage increase/decrease, what % X is of Y, loss recovery, worked examples, and FAQs." name="description" />
+    <meta content="index,follow,max-image-preview:large" name="robots" />
+    <meta content="#2457d6" name="theme-color" />
+    <link href="https://ilovescalc.com/calculators/percentage-calculator" rel="canonical" />
+    <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
+    <link href="../assets/css/style.css" rel="stylesheet" />
+    <link href="../assets/css/common.css" rel="stylesheet" />
+    <script defer="" src="../assets/js/directory.js"></script>
 
-    window.PAGE_TYPE = 'calculator';
-    window.ACTIVE_CATEGORY = "Math";
-    const CURRENT_CALC = {"slug": "percentage-calculator", "name": "Percentage Calculator (3-in-1 Math Solver)", "shortName": "Percentage", "category": "Math", "badge": "Essential", "icon": "%", "engine": "percentage", "desc": "Calculate X% of Y and measure percentage increase or decrease between any two values.", "formula": "Part = (P ÷ 100) × Whole  |  % Change = [ (New − Old) ÷ |Old| ] × 100", "formulaExplanation": "Converts a percentage into a decimal (P ÷ 100) to find parts of a whole, or divides the difference between New and Old values by the original value.", "formulaVars": [["P", "Percentage rate"], ["Old / New", "Initial and final values for growth or decline"]], "examples": [{"title": "Finding 20% of $450", "text": "(20 ÷ 100) × 450 = $90.00."}, {"title": "Portfolio Growth from $42,000 to $51,240", "text": "((51,240 − 42,000) ÷ 42,000) × 100 = +22.00% gain."}], "seoGuide": "Fast percentage math for grades, discounts, financial returns, and data analysis.", "faqs": [{"q": "Why does a 20% loss require a 25% gain to recover?", "a": "A 20% drop on $100 leaves $80, and $20 is 25% of the new $80 base."}]};
-    window.onCurrencyUpdated = function() { mountCalculatorEngine(CURRENT_CALC); };
-    window.addEventListener('DOMContentLoaded', () => { mountCalculatorEngine(CURRENT_CALC); });
+    <meta content="iLovesCalc" property="og:site_name" />
+    <meta content="website" property="og:type" />
+    <meta content="Percentage Calculator (3-in-1 Math Solver)" property="og:title" />
+    <meta content="Calculate X% of Y and measure percentage increase or decrease between any two values." property="og:description" />
+    <meta content="https://ilovescalc.com/calculators/percentage-calculator" property="og:url" />
+    <meta content="summary_large_image" name="twitter:card" />
 
-  </script>
-<footer class="site-footer"><div class="footer-inner"><div class="footer-top"><div><h3>iLovesCalc</h3><p>Free online calculators built to make everyday numbers easier to understand. Explore clear inputs, transparent formulas and practical explanations.</p></div><div><h3>Explore calculators</h3><div class="footer-links"><a href="../categories/math">Math calculators</a><a href="../categories/finance">Finance calculators</a><a href="../categories/health">Health calculators</a><a href="../categories/love">Love calculators</a><a href="../categories/converters">Unit converters</a><a href="../categories/other">Other tools</a></div></div><div><h3>About &amp; policies</h3><div class="footer-links"><a href="../pages/about">About iLovesCalc</a><a href="../pages/contact">Contact</a><a href="../pages/privacy-policy">Privacy Policy</a><a href="../pages/terms-and-conditions">Terms of Use</a><a href="../sitemap.xml">XML Sitemap</a></div></div></div><div class="footer-bottom"><span>© 2026 iLovesCalc. All rights reserved.</span><span>Results are informational estimates. Verify important decisions independently.</span></div></div></footer></body>
+    <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebApplication",
+              "name": "Percentage Calculator (3-in-1 Math Solver)",
+              "applicationCategory": "MathApplication",
+              "operatingSystem": "Any",
+              "inLanguage": "en-US",
+              "url": "https://ilovescalc.com/calculators/percentage-calculator",
+              "description": "Free online percentage calculator for X% of Y, percentage change, what percentage X is of Y, and drawdown recovery math.",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ilovescalc.com/" },
+                { "@type": "ListItem", "position": 2, "name": "Math", "item": "https://ilovescalc.com/categories/math" },
+                { "@type": "ListItem", "position": 3, "name": "Percentage Calculator", "item": "https://ilovescalc.com/calculators/percentage-calculator" }
+              ]
+            },
+            {
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "Why does a 20% loss require a 25% gain to recover?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "A 20% drop on $100 leaves $80, and $20 is 25% of the new $80 base."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What is the difference between percentage change and percentage points?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Percentage points measure raw subtraction (e.g., 5% to 7% is +2 percentage points), while percentage change is relative ((7 − 5) ÷ 5 = +40%)."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do I calculate pre-tax price from a total with sales tax?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Divide the final price by (1 + tax_rate/100). For example, $108.25 with 8.25% tax equals $100.00 pre-tax."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Why is percentage change undefined when Old equals 0?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Relative percentage change divides by the baseline Old value; division by zero is mathematically undefined."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+    </script>
+
+    <style>
+        .sc-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 336px;
+            gap: 24px;
+            align-items: start;
+            margin-bottom: 32px;
+        }
+
+        .sc-main-col {
+            min-width: 0;
+            font-size: 16px;
+            line-height: 1.65;
+        }
+
+        .pc-shell {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: var(--shadow);
+        }
+
+        .pc-top-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 14px;
+        }
+
+        .pc-presets {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .pc-preset-btn {
+            border: 1px solid var(--line);
+            background: var(--paper);
+            color: var(--ink);
+            border-radius: 999px;
+            padding: 6px 12px;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+            .pc-preset-btn:hover,
+            .pc-preset-btn.is-active {
+                background: var(--soft);
+                border-color: var(--blue);
+                color: var(--blue);
+            }
+
+        .pc-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .pc-sec-btn {
+            border: 1px solid var(--line);
+            background: var(--paper);
+            color: var(--ink);
+            border-radius: 10px;
+            padding: 8px 12px;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+            .pc-sec-btn:hover {
+                border-color: var(--blue);
+                color: var(--blue);
+            }
+
+        .pc-grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+        }
+
+        .pc-box {
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .pc-caption {
+            font-size: 11px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--blue);
+        }
+
+            .pc-caption.green {
+                color: var(--green);
+            }
+
+        .pc-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+            .pc-row input {
+                flex: 1;
+                min-width: 0;
+                height: 42px;
+                border: 1px solid var(--line);
+                border-radius: 12px;
+                background: var(--surface);
+                color: var(--ink);
+                padding: 0 12px;
+                font-size: 14px;
+                font-weight: 700;
+                font-variant-numeric: tabular-nums;
+            }
+
+                .pc-row input:focus {
+                    border-color: var(--blue);
+                    outline: none;
+                }
+
+        .pc-tag {
+            font-size: 12px;
+            font-weight: 800;
+            color: var(--muted);
+            white-space: nowrap;
+        }
+
+        .pc-res-blue {
+            font-size: 24px;
+            font-weight: 800;
+            color: var(--blue);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .pc-res-green {
+            font-size: 24px;
+            font-weight: 800;
+            color: var(--green);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .pc-extra-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+            margin-top: 14px;
+        }
+
+        .pc-sub-note {
+            font-size: 12px;
+            color: var(--muted);
+            margin-top: 4px;
+        }
+
+        .pc-formula-box {
+            background: #0f172a;
+            color: #bfdbfe;
+            border-radius: 14px;
+            padding: 14px 16px;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 13px;
+            overflow-x: auto;
+            margin: 10px 0 14px;
+        }
+
+        .pc-card {
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 14px 16px;
+        }
+
+            .pc-card strong {
+                display: block;
+                margin-bottom: 4px;
+                color: var(--ink);
+                font-size: 15px;
+            }
+
+            .pc-card p {
+                margin: 0;
+                font-size: 14px;
+                color: var(--muted);
+                line-height: 1.55;
+            }
+
+        .pc-table-wrap {
+            overflow-x: auto;
+            margin-top: 12px;
+        }
+
+        .pc-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+
+            .pc-table th,
+            .pc-table td {
+                padding: 9px 12px;
+                border-bottom: 1px solid var(--line);
+                text-align: left;
+            }
+
+            .pc-table th {
+                background: var(--paper);
+                color: var(--ink);
+                font-weight: 700;
+            }
+
+        .pc-faq-item {
+            border-top: 1px solid var(--line);
+            padding: 14px 0;
+        }
+
+            .pc-faq-item:first-of-type {
+                border-top: 0;
+                padding-top: 4px;
+            }
+
+            .pc-faq-item h3 {
+                margin: 0 0 6px;
+                font-size: 16px;
+                color: var(--ink);
+            }
+
+            .pc-faq-item p {
+                margin: 0;
+                font-size: 15px;
+                line-height: 1.6;
+                color: var(--muted);
+            }
+
+        @media (max-width: 960px) {
+            .sc-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .sc-sidebar {
+                position: static;
+            }
+        }
+
+        @media (max-width: 680px) {
+            .pc-grid-2,
+            .pc-extra-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+    <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1837084044524189"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a aria-label="iLovesCalc home" class="brand" href="../index">
+                <span aria-hidden="true" class="brand-mark">ic</span>
+                <span>
+                    <span class="brand-name">iLoves<span>Calc</span></span>
+                    <span class="brand-tag">Accurate Calculators. Clear Answers.</span>
+                </span>
+            </a>
+            <div class="header-search">
+                <input aria-label="Search calculators" id="site-search" placeholder="Search calculators (e.g., Mortgage, BMI, APR)…" type="search" />
+                <div class="search-results" hidden="" id="site-search-results" role="listbox"></div>
+            </div>
+            <div class="header-actions">
+                <button aria-expanded="false" id="history-toggle" type="button">History</button>
+            </div>
+        </div>
+    </header>
+
+    <nav aria-label="Calculator categories" class="category-nav">
+        <div class="category-nav-inner">
+            <a class="category-pill" href="../categories/finance">Finance</a>
+            <a class="category-pill is-active" href="../categories/math">Math</a>
+            <a class="category-pill" href="../categories/health">Health</a>
+            <a class="category-pill" href="../categories/love">Love</a>
+            <a class="category-pill" href="../categories/converters">Converters</a>
+            <a class="category-pill" href="../categories/other">Other</a>
+        </div>
+    </nav>
+
+    <aside hidden="" id="history-panel" aria-label="Recent calculations">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+            <strong>Recent calculations</strong>
+            <button id="history-clear" type="button">Clear history</button>
+        </div>
+        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div>
+    </aside>
+
+    <main id="main-content" class="container">
+        <section class="page-hero">
+            <nav class="breadcrumbs" aria-label="Breadcrumb">
+                <a href="../index">Home</a> <span aria-hidden="true">/</span>
+                <a href="../categories/math">Math</a> <span aria-hidden="true">/</span>
+                <span aria-current="page">Percentage Calculator</span>
+            </nav>
+            <h1>Percentage Calculator</h1>
+            <p>Find X% of a number, calculate percent increase or decrease, see what percent one number is of another, and check how much it takes to recover a loss.</p>
+        </section>
+
+        <div class="sc-layout">
+            <div class="sc-main-col">
+                <section aria-label="Interactive Percentage Calculator" class="pc-shell pc-panel-gap">
+                    <div class="pc-top-bar">
+                        <div class="pc-presets" role="group" aria-label="Quick percentage examples">
+                            <button type="button" class="pc-preset-btn is-active" data-a="20" data-b="450" data-old="42000" data-new="51240">20% of $450 &amp; +22%</button>
+                            <button type="button" class="pc-preset-btn" data-a="8.25" data-b="1200" data-old="1200" data-new="1299">8.25% Sales Tax</button>
+                            <button type="button" class="pc-preset-btn" data-a="25" data-b="240" data-old="240" data-new="180">25% Off Sale</button>
+                            <button type="button" class="pc-preset-btn" data-a="20" data-b="100" data-old="100" data-new="80">20% Loss Recovery</button>
+                        </div>
+                        <div class="pc-actions">
+                            <button type="button" id="pc-swap" class="pc-sec-btn">Swap Old ↔ New</button>
+                            <button type="button" id="pc-copy" class="btn-primary pc-copy-btn">Copy Results</button>
+                        </div>
+                    </div>
+
+                    <div id="engine-error" class="pc-error" role="alert" hidden></div>
+
+                    <div id="calculator-interactive-slot"></div>
+                </section>
+
+                <section class="content-panel pc-panel-gap">
+                    <h2>Percentage Formulas &amp; Everyday US Examples</h2>
+                    <p>Percentages represent parts per 100. Use part-of-a-whole math for tips and sales tax, and percent change for raises, prices, or portfolio gains.</p>
+                    <div class="pc-formula-box">Part = (X ÷ 100) × Y &nbsp;|&nbsp; % Change = ((New − Old) ÷ |Old|) × 100 &nbsp;|&nbsp; Recovery % = (Loss ÷ (100 − Loss)) × 100</div>
+
+                    <div class="pc-table-wrap">
+                        <table class="pc-table">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Calculation</th>
+                                    <th scope="col">Formula</th>
+                                    <th scope="col">Example</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Part of a Whole</strong></td>
+                                    <td><code>(X / 100) × Y</code></td>
+                                    <td><code>20% of $450 = $90</code></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Percent Change</strong></td>
+                                    <td><code>((New − Old) / |Old|) × 100</code></td>
+                                    <td><code>$42k → $51.24k = +22%</code></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>What % Is A of B?</strong></td>
+                                    <td><code>(A / B) × 100</code></td>
+                                    <td><code>$90 of $450 = 20%</code></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Loss Recovery</strong></td>
+                                    <td><code>d / (100 − d) × 100</code></td>
+                                    <td><code>20% drop needs +25% gain</code></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section class="content-panel pc-panel-gap">
+                    <h2>Common Examples</h2>
+                    <div class="pc-grid-2">
+                        <div class="pc-card">
+                            <strong>20% of $450</strong>
+                            <p><code>(20 ÷ 100) × 450 = $90.00</code>—handy for restaurant tips, commissions, or budgets.</p>
+                        </div>
+                        <div class="pc-card">
+                            <strong>Portfolio Gain ($42k → $51.24k)</strong>
+                            <p><code>((51,240 − 42,000) ÷ 42,000) × 100 = +22.00%</code>.</p>
+                        </div>
+                        <div class="pc-card">
+                            <strong>Why Losses Take a Bigger Gain to Recover</strong>
+                            <p>A <code>20%</code> drop leaves <code>$80</code> from <code>$100</code>, so getting back to <code>$100</code> takes a <code>25%</code> gain (<code>$20 ÷ $80</code>).</p>
+                        </div>
+                        <div class="pc-card">
+                            <strong>Adding Sales Tax</strong>
+                            <p>A <code>$1,200</code> laptop with <code>8.25%</code> sales tax adds <code>$99.00</code> for a <code>$1,299.00</code> subtotal.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="content-panel" aria-labelledby="pc-faq-heading">
+                    <h2 id="pc-faq-heading">Frequently Asked Questions</h2>
+                    <div class="pc-faq-item">
+                        <h3>Why does a 20% loss require a 25% gain to break even?</h3>
+                        <p>Because the percentage loss is measured on the starting balance (<code>$100 → $80</code>), while the recovery gain is measured on the smaller remaining balance (<code>$20 ÷ $80 = 25%</code>).</p>
+                    </div>
+                    <div class="pc-faq-item">
+                        <h3>What's the difference between percentage change and percentage points?</h3>
+                        <p>Percentage points are simple subtraction (for example, <code>5%</code> to <code>7%</code> is <strong>+2 percentage points</strong>). Percentage change is relative to the starting value: <code>(7 − 5) ÷ 5 = +40%</code>.</p>
+                    </div>
+                    <div class="pc-faq-item">
+                        <h3>How do I find the pre-tax price from a total with sales tax?</h3>
+                        <p>Divide the total by <code>(1 + tax rate / 100)</code>. For example, <code>$108.25 ÷ 1.0825 = $100.00</code>.</p>
+                    </div>
+                    <div class="pc-faq-item">
+                        <h3>Why is percent change undefined when Old is 0?</h3>
+                        <p>Relative percent change divides by the original <code>Old</code> value, and dividing by zero isn't defined in math.</p>
+                    </div>
+                </section>
+            </div>
+
+            <aside class="sc-sidebar" aria-label="Related math calculators">
+                <section class="sc-rel-box">
+                    <div class="sc-rel-header">Related Math Calculators</div>
+                    <div class="sc-rel-grid">
+                        <a href="./scientific-calculator">Scientific Calc</a>
+                        <a href="./basic-calculator">Basic Calc</a>
+                        <a href="./exponent-power-calculator">Exponent (xⁿ)</a>
+                        <a href="./ratio-proportion-calculator">Ratio Solver</a>
+                        <a href="./quadratic-equation-solver">Quadratic</a>
+                        <a href="./standard-deviation-statistics-calculator">Statistics</a>
+                        <a href="./lcm-gcd-calculator">LCM &amp; GCD</a>
+                        <a href="./area-volume-geometry-calculator">Geometry</a>
+                        <a href="./random-number-generator">Random Gen</a>
+                        <a href="../categories/math">More Math →</a>
+                    </div>
+                    <div class="sc-rel-footer">
+                        <a href="../categories/finance">Finance</a> |
+                        <a href="../categories/health">Health</a> |
+                        <a href="../categories/math">Math</a> |
+                        <a href="../categories/converters">Converters</a> |
+                        <a href="../categories/love">Love</a> |
+                        <a href="../categories/other">Other</a>
+                    </div>
+                </section>
+            </aside>
+        </div>
+    </main>
+    <script src="../assets/js/calculators-data.js"></script>
+    <script src="../assets/js/app.js"></script>
+    <script defer="" src="../assets/js/special-tools.js"></script>
+    <script>
+                        window.PAGE_TYPE = 'calculator';
+                        window.ACTIVE_CATEGORY = 'Math';
+
+                        (function () {
+                          const HISTORY_KEY_V1 = 'ilovescalc_history_v1';
+                          const HISTORY_KEY_V2 = 'ilovescalc_history_v2';
+
+                          function saveHistory(summaryText) {
+                            try {
+                              const v1 = JSON.parse(localStorage.getItem(HISTORY_KEY_V1) || '[]');
+                              if (v1[0] !== summaryText) {
+                                v1.unshift(summaryText);
+                                localStorage.setItem(HISTORY_KEY_V1, JSON.stringify(v1.slice(0, 10)));
+                              }
+                              const v2 = JSON.parse(localStorage.getItem(HISTORY_KEY_V2) || '[]');
+                              v2.unshift({
+                                tool: 'Percentage Calculator',
+                                summary: summaryText,
+                                time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
+                              });
+                              localStorage.setItem(HISTORY_KEY_V2, JSON.stringify(v2.slice(0, 10)));
+                            } catch (e) {}
+                          }
+
+                          function renderPercentageShell() {
+                            const slot = document.getElementById('calculator-interactive-slot');
+                            if (!slot) return;
+                            slot.innerHTML = `
+                              <div class="pc-grid-2">
+                                <div class="pc-box">
+                                  <span class="pc-caption">1. What is X% of Y?</span>
+                                  <div class="pc-row">
+                                    <input type="number" id="pct-a" aria-label="Percentage X" value="20" step="any" />
+                                    <span class="pc-tag">% of</span>
+                                    <input type="number" id="pct-b" aria-label="Base value Y" value="450" step="any" />
+                                  </div>
+                                  <div id="pct-res1" data-primary-result class="pc-res-blue">= 90</div>
+                                </div>
+                                <div class="pc-box">
+                                  <span class="pc-caption green">2. % Change from Old to New</span>
+                                  <div class="pc-row">
+                                    <input type="number" id="pct-old" aria-label="Old value" value="42000" step="any" />
+                                    <span class="pc-tag">→</span>
+                                    <input type="number" id="pct-new" aria-label="New value" value="51240" step="any" />
+                                  </div>
+                                  <div id="pct-res2" class="pc-res-green">+22.00%</div>
+                                </div>
+                              </div>
+
+                              <div class="pc-extra-grid">
+                                <div class="pc-box">
+                                  <span class="pc-caption">3. Ratio as Percentage (Part ÷ Whole)</span>
+                                  <div id="pct-share" class="pc-res-blue" style="font-size:20px;">20.00%</div>
+                                  <div id="pct-share-note" class="pc-sub-note">90 is 20.00% of 450</div>
+                                </div>
+                                <div class="pc-box">
+                                  <span class="pc-caption green">4. Drawdown / Recovery Check</span>
+                                  <div id="pct-recovery" class="pc-res-green" style="font-size:20px;">—</div>
+                                  <div id="pct-recovery-note" class="pc-sub-note">Shows gain needed if New &lt; Old</div>
+                                </div>
+                              </div>
+                            `;
+
+                            const aEl = document.getElementById('pct-a');
+                            const bEl = document.getElementById('pct-b');
+                            const oldEl = document.getElementById('pct-old');
+                            const newEl = document.getElementById('pct-new');
+                            const errEl = document.getElementById('engine-error');
+
+                            function updateExtras() {
+                              const a = parseFloat(aEl.value) || 0;
+                              const b = parseFloat(bEl.value) || 0;
+                              const part = (a / 100) * b;
+                              const shareEl = document.getElementById('pct-share');
+                              const shareNote = document.getElementById('pct-share-note');
+                              if (shareEl && shareNote) {
+                                if (b !== 0) {
+                                  const pctOf = (part / b) * 100;
+                                  shareEl.textContent = `${pctOf.toFixed(2)}%`;
+                                  shareNote.textContent = `${Number(part.toFixed(4)).toLocaleString()} is ${pctOf.toFixed(2)}% of ${b.toLocaleString()}`;
+                                } else {
+                                  shareEl.textContent = '—';
+                                  shareNote.textContent = 'Enter a non-zero base Y';
+                                }
+                              }
+
+                              const oldV = parseFloat(oldEl.value);
+                              const newV = parseFloat(newEl.value);
+                              const recEl = document.getElementById('pct-recovery');
+                              const recNote = document.getElementById('pct-recovery-note');
+                              if (recEl && recNote) {
+                                if (Number.isFinite(oldV) && oldV > 0 && Number.isFinite(newV) && newV < oldV) {
+                                  const dropPct = ((oldV - newV) / oldV) * 100;
+                                  const needPct = ((oldV - newV) / Math.max(1e-9, newV)) * 100;
+                                  recEl.textContent = `+${needPct.toFixed(2)}% to recover`;
+                                  recNote.textContent = `Dropped ${dropPct.toFixed(2)}% from ${oldV.toLocaleString()} to ${newV.toLocaleString()}`;
+                                } else {
+                                  recEl.textContent = 'No drawdown';
+                                  recNote.textContent = 'Set New < Old to calculate recovery gain';
+                                }
+                              }
+                            }
+
+                            function syncErrorVisibility() {
+                              if (!errEl) return;
+                              errEl.style.display = errEl.textContent.trim() ? 'block' : 'none';
+                            }
+
+                            function computeAndRecord(record) {
+                              if (typeof runPct === 'function') runPct();
+                              updateExtras();
+                              syncErrorVisibility();
+                              if (record) {
+                                const r1 = document.getElementById('pct-res1')?.textContent || '';
+                                const r2 = document.getElementById('pct-res2')?.textContent || '';
+                                saveHistory(`${aEl.value}% of ${bEl.value} ${r1} · Change ${r2}`);
+                              }
+                            }
+
+                            [aEl, bEl, oldEl, newEl].forEach((el) => el.addEventListener('input', () => computeAndRecord(true)));
+                            computeAndRecord(false);
+
+                            document.querySelectorAll('.pc-preset-btn').forEach((btn) => {
+                              btn.addEventListener('click', () => {
+                                document.querySelectorAll('.pc-preset-btn').forEach((b) => b.classList.remove('is-active'));
+                                btn.classList.add('is-active');
+                                aEl.value = btn.dataset.a;
+                                bEl.value = btn.dataset.b;
+                                oldEl.value = btn.dataset.old;
+                                newEl.value = btn.dataset.new;
+                                computeAndRecord(true);
+                              });
+                            });
+
+                            document.getElementById('pc-swap')?.addEventListener('click', () => {
+                              const tmp = oldEl.value;
+                              oldEl.value = newEl.value;
+                              newEl.value = tmp;
+                              computeAndRecord(true);
+                            });
+
+                            document.getElementById('pc-copy')?.addEventListener('click', () => {
+                              const r1 = document.getElementById('pct-res1')?.textContent || '';
+                              const r2 = document.getElementById('pct-res2')?.textContent || '';
+                              const text = `Part: ${aEl.value}% of ${bEl.value} ${r1}\nChange: ${oldEl.value} -> ${newEl.value} (${r2})`;
+                              if (!navigator.clipboard) return;
+                              navigator.clipboard.writeText(text).then(() => {
+                                const copyBtn = document.getElementById('pc-copy');
+                                if (!copyBtn) return;
+                                const prev = copyBtn.textContent;
+                                copyBtn.textContent = 'Copied!';
+                                setTimeout(() => { copyBtn.textContent = prev; }, 1200);
+                              }).catch(() => {});
+                            });
+                          }
+
+                          if (document.readyState === 'loading') {
+                            document.addEventListener('DOMContentLoaded', renderPercentageShell);
+                          } else {
+                            renderPercentageShell();
+                          }
+                        })();
+    </script>
+
+    <footer class="ilc-footer" aria-label="Site footer">
+        <div class="ilc-footer-inner">
+            <div class="ilc-footer-grid">
+                <div>
+                    <a class="ilc-footer-brand" href="../index">
+                        <span class="ilc-footer-mark" aria-hidden="true">ic</span>
+                        <span>
+                            <span class="ilc-footer-title">iLoves<span>Calc</span></span><br />
+                            <span class="ilc-footer-sub">Accurate Calculators. Clear Answers.</span>
+                        </span>
+                    </a>
+                    <p class="ilc-footer-desc">Free, fast, and easy-to-use online calculators for your everyday needs.</p>
+                    <div class="ilc-footer-badge">
+                        <span class="us-flag">US</span>
+                        <span>Supports USD ($) &amp; U.S. Customary Units</span>
+                    </div>
+                </div>
+
+                <div>
+                    <h3>Popular U.S. Tools</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="./mortgage-loan-calculator">Mortgage Calculator</a></li>
+                        <li><a href="./auto-loan-calculator">Auto Loan / APR</a></li>
+                        <li><a href="./401k-compound-interest-calculator">Compound Interest</a></li>
+                        <li><a href="./bmi-calculator">BMI Calculator</a></li>
+                        <li><a href="./percentage-calculator">Percentage Calculator</a></li>
+                        <li><a href="../categories/converters">Unit Converter</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>Explore Categories</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="../categories/math">Math</a></li>
+                        <li><a href="../categories/finance">Finance</a></li>
+                        <li><a href="../categories/health">Health</a></li>
+                        <li><a href="../categories/converters">Converters</a></li>
+                        <li><a href="../categories/love">Love</a></li>
+                        <li><a href="../categories/other">Other Tools</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>About &amp; Policies</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="../pages/about">About iLovesCalc</a></li>
+                        <li><a href="../pages/contact">Contact Us</a></li>
+                        <li><a href="../pages/privacy-policy">Privacy Policy</a></li>
+                        <li><a href="../pages/terms-and-conditions">Terms of Use</a></li>
+                        <li><a href="../sitemap.xml">XML Sitemap</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="ilc-footer-bottom">
+                <span>© 2026 iLovesCalc. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+</body>
 </html>

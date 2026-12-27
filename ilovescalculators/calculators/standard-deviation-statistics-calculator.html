@@ -1,312 +1,742 @@
 <!DOCTYPE html>
-
-<html data-site-root="../" class="scroll-smooth" lang="en">
+<html data-site-root="../" lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Mean, Median &amp; Standard Deviation Calculator — Free Online Calc | iLovesCalc</title>
-<meta content="Compute arithmetic mean, median, sample standard deviation, and sum from any list of numbers. Free online calculator with step-by-step formula, worked examples, and FAQs on iLovesCalc." name="description"/>
-<meta content="index, follow, max-snippet:-1, max-image-preview:large" name="robots"/>
-<meta content="#2563eb" name="theme-color"/>
-<link href="../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
-<link href="../assets/favicon.svg" rel="apple-touch-icon"/>
-<link href="https://ilovescalc.com/calculators/standard-deviation-statistics-calculator" rel="canonical"/>
-<meta content="iLovesCalc" property="og:site_name"/>
-<meta content="website" property="og:type"/>
-<meta content="Mean, Median &amp; Standard Deviation Calculator — Free Online Calc | iLovesCalc" property="og:title"/>
-<meta content="Compute arithmetic mean, median, sample standard deviation, and sum from any list of numbers. Free online calculator with step-by-step formula, worked examples, and FAQs on iLovesCalc." property="og:description"/>
-<meta content="https://ilovescalc.com/calculators/standard-deviation-statistics-calculator" property="og:url"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<meta content="Mean, Median &amp; Standard Deviation Calculator — Free Online Calc | iLovesCalc" name="twitter:title"/>
-<meta content="Compute arithmetic mean, median, sample standard deviation, and sum from any list of numbers. Free online calculator with step-by-step formula, worked examples, and FAQs on iLovesCalc." name="twitter:description"/>
-<script src="https://cdn.tailwindcss.com"></script>
-<link href="../assets/css/style.css" rel="stylesheet"/>
-<script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: { extend: { fontFamily: { sans: ['Inter', 'sans-serif'], display: ['Plus Jakarta Sans', 'sans-serif'] } } }
-    }
-  </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "name": "Mean, Median & Standard Deviation Calculator",
-      "url": "https://ilovescalc.com/calculators/standard-deviation-statistics-calculator",
-      "applicationCategory": "MathApplication",
-      "operatingSystem": "All",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://ilovescalc.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Math Calculators",
-          "item": "https://ilovescalc.com/?category=Math"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Mean, Median & Standard Deviation Calculator",
-          "item": "https://ilovescalc.com/calculators/standard-deviation-statistics-calculator"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What is the difference between Mean and Median?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Mean is the arithmetic average, while Median is the exact middle value when sorted."
-          }
-        }
-      ]
-    }
-  ]
-}
-  </script>
-<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1837084044524189"></script><script defer="True" src="../assets/js/directory.js"></script></head>
-<body class="bg-[#F8FAFC] dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased min-h-screen flex flex-col selection:bg-blue-100 selection:text-blue-900 transition-colors duration-200"><header class="site-header"><div class="header-inner"><a aria-label="iLovesCalc home" class="brand" href="../index"><span aria-hidden="true" class="brand-mark">ic</span><span><span class="brand-name">iLoves<span>Calc</span></span><span class="brand-tag">&nbsp;Accurate Calculators. Clear Answers.</span></span></a><div class="header-search"><input aria-label="Search calculators" id="site-search" placeholder="Search calculators and tools…" type="search"/><div class="search-results" hidden="" id="site-search-results"></div></div><div class="header-actions"><a class="hide-mobile" href="../pages/about">About</a><a class="hide-mobile" href="../pages/contact">Contact</a><button aria-label="Toggle color theme" id="theme-toggle" type="button">◐</button></div></div></header><nav aria-label="Calculator categories" class="category-nav"><div class="category-nav-inner"><a class="category-pill" href="../categories/finance">Finance</a><a class="category-pill" href="../categories/math">Math</a><a class="category-pill" href="../categories/health">Health</a><a class="category-pill" href="../categories/love">Love</a><a class="category-pill" href="../categories/converters">Converters</a><a class="category-pill" href="../categories/other">Other</a><button aria-expanded="false" id="history-toggle" style="margin-left:auto;flex:none;border:1px solid var(--line);border-radius:999px;background:var(--surface);padding:7px 13px;color:var(--muted);font-size:12px;font-weight:800" type="button">History</button></div></nav><aside hidden="" id="history-panel" style="position:absolute;right:22px;top:110px;z-index:70;width:min(360px,calc(100% - 28px));padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface);box-shadow:var(--shadow)"><div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><strong>Recent calculations</strong><button id="history-clear" style="font-size:11px;color:var(--blue);font-weight:800" type="button">Clear history</button></div><div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div></aside>
-<div aria-live="polite" class="fixed bottom-4 right-4 left-4 sm:left-auto z-50 hidden transform transition-all duration-300 translate-y-4 opacity-0" id="toast" role="status">
-<div class="flex items-center gap-3 bg-slate-900 dark:bg-slate-800 text-white px-4 py-3 rounded-2xl shadow-xl border border-slate-700 text-sm font-medium">
-<svg class="w-5 h-5 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
-<span id="toast-message">Action completed</span>
-</div>
-</div>
-<div class="fixed inset-0 z-50 hidden" id="mobile-menu-drawer">
-<div class="absolute inset-0 bg-slate-900/50 backdrop-blur-xs" onclick="toggleMobileMenu()"></div>
-<div class="absolute right-0 top-0 bottom-0 w-72 bg-white dark:bg-slate-900 shadow-2xl border-l border-slate-200 dark:border-slate-800 p-5 flex flex-col justify-between overflow-y-auto">
-<div class="space-y-4">
-<div class="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-slate-800">
-<span class="font-display font-extrabold text-lg">iLoves<span class="text-blue-600">Calc</span></span>
-<button aria-label="Close Menu" class="p-1.5 rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800" onclick="toggleMobileMenu()" type="button">✕</button>
-</div>
-<nav class="space-y-1 text-sm font-semibold">
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../index">Calculator directory</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/math">Math</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/finance">Finance</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/health">Health</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/love">Love</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/converters">Converters</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/other">Other</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/about">About</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/contact">Contact</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/privacy-policy">Privacy Policy</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/terms-and-conditions">Terms of Use</a>
-</nav>
-</div>
-<div class="pt-4 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-400">Browser-based tools • No Sign-Up</div>
-</div>
-</div>
-<main class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 lg:px-8 pt-5 sm:pt-6 pb-16">
-<nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-5 flex-wrap">
-<a class="hover:text-blue-600 transition" href="../index">Home</a>
-<span>/</span>
-<a class="hover:text-blue-600 transition" href="../categories/math">Math Calculators</a>
-<span>/</span>
-<span class="font-semibold text-slate-800 dark:text-slate-200">Mean, Median &amp; Standard Deviation Calculator</span>
-</nav>
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-<div class="lg:col-span-8 space-y-6">
-<div id="calculator-interactive-slot"></div>
-<article class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 sm:p-8 shadow-2xs space-y-7">
-<div>
-<h2 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white mb-2">Formula &amp; How the Calculation Works</h2>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-3">Measures the average spread of data points around the sample mean (x̄) using Bessel’s correction (N − 1).</p>
-<div class="p-4 rounded-2xl bg-slate-900 dark:bg-slate-950 text-blue-300 font-mono text-xs sm:text-sm overflow-x-auto border border-slate-800">s = √[ Σ(xᵢ − x̄)² ÷ (N − 1) ]</div>
-<dl class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
-<div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
-<dt class="font-mono font-bold text-xs text-blue-600 dark:text-blue-400">x̄</dt>
-<dd class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">Arithmetic mean (average) of the dataset</dd>
-</div>
-<div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
-<dt class="font-mono font-bold text-xs text-blue-600 dark:text-blue-400">s</dt>
-<dd class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">Sample standard deviation</dd>
-</div>
-<div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
-<dt class="font-mono font-bold text-xs text-blue-600 dark:text-blue-400">N</dt>
-<dd class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">Total count of numbers</dd>
-</div>
-</dl>
-</div>
-<div class="pt-5 border-t border-slate-100 dark:border-slate-800 space-y-3">
-<h2 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white">Real-World Worked Examples</h2>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-<div class="p-4 sm:p-5 rounded-2xl bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200/80 dark:border-blue-800/60">
-<h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">SAT Math Scores [580, 620, 640, 660, 700]</h3>
-<p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 mt-1.5 leading-relaxed">Mean = 640, Median = 640, and Sample Standard Deviation = 44.72.</p>
-</div>
-<div class="p-4 sm:p-5 rounded-2xl bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200/80 dark:border-blue-800/60">
-<h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">Monthly Sales [$12k, $15k, $14k, $19k]</h3>
-<p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 mt-1.5 leading-relaxed">Mean = $15.0k, Median = $14.5k, Sample Std Dev = $2.94k.</p>
-</div>
-</div>
-</div>
-<div class="pt-5 border-t border-slate-100 dark:border-slate-800">
-<h2 class="font-display font-bold text-lg text-slate-900 dark:text-white mb-2">About the Mean, Median &amp; Standard Deviation Calculator</h2>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">Analyze test scores, financial volatility, and experimental measurements quickly.</p>
-</div>
-<div class="pt-5 border-t border-slate-100 dark:border-slate-800">
-<h2 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white mb-3">Frequently Asked Questions (FAQ)</h2>
-<div class="space-y-2.5">
-<details class="group rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/40 p-4" open="">
-<summary class="font-semibold text-sm text-slate-900 dark:text-white cursor-pointer list-none flex items-center justify-between gap-2">
-<span>What is the difference between Mean and Median?</span>
-<span class="text-blue-600 dark:text-blue-400 font-bold group-open:rotate-45 transition-transform">+</span>
-</summary>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-2.5 leading-relaxed">Mean is the arithmetic average, while Median is the exact middle value when sorted.</p>
-</details>
-</div>
-</div>
-</article>
-</div>
-<aside class="lg:col-span-4 space-y-5 lg:sticky lg:top-24">
-<div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 shadow-2xs">
-<div class="flex items-center justify-between mb-3 pb-2 border-b border-slate-100 dark:border-slate-800">
-<h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">📐 Math Calculators</h3>
-<span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-blue-50 dark:bg-blue-950 text-blue-700 dark:text-blue-300">8 Tools</span>
-</div>
-<div class="space-y-1.5">
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/exponent-power-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">⚡</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Exponent &amp; Power Calculator (xⁿ &amp; Roots Solver)</div>
-<div class="text-[10px] truncate text-slate-400">Calculate any base raised to an exponent (xⁿ), negative exponents, fractional roots, and scientific notation instantly.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/ratio-proportion-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">⚖️</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Ratio &amp; Proportion Calculator (A:B = C:D Solver)</div>
-<div class="text-[10px] truncate text-slate-400">Solve proportions (A : B = C : D), simplify ratios to lowest integer terms, and scale screen resolutions or recipes.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/percentage-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">%</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Percentage Calculator (3-in-1 Math Solver)</div>
-<div class="text-[10px] truncate text-slate-400">Calculate X% of Y and measure percentage increase or decrease between any two values.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/quadratic-equation-solver">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">📐</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Quadratic Equation Solver (ax² + bx + c = 0)</div>
-<div class="text-[10px] truncate text-slate-400">Solve any quadratic equation for real or complex roots, discriminant (Δ), and parabola vertex coordinates.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-blue-600 text-white border-blue-600 shadow-xs" href="../calculators/standard-deviation-statistics-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">📉</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Mean, Median &amp; Standard Deviation Calculator</div>
-<div class="text-[10px] truncate text-blue-100">Compute arithmetic mean, median, sample standard deviation, and sum from any list of numbers.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-white">Active</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/lcm-gcd-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🔢</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">LCM &amp; GCD (GCF) Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Find the Least Common Multiple (LCM) and Greatest Common Factor/Divisor (GCF/GCD) using Euclid’s algorithm.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/area-volume-geometry-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🧊</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Area, Perimeter &amp; Circle Geometry Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate rectangle square footage area, perimeter, and circle area for math and home projects.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/random-number-generator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🎲</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Cryptographic Random Number Generator</div>
-<div class="text-[10px] truncate text-slate-400">Generate unbiased random integers within any Min–Max range powered by Web Crypto API.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-</div>
-</div>
-<div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 shadow-2xs">
-<h3 class="font-display font-bold text-xs uppercase tracking-wider text-slate-400 mb-3">Explore Other Categories</h3>
-<div class="flex flex-wrap gap-2">
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/finance">💵 Finance</a>
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/health">❤️ Health</a>
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/converters">🔄 Conversion</a>
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/other">🛠️ Utility</a>
-</div>
-</div>
-</aside>
-</div>
-</main>
-<div class="fixed inset-0 z-50 hidden" id="history-drawer">
-<div class="absolute inset-0 bg-slate-900/50 backdrop-blur-xs" onclick="toggleHistoryDrawer()"></div>
-<div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-white dark:bg-slate-900 shadow-2xl border-l border-slate-200 dark:border-slate-800 flex flex-col">
-<div class="p-5 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between">
-<div>
-<h3 class="font-display font-bold text-lg text-slate-900 dark:text-white">Saved Calculations</h3>
-<p class="text-xs text-slate-500">100% private in your browser's localStorage</p>
-</div>
-<button aria-label="Close Saved Calculations" class="p-2 rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800" onclick="toggleHistoryDrawer()" type="button">
-<svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
-</button>
-</div>
-<div class="flex-1 overflow-y-auto p-5 space-y-3" id="history-list"></div>
-<div class="p-4 border-t border-slate-100 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 flex justify-between items-center">
-<span class="text-xs text-slate-400">Stores up to 12 recent results</span>
-<button class="text-xs font-semibold text-rose-600 hover:text-rose-700" onclick="clearHistory()" type="button">Clear All</button>
-</div>
-</div>
-</div>
-<script src="../assets/js/calculators-data.js"></script>
-<script src="../assets/js/app.js"></script>
-<script>
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <title>Mean, Median &amp; Standard Deviation Calculator – Free Online Calc | iLovesCalc</title>
+    <meta content="Free US statistics calculator for arithmetic mean, median, sample &amp; population standard deviation, variance, range, worked examples, and FAQs." name="description" />
+    <meta content="index,follow,max-image-preview:large" name="robots" />
+    <meta content="#2457d6" name="theme-color" />
+    <link href="https://ilovescalc.com/calculators/standard-deviation-statistics-calculator" rel="canonical" />
+    <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
+    <link href="../assets/css/style.css" rel="stylesheet" />
+    <link href="../assets/css/common.css" rel="stylesheet" />
+    <script defer="" src="../assets/js/directory.js"></script>
 
-    window.PAGE_TYPE = 'calculator';
-    window.ACTIVE_CATEGORY = "Math";
-    const CURRENT_CALC = {"slug": "standard-deviation-statistics-calculator", "name": "Mean, Median & Standard Deviation Calculator", "shortName": "Stats & Std Dev", "category": "Math", "icon": "📉", "engine": "stats", "desc": "Compute arithmetic mean, median, sample standard deviation, and sum from any list of numbers.", "formula": "s = √[ Σ(xᵢ − x̄)² ÷ (N − 1) ]", "formulaExplanation": "Measures the average spread of data points around the sample mean (x̄) using Bessel’s correction (N − 1).", "formulaVars": [["x̄", "Arithmetic mean (average) of the dataset"], ["s", "Sample standard deviation"], ["N", "Total count of numbers"]], "examples": [{"title": "SAT Math Scores [580, 620, 640, 660, 700]", "text": "Mean = 640, Median = 640, and Sample Standard Deviation = 44.72."}, {"title": "Monthly Sales [$12k, $15k, $14k, $19k]", "text": "Mean = $15.0k, Median = $14.5k, Sample Std Dev = $2.94k."}], "seoGuide": "Analyze test scores, financial volatility, and experimental measurements quickly.", "faqs": [{"q": "What is the difference between Mean and Median?", "a": "Mean is the arithmetic average, while Median is the exact middle value when sorted."}]};
-    window.onCurrencyUpdated = function() { mountCalculatorEngine(CURRENT_CALC); };
-    window.addEventListener('DOMContentLoaded', () => { mountCalculatorEngine(CURRENT_CALC); });
+    <meta content="iLovesCalc" property="og:site_name" />
+    <meta content="website" property="og:type" />
+    <meta content="Mean, Median &amp; Standard Deviation Calculator" property="og:title" />
+    <meta content="Compute arithmetic mean, median, sample standard deviation, and sum from any list of numbers." property="og:description" />
+    <meta content="https://ilovescalc.com/calculators/standard-deviation-statistics-calculator" property="og:url" />
+    <meta content="summary_large_image" name="twitter:card" />
 
-  </script>
-<footer class="site-footer"><div class="footer-inner"><div class="footer-top"><div><h3>iLovesCalc</h3><p>Free online calculators built to make everyday numbers easier to understand. Explore clear inputs, transparent formulas and practical explanations.</p></div><div><h3>Explore calculators</h3><div class="footer-links"><a href="../categories/math">Math calculators</a><a href="../categories/finance">Finance calculators</a><a href="../categories/health">Health calculators</a><a href="../categories/love">Love calculators</a><a href="../categories/converters">Unit converters</a><a href="../categories/other">Other tools</a></div></div><div><h3>About &amp; policies</h3><div class="footer-links"><a href="../pages/about">About iLovesCalc</a><a href="../pages/contact">Contact</a><a href="../pages/privacy-policy">Privacy Policy</a><a href="../pages/terms-and-conditions">Terms of Use</a><a href="../sitemap.xml">XML Sitemap</a></div></div></div><div class="footer-bottom"><span>© 2026 iLovesCalc. All rights reserved.</span><span>Results are informational estimates. Verify important decisions independently.</span></div></div></footer></body>
+    <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebApplication",
+              "name": "Mean, Median & Standard Deviation Calculator",
+              "applicationCategory": "MathApplication",
+              "operatingSystem": "Any",
+              "inLanguage": "en-US",
+              "url": "https://ilovescalc.com/calculators/standard-deviation-statistics-calculator",
+              "description": "Free online statistics calculator for arithmetic mean, median, sample and population standard deviation, variance, and range.",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ilovescalc.com/" },
+                { "@type": "ListItem", "position": 2, "name": "Math", "item": "https://ilovescalc.com/categories/math" },
+                { "@type": "ListItem", "position": 3, "name": "Mean, Median & Standard Deviation Calculator", "item": "https://ilovescalc.com/calculators/standard-deviation-statistics-calculator" }
+              ]
+            },
+            {
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "What is the difference between Mean and Median?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Mean is the arithmetic average (sum divided by count), while Median is the exact middle value when the dataset is sorted."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Why does sample standard deviation divide by N − 1?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Dividing by N − 1 (Bessel's correction) removes downward bias when estimating population spread from a finite sample."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "When should I use Median instead of Mean?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Use the median for skewed distributions with extreme outliers, such as US household incomes or home prices."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What is the difference between sample (s) and population (σ) standard deviation?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Population standard deviation (σ) divides squared deviations by N, whereas sample standard deviation (s) divides by N − 1."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+    </script>
+
+    <style>
+        .sc-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 336px;
+            gap: 24px;
+            align-items: start;
+            margin-bottom: 32px;
+        }
+
+        .sc-main-col {
+            min-width: 0;
+            font-size: 16px;
+            line-height: 1.65;
+        }
+
+        .st-shell {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: var(--shadow);
+        }
+
+        .st-top-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 14px;
+        }
+
+        .st-presets {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .st-preset-btn {
+            border: 1px solid var(--line);
+            background: var(--paper);
+            color: var(--ink);
+            border-radius: 999px;
+            padding: 6px 12px;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+            .st-preset-btn:hover,
+            .st-preset-btn.is-active {
+                background: var(--soft);
+                border-color: var(--blue);
+                color: var(--blue);
+            }
+
+        .st-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .st-sec-btn {
+            border: 1px solid var(--line);
+            background: var(--paper);
+            color: var(--ink);
+            border-radius: 10px;
+            padding: 8px 12px;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+            .st-sec-btn:hover {
+                border-color: var(--blue);
+                color: var(--blue);
+            }
+
+        .st-field label {
+            display: block;
+            font-size: 11px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: var(--muted);
+            margin-bottom: 6px;
+        }
+
+        .st-field input {
+            width: 100%;
+            height: 46px;
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            background: var(--paper);
+            color: var(--ink);
+            padding: 0 14px;
+            font-size: 15px;
+            font-weight: 700;
+            font-variant-numeric: tabular-nums;
+        }
+
+            .st-field input:focus {
+                border-color: var(--blue);
+                background: var(--surface);
+                outline: none;
+            }
+
+        .st-kpis {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 10px;
+            margin-top: 14px;
+        }
+
+        .st-kpi {
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            padding: 12px;
+            text-align: center;
+        }
+
+            .st-kpi span {
+                display: block;
+                font-size: 11px;
+                color: var(--muted);
+                font-weight: 700;
+            }
+
+            .st-kpi strong {
+                display: block;
+                margin-top: 4px;
+                font-size: 19px;
+                font-weight: 800;
+                color: var(--ink);
+                font-variant-numeric: tabular-nums;
+            }
+
+            .st-kpi.blue strong {
+                color: var(--blue);
+            }
+
+            .st-kpi.green strong {
+                color: var(--green);
+            }
+
+        .st-extra-strip {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .st-meta-card {
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 10px 12px;
+            font-size: 12px;
+            color: var(--muted);
+        }
+
+            .st-meta-card strong {
+                display: block;
+                font-size: 14px;
+                color: var(--ink);
+                margin-top: 2px;
+                font-variant-numeric: tabular-nums;
+            }
+
+        .st-formula-box {
+            background: #0f172a;
+            color: #bfdbfe;
+            border-radius: 14px;
+            padding: 14px 16px;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 13px;
+            overflow-x: auto;
+            margin: 10px 0 14px;
+        }
+
+        .st-grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+            margin-top: 12px;
+        }
+
+        .st-card {
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 14px 16px;
+        }
+
+            .st-card strong {
+                display: block;
+                margin-bottom: 4px;
+                color: var(--ink);
+                font-size: 15px;
+            }
+
+            .st-card p {
+                margin: 0;
+                font-size: 14px;
+                color: var(--muted);
+                line-height: 1.55;
+            }
+
+        .st-table-wrap {
+            overflow-x: auto;
+            margin-top: 12px;
+        }
+
+        .st-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+
+            .st-table th,
+            .st-table td {
+                padding: 9px 12px;
+                border-bottom: 1px solid var(--line);
+                text-align: left;
+            }
+
+            .st-table th {
+                background: var(--paper);
+                color: var(--ink);
+                font-weight: 700;
+            }
+
+        .st-faq-item {
+            border-top: 1px solid var(--line);
+            padding: 14px 0;
+        }
+
+            .st-faq-item:first-of-type {
+                border-top: 0;
+                padding-top: 4px;
+            }
+
+            .st-faq-item h3 {
+                margin: 0 0 6px;
+                font-size: 16px;
+                color: var(--ink);
+            }
+
+            .st-faq-item p {
+                margin: 0;
+                font-size: 15px;
+                line-height: 1.6;
+                color: var(--muted);
+            }
+
+        @media (max-width: 960px) {
+            .sc-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .sc-sidebar {
+                position: static;
+            }
+        }
+
+        @media (max-width: 680px) {
+            .st-kpis,
+            .st-extra-strip,
+            .st-grid-2 {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+    <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1837084044524189"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a aria-label="iLovesCalc home" class="brand" href="../index">
+                <span aria-hidden="true" class="brand-mark">ic</span>
+                <span>
+                    <span class="brand-name">iLoves<span>Calc</span></span>
+                    <span class="brand-tag">Accurate Calculators. Clear Answers.</span>
+                </span>
+            </a>
+            <div class="header-search">
+                <input aria-label="Search calculators" id="site-search" placeholder="Search calculators (e.g., Mortgage, BMI, APR)…" type="search" />
+                <div class="search-results" hidden="" id="site-search-results" role="listbox"></div>
+            </div>
+            <div class="header-actions">
+                <button aria-expanded="false" id="history-toggle" type="button">History</button>
+            </div>
+        </div>
+    </header>
+
+    <nav aria-label="Calculator categories" class="category-nav">
+        <div class="category-nav-inner">
+            <a class="category-pill" href="../categories/finance">Finance</a>
+            <a class="category-pill is-active" href="../categories/math">Math</a>
+            <a class="category-pill" href="../categories/health">Health</a>
+            <a class="category-pill" href="../categories/love">Love</a>
+            <a class="category-pill" href="../categories/converters">Converters</a>
+            <a class="category-pill" href="../categories/other">Other</a>
+        </div>
+    </nav>
+
+    <aside hidden="" id="history-panel" aria-label="Recent calculations">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+            <strong>Recent calculations</strong>
+            <button id="history-clear" type="button">Clear history</button>
+        </div>
+        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div>
+    </aside>
+
+    <main id="main-content" class="container">
+        <section class="page-hero">
+            <nav class="breadcrumbs" aria-label="Breadcrumb">
+                <a href="../index">Home</a> <span aria-hidden="true">/</span>
+                <a href="../categories/math">Math</a> <span aria-hidden="true">/</span>
+                <span aria-current="page">Mean, Median &amp; Standard Deviation Calculator</span>
+            </nav>
+            <h1>Mean, Median &amp; Standard Deviation Calculator</h1>
+            <p>Calculate the mean, median, sample and population standard deviation, variance, min/max range, and sum from any list of numbers.</p>
+        </section>
+
+        <div class="sc-layout">
+            <div class="sc-main-col">
+                <section aria-label="Interactive Statistics Calculator" class="st-shell st-panel-gap">
+                    <div class="st-top-bar">
+                        <div class="st-presets" role="group" aria-label="Quick sample datasets">
+                            <button type="button" class="st-preset-btn is-active" data-vals="580, 620, 640, 660, 700">SAT Scores</button>
+                            <button type="button" class="st-preset-btn" data-vals="12000, 15000, 14000, 19000">Monthly Sales</button>
+                            <button type="button" class="st-preset-btn" data-vals="42, 45, 48, 49, 51, 120">Outlier Skew</button>
+                            <button type="button" class="st-preset-btn" data-vals="9.81, 9.79, 9.84, 9.80, 9.82">Lab Trials</button>
+                        </div>
+                        <div class="st-actions">
+                            <button type="button" id="st-sort" class="st-sec-btn">Sort Low to High</button>
+                            <button type="button" id="st-copy" class="btn-primary st-copy-btn">Copy Stats</button>
+                        </div>
+                    </div>
+
+                    <div id="engine-error" class="st-error" role="alert" hidden></div>
+
+                    <div id="calculator-interactive-slot"></div>
+                </section>
+
+                <section class="content-panel st-panel-gap">
+                    <h2>Mean, Median, Variance &amp; Standard Deviation Formulas</h2>
+                    <p>Sample standard deviation divides by <code>N − 1</code> (Bessel's correction) so a finite sample gives an unbiased estimate of spread in a larger group.</p>
+                    <div class="st-formula-box">x̄ = (Σxᵢ) ÷ N &nbsp;|&nbsp; s = √[ Σ(xᵢ − x̄)² ÷ (N − 1) ] &nbsp;|&nbsp; σ = √[ Σ(xᵢ − x̄)² ÷ N ]</div>
+
+                    <div class="st-table-wrap">
+                        <table class="st-table">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Metric</th>
+                                    <th scope="col">Symbol</th>
+                                    <th scope="col">When It's Most Useful</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Arithmetic Mean</strong></td>
+                                    <td><code>x̄</code></td>
+                                    <td>Balanced average for fairly even, symmetric data</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Median</strong></td>
+                                    <td><code>Q2</code></td>
+                                    <td>Middle value for skewed data like home prices or incomes</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Sample Std Dev</strong></td>
+                                    <td><code>s</code></td>
+                                    <td>Typical distance from the mean for a sample (<code>N − 1</code>)</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Sample Variance</strong></td>
+                                    <td><code>s²</code></td>
+                                    <td>Squared spread used in ANOVA and regression models</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section class="content-panel st-panel-gap">
+                    <h2>Common Examples</h2>
+                    <div class="st-grid-2">
+                        <div class="st-card">
+                            <strong>SAT Math Scores [580, 620, 640, 660, 700]</strong>
+                            <p>Mean = <code>640</code>, Median = <code>640</code>, Sample Std Dev = <code>44.72</code>.</p>
+                        </div>
+                        <div class="st-card">
+                            <strong>Monthly Sales [$12k, $15k, $14k, $19k]</strong>
+                            <p>Mean = <code>$15,000</code>, Median = <code>$14,500</code>, Sample Std Dev = <code>$2,943.92</code>.</p>
+                        </div>
+                        <div class="st-card">
+                            <strong>How Outliers Pull the Mean</strong>
+                            <p>A single spike like <code>120</code> drags the mean up much harder than it moves the median.</p>
+                        </div>
+                        <div class="st-card">
+                            <strong>Quality Control Checks</strong>
+                            <p>A smaller standard deviation means tighter, more consistent measurements and fewer defects.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="content-panel" aria-labelledby="st-faq-heading">
+                    <h2 id="st-faq-heading">Frequently Asked Questions</h2>
+                    <div class="st-faq-item">
+                        <h3>What's the difference between the mean and the median?</h3>
+                        <p>The <strong>mean</strong> is the sum divided by the count. The <strong>median</strong> is the middle number once your list is sorted from smallest to largest.</p>
+                    </div>
+                    <div class="st-faq-item">
+                        <h3>Why does sample standard deviation divide by N − 1?</h3>
+                        <p>Dividing by <code>N − 1</code> corrects for the fact that a sample is already anchored to its own mean, preventing an underestimate of real-world spread.</p>
+                    </div>
+                    <div class="st-faq-item">
+                        <h3>When should I use the median instead of the mean?</h3>
+                        <p>Use the median whenever a few extreme values distort the picture—like US household incomes, rent, or home sales.</p>
+                    </div>
+                    <div class="st-faq-item">
+                        <h3>What's the difference between sample (s) and population (σ) standard deviation?</h3>
+                        <p>Use <strong>population (σ)</strong> when you have every single item in the group (dividing by <code>N</code>), and <strong>sample (s)</strong> when you're estimating from a subset (dividing by <code>N − 1</code>).</p>
+                    </div>
+                </section>
+            </div>
+
+            <aside class="sc-sidebar" aria-label="Related math calculators">
+                <section class="sc-rel-box">
+                    <div class="sc-rel-header">Related Math Calculators</div>
+                    <div class="sc-rel-grid">
+                        <a href="./scientific-calculator">Scientific Calc</a>
+                        <a href="./basic-calculator">Basic Calc</a>
+                        <a href="./exponent-power-calculator">Exponent (xⁿ)</a>
+                        <a href="./ratio-proportion-calculator">Ratio Solver</a>
+                        <a href="./quadratic-equation-solver">Quadratic</a>
+                        <a href="./percentage-calculator">Percentage</a>
+                        <a href="./lcm-gcd-calculator">LCM &amp; GCD</a>
+                        <a href="./area-volume-geometry-calculator">Geometry</a>
+                        <a href="./random-number-generator">Random Gen</a>
+                        <a href="../categories/math">More Math →</a>
+                    </div>
+                    <div class="sc-rel-footer">
+                        <a href="../categories/finance">Finance</a> |
+                        <a href="../categories/health">Health</a> |
+                        <a href="../categories/math">Math</a> |
+                        <a href="../categories/converters">Converters</a> |
+                        <a href="../categories/love">Love</a> |
+                        <a href="../categories/other">Other</a>
+                    </div>
+                </section>
+            </aside>
+        </div>
+    </main>
+    <script src="../assets/js/calculators-data.js"></script>
+    <script src="../assets/js/app.js"></script>
+    <script defer="" src="../assets/js/special-tools.js"></script>
+    <script>
+                        window.PAGE_TYPE = 'calculator';
+                        window.ACTIVE_CATEGORY = 'Math';
+
+                        (function () {
+                          const HISTORY_KEY_V1 = 'ilovescalc_history_v1';
+                          const HISTORY_KEY_V2 = 'ilovescalc_history_v2';
+
+                          function saveHistory(summaryText) {
+                            try {
+                              const v1 = JSON.parse(localStorage.getItem(HISTORY_KEY_V1) || '[]');
+                              if (v1[0] !== summaryText) {
+                                v1.unshift(summaryText);
+                                localStorage.setItem(HISTORY_KEY_V1, JSON.stringify(v1.slice(0, 10)));
+                              }
+                              const v2 = JSON.parse(localStorage.getItem(HISTORY_KEY_V2) || '[]');
+                              v2.unshift({
+                                tool: 'Mean, Median & Standard Deviation Calculator',
+                                summary: summaryText,
+                                time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
+                              });
+                              localStorage.setItem(HISTORY_KEY_V2, JSON.stringify(v2.slice(0, 10)));
+                            } catch (e) {}
+                          }
+
+                          function renderStatsShell() {
+                            const slot = document.getElementById('calculator-interactive-slot');
+                            if (!slot) return;
+                            slot.innerHTML = `
+                              <div class="st-field">
+                                <label for="st-input">Comma- or Space-Separated Numbers</label>
+                                <input type="text" id="st-input" value="580, 620, 640, 660, 700" />
+                              </div>
+                              <div class="st-kpis" aria-live="polite">
+                                <div class="st-kpi blue"><span>Mean (Average)</span><strong id="st-mean" data-primary-result>640</strong></div>
+                                <div class="st-kpi"><span>Median</span><strong id="st-med">640</strong></div>
+                                <div class="st-kpi green"><span>Sample Std Dev (s)</span><strong id="st-sd">44.72</strong></div>
+                                <div class="st-kpi"><span>Sum / Count</span><strong id="st-sum">3200 (5)</strong></div>
+                              </div>
+                              <div class="st-extra-strip">
+                                <div class="st-meta-card"><span>Population Std Dev (σ)</span><strong id="st-pop-sd">40.00</strong></div>
+                                <div class="st-meta-card"><span>Sample Variance (s²)</span><strong id="st-var">2000.00</strong></div>
+                                <div class="st-meta-card"><span>Min / Max / Range</span><strong id="st-range">580 / 700 (120)</strong></div>
+                              </div>
+                            `;
+
+                            const inpEl = document.getElementById('st-input');
+                            const errEl = document.getElementById('engine-error');
+
+                            function updateExtras() {
+                              const nums = inpEl.value.split(/[,\s]+/).filter(Boolean).map(Number);
+                              const popEl = document.getElementById('st-pop-sd');
+                              const varEl = document.getElementById('st-var');
+                              const rngEl = document.getElementById('st-range');
+                              if (!popEl || !varEl || !rngEl) return;
+                              if (!nums.length || nums.some((n) => !Number.isFinite(n))) {
+                                popEl.textContent = '—';
+                                varEl.textContent = '—';
+                                rngEl.textContent = '—';
+                                return;
+                              }
+                              const mean = nums.reduce((a, b) => a + b, 0) / nums.length;
+                              const ss = nums.reduce((a, b) => a + Math.pow(b - mean, 2), 0);
+                              const popSd = Math.sqrt(ss / nums.length);
+                              const sampleVar = nums.length > 1 ? ss / (nums.length - 1) : 0;
+                              const min = Math.min(...nums);
+                              const max = Math.max(...nums);
+                              popEl.textContent = popSd.toFixed(2);
+                              varEl.textContent = sampleVar.toFixed(2);
+                              rngEl.textContent = `${min} / ${max} (${Number((max - min).toFixed(4))})`;
+                            }
+
+                            function syncErrorVisibility() {
+                              if (!errEl) return;
+                              errEl.style.display = errEl.textContent.trim() ? 'block' : 'none';
+                            }
+
+                            function computeAndRecord(record) {
+                              if (typeof runStats === 'function') runStats();
+                              updateExtras();
+                              syncErrorVisibility();
+                              if (record && errEl && !errEl.textContent.trim()) {
+                                const mean = document.getElementById('st-mean')?.textContent || '';
+                                const med = document.getElementById('st-med')?.textContent || '';
+                                const sd = document.getElementById('st-sd')?.textContent || '';
+                                if (mean) saveHistory(`Mean ${mean}, Median ${med}, s=${sd}`);
+                              }
+                            }
+
+                            inpEl.addEventListener('input', () => computeAndRecord(true));
+                            computeAndRecord(false);
+
+                            document.querySelectorAll('.st-preset-btn').forEach((btn) => {
+                              btn.addEventListener('click', () => {
+                                document.querySelectorAll('.st-preset-btn').forEach((b) => b.classList.remove('is-active'));
+                                btn.classList.add('is-active');
+                                inpEl.value = btn.dataset.vals;
+                                computeAndRecord(true);
+                              });
+                            });
+
+                            document.getElementById('st-sort')?.addEventListener('click', () => {
+                              const nums = inpEl.value.split(/[,\s]+/).filter(Boolean).map(Number);
+                              if (!nums.length || nums.some((n) => !Number.isFinite(n))) return;
+                              nums.sort((a, b) => a - b);
+                              inpEl.value = nums.join(', ');
+                              computeAndRecord(true);
+                            });
+
+                            document.getElementById('st-copy')?.addEventListener('click', () => {
+                              const text = [
+                                `Mean: ${document.getElementById('st-mean')?.textContent || ''}`,
+                                `Median: ${document.getElementById('st-med')?.textContent || ''}`,
+                                `Sample Std Dev (s): ${document.getElementById('st-sd')?.textContent || ''}`,
+                                `Population Std Dev (σ): ${document.getElementById('st-pop-sd')?.textContent || ''}`,
+                                `Sum / Count: ${document.getElementById('st-sum')?.textContent || ''}`
+                              ].join('\n');
+                              if (!navigator.clipboard) return;
+                              navigator.clipboard.writeText(text).then(() => {
+                                const copyBtn = document.getElementById('st-copy');
+                                if (!copyBtn) return;
+                                const prev = copyBtn.textContent;
+                                copyBtn.textContent = 'Copied!';
+                                setTimeout(() => { copyBtn.textContent = prev; }, 1200);
+                              }).catch(() => {});
+                            });
+                          }
+
+                          if (document.readyState === 'loading') {
+                            document.addEventListener('DOMContentLoaded', renderStatsShell);
+                          } else {
+                            renderStatsShell();
+                          }
+                        })();
+    </script>
+
+    <footer class="ilc-footer" aria-label="Site footer">
+        <div class="ilc-footer-inner">
+            <div class="ilc-footer-grid">
+                <div>
+                    <a class="ilc-footer-brand" href="../index">
+                        <span class="ilc-footer-mark" aria-hidden="true">ic</span>
+                        <span>
+                            <span class="ilc-footer-title">iLoves<span>Calc</span></span><br />
+                            <span class="ilc-footer-sub">Accurate Calculators. Clear Answers.</span>
+                        </span>
+                    </a>
+                    <p class="ilc-footer-desc">Free, fast, and easy-to-use online calculators for your everyday needs.</p>
+                    <div class="ilc-footer-badge">
+                        <span class="us-flag">US</span>
+                        <span>Supports USD ($) &amp; U.S. Customary Units</span>
+                    </div>
+                </div>
+
+                <div>
+                    <h3>Popular U.S. Tools</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="./mortgage-loan-calculator">Mortgage Calculator</a></li>
+                        <li><a href="./auto-loan-calculator">Auto Loan / APR</a></li>
+                        <li><a href="./401k-compound-interest-calculator">Compound Interest</a></li>
+                        <li><a href="./bmi-calculator">BMI Calculator</a></li>
+                        <li><a href="./percentage-calculator">Percentage Calculator</a></li>
+                        <li><a href="../categories/converters">Unit Converter</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>Explore Categories</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="../categories/math">Math</a></li>
+                        <li><a href="../categories/finance">Finance</a></li>
+                        <li><a href="../categories/health">Health</a></li>
+                        <li><a href="../categories/converters">Converters</a></li>
+                        <li><a href="../categories/love">Love</a></li>
+                        <li><a href="../categories/other">Other Tools</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>About &amp; Policies</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="../pages/about">About iLovesCalc</a></li>
+                        <li><a href="../pages/contact">Contact Us</a></li>
+                        <li><a href="../pages/privacy-policy">Privacy Policy</a></li>
+                        <li><a href="../pages/terms-and-conditions">Terms of Use</a></li>
+                        <li><a href="../sitemap.xml">XML Sitemap</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="ilc-footer-bottom">
+                <span>© 2026 iLovesCalc. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+</body>
 </html>

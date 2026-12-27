@@ -1,332 +1,1193 @@
 <!DOCTYPE html>
-
-<html data-site-root="../" class="scroll-smooth" lang="en">
+<html data-site-root="../" lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Credit Card Debt Payoff Calculator — Free Online Calc | iLovesCalc</title>
-<meta content="Calculate months to become debt-free and total interest saved when paying off high-APR credit card balances. Free online calculator with step-by-step formula, worked examples, and FAQs on iLovesCalc." name="description"/>
-<meta content="index, follow, max-snippet:-1, max-image-preview:large" name="robots"/>
-<meta content="#2563eb" name="theme-color"/>
-<link href="../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
-<link href="../assets/favicon.svg" rel="apple-touch-icon"/>
-<link href="https://ilovescalc.com/calculators/credit-card-payoff-calculator" rel="canonical"/>
-<meta content="iLovesCalc" property="og:site_name"/>
-<meta content="website" property="og:type"/>
-<meta content="Credit Card Debt Payoff Calculator — Free Online Calc | iLovesCalc" property="og:title"/>
-<meta content="Calculate months to become debt-free and total interest saved when paying off high-APR credit card balances. Free online calculator with step-by-step formula, worked examples, and FAQs on iLovesCalc." property="og:description"/>
-<meta content="https://ilovescalc.com/calculators/credit-card-payoff-calculator" property="og:url"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<meta content="Credit Card Debt Payoff Calculator — Free Online Calc | iLovesCalc" name="twitter:title"/>
-<meta content="Calculate months to become debt-free and total interest saved when paying off high-APR credit card balances. Free online calculator with step-by-step formula, worked examples, and FAQs on iLovesCalc." name="twitter:description"/>
-<script src="https://cdn.tailwindcss.com"></script>
-<link href="../assets/css/style.css" rel="stylesheet"/>
-<script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: { extend: { fontFamily: { sans: ['Inter', 'sans-serif'], display: ['Plus Jakarta Sans', 'sans-serif'] } } }
-    }
-  </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "name": "Credit Card Debt Payoff Calculator",
-      "url": "https://ilovescalc.com/calculators/credit-card-payoff-calculator",
-      "applicationCategory": "FinanceApplication",
-      "operatingSystem": "All",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://ilovescalc.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Finance Calculators",
-          "item": "https://ilovescalc.com/?category=Finance"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Credit Card Debt Payoff Calculator",
-          "item": "https://ilovescalc.com/calculators/credit-card-payoff-calculator"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "How does paying down credit cards improve FICO scores?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Lowering your credit utilization ratio below 30% (and ideally under 10%) boosts credit scores rapidly."
-          }
-        }
-      ]
-    }
-  ]
-}
-  </script>
-<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1837084044524189"></script><script defer="True" src="../assets/js/directory.js"></script></head>
-<body class="bg-[#F8FAFC] dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased min-h-screen flex flex-col selection:bg-blue-100 selection:text-blue-900 transition-colors duration-200"><header class="site-header"><div class="header-inner"><a aria-label="iLovesCalc home" class="brand" href="../index"><span aria-hidden="true" class="brand-mark">ic</span><span><span class="brand-name">iLoves<span>Calc</span></span><span class="brand-tag">&nbsp;Accurate Calculators. Clear Answers.</span></span></a><div class="header-search"><input aria-label="Search calculators" id="site-search" placeholder="Search calculators and tools…" type="search"/><div class="search-results" hidden="" id="site-search-results"></div></div><div class="header-actions"><a class="hide-mobile" href="../pages/about">About</a><a class="hide-mobile" href="../pages/contact">Contact</a><button aria-label="Toggle color theme" id="theme-toggle" type="button">◐</button></div></div></header><nav aria-label="Calculator categories" class="category-nav"><div class="category-nav-inner"><a class="category-pill" href="../categories/finance">Finance</a><a class="category-pill" href="../categories/math">Math</a><a class="category-pill" href="../categories/health">Health</a><a class="category-pill" href="../categories/love">Love</a><a class="category-pill" href="../categories/converters">Converters</a><a class="category-pill" href="../categories/other">Other</a><button aria-expanded="false" id="history-toggle" style="margin-left:auto;flex:none;border:1px solid var(--line);border-radius:999px;background:var(--surface);padding:7px 13px;color:var(--muted);font-size:12px;font-weight:800" type="button">History</button></div></nav><aside hidden="" id="history-panel" style="position:absolute;right:22px;top:110px;z-index:70;width:min(360px,calc(100% - 28px));padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface);box-shadow:var(--shadow)"><div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><strong>Recent calculations</strong><button id="history-clear" style="font-size:11px;color:var(--blue);font-weight:800" type="button">Clear history</button></div><div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div></aside>
-<div aria-live="polite" class="fixed bottom-4 right-4 left-4 sm:left-auto z-50 hidden transform transition-all duration-300 translate-y-4 opacity-0" id="toast" role="status">
-<div class="flex items-center gap-3 bg-slate-900 dark:bg-slate-800 text-white px-4 py-3 rounded-2xl shadow-xl border border-slate-700 text-sm font-medium">
-<svg class="w-5 h-5 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
-<span id="toast-message">Action completed</span>
-</div>
-</div>
-<div class="fixed inset-0 z-50 hidden" id="mobile-menu-drawer">
-<div class="absolute inset-0 bg-slate-900/50 backdrop-blur-xs" onclick="toggleMobileMenu()"></div>
-<div class="absolute right-0 top-0 bottom-0 w-72 bg-white dark:bg-slate-900 shadow-2xl border-l border-slate-200 dark:border-slate-800 p-5 flex flex-col justify-between overflow-y-auto">
-<div class="space-y-4">
-<div class="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-slate-800">
-<span class="font-display font-extrabold text-lg">iLoves<span class="text-blue-600">Calc</span></span>
-<button aria-label="Close Menu" class="p-1.5 rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800" onclick="toggleMobileMenu()" type="button">✕</button>
-</div>
-<nav class="space-y-1 text-sm font-semibold">
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../index">Calculator directory</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/math">Math</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/finance">Finance</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/health">Health</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/love">Love</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/converters">Converters</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/other">Other</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/about">About</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/contact">Contact</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/privacy-policy">Privacy Policy</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/terms-and-conditions">Terms of Use</a>
-</nav>
-</div>
-<div class="pt-4 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-400">Browser-based tools • No Sign-Up</div>
-</div>
-</div>
-<main class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 lg:px-8 pt-5 sm:pt-6 pb-16">
-<nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-5 flex-wrap">
-<a class="hover:text-blue-600 transition" href="../index">Home</a>
-<span>/</span>
-<a class="hover:text-blue-600 transition" href="../categories/finance">Finance Calculators</a>
-<span>/</span>
-<span class="font-semibold text-slate-800 dark:text-slate-200">Credit Card Debt Payoff Calculator</span>
-</nav>
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-<div class="lg:col-span-8 space-y-6">
-<div id="calculator-interactive-slot"></div>
-<article class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 sm:p-8 shadow-2xs space-y-7">
-<div>
-<h2 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white mb-2">Formula &amp; How the Calculation Works</h2>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-3">Determines exact payoff duration when committing a fixed monthly payment toward a revolving credit card balance.</p>
-<div class="p-4 rounded-2xl bg-slate-900 dark:bg-slate-950 text-blue-300 font-mono text-xs sm:text-sm overflow-x-auto border border-slate-800">Months = −ln(1 − (r × Balance) / Payment) / ln(1 + r)</div>
-<dl class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
-<div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
-<dt class="font-mono font-bold text-xs text-blue-600 dark:text-blue-400">Balance</dt>
-<dd class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">Current credit card statement balance</dd>
-</div>
-<div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
-<dt class="font-mono font-bold text-xs text-blue-600 dark:text-blue-400">r</dt>
-<dd class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">Monthly periodic rate (Card APR ÷ 12)</dd>
-</div>
-<div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
-<dt class="font-mono font-bold text-xs text-blue-600 dark:text-blue-400">Payment</dt>
-<dd class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">Fixed monthly payment committed to debt payoff</dd>
-</div>
-</dl>
-</div>
-<div class="pt-5 border-t border-slate-100 dark:border-slate-800 space-y-3">
-<h2 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white">Real-World Worked Examples</h2>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-<div class="p-4 sm:p-5 rounded-2xl bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200/80 dark:border-blue-800/60">
-<h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">Paying Off $8,500 at 21.99% APR</h3>
-<p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 mt-1.5 leading-relaxed">Paying $450/month clears an $8,500 balance in 24 months with $2,084 total interest.</p>
-</div>
-<div class="p-4 sm:p-5 rounded-2xl bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200/80 dark:border-blue-800/60">
-<h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">Boosting Payment by $150/Month</h3>
-<p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 mt-1.5 leading-relaxed">Increasing monthly payment from $300 to $450 cuts 17 months off payoff time and saves $1,680 in interest.</p>
-</div>
-</div>
-</div>
-<div class="pt-5 border-t border-slate-100 dark:border-slate-800">
-<h2 class="font-display font-bold text-lg text-slate-900 dark:text-white mb-2">About the Credit Card Debt Payoff Calculator</h2>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">Paying a fixed monthly amount well above the minimum payment prevents high-APR compounding from extending debt for years.</p>
-</div>
-<div class="pt-5 border-t border-slate-100 dark:border-slate-800">
-<h2 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white mb-3">Frequently Asked Questions (FAQ)</h2>
-<div class="space-y-2.5">
-<details class="group rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/40 p-4" open="">
-<summary class="font-semibold text-sm text-slate-900 dark:text-white cursor-pointer list-none flex items-center justify-between gap-2">
-<span>How does paying down credit cards improve FICO scores?</span>
-<span class="text-blue-600 dark:text-blue-400 font-bold group-open:rotate-45 transition-transform">+</span>
-</summary>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-2.5 leading-relaxed">Lowering your credit utilization ratio below 30% (and ideally under 10%) boosts credit scores rapidly.</p>
-</details>
-</div>
-</div>
-</article>
-</div>
-<aside class="lg:col-span-4 space-y-5 lg:sticky lg:top-24">
-<div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 shadow-2xs">
-<div class="flex items-center justify-between mb-3 pb-2 border-b border-slate-100 dark:border-slate-800">
-<h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">💵 Finance Calculators</h3>
-<span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-blue-50 dark:bg-blue-950 text-blue-700 dark:text-blue-300">10 Tools</span>
-</div>
-<div class="space-y-1.5">
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/mortgage-loan-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🏠</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Mortgage &amp; Loan Payment Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate monthly US mortgage principal &amp; interest (P&amp;I), total interest paid, amortization curve, and extra payment savings.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/401k-compound-interest-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">📈</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">401(k) &amp; Compound Interest Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Forecast long-term US 401(k), Roth IRA, and index fund wealth with monthly contributions, annual step-up raises, and compound growth charts.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/us-federal-income-tax-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🏛️</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">US Federal Income Tax &amp; Take-Home Pay Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate progressive US Federal income tax brackets, FICA payroll taxes (Social Security &amp; Medicare), effective tax rate, and net take-home pay.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/auto-loan-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🚗</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Auto Loan Monthly Payment Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Estimate monthly car loan payments, total interest, and payoff timeline across 36, 48, 60, or 72-month financing terms.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-blue-600 text-white border-blue-600 shadow-xs" href="../calculators/credit-card-payoff-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">💳</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Credit Card Debt Payoff Calculator</div>
-<div class="text-[10px] truncate text-blue-100">Calculate months to become debt-free and total interest saved when paying off high-APR credit card balances.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-white">Active</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/savings-goal-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🏦</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">High-Yield Savings &amp; Emergency Fund Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate how quickly monthly deposits grow in an FDIC-insured High-Yield Savings Account (HYSA).</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/sales-tax-gst-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🧾</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Sales Tax &amp; Reverse VAT/GST Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate US state/local sales tax additions or reverse-extract pre-tax subtotal from any total receipt.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/discount-sale-price-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🏷️</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Discount &amp; Retail Markdown Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate final sale price and exact dollar savings on retail markdowns and promo codes.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/roi-investment-return-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">📊</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">ROI (Return on Investment) &amp; CAGR Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Measure total percentage Return on Investment (ROI) and net dollar profit or loss.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/simple-interest-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">💵</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Simple Interest &amp; Treasury Note Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Compute non-compounding simple interest for short-term notes, bridge loans, and Treasury bills.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-</div>
-</div>
-<div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 shadow-2xs">
-<h3 class="font-display font-bold text-xs uppercase tracking-wider text-slate-400 mb-3">Explore Other Categories</h3>
-<div class="flex flex-wrap gap-2">
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/math">📐 Math</a>
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/health">❤️ Health</a>
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/converters">🔄 Conversion</a>
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/other">🛠️ Utility</a>
-</div>
-</div>
-</aside>
-</div>
-</main>
-<div class="fixed inset-0 z-50 hidden" id="history-drawer">
-<div class="absolute inset-0 bg-slate-900/50 backdrop-blur-xs" onclick="toggleHistoryDrawer()"></div>
-<div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-white dark:bg-slate-900 shadow-2xl border-l border-slate-200 dark:border-slate-800 flex flex-col">
-<div class="p-5 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between">
-<div>
-<h3 class="font-display font-bold text-lg text-slate-900 dark:text-white">Saved Calculations</h3>
-<p class="text-xs text-slate-500">100% private in your browser's localStorage</p>
-</div>
-<button aria-label="Close Saved Calculations" class="p-2 rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800" onclick="toggleHistoryDrawer()" type="button">
-<svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
-</button>
-</div>
-<div class="flex-1 overflow-y-auto p-5 space-y-3" id="history-list"></div>
-<div class="p-4 border-t border-slate-100 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 flex justify-between items-center">
-<span class="text-xs text-slate-400">Stores up to 12 recent results</span>
-<button class="text-xs font-semibold text-rose-600 hover:text-rose-700" onclick="clearHistory()" type="button">Clear All</button>
-</div>
-</div>
-</div>
-<script src="../assets/js/calculators-data.js"></script>
-<script src="../assets/js/app.js"></script>
-<script>
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <title>Credit Card Debt Payoff Calculator – Free Online Calc | iLovesCalc</title>
+    <meta content="Calculate months to become debt-free, credit utilization impact, extra-payment interest savings, and payoff dates on US credit card balances." name="description" />
+    <meta content="index,follow,max-image-preview:large" name="robots" />
+    <meta content="#2457d6" name="theme-color" />
+    <link href="https://ilovescalc.com/calculators/credit-card-payoff-calculator" rel="canonical" />
+    <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
+    <link href="../assets/css/style.css" rel="stylesheet" />
+    <link href="../assets/css/common.css" rel="stylesheet" />
+    <script defer="" src="../assets/js/directory.js"></script>
 
-    window.PAGE_TYPE = 'calculator';
-    window.ACTIVE_CATEGORY = "Finance";
-    const CURRENT_CALC = {"slug": "credit-card-payoff-calculator", "name": "Credit Card Debt Payoff Calculator", "shortName": "Credit Card Payoff", "category": "Finance", "icon": "💳", "engine": "loan", "desc": "Calculate months to become debt-free and total interest saved when paying off high-APR credit card balances.", "formula": "Months = −ln(1 − (r × Balance) / Payment) / ln(1 + r)", "formulaExplanation": "Determines exact payoff duration when committing a fixed monthly payment toward a revolving credit card balance.", "formulaVars": [["Balance", "Current credit card statement balance"], ["r", "Monthly periodic rate (Card APR ÷ 12)"], ["Payment", "Fixed monthly payment committed to debt payoff"]], "examples": [{"title": "Paying Off $8,500 at 21.99% APR", "text": "Paying $450/month clears an $8,500 balance in 24 months with $2,084 total interest."}, {"title": "Boosting Payment by $150/Month", "text": "Increasing monthly payment from $300 to $450 cuts 17 months off payoff time and saves $1,680 in interest."}], "seoGuide": "Paying a fixed monthly amount well above the minimum payment prevents high-APR compounding from extending debt for years.", "faqs": [{"q": "How does paying down credit cards improve FICO scores?", "a": "Lowering your credit utilization ratio below 30% (and ideally under 10%) boosts credit scores rapidly."}]};
-    window.onCurrencyUpdated = function() { mountCalculatorEngine(CURRENT_CALC); };
-    window.addEventListener('DOMContentLoaded', () => { mountCalculatorEngine(CURRENT_CALC); });
+    <meta content="iLovesCalc" property="og:site_name" />
+    <meta content="website" property="og:type" />
+    <meta content="Credit Card Debt Payoff Calculator" property="og:title" />
+    <meta content="Calculate months to become debt-free and total interest saved when paying off high-APR credit card balances." property="og:description" />
+    <meta content="https://ilovescalc.com/calculators/credit-card-payoff-calculator" property="og:url" />
+    <meta content="summary_large_image" name="twitter:card" />
 
-  </script>
-<footer class="site-footer"><div class="footer-inner"><div class="footer-top"><div><h3>iLovesCalc</h3><p>Free online calculators built to make everyday numbers easier to understand. Explore clear inputs, transparent formulas and practical explanations.</p></div><div><h3>Explore calculators</h3><div class="footer-links"><a href="../categories/math">Math calculators</a><a href="../categories/finance">Finance calculators</a><a href="../categories/health">Health calculators</a><a href="../categories/love">Love calculators</a><a href="../categories/converters">Unit converters</a><a href="../categories/other">Other tools</a></div></div><div><h3>About &amp; policies</h3><div class="footer-links"><a href="../pages/about">About iLovesCalc</a><a href="../pages/contact">Contact</a><a href="../pages/privacy-policy">Privacy Policy</a><a href="../pages/terms-and-conditions">Terms of Use</a><a href="../sitemap.xml">XML Sitemap</a></div></div></div><div class="footer-bottom"><span>© 2026 iLovesCalc. All rights reserved.</span><span>Results are informational estimates. Verify important decisions independently.</span></div></div></footer></body>
+    <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebApplication",
+              "name": "Credit Card Debt Payoff Calculator",
+              "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Any",
+              "inLanguage": "en-US",
+              "url": "https://ilovescalc.com/calculators/credit-card-payoff-calculator",
+              "description": "Free US credit card payoff calculator with extra-payment savings, utilization estimator, debt-free date, and interactive payoff curve.",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ilovescalc.com/" },
+                { "@type": "ListItem", "position": 2, "name": "Finance", "item": "https://ilovescalc.com/categories/finance" },
+                { "@type": "ListItem", "position": 3, "name": "Credit Card Debt Payoff Calculator", "item": "https://ilovescalc.com/calculators/credit-card-payoff-calculator" }
+              ]
+            },
+            {
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "How does paying down credit cards improve FICO scores?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Lowering revolving credit utilization below 30%—and ideally under 10%—reduces scoring risk and can lift FICO scores once issuers report lower statement balances."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Should I use the debt avalanche or debt snowball method?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Avalanche targets the highest APR first to minimize total interest; snowball pays off the smallest balance first for early cash-flow relief."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "When is a 0% intro APR balance transfer worth it?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "It usually helps when the transfer fee (often 3%–5%) is less than the interest you would pay before you can clear the balance."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What if my monthly payment is less than the monthly interest charge?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "The balance grows rather than amortizes; raise your payment above monthly interest (Balance × APR ÷ 12) to set a payoff timeline."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+    </script>
+
+    <style>
+        .sc-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 336px;
+            gap: 24px;
+            align-items: start;
+            margin-bottom: 32px;
+        }
+
+        .sc-main-col {
+            min-width: 0;
+            font-size: 16px;
+            line-height: 1.65;
+        }
+
+        .cc-shell {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 20px;
+            padding: 22px;
+            box-shadow: var(--shadow);
+            margin-bottom: 20px;
+        }
+
+        .cc-head {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 12px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .cc-badge {
+            display: inline-flex;
+            font-size: 11px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--blue);
+            background: var(--soft);
+            padding: 4px 10px;
+            border-radius: 999px;
+            margin-bottom: 6px;
+        }
+
+        .cc-title {
+            margin: 0;
+            font-size: clamp(20px, 2.4vw, 24px);
+            font-weight: 800;
+            color: var(--ink);
+        }
+
+        .cc-sub {
+            margin: 4px 0 0;
+            font-size: 13.5px;
+            color: var(--muted);
+        }
+
+        .cc-toolbar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            align-items: center;
+        }
+
+        .cc-btn {
+            height: 34px;
+            padding: 0 13px;
+            border-radius: 10px;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+            border: 1px solid var(--line);
+            background: var(--paper);
+            color: var(--ink);
+        }
+
+            .cc-btn:hover {
+                border-color: var(--blue);
+                color: var(--blue);
+            }
+
+            .cc-btn.primary {
+                background: var(--blue);
+                border-color: var(--blue);
+                color: #fff;
+            }
+
+        .cc-presets {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 14px 0;
+        }
+
+        .cc-preset-btn {
+            border: 1px solid var(--line);
+            background: var(--paper);
+            color: var(--ink);
+            border-radius: 999px;
+            padding: 6px 12px;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+            .cc-preset-btn:hover,
+            .cc-preset-btn.is-active {
+                background: var(--soft);
+                border-color: var(--blue);
+                color: var(--blue);
+            }
+
+        .cc-body {
+            display: grid;
+            grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+            gap: 18px;
+            align-items: start;
+        }
+
+        .cc-inputs {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            padding: 16px;
+        }
+
+        .cc-field.full {
+            grid-column: 1 / -1;
+        }
+
+        .cc-field label {
+            display: block;
+            font-size: 11.5px;
+            font-weight: 800;
+            color: var(--muted);
+            margin-bottom: 5px;
+        }
+
+        .cc-input-wrap {
+            display: flex;
+            align-items: center;
+            height: 42px;
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            background: var(--surface);
+            padding: 0 11px;
+            gap: 6px;
+        }
+
+            .cc-input-wrap:focus-within {
+                border-color: var(--blue);
+            }
+
+        .cc-prefix, .cc-suffix {
+            font-size: 13px;
+            font-weight: 800;
+            color: var(--muted);
+            user-select: none;
+        }
+
+        .cc-input-wrap input {
+            width: 100%;
+            border: 0;
+            background: transparent;
+            color: var(--ink);
+            font-size: 15px;
+            font-weight: 700;
+            font-variant-numeric: tabular-nums;
+            outline: none;
+        }
+
+        .cc-results {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .cc-hero {
+            background: linear-gradient(135deg, rgba(36, 87, 214, 0.08), rgba(22, 163, 74, 0.09));
+            border: 1px solid rgba(36, 87, 214, 0.24);
+            border-radius: 16px;
+            padding: 16px;
+        }
+
+        .cc-hero-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .cc-hero span {
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--muted);
+        }
+
+        .cc-hero strong {
+            font-size: clamp(26px, 3.2vw, 34px);
+            font-weight: 800;
+            color: var(--blue);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .cc-save-pill {
+            display: inline-block;
+            margin-top: 8px;
+            font-size: 12px;
+            font-weight: 800;
+            color: #15803d;
+            background: rgba(22, 163, 74, 0.12);
+            padding: 4px 10px;
+            border-radius: 999px;
+        }
+
+        .cc-bar-wrap {
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            padding: 12px 14px;
+        }
+
+        .cc-bar-meta {
+            display: flex;
+            justify-content: space-between;
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--muted);
+            margin-bottom: 6px;
+        }
+
+        .cc-bar-track {
+            height: 10px;
+            border-radius: 999px;
+            background: #e2e8f0;
+            overflow: hidden;
+            display: flex;
+        }
+
+        .cc-bar-p {
+            background: #2457d6;
+            height: 100%;
+        }
+
+        .cc-bar-i {
+            background: #f59e0b;
+            height: 100%;
+        }
+
+        .cc-kpis {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 10px;
+        }
+
+        .cc-kpi {
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            padding: 11px 12px;
+        }
+
+            .cc-kpi span {
+                display: block;
+                font-size: 11px;
+                font-weight: 700;
+                color: var(--muted);
+            }
+
+            .cc-kpi strong {
+                display: block;
+                margin-top: 3px;
+                font-size: 16px;
+                font-weight: 800;
+                color: var(--ink);
+                font-variant-numeric: tabular-nums;
+            }
+
+        .cc-chart-card {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: var(--shadow);
+            margin-bottom: 20px;
+        }
+
+        .cc-chart-head {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 12px;
+        }
+
+            .cc-chart-head h2 {
+                margin: 0;
+                font-size: 18px;
+                color: var(--ink);
+            }
+
+        .cc-canvas-wrap {
+            position: relative;
+            width: 100%;
+            height: 290px;
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            padding: 10px;
+        }
+
+            .cc-canvas-wrap canvas {
+                width: 100%;
+                height: 100%;
+                display: block;
+                cursor: crosshair;
+            }
+
+        .cc-tooltip {
+            position: absolute;
+            pointer-events: none;
+            display: none;
+            background: #0f172a;
+            color: #f8fafc;
+            border: 1px solid #334155;
+            border-radius: 10px;
+            padding: 8px 11px;
+            font-size: 11.5px;
+            line-height: 1.5;
+            box-shadow: 0 12px 26px rgba(2, 6, 23, 0.35);
+            z-index: 10;
+            white-space: nowrap;
+        }
+
+        .cc-legend {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-top: 10px;
+            font-size: 12px;
+            color: var(--muted);
+        }
+
+            .cc-legend span {
+                display: inline-flex;
+                align-items: center;
+                gap: 6px;
+                font-weight: 600;
+            }
+
+        .cc-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            display: inline-block;
+        }
+
+        .cc-formula-box {
+            background: #0f172a;
+            color: #bfdbfe;
+            border-radius: 14px;
+            padding: 14px 16px;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 13px;
+            overflow-x: auto;
+            margin: 10px 0 14px;
+        }
+
+        .cc-grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+        }
+
+        .cc-card {
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 14px 16px;
+        }
+
+            .cc-card strong {
+                display: block;
+                margin-bottom: 4px;
+                color: var(--ink);
+                font-size: 15px;
+            }
+
+            .cc-card p {
+                margin: 0;
+                font-size: 14px;
+                color: var(--muted);
+                line-height: 1.55;
+            }
+
+        .cc-table-wrap {
+            overflow-x: auto;
+            margin-top: 12px;
+        }
+
+        .cc-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+
+            .cc-table th, .cc-table td {
+                padding: 9px 12px;
+                border-bottom: 1px solid var(--line);
+                text-align: left;
+            }
+
+            .cc-table th {
+                background: var(--paper);
+                color: var(--ink);
+                font-weight: 700;
+            }
+
+        .cc-faq-item {
+            border-top: 1px solid var(--line);
+            padding: 14px 0;
+        }
+
+            .cc-faq-item:first-of-type {
+                border-top: 0;
+                padding-top: 4px;
+            }
+
+            .cc-faq-item h3 {
+                margin: 0 0 6px;
+                font-size: 16px;
+                color: var(--ink);
+            }
+
+            .cc-faq-item p {
+                margin: 0;
+                font-size: 15px;
+                color: var(--muted);
+                line-height: 1.6;
+            }
+
+        @media (max-width: 960px) {
+            .sc-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .sc-sidebar {
+                position: static;
+            }
+        }
+
+        @media (max-width: 780px) {
+            .cc-body {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 540px) {
+            .cc-inputs, .cc-kpis, .cc-grid-2 {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+    <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1837084044524189"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a aria-label="iLovesCalc home" class="brand" href="../index">
+                <span aria-hidden="true" class="brand-mark">ic</span>
+                <span>
+                    <span class="brand-name">iLoves<span>Calc</span></span>
+                    <span class="brand-tag">Accurate Calculators. Clear Answers.</span>
+                </span>
+            </a>
+            <div class="header-search">
+                <input aria-label="Search calculators" id="site-search" placeholder="Search calculators (e.g., Mortgage, BMI, APR)…" type="search" />
+                <div class="search-results" hidden="" id="site-search-results" role="listbox"></div>
+            </div>
+            <div class="header-actions">
+                <button aria-expanded="false" id="history-toggle" type="button">History</button>
+            </div>
+        </div>
+    </header>
+
+    <nav aria-label="Calculator categories" class="category-nav">
+        <div class="category-nav-inner">
+            <a class="category-pill is-active" href="../categories/finance">Finance</a>
+            <a class="category-pill" href="../categories/math">Math</a>
+            <a class="category-pill" href="../categories/health">Health</a>
+            <a class="category-pill" href="../categories/love">Love</a>
+            <a class="category-pill" href="../categories/converters">Converters</a>
+            <a class="category-pill" href="../categories/other">Other</a>
+        </div>
+    </nav>
+
+    <aside hidden="" id="history-panel" aria-label="Recent calculations">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+            <strong>Recent calculations</strong>
+            <button id="history-clear" type="button">Clear history</button>
+        </div>
+        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div>
+    </aside>
+
+    <main id="main-content" class="container">
+        <section class="page-hero">
+            <nav class="breadcrumbs" aria-label="Breadcrumb">
+                <a href="../index">Home</a> <span aria-hidden="true">/</span>
+                <a href="../categories/finance">Finance</a> <span aria-hidden="true">/</span>
+                <span aria-current="page">Credit Card Debt Payoff Calculator</span>
+            </nav>
+            <h1>Credit Card Debt Payoff Calculator</h1>
+            <p>See how long it takes to pay off credit card debt, how much interest extra payments save, and how lower balances affect your FICO utilization.</p>
+        </section>
+
+        <div class="sc-layout">
+            <div class="sc-main-col">
+                <section aria-label="Interactive Credit Card Payoff Calculator" class="cc-shell">
+                    <div class="cc-head">
+                        <div>
+                            <span class="cc-badge">US Credit Cards</span>
+                            <h2 class="cc-title">Payoff &amp; Interest Simulator (USD)</h2>
+                            <p class="cc-sub">Compare your baseline payoff against extra monthly payments and watch credit utilization drop.</p>
+                        </div>
+                        <div class="cc-toolbar">
+                            <button type="button" class="cc-btn" id="cc-reset">Reset</button>
+                            <button type="button" class="cc-btn" id="cc-save">Save</button>
+                            <button type="button" class="cc-btn primary" id="cc-copy">Copy Results</button>
+                        </div>
+                    </div>
+
+                    <div class="cc-presets" role="group" aria-label="Quick credit card debt presets">
+                        <button type="button" class="cc-preset-btn is-active" data-bal="8500" data-apr="21.99" data-pmt="450" data-extra="150" data-lim="15000">$8.5k @ 21.99%</button>
+                        <button type="button" class="cc-preset-btn" data-bal="15000" data-apr="24.99" data-pmt="550" data-extra="200" data-lim="25000">$15k @ 24.99%</button>
+                        <button type="button" class="cc-preset-btn" data-bal="4200" data-apr="18.90" data-pmt="250" data-extra="100" data-lim="10000">$4.2k @ 18.9%</button>
+                        <button type="button" class="cc-preset-btn" data-bal="6000" data-apr="0" data-pmt="400" data-extra="100" data-lim="12000">0% Promo APR</button>
+                    </div>
+
+                    <div id="calculator-interactive-slot">
+                        <div class="cc-body">
+                            <div class="cc-inputs">
+                                <div class="cc-field">
+                                    <label for="cc-bal">Current Balance</label>
+                                    <div class="cc-input-wrap">
+                                        <span class="cc-prefix">$</span>
+                                        <input type="number" id="cc-bal" value="8500" min="0" step="100" inputmode="decimal" />
+                                    </div>
+                                </div>
+                                <div class="cc-field">
+                                    <label for="cc-apr">APR</label>
+                                    <div class="cc-input-wrap">
+                                        <input type="number" id="cc-apr" value="21.99" min="0" max="60" step="0.01" inputmode="decimal" />
+                                        <span class="cc-suffix">%</span>
+                                    </div>
+                                </div>
+                                <div class="cc-field">
+                                    <label for="cc-pmt">Monthly Payment</label>
+                                    <div class="cc-input-wrap">
+                                        <span class="cc-prefix">$</span>
+                                        <input type="number" id="cc-pmt" value="450" min="1" step="25" inputmode="decimal" />
+                                    </div>
+                                </div>
+                                <div class="cc-field">
+                                    <label for="cc-extra">Extra Monthly Payment</label>
+                                    <div class="cc-input-wrap">
+                                        <span class="cc-prefix">$</span>
+                                        <input type="number" id="cc-extra" value="150" min="0" step="25" inputmode="decimal" />
+                                    </div>
+                                </div>
+                                <div class="cc-field">
+                                    <label for="cc-lim">Credit Limit</label>
+                                    <div class="cc-input-wrap">
+                                        <span class="cc-prefix">$</span>
+                                        <input type="number" id="cc-lim" value="15000" min="100" step="500" inputmode="decimal" />
+                                    </div>
+                                </div>
+                                <div class="cc-field">
+                                    <label for="cc-util">Credit Utilization</label>
+                                    <div class="cc-input-wrap">
+                                        <input type="text" id="cc-util" value="56.7%" readonly />
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="cc-results" aria-live="polite">
+                                <div class="cc-hero">
+                                    <div class="cc-hero-row">
+                                        <span>Payoff Time (Base Payment)</span>
+                                        <strong id="cc-months">24 mos</strong>
+                                    </div>
+                                    <div class="cc-save-pill" id="cc-save-pill">Saves $0 &amp; 0 mos with extra payment</div>
+                                </div>
+
+                                <div class="cc-bar-wrap">
+                                    <div class="cc-bar-meta">
+                                        <span id="cc-bar-label">Principal 80%</span>
+                                        <span id="cc-date">Est. —</span>
+                                    </div>
+                                    <div class="cc-bar-track">
+                                        <div class="cc-bar-p" id="cc-bar-p"></div>
+                                        <div class="cc-bar-i" id="cc-bar-i"></div>
+                                    </div>
+                                </div>
+
+                                <div class="cc-kpis">
+                                    <div class="cc-kpi"><span>Principal</span><strong id="cc-principal">$8,500</strong></div>
+                                    <div class="cc-kpi"><span>Total Interest</span><strong id="cc-int">$0</strong></div>
+                                    <div class="cc-kpi"><span>Total Cost</span><strong id="cc-total">$0</strong></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="cc-alert" class="cc-alert" role="alert" hidden></div>
+                    </div>
+                </section>
+
+                <section class="cc-chart-card" aria-label="Payoff balance curve">
+                    <div class="cc-chart-head">
+                        <h2>Balance Payoff Curve: Base vs. Extra Payment</h2>
+                        <span id="cc-time-saved" class="cc-time-saved">—</span>
+                    </div>
+                    <div class="cc-canvas-wrap">
+                        <canvas id="cc-chart" aria-label="Interactive line graph comparing baseline and extra-payment credit card balances"></canvas>
+                        <div class="cc-tooltip" id="cc-tooltip" role="tooltip"></div>
+                    </div>
+                    <div class="cc-legend">
+                        <span><i class="cc-dot cc-dot--base" aria-hidden="true"></i>Base Payment Balance</span>
+                        <span><i class="cc-dot cc-dot--extra" aria-hidden="true"></i>With Extra Payment</span>
+                    </div>
+                </section>
+
+                <section class="content-panel cc-panel-gap">
+                    <h2>How Credit Card Amortization Works</h2>
+                    <p>This calculator estimates how many months it takes to clear a revolving balance at a fixed monthly payment, assuming no new charges are added.</p>
+                    <div class="cc-formula-box">Months = −ln(1 − (r × Balance) ÷ Payment) ÷ ln(1 + r) &nbsp;|&nbsp; r = APR ÷ 12</div>
+
+                    <div class="cc-table-wrap">
+                        <table class="cc-table">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Strategy</th>
+                                    <th scope="col">How It Works</th>
+                                    <th scope="col">Best For</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Debt Avalanche</strong></td>
+                                    <td>Pay minimums on every card; put extra cash toward the highest APR first</td>
+                                    <td>Lowest total interest paid</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Debt Snowball</strong></td>
+                                    <td>Pay minimums on every card; put extra cash toward the smallest balance first</td>
+                                    <td>Quick wins and fewer bills</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>0% APR Balance Transfer</strong></td>
+                                    <td>Move debt to a promo card (factor in 3%–5% transfer fees)</td>
+                                    <td>Paying off in 12–21 months</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section class="content-panel cc-panel-gap">
+                    <h2>Common Scenarios</h2>
+                    <div class="cc-grid-2">
+                        <div class="cc-card">
+                            <strong>$8,500 at 21.99% APR</strong>
+                            <p>A <code>$450/mo</code> payment clears the balance in about 24 months; adding <code>+$150/mo</code> cuts both payoff time and interest charges.</p>
+                        </div>
+                        <div class="cc-card">
+                            <strong>Lowering FICO Utilization</strong>
+                            <p>Reducing <code>$8,500</code> on a <code>$15,000</code> limit (<code>56.7%</code>) under <code>30%</code> (<code>$4,500</code>) helps once your issuer reports the new statement balance.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="content-panel" aria-labelledby="cc-faq-heading">
+                    <h2 id="cc-faq-heading">Frequently Asked Questions</h2>
+                    <div class="cc-faq-item">
+                        <h3>How does paying down credit cards help my FICO score?</h3>
+                        <p>Credit utilization is a major scoring factor. Getting below <code>30%</code>—and ideally under <code>10%</code>—can improve your score after the statement closes.</p>
+                    </div>
+                    <div class="cc-faq-item">
+                        <h3>Debt avalanche or debt snowball: which is better?</h3>
+                        <p>Avalanche saves the most money on high-APR cards. Snowball builds momentum by wiping out smaller balances sooner.</p>
+                    </div>
+                    <div class="cc-faq-item">
+                        <h3>When does a 0% intro APR balance transfer make sense?</h3>
+                        <p>Usually when the transfer fee (often <code>3%–5%</code>) is lower than the interest you would pay before clearing the balance.</p>
+                    </div>
+                    <div class="cc-faq-item">
+                        <h3>What if my payment doesn't cover monthly interest?</h3>
+                        <p>Your balance keeps growing. Raise your payment above monthly interest (<code>Balance × APR ÷ 12</code>) so principal actually declines.</p>
+                    </div>
+                </section>
+            </div>
+
+            <aside class="sc-sidebar" aria-label="Related finance calculators">
+                <section class="sc-rel-box">
+                    <div class="sc-rel-header">Related Finance Calculators</div>
+                    <div class="sc-rel-grid">
+                        <a href="./mortgage-loan-calculator">Mortgage Calc</a>
+                        <a href="./401k-compound-interest-calculator">401(k) Growth</a>
+                        <a href="./us-federal-income-tax-calculator">2026 US Tax</a>
+                        <a href="./auto-loan-calculator">Auto Loan / APR</a>
+                        <a href="./savings-goal-calculator">Savings Goal</a>
+                        <a href="./sales-tax-gst-calculator">Sales Tax</a>
+                        <a href="./discount-sale-price-calculator">Discount Calc</a>
+                        <a href="./roi-investment-return-calculator">ROI / CAGR</a>
+                        <a href="./simple-interest-calculator">Simple Interest</a>
+                        <a href="../categories/finance">More Finance →</a>
+                    </div>
+                    <div class="sc-rel-footer">
+                        <a href="../categories/finance">Finance</a> |
+                        <a href="../categories/math">Math</a> |
+                        <a href="../categories/health">Health</a> |
+                        <a href="../categories/converters">Converters</a> |
+                        <a href="../categories/love">Love</a> |
+                        <a href="../categories/other">Other</a>
+                    </div>
+                </section>
+            </aside>
+        </div>
+    </main>
+
+    <script src="../assets/js/calculators-data.js"></script>
+    <script src="../assets/js/app.js"></script>
+    <script>
+                window.PAGE_TYPE = 'calculator';
+                window.ACTIVE_CATEGORY = 'Finance';
+
+                (function () {
+                  let chartMeta = null;
+                  let hoverIdx = null;
+                  const DEFAULTS = { bal: 8500, apr: 21.99, pmt: 450, extra: 150, lim: 15000 };
+
+                  const fmtUSD = (n) => new Intl.NumberFormat('en-US', {
+                    style: 'currency', currency: 'USD', maximumFractionDigits: 0
+                  }).format(Math.max(0, n || 0));
+
+                  const fmtCompactUSD = (n) => {
+                    const v = Math.max(0, Number(n) || 0);
+                    if (v >= 1000000) return `$${(v / 1000000).toFixed(1)}M`;
+                    if (v >= 1000) return `$${Math.round(v / 1000)}k`;
+                    return `$${Math.round(v)}`;
+                  };
+
+                  function simulatePayoff(balance, apr, payment, maxMonths = 600) {
+                    const r = Math.max(0, apr) / 100 / 12;
+                    let bal = balance;
+                    let totalInterest = 0;
+                    let months = 0;
+                    const curve = [bal];
+                    while (bal > 0.01 && months < maxMonths) {
+                      const interest = bal * r;
+                      if (payment <= interest && r > 0) return { impossible: true, months: Infinity, totalInterest: Infinity, curve };
+                      const principal = Math.min(bal, payment - interest);
+                      bal = Math.max(0, bal - principal);
+                      totalInterest += interest;
+                      months += 1;
+                      curve.push(bal);
+                    }
+                    return { impossible: bal > 0.01, months, totalInterest, curve };
+                  }
+
+                  function drawChart(baseCurve, extraCurve) {
+                    const canvas = document.getElementById('cc-chart');
+                    if (!canvas) return;
+                    const ctx = canvas.getContext('2d');
+                    const rect = canvas.getBoundingClientRect();
+                    const dpr = window.devicePixelRatio || 1;
+                    canvas.width = Math.max(1, Math.floor(rect.width * dpr));
+                    canvas.height = Math.max(1, Math.floor(rect.height * dpr));
+                    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+                    const w = rect.width;
+                    const h = rect.height;
+                    const isDark = document.documentElement.classList.contains('dark') ||
+                      window.matchMedia('(prefers-color-scheme: dark)').matches;
+
+                    ctx.clearRect(0, 0, w, h);
+
+                    const maxLen = Math.max(baseCurve.length, extraCurve.length, 2);
+                    const rawMax = Math.max(...baseCurve, ...extraCurve, 100);
+                    const niceMax = Math.ceil(rawMax / 1000) * 1000 || rawMax;
+
+                    const padL = 62, padR = 18, padT = 18, padB = 34;
+                    const plotW = Math.max(40, w - padL - padR);
+                    const plotH = Math.max(40, h - padT - padB);
+
+                    const gridColor = isDark ? 'rgba(148,163,184,0.16)' : 'rgba(15,23,42,0.08)';
+                    const axisColor = isDark ? '#94a3b8' : '#475569';
+
+                    ctx.lineWidth = 1;
+                    ctx.font = '600 11px Inter, system-ui, sans-serif';
+                    ctx.textAlign = 'right';
+                    ctx.textBaseline = 'middle';
+                    for (let i = 0; i <= 4; i += 1) {
+                      const ratio = i / 4;
+                      const y = padT + plotH * ratio;
+                      ctx.strokeStyle = gridColor;
+                      ctx.beginPath();
+                      ctx.moveTo(padL, y);
+                      ctx.lineTo(w - padR, y);
+                      ctx.stroke();
+                      ctx.fillStyle = axisColor;
+                      ctx.fillText(fmtCompactUSD(niceMax * (1 - ratio)), padL - 10, y);
+                    }
+
+                    ctx.textAlign = 'center';
+                    ctx.textBaseline = 'top';
+                    const tickCount = Math.min(6, maxLen - 1);
+                    for (let t = 0; t <= tickCount; t += 1) {
+                      const idx = Math.round((t / Math.max(1, tickCount)) * (maxLen - 1));
+                      const x = padL + (idx / (maxLen - 1)) * plotW;
+                      ctx.fillStyle = axisColor;
+                      ctx.fillText(`Mo ${idx}`, x, padT + plotH + 9);
+                    }
+
+                    const toX = (i) => padL + (i / (maxLen - 1)) * plotW;
+                    const toY = (v) => padT + (1 - Math.min(v, niceMax) / niceMax) * plotH;
+
+                    const grad = ctx.createLinearGradient(0, padT, 0, padT + plotH);
+                    grad.addColorStop(0, 'rgba(22, 163, 74, 0.22)');
+                    grad.addColorStop(1, 'rgba(22, 163, 74, 0.01)');
+                    ctx.beginPath();
+                    extraCurve.forEach((val, i) => {
+                      const x = toX(i), y = toY(val);
+                      if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+                    });
+                    ctx.lineTo(toX(extraCurve.length - 1), padT + plotH);
+                    ctx.lineTo(toX(0), padT + plotH);
+                    ctx.closePath();
+                    ctx.fillStyle = grad;
+                    ctx.fill();
+
+                    const drawCurve = (curve, color) => {
+                      ctx.strokeStyle = color;
+                      ctx.lineWidth = 2.5;
+                      ctx.beginPath();
+                      curve.forEach((val, i) => {
+                        const x = toX(i), y = toY(val);
+                        if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+                      });
+                      ctx.stroke();
+                    };
+
+                    drawCurve(baseCurve, '#2457d6');
+                    drawCurve(extraCurve, '#16a34a');
+
+                    const drawDot = (idx, val, color) => {
+                      const x = toX(idx), y = toY(val);
+                      ctx.fillStyle = color;
+                      ctx.beginPath();
+                      ctx.arc(x, y, 4.5, 0, Math.PI * 2);
+                      ctx.fill();
+                      ctx.strokeStyle = '#ffffff';
+                      ctx.lineWidth = 1.5;
+                      ctx.stroke();
+                    };
+
+                    drawDot(baseCurve.length - 1, baseCurve[baseCurve.length - 1], '#2457d6');
+                    drawDot(extraCurve.length - 1, extraCurve[extraCurve.length - 1], '#16a34a');
+
+                    if (hoverIdx !== null) {
+                      const hx = toX(hoverIdx);
+                      ctx.strokeStyle = isDark ? 'rgba(226,232,240,0.45)' : 'rgba(15,23,42,0.35)';
+                      ctx.setLineDash([4, 4]);
+                      ctx.beginPath();
+                      ctx.moveTo(hx, padT);
+                      ctx.lineTo(hx, padT + plotH);
+                      ctx.stroke();
+                      ctx.setLineDash([]);
+                      drawDot(Math.min(hoverIdx, baseCurve.length - 1), baseCurve[Math.min(hoverIdx, baseCurve.length - 1)] ?? 0, '#2457d6');
+                      drawDot(Math.min(hoverIdx, extraCurve.length - 1), extraCurve[Math.min(hoverIdx, extraCurve.length - 1)] ?? 0, '#16a34a');
+                    }
+
+                    chartMeta = { baseCurve, extraCurve, padL, plotW, maxLen };
+                  }
+
+                  function bindChartHover() {
+                    const canvas = document.getElementById('cc-chart');
+                    const tip = document.getElementById('cc-tooltip');
+                    if (!canvas || !tip) return;
+
+                    canvas.addEventListener('mousemove', (e) => {
+                      if (!chartMeta) return;
+                      const rect = canvas.getBoundingClientRect();
+                      const mx = e.clientX - rect.left;
+                      const { baseCurve, extraCurve, padL, plotW, maxLen } = chartMeta;
+                      if (mx < padL || mx > padL + plotW) {
+                        hoverIdx = null;
+                        tip.style.display = 'none';
+                        drawChart(baseCurve, extraCurve);
+                        return;
+                      }
+                      const idx = Math.max(0, Math.min(maxLen - 1, Math.round(((mx - padL) / plotW) * (maxLen - 1))));
+                      hoverIdx = idx;
+                      const bVal = baseCurve[Math.min(idx, baseCurve.length - 1)] ?? 0;
+                      const eVal = extraCurve[Math.min(idx, extraCurve.length - 1)] ?? 0;
+                      tip.innerHTML = `<strong>Month ${idx}</strong><br><span style="color:#93c5fd">Base:</span> ${fmtUSD(bVal)}<br><span style="color:#86efac">Extra:</span> ${fmtUSD(eVal)}<br><span style="color:#fde68a">Ahead:</span> ${fmtUSD(Math.max(0, bVal - eVal))}`;
+                      tip.style.display = 'block';
+                      tip.style.left = `${Math.min(rect.width - 154, Math.max(8, mx + 12))}px`;
+                      tip.style.top = '14px';
+                      drawChart(baseCurve, extraCurve);
+                    });
+
+                    canvas.addEventListener('mouseleave', () => {
+                      hoverIdx = null;
+                      tip.style.display = 'none';
+                      if (chartMeta) drawChart(chartMeta.baseCurve, chartMeta.extraCurve);
+                    });
+                  }
+
+                  function recalculate() {
+                    const bal = Math.max(0, parseFloat(document.getElementById('cc-bal')?.value) || 0);
+                    const apr = Math.max(0, parseFloat(document.getElementById('cc-apr')?.value) || 0);
+                    const pmt = Math.max(0, parseFloat(document.getElementById('cc-pmt')?.value) || 0);
+                    const extra = Math.max(0, parseFloat(document.getElementById('cc-extra')?.value) || 0);
+                    const lim = Math.max(1, parseFloat(document.getElementById('cc-lim')?.value) || 1);
+
+                    document.getElementById('cc-util').value = `${((bal / lim) * 100).toFixed(1)}%`;
+                    document.getElementById('cc-principal').textContent = fmtUSD(bal);
+
+                    const alertEl = document.getElementById('cc-alert');
+                    if (bal === 0) {
+                      alertEl.style.display = 'none';
+                      document.getElementById('cc-months').textContent = '0 mos';
+                      document.getElementById('cc-int').textContent = '$0';
+                      document.getElementById('cc-total').textContent = '$0';
+                      document.getElementById('cc-save-pill').textContent = 'Debt-free';
+                      document.getElementById('cc-time-saved').textContent = 'No balance';
+                      drawChart([0, 0], [0, 0]);
+                      return;
+                    }
+
+                    const base = simulatePayoff(bal, apr, pmt);
+                    if (base.impossible) {
+                      alertEl.textContent = 'Monthly payment does not cover monthly interest. Raise your payment above monthly interest.';
+                      alertEl.style.display = 'block';
+                      document.getElementById('cc-months').textContent = 'Never';
+                      document.getElementById('cc-int').textContent = '∞';
+                      document.getElementById('cc-total').textContent = '∞';
+                      return;
+                    }
+                    alertEl.style.display = 'none';
+
+                    const extraSim = simulatePayoff(bal, apr, pmt + extra);
+                    const saved = Math.max(0, base.totalInterest - extraSim.totalInterest);
+                    const monthsSaved = Math.max(0, base.months - extraSim.months);
+                    const totalCost = bal + base.totalInterest;
+                    const pPct = totalCost > 0 ? Math.round((bal / totalCost) * 100) : 100;
+
+                    const payoffDate = new Date();
+                    payoffDate.setMonth(payoffDate.getMonth() + extraSim.months);
+
+                    document.getElementById('cc-months').textContent = `${base.months} mos`;
+                    document.getElementById('cc-int').textContent = fmtUSD(base.totalInterest);
+                    document.getElementById('cc-total').textContent = fmtUSD(totalCost);
+                    document.getElementById('cc-save-pill').textContent = extra > 0
+                      ? `Saves ${fmtUSD(saved)} & ${monthsSaved} mos!`
+                      : 'Add extra payment to see savings';
+                    document.getElementById('cc-bar-label').textContent = `Principal ${pPct}%`;
+                    document.getElementById('cc-bar-p').style.width = `${pPct}%`;
+                    document.getElementById('cc-bar-i').style.width = `${100 - pPct}%`;
+                    document.getElementById('cc-date').textContent = `Free ${payoffDate.toLocaleDateString('en-US', { month: 'short', year: 'numeric' })}`;
+                    document.getElementById('cc-time-saved').textContent = extra > 0
+                      ? `With +$${extra}/mo: ${extraSim.months} mos (${fmtUSD(saved)} saved)`
+                      : `${base.months} mos payoff`;
+
+                    drawChart(base.curve, extraSim.curve);
+                  }
+
+                  window.addEventListener('DOMContentLoaded', () => {
+                    bindChartHover();
+                    ['cc-bal', 'cc-apr', 'cc-pmt', 'cc-extra', 'cc-lim'].forEach((id) => {
+                      document.getElementById(id)?.addEventListener('input', recalculate);
+                    });
+
+                    document.querySelectorAll('.cc-preset-btn').forEach((btn) => {
+                      btn.addEventListener('click', () => {
+                        document.querySelectorAll('.cc-preset-btn').forEach((b) => b.classList.remove('is-active'));
+                        btn.classList.add('is-active');
+                        document.getElementById('cc-bal').value = btn.dataset.bal;
+                        document.getElementById('cc-apr').value = btn.dataset.apr;
+                        document.getElementById('cc-pmt').value = btn.dataset.pmt;
+                        document.getElementById('cc-extra').value = btn.dataset.extra;
+                        document.getElementById('cc-lim').value = btn.dataset.lim;
+                        recalculate();
+                      });
+                    });
+
+                    document.getElementById('cc-reset')?.addEventListener('click', () => {
+                      document.getElementById('cc-bal').value = DEFAULTS.bal;
+                      document.getElementById('cc-apr').value = DEFAULTS.apr;
+                      document.getElementById('cc-pmt').value = DEFAULTS.pmt;
+                      document.getElementById('cc-extra').value = DEFAULTS.extra;
+                      document.getElementById('cc-lim').value = DEFAULTS.lim;
+                      recalculate();
+                    });
+
+                    document.getElementById('cc-save')?.addEventListener('click', () => {
+                      const entry = `CC Payoff: ${document.getElementById('cc-principal').textContent} @ ${document.getElementById('cc-apr').value}% → ${document.getElementById('cc-months').textContent}`;
+                      try {
+                        const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
+                        list.unshift(entry);
+                        localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
+                      } catch (e) {}
+                      const btn = document.getElementById('cc-save');
+                      const prev = btn.textContent;
+                      btn.textContent = 'Saved!';
+                      setTimeout(() => { btn.textContent = prev; }, 1200);
+                    });
+
+                    document.getElementById('cc-copy')?.addEventListener('click', () => {
+                      const text = [
+                        `Balance: ${document.getElementById('cc-principal').textContent}`,
+                        `Payoff: ${document.getElementById('cc-months').textContent}`,
+                        `Interest: ${document.getElementById('cc-int').textContent}`,
+                        `Total: ${document.getElementById('cc-total').textContent}`
+                      ].join(' | ');
+                      if (!navigator.clipboard) return;
+                      navigator.clipboard.writeText(text).then(() => {
+                        const btn = document.getElementById('cc-copy');
+                        const prev = btn.textContent;
+                        btn.textContent = 'Copied!';
+                        setTimeout(() => { btn.textContent = prev; }, 1200);
+                      }).catch(() => {});
+                    });
+
+                    window.addEventListener('resize', recalculate);
+                    recalculate();
+                  });
+                })();
+    </script>
+
+    <footer class="ilc-footer" aria-label="Site footer">
+        <div class="ilc-footer-inner">
+            <div class="ilc-footer-grid">
+                <div>
+                    <a class="ilc-footer-brand" href="../index">
+                        <span class="ilc-footer-mark" aria-hidden="true">ic</span>
+                        <span>
+                            <span class="ilc-footer-title">iLoves<span>Calc</span></span><br />
+                            <span class="ilc-footer-sub">Accurate Calculators. Clear Answers.</span>
+                        </span>
+                    </a>
+                    <p class="ilc-footer-desc">Free, fast, and easy-to-use online calculators for your everyday needs.</p>
+                    <div class="ilc-footer-badge">
+                        <span class="us-flag">US</span>
+                        <span>Supports USD ($) &amp; U.S. Customary Units</span>
+                    </div>
+                </div>
+
+                <div>
+                    <h3>Popular U.S. Tools</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="./mortgage-loan-calculator">Mortgage Calculator</a></li>
+                        <li><a href="./auto-loan-calculator">Auto Loan / APR</a></li>
+                        <li><a href="./401k-compound-interest-calculator">Compound Interest</a></li>
+                        <li><a href="./bmi-calculator">BMI Calculator</a></li>
+                        <li><a href="./percentage-calculator">Percentage Calculator</a></li>
+                        <li><a href="../categories/converters">Unit Converter</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>Explore Categories</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="../categories/math">Math</a></li>
+                        <li><a href="../categories/finance">Finance</a></li>
+                        <li><a href="../categories/health">Health</a></li>
+                        <li><a href="../categories/converters">Converters</a></li>
+                        <li><a href="../categories/love">Love</a></li>
+                        <li><a href="../categories/other">Other Tools</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>About &amp; Policies</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="../pages/about">About iLovesCalc</a></li>
+                        <li><a href="../pages/contact">Contact Us</a></li>
+                        <li><a href="../pages/privacy-policy">Privacy Policy</a></li>
+                        <li><a href="../pages/terms-and-conditions">Terms of Use</a></li>
+                        <li><a href="../sitemap.xml">XML Sitemap</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="ilc-footer-bottom">
+                <span>© 2026 iLovesCalc. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+</body>
 </html>

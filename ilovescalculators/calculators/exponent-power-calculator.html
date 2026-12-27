@@ -1,342 +1,704 @@
 <!DOCTYPE html>
-
-<html data-site-root="../" class="scroll-smooth" lang="en">
+<html data-site-root="../" lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Exponent &amp; Power Calculator (xⁿ &amp; Roots Solver) — Free Online Calc | iLovesCalc</title>
-<meta content="Calculate any base raised to an exponent (xⁿ), negative exponents, fractional roots, and scientific notation instantly. Free online calculator with step-by-step formula, worked examples, and FAQs on iLovesCalc." name="description"/>
-<meta content="index, follow, max-snippet:-1, max-image-preview:large" name="robots"/>
-<meta content="#2563eb" name="theme-color"/>
-<link href="../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
-<link href="../assets/favicon.svg" rel="apple-touch-icon"/>
-<link href="https://ilovescalc.com/calculators/exponent-power-calculator" rel="canonical"/>
-<meta content="iLovesCalc" property="og:site_name"/>
-<meta content="website" property="og:type"/>
-<meta content="Exponent &amp; Power Calculator (xⁿ &amp; Roots Solver) — Free Online Calc | iLovesCalc" property="og:title"/>
-<meta content="Calculate any base raised to an exponent (xⁿ), negative exponents, fractional roots, and scientific notation instantly. Free online calculator with step-by-step formula, worked examples, and FAQs on iLovesCalc." property="og:description"/>
-<meta content="https://ilovescalc.com/calculators/exponent-power-calculator" property="og:url"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<meta content="Exponent &amp; Power Calculator (xⁿ &amp; Roots Solver) — Free Online Calc | iLovesCalc" name="twitter:title"/>
-<meta content="Calculate any base raised to an exponent (xⁿ), negative exponents, fractional roots, and scientific notation instantly. Free online calculator with step-by-step formula, worked examples, and FAQs on iLovesCalc." name="twitter:description"/>
-<script src="https://cdn.tailwindcss.com"></script>
-<link href="../assets/css/style.css" rel="stylesheet"/>
-<script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: { extend: { fontFamily: { sans: ['Inter', 'sans-serif'], display: ['Plus Jakarta Sans', 'sans-serif'] } } }
-    }
-  </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "name": "Exponent & Power Calculator (xⁿ & Roots Solver)",
-      "url": "https://ilovescalc.com/calculators/exponent-power-calculator",
-      "applicationCategory": "MathApplication",
-      "operatingSystem": "All",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://ilovescalc.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Math Calculators",
-          "item": "https://ilovescalc.com/?category=Math"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Exponent & Power Calculator (xⁿ & Roots Solver)",
-          "item": "https://ilovescalc.com/calculators/exponent-power-calculator"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What is any non-zero number raised to the power of 0?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "By the Zero Exponent Rule, x⁰ = 1 for any non-zero number x."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How do you calculate a negative exponent?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Take the reciprocal of the positive power: x⁻ⁿ = 1 / xⁿ (for example, 10⁻³ = 1 / 1,000 = 0.001)."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What does a fractional power like x^0.5 mean?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A power of 0.5 (or 1/2) equals the square root √x, and 1/3 equals the cube root ∛x."
-          }
-        }
-      ]
-    }
-  ]
-}
-  </script>
-<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1837084044524189"></script><script defer="True" src="../assets/js/directory.js"></script></head>
-<body class="bg-[#F8FAFC] dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased min-h-screen flex flex-col selection:bg-blue-100 selection:text-blue-900 transition-colors duration-200"><header class="site-header"><div class="header-inner"><a aria-label="iLovesCalc home" class="brand" href="../index"><span aria-hidden="true" class="brand-mark">ic</span><span><span class="brand-name">iLoves<span>Calc</span></span><span class="brand-tag">&nbsp;Accurate Calculators. Clear Answers.</span></span></a><div class="header-search"><input aria-label="Search calculators" id="site-search" placeholder="Search calculators and tools…" type="search"/><div class="search-results" hidden="" id="site-search-results"></div></div><div class="header-actions"><a class="hide-mobile" href="../pages/about">About</a><a class="hide-mobile" href="../pages/contact">Contact</a><button aria-label="Toggle color theme" id="theme-toggle" type="button">◐</button></div></div></header><nav aria-label="Calculator categories" class="category-nav"><div class="category-nav-inner"><a class="category-pill" href="../categories/finance">Finance</a><a class="category-pill" href="../categories/math">Math</a><a class="category-pill" href="../categories/health">Health</a><a class="category-pill" href="../categories/love">Love</a><a class="category-pill" href="../categories/converters">Converters</a><a class="category-pill" href="../categories/other">Other</a><button aria-expanded="false" id="history-toggle" style="margin-left:auto;flex:none;border:1px solid var(--line);border-radius:999px;background:var(--surface);padding:7px 13px;color:var(--muted);font-size:12px;font-weight:800" type="button">History</button></div></nav><aside hidden="" id="history-panel" style="position:absolute;right:22px;top:110px;z-index:70;width:min(360px,calc(100% - 28px));padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface);box-shadow:var(--shadow)"><div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><strong>Recent calculations</strong><button id="history-clear" style="font-size:11px;color:var(--blue);font-weight:800" type="button">Clear history</button></div><div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div></aside>
-<div aria-live="polite" class="fixed bottom-4 right-4 left-4 sm:left-auto z-50 hidden transform transition-all duration-300 translate-y-4 opacity-0" id="toast" role="status">
-<div class="flex items-center gap-3 bg-slate-900 dark:bg-slate-800 text-white px-4 py-3 rounded-2xl shadow-xl border border-slate-700 text-sm font-medium">
-<svg class="w-5 h-5 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
-<span id="toast-message">Action completed</span>
-</div>
-</div>
-<div class="fixed inset-0 z-50 hidden" id="mobile-menu-drawer">
-<div class="absolute inset-0 bg-slate-900/50 backdrop-blur-xs" onclick="toggleMobileMenu()"></div>
-<div class="absolute right-0 top-0 bottom-0 w-72 bg-white dark:bg-slate-900 shadow-2xl border-l border-slate-200 dark:border-slate-800 p-5 flex flex-col justify-between overflow-y-auto">
-<div class="space-y-4">
-<div class="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-slate-800">
-<span class="font-display font-extrabold text-lg">iLoves<span class="text-blue-600">Calc</span></span>
-<button aria-label="Close Menu" class="p-1.5 rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800" onclick="toggleMobileMenu()" type="button">✕</button>
-</div>
-<nav class="space-y-1 text-sm font-semibold">
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../index">Calculator directory</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/math">Math</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/finance">Finance</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/health">Health</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/love">Love</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/converters">Converters</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../categories/other">Other</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/about">About</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/contact">Contact</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/privacy-policy">Privacy Policy</a>
-<a class="block px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800" href="../pages/terms-and-conditions">Terms of Use</a>
-</nav>
-</div>
-<div class="pt-4 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-400">Browser-based tools • No Sign-Up</div>
-</div>
-</div>
-<main class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 lg:px-8 pt-5 sm:pt-6 pb-16">
-<nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-5 flex-wrap">
-<a class="hover:text-blue-600 transition" href="../index">Home</a>
-<span>/</span>
-<a class="hover:text-blue-600 transition" href="../categories/math">Math Calculators</a>
-<span>/</span>
-<span class="font-semibold text-slate-800 dark:text-slate-200">Exponent &amp; Power Calculator (xⁿ &amp; Roots Solver)</span>
-</nav>
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-<div class="lg:col-span-8 space-y-6">
-<div id="calculator-interactive-slot"></div>
-<article class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 sm:p-8 shadow-2xs space-y-7">
-<div>
-<h2 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white mb-2">Formula &amp; How the Calculation Works</h2>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-3">An exponent (n) tells you how many times to multiply the base (x) by itself. Negative exponents take the reciprocal (1 ÷ xⁿ), while fractional exponents like 0.5 compute roots (x^0.5 = √x).</p>
-<div class="p-4 rounded-2xl bg-slate-900 dark:bg-slate-950 text-blue-300 font-mono text-xs sm:text-sm overflow-x-auto border border-slate-800">xⁿ = x × x × ... × x (n times)  |  x⁻ⁿ = 1 ÷ xⁿ</div>
-<dl class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
-<div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
-<dt class="font-mono font-bold text-xs text-blue-600 dark:text-blue-400">x (Base)</dt>
-<dd class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">The base number being raised to a power</dd>
-</div>
-<div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
-<dt class="font-mono font-bold text-xs text-blue-600 dark:text-blue-400">n (Exponent / Power)</dt>
-<dd class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">Positive, negative, or decimal exponent</dd>
-</div>
-<div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
-<dt class="font-mono font-bold text-xs text-blue-600 dark:text-blue-400">x^(1/n)</dt>
-<dd class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">Principal nth root (e.g., 144^0.5 = 12)</dd>
-</div>
-</dl>
-</div>
-<div class="pt-5 border-t border-slate-100 dark:border-slate-800 space-y-3">
-<h2 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white">Real-World Worked Examples</h2>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-<div class="p-4 sm:p-5 rounded-2xl bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200/80 dark:border-blue-800/60">
-<h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">Calculating 2¹⁰ (Binary Computing Power)</h3>
-<p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 mt-1.5 leading-relaxed">Raising base 2 to the exponent 10 multiplies 2 by itself ten times: 2¹⁰ = 1,024 (1 Kilobyte in binary).</p>
-</div>
-<div class="p-4 sm:p-5 rounded-2xl bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200/80 dark:border-blue-800/60">
-<h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">Negative &amp; Fractional Exponents (5⁻² and 144⁰·⁵)</h3>
-<p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 mt-1.5 leading-relaxed">5⁻² equals 1 ÷ 5² = 1/25 = 0.04. Raising 144 to the 0.5 power computes √144 = 12.</p>
-</div>
-</div>
-</div>
-<div class="pt-5 border-t border-slate-100 dark:border-slate-800">
-<h2 class="font-display font-bold text-lg text-slate-900 dark:text-white mb-2">About the Exponent &amp; Power Calculator (xⁿ &amp; Roots Solver)</h2>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">The iLovesCalc Exponent &amp; Power Calculator handles large positive powers, negative reciprocals, decimal exponents, and scientific notation with automatic overflow protection.</p>
-</div>
-<div class="pt-5 border-t border-slate-100 dark:border-slate-800">
-<h2 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white mb-3">Frequently Asked Questions (FAQ)</h2>
-<div class="space-y-2.5">
-<details class="group rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/40 p-4" open="">
-<summary class="font-semibold text-sm text-slate-900 dark:text-white cursor-pointer list-none flex items-center justify-between gap-2">
-<span>What is any non-zero number raised to the power of 0?</span>
-<span class="text-blue-600 dark:text-blue-400 font-bold group-open:rotate-45 transition-transform">+</span>
-</summary>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-2.5 leading-relaxed">By the Zero Exponent Rule, x⁰ = 1 for any non-zero number x.</p>
-</details>
-<details class="group rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/40 p-4">
-<summary class="font-semibold text-sm text-slate-900 dark:text-white cursor-pointer list-none flex items-center justify-between gap-2">
-<span>How do you calculate a negative exponent?</span>
-<span class="text-blue-600 dark:text-blue-400 font-bold group-open:rotate-45 transition-transform">+</span>
-</summary>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-2.5 leading-relaxed">Take the reciprocal of the positive power: x⁻ⁿ = 1 / xⁿ (for example, 10⁻³ = 1 / 1,000 = 0.001).</p>
-</details>
-<details class="group rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/40 p-4">
-<summary class="font-semibold text-sm text-slate-900 dark:text-white cursor-pointer list-none flex items-center justify-between gap-2">
-<span>What does a fractional power like x^0.5 mean?</span>
-<span class="text-blue-600 dark:text-blue-400 font-bold group-open:rotate-45 transition-transform">+</span>
-</summary>
-<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-2.5 leading-relaxed">A power of 0.5 (or 1/2) equals the square root √x, and 1/3 equals the cube root ∛x.</p>
-</details>
-</div>
-</div>
-</article>
-</div>
-<aside class="lg:col-span-4 space-y-5 lg:sticky lg:top-24">
-<div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 shadow-2xs">
-<div class="flex items-center justify-between mb-3 pb-2 border-b border-slate-100 dark:border-slate-800">
-<h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">📐 Math Calculators</h3>
-<span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-blue-50 dark:bg-blue-950 text-blue-700 dark:text-blue-300">8 Tools</span>
-</div>
-<div class="space-y-1.5">
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-blue-600 text-white border-blue-600 shadow-xs" href="../calculators/exponent-power-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">⚡</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Exponent &amp; Power Calculator (xⁿ &amp; Roots Solver)</div>
-<div class="text-[10px] truncate text-blue-100">Calculate any base raised to an exponent (xⁿ), negative exponents, fractional roots, and scientific notation instantly.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-white">Active</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/ratio-proportion-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">⚖️</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Ratio &amp; Proportion Calculator (A:B = C:D Solver)</div>
-<div class="text-[10px] truncate text-slate-400">Solve proportions (A : B = C : D), simplify ratios to lowest integer terms, and scale screen resolutions or recipes.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/percentage-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">%</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Percentage Calculator (3-in-1 Math Solver)</div>
-<div class="text-[10px] truncate text-slate-400">Calculate X% of Y and measure percentage increase or decrease between any two values.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/quadratic-equation-solver">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">📐</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Quadratic Equation Solver (ax² + bx + c = 0)</div>
-<div class="text-[10px] truncate text-slate-400">Solve any quadratic equation for real or complex roots, discriminant (Δ), and parabola vertex coordinates.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/standard-deviation-statistics-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">📉</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Mean, Median &amp; Standard Deviation Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Compute arithmetic mean, median, sample standard deviation, and sum from any list of numbers.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/lcm-gcd-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🔢</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">LCM &amp; GCD (GCF) Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Find the Least Common Multiple (LCM) and Greatest Common Factor/Divisor (GCF/GCD) using Euclid’s algorithm.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/area-volume-geometry-calculator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🧊</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Area, Perimeter &amp; Circle Geometry Calculator</div>
-<div class="text-[10px] truncate text-slate-400">Calculate rectangle square footage area, perimeter, and circle area for math and home projects.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-<a class="flex items-center justify-between p-2.5 rounded-xl border transition bg-slate-50/70 dark:bg-slate-800/50 hover:bg-blue-50 dark:hover:bg-slate-800 border-transparent text-slate-800 dark:text-slate-200" href="../calculators/random-number-generator">
-<div class="flex items-center gap-2.5 min-w-0">
-<span class="text-sm shrink-0">🎲</span>
-<div class="min-w-0">
-<div class="text-xs font-bold truncate">Cryptographic Random Number Generator</div>
-<div class="text-[10px] truncate text-slate-400">Generate unbiased random integers within any Min–Max range powered by Web Crypto API.</div>
-</div>
-</div>
-<span class="text-xs font-bold ml-2 shrink-0 text-blue-600 dark:text-blue-400">→</span>
-</a>
-</div>
-</div>
-<div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 p-5 shadow-2xs">
-<h3 class="font-display font-bold text-xs uppercase tracking-wider text-slate-400 mb-3">Explore Other Categories</h3>
-<div class="flex flex-wrap gap-2">
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/finance">💵 Finance</a>
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/health">❤️ Health</a>
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/converters">🔄 Conversion</a>
-<a class="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-semibold transition" href="../categories/other">🛠️ Utility</a>
-</div>
-</div>
-</aside>
-</div>
-</main>
-<div class="fixed inset-0 z-50 hidden" id="history-drawer">
-<div class="absolute inset-0 bg-slate-900/50 backdrop-blur-xs" onclick="toggleHistoryDrawer()"></div>
-<div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-white dark:bg-slate-900 shadow-2xl border-l border-slate-200 dark:border-slate-800 flex flex-col">
-<div class="p-5 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between">
-<div>
-<h3 class="font-display font-bold text-lg text-slate-900 dark:text-white">Saved Calculations</h3>
-<p class="text-xs text-slate-500">100% private in your browser's localStorage</p>
-</div>
-<button aria-label="Close Saved Calculations" class="p-2 rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800" onclick="toggleHistoryDrawer()" type="button">
-<svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
-</button>
-</div>
-<div class="flex-1 overflow-y-auto p-5 space-y-3" id="history-list"></div>
-<div class="p-4 border-t border-slate-100 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 flex justify-between items-center">
-<span class="text-xs text-slate-400">Stores up to 12 recent results</span>
-<button class="text-xs font-semibold text-rose-600 hover:text-rose-700" onclick="clearHistory()" type="button">Clear All</button>
-</div>
-</div>
-</div>
-<script src="../assets/js/calculators-data.js"></script>
-<script src="../assets/js/app.js"></script>
-<script>
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <title>Exponent &amp; Power Calculator (xⁿ &amp; Roots Solver) – Free Online Calc | iLovesCalc</title>
+    <meta content="Free US exponent and power calculator for x^n, negative exponents, fractional roots, scientific notation, exponent laws, worked examples, and FAQs." name="description" />
+    <meta content="index,follow,max-image-preview:large" name="robots" />
+    <meta content="#2457d6" name="theme-color" />
+    <link href="https://ilovescalc.com/calculators/exponent-power-calculator" rel="canonical" />
+    <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
+    <link href="../assets/css/style.css" rel="stylesheet" />
+    <link href="../assets/css/common.css" rel="stylesheet" />
+    <script defer="" src="../assets/js/directory.js"></script>
 
-    window.PAGE_TYPE = 'calculator';
-    window.ACTIVE_CATEGORY = "Math";
-    const CURRENT_CALC = {"slug": "exponent-power-calculator", "name": "Exponent & Power Calculator (xⁿ & Roots Solver)", "shortName": "Power Calculator", "category": "Math", "badge": "Popular", "icon": "⚡", "engine": "power", "desc": "Calculate any base raised to an exponent (xⁿ), negative exponents, fractional roots, and scientific notation instantly.", "formula": "xⁿ = x × x × ... × x (n times)  |  x⁻ⁿ = 1 ÷ xⁿ", "formulaExplanation": "An exponent (n) tells you how many times to multiply the base (x) by itself. Negative exponents take the reciprocal (1 ÷ xⁿ), while fractional exponents like 0.5 compute roots (x^0.5 = √x).", "formulaVars": [["x (Base)", "The base number being raised to a power"], ["n (Exponent / Power)", "Positive, negative, or decimal exponent"], ["x^(1/n)", "Principal nth root (e.g., 144^0.5 = 12)"]], "examples": [{"title": "Calculating 2¹⁰ (Binary Computing Power)", "text": "Raising base 2 to the exponent 10 multiplies 2 by itself ten times: 2¹⁰ = 1,024 (1 Kilobyte in binary)."}, {"title": "Negative & Fractional Exponents (5⁻² and 144⁰·⁵)", "text": "5⁻² equals 1 ÷ 5² = 1/25 = 0.04. Raising 144 to the 0.5 power computes √144 = 12."}], "seoGuide": "The iLovesCalc Exponent & Power Calculator handles large positive powers, negative reciprocals, decimal exponents, and scientific notation with automatic overflow protection.", "faqs": [{"q": "What is any non-zero number raised to the power of 0?", "a": "By the Zero Exponent Rule, x⁰ = 1 for any non-zero number x."}, {"q": "How do you calculate a negative exponent?", "a": "Take the reciprocal of the positive power: x⁻ⁿ = 1 / xⁿ (for example, 10⁻³ = 1 / 1,000 = 0.001)."}, {"q": "What does a fractional power like x^0.5 mean?", "a": "A power of 0.5 (or 1/2) equals the square root √x, and 1/3 equals the cube root ∛x."}]};
-    window.onCurrencyUpdated = function() { mountCalculatorEngine(CURRENT_CALC); };
-    window.addEventListener('DOMContentLoaded', () => { mountCalculatorEngine(CURRENT_CALC); });
+    <meta content="iLovesCalc" property="og:site_name" />
+    <meta content="website" property="og:type" />
+    <meta content="Exponent &amp; Power Calculator (xⁿ &amp; Roots Solver)" property="og:title" />
+    <meta content="Calculate any base raised to an exponent (xⁿ), negative exponents, fractional roots, and scientific notation instantly." property="og:description" />
+    <meta content="https://ilovescalc.com/calculators/exponent-power-calculator" property="og:url" />
+    <meta content="summary_large_image" name="twitter:card" />
 
-  </script>
-<footer class="site-footer"><div class="footer-inner"><div class="footer-top"><div><h3>iLovesCalc</h3><p>Free online calculators built to make everyday numbers easier to understand. Explore clear inputs, transparent formulas and practical explanations.</p></div><div><h3>Explore calculators</h3><div class="footer-links"><a href="../categories/math">Math calculators</a><a href="../categories/finance">Finance calculators</a><a href="../categories/health">Health calculators</a><a href="../categories/love">Love calculators</a><a href="../categories/converters">Unit converters</a><a href="../categories/other">Other tools</a></div></div><div><h3>About &amp; policies</h3><div class="footer-links"><a href="../pages/about">About iLovesCalc</a><a href="../pages/contact">Contact</a><a href="../pages/privacy-policy">Privacy Policy</a><a href="../pages/terms-and-conditions">Terms of Use</a><a href="../sitemap.xml">XML Sitemap</a></div></div></div><div class="footer-bottom"><span>© 2026 iLovesCalc. All rights reserved.</span><span>Results are informational estimates. Verify important decisions independently.</span></div></div></footer></body>
+    <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebApplication",
+              "name": "Exponent & Power Calculator (xⁿ & Roots Solver)",
+              "applicationCategory": "MathApplication",
+              "operatingSystem": "Any",
+              "inLanguage": "en-US",
+              "url": "https://ilovescalc.com/calculators/exponent-power-calculator",
+              "description": "Free online exponent and power calculator supporting positive powers, negative exponents, fractional roots, and scientific notation.",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ilovescalc.com/" },
+                { "@type": "ListItem", "position": 2, "name": "Math", "item": "https://ilovescalc.com/categories/math" },
+                { "@type": "ListItem", "position": 3, "name": "Exponent & Power Calculator", "item": "https://ilovescalc.com/calculators/exponent-power-calculator" }
+              ]
+            },
+            {
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "What is any non-zero number raised to the power of 0?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "By the Zero Exponent Rule, x⁰ = 1 for any non-zero real number x."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do you calculate a negative exponent?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Take the reciprocal of the positive power: x⁻ⁿ = 1 ÷ xⁿ (for example, 10⁻³ = 1 ÷ 1,000 = 0.001)."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What does a fractional power like x^0.5 mean?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "A fractional exponent 1/n represents the principal nth root: x^0.5 (x^(1/2)) equals √x, and x^(1/3) equals ∛x."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Why do negative bases with fractional exponents show a complex-number notice?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Real-valued nth roots of negative numbers only exist for odd integer roots; non-integer powers of negative bases produce complex numbers."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+    </script>
+
+    <style>
+        .sc-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 336px;
+            gap: 24px;
+            align-items: start;
+            margin-bottom: 32px;
+        }
+
+        .sc-main-col {
+            min-width: 0;
+            font-size: 16px;
+            line-height: 1.65;
+        }
+
+        .ep-shell {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: var(--shadow);
+        }
+
+        .ep-top-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 14px;
+        }
+
+        .ep-presets {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .ep-preset-btn {
+            border: 1px solid var(--line);
+            background: var(--paper);
+            color: var(--ink);
+            border-radius: 999px;
+            padding: 6px 12px;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+            .ep-preset-btn:hover,
+            .ep-preset-btn.is-active {
+                background: var(--soft);
+                border-color: var(--blue);
+                color: var(--blue);
+            }
+
+        .ep-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 18px;
+            align-items: stretch;
+        }
+
+        .ep-inputs {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .ep-field label {
+            display: block;
+            font-size: 11px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: var(--muted);
+            margin-bottom: 5px;
+        }
+
+        .ep-field input {
+            width: 100%;
+            height: 44px;
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            background: var(--paper);
+            color: var(--ink);
+            padding: 0 12px;
+            font-size: 15px;
+            font-weight: 700;
+            font-variant-numeric: tabular-nums;
+        }
+
+            .ep-field input:focus {
+                border-color: var(--blue);
+                background: var(--surface);
+                outline: none;
+            }
+
+        .ep-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .ep-sec-btn {
+            border: 1px solid var(--line);
+            background: var(--paper);
+            color: var(--ink);
+            border-radius: 10px;
+            padding: 8px 12px;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+            .ep-sec-btn:hover {
+                border-color: var(--blue);
+                color: var(--blue);
+            }
+
+        .ep-result-box {
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            padding: 18px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            gap: 8px;
+        }
+
+        .ep-expr {
+            font-size: 12px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--muted);
+        }
+
+        .ep-res {
+            font-size: clamp(26px, 3.8vw, 36px);
+            font-weight: 800;
+            color: var(--blue);
+            word-break: break-all;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .ep-sci {
+            font-size: 12px;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            color: var(--muted);
+        }
+
+        .ep-formula-box {
+            background: #0f172a;
+            color: #bfdbfe;
+            border-radius: 14px;
+            padding: 14px 16px;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 13px;
+            overflow-x: auto;
+            margin: 10px 0 14px;
+        }
+
+        .ep-grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+            margin-top: 12px;
+        }
+
+        .ep-card {
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 14px 16px;
+        }
+
+            .ep-card strong {
+                display: block;
+                margin-bottom: 4px;
+                color: var(--ink);
+                font-size: 15px;
+            }
+
+            .ep-card p {
+                margin: 0;
+                font-size: 14px;
+                color: var(--muted);
+                line-height: 1.55;
+            }
+
+        .ep-table-wrap {
+            overflow-x: auto;
+            margin-top: 12px;
+        }
+
+        .ep-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+
+            .ep-table th,
+            .ep-table td {
+                padding: 9px 12px;
+                border-bottom: 1px solid var(--line);
+                text-align: left;
+            }
+
+            .ep-table th {
+                background: var(--paper);
+                color: var(--ink);
+                font-weight: 700;
+            }
+
+        .ep-faq-item {
+            border-top: 1px solid var(--line);
+            padding: 14px 0;
+        }
+
+            .ep-faq-item:first-of-type {
+                border-top: 0;
+                padding-top: 4px;
+            }
+
+            .ep-faq-item h3 {
+                margin: 0 0 6px;
+                font-size: 16px;
+                color: var(--ink);
+            }
+
+            .ep-faq-item p {
+                margin: 0;
+                font-size: 15px;
+                line-height: 1.6;
+                color: var(--muted);
+            }
+
+        @media (max-width: 960px) {
+            .sc-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .sc-sidebar {
+                position: static;
+            }
+        }
+
+        @media (max-width: 680px) {
+            .ep-grid,
+            .ep-grid-2 {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+    <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1837084044524189"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a aria-label="iLovesCalc home" class="brand" href="../index">
+                <span aria-hidden="true" class="brand-mark">ic</span>
+                <span>
+                    <span class="brand-name">iLoves<span>Calc</span></span>
+                    <span class="brand-tag">Accurate Calculators. Clear Answers.</span>
+                </span>
+            </a>
+            <div class="header-search">
+                <input aria-label="Search calculators" id="site-search" placeholder="Search calculators (e.g., Mortgage, BMI, APR)…" type="search" />
+                <div class="search-results" hidden="" id="site-search-results" role="listbox"></div>
+            </div>
+            <div class="header-actions">
+                <button aria-expanded="false" id="history-toggle" type="button">History</button>
+            </div>
+        </div>
+    </header>
+
+    <nav aria-label="Calculator categories" class="category-nav">
+        <div class="category-nav-inner">
+            <a class="category-pill" href="../categories/finance">Finance</a>
+            <a class="category-pill is-active" href="../categories/math">Math</a>
+            <a class="category-pill" href="../categories/health">Health</a>
+            <a class="category-pill" href="../categories/love">Love</a>
+            <a class="category-pill" href="../categories/converters">Converters</a>
+            <a class="category-pill" href="../categories/other">Other</a>
+        </div>
+    </nav>
+
+    <aside hidden="" id="history-panel" aria-label="Recent calculations">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+            <strong>Recent calculations</strong>
+            <button id="history-clear" type="button">Clear history</button>
+        </div>
+        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div>
+    </aside>
+
+    <main id="main-content" class="container">
+        <section class="page-hero">
+            <nav class="breadcrumbs" aria-label="Breadcrumb">
+                <a href="../index">Home</a> <span aria-hidden="true">/</span>
+                <a href="../categories/math">Math</a> <span aria-hidden="true">/</span>
+                <span aria-current="page">Exponent Calculator</span>
+            </nav>
+            <h1>Exponent &amp; Power Calculator</h1>
+            <p>Calculate exponents, negative powers, square and cube roots, and scientific notation with safe overflow handling.</p>
+        </section>
+
+        <div class="sc-layout">
+            <div class="sc-main-col">
+                <section aria-label="Interactive Exponent Calculator" class="ep-shell ep-panel-gap">
+                    <div class="ep-top-bar">
+                        <div class="ep-presets" role="group" aria-label="Quick exponent examples">
+                            <button type="button" class="ep-preset-btn is-active" data-b="2" data-e="10">2¹⁰ = 1,024</button>
+                            <button type="button" class="ep-preset-btn" data-b="10" data-e="6">10⁶ = 1M</button>
+                            <button type="button" class="ep-preset-btn" data-b="5" data-e="-2">5⁻² = 0.04</button>
+                            <button type="button" class="ep-preset-btn" data-b="144" data-e="0.5">144⁰·⁵ (√144)</button>
+                            <button type="button" class="ep-preset-btn" data-b="27" data-e="0.3333333333">27¹/³ (∛27)</button>
+                        </div>
+                        <div class="ep-actions">
+                            <button type="button" id="ep-swap" class="ep-sec-btn">Swap x ↔ n</button>
+                            <button type="button" id="ep-copy" class="btn-primary ep-copy-btn">Copy Results</button>
+                        </div>
+                    </div>
+
+                    <div id="engine-error" class="ep-error" role="alert" hidden></div>
+
+                    <div id="calculator-interactive-slot"></div>
+                </section>
+
+                <section class="content-panel ep-panel-gap">
+                    <h2>Exponent Rules, Negative Powers &amp; Roots</h2>
+                    <p>Exponents are shorthand for repeated multiplication—used in algebra, science classes, coding, and finance.</p>
+                    <div class="ep-formula-box">xⁿ = x × x × ... × x &nbsp;|&nbsp; x⁻ⁿ = 1 ÷ xⁿ &nbsp;|&nbsp; x^(1/n) = ⁿ√x</div>
+                    <div class="ep-table-wrap">
+                        <table class="ep-table">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Rule</th>
+                                    <th scope="col">Formula</th>
+                                    <th scope="col">Example</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Product Rule</strong></td>
+                                    <td><code>xᵃ · xᵇ = x^(a+b)</code></td>
+                                    <td><code>2³ · 2⁴ = 2⁷ = 128</code></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Quotient Rule</strong></td>
+                                    <td><code>xᵃ ÷ xᵇ = x^(a−b)</code></td>
+                                    <td><code>10⁵ ÷ 10² = 10³ = 1,000</code></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Power of a Power</strong></td>
+                                    <td><code>(xᵃ)ᵇ = x^(a·b)</code></td>
+                                    <td><code>(2²)³ = 2⁶ = 64</code></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Zero Exponent</strong></td>
+                                    <td><code>x⁰ = 1 (x ≠ 0)</code></td>
+                                    <td><code>9⁹⁰ = 1</code></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Negative Exponent</strong></td>
+                                    <td><code>x⁻ⁿ = 1 / xⁿ</code></td>
+                                    <td><code>5⁻² = 1/25 = 0.04</code></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section class="content-panel ep-panel-gap">
+                    <h2>Common Examples</h2>
+                    <div class="ep-grid-2">
+                        <div class="ep-card">
+                            <strong>Powers of 2 in Tech (2¹⁰ = 1,024)</strong>
+                            <p>Shows up in memory addressing, file sizes, and binary limits across software and hardware.</p>
+                        </div>
+                        <div class="ep-card">
+                            <strong>Scientific Notation (10⁻⁶ to 10⁹)</strong>
+                            <p>Keeps very small lab measurements and very large numbers readable without counting zeros.</p>
+                        </div>
+                        <div class="ep-card">
+                            <strong>Square &amp; Cube Roots (x^0.5, x^(1/3))</strong>
+                            <p>Fractional exponents let you check right-triangle lengths, scaling, and growth roots.</p>
+                        </div>
+                        <div class="ep-card">
+                            <strong>Compound Growth</strong>
+                            <p>Quickly evaluate <code>(1 + r)^t</code> when checking multi-year investment or inflation multipliers.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="content-panel" aria-labelledby="ep-faq-heading">
+                    <h2 id="ep-faq-heading">Frequently Asked Questions</h2>
+                    <div class="ep-faq-item">
+                        <h3>What is any non-zero number to the power of 0?</h3>
+                        <p>It is always <code>1</code> (<code>x⁰ = 1</code> for any non-zero number <code>x</code>).</p>
+                    </div>
+                    <div class="ep-faq-item">
+                        <h3>How do you solve a negative exponent?</h3>
+                        <p>Flip it into a fraction under 1 and use the positive power: <code>x⁻ⁿ = 1 ÷ xⁿ</code>. For example, <code>10⁻³ = 1/1,000 = 0.001</code>.</p>
+                    </div>
+                    <div class="ep-faq-item">
+                        <h3>What does a fractional exponent like x^0.5 mean?</h3>
+                        <p><code>0.5</code> (<code>1/2</code>) is the square root <code>√x</code>, and <code>1/3</code> is the cube root <code>∛x</code>.</p>
+                    </div>
+                    <div class="ep-faq-item">
+                        <h3>Why do negative bases with fractional exponents show a warning?</h3>
+                        <p>Taking a fractional power of a negative number (like <code>(-4)^0.5</code>) produces a complex number rather than a real number, so the calculator flags it instead of guessing.</p>
+                    </div>
+                </section>
+            </div>
+
+            <aside class="sc-sidebar" aria-label="Related math calculators">
+                <section class="sc-rel-box">
+                    <div class="sc-rel-header">Related Math Calculators</div>
+                    <div class="sc-rel-grid">
+                        <a href="./scientific-calculator">Scientific Calc</a>
+                        <a href="./basic-calculator">Basic Calc</a>
+                        <a href="./percentage-calculator">Percentage</a>
+                        <a href="./ratio-proportion-calculator">Ratio Solver</a>
+                        <a href="./quadratic-equation-solver">Quadratic</a>
+                        <a href="./standard-deviation-statistics-calculator">Statistics</a>
+                        <a href="./lcm-gcd-calculator">LCM &amp; GCD</a>
+                        <a href="./area-volume-geometry-calculator">Geometry</a>
+                        <a href="./random-number-generator">Random Gen</a>
+                        <a href="../categories/math">More Math →</a>
+                    </div>
+                    <div class="sc-rel-footer">
+                        <a href="../categories/finance">Finance</a> |
+                        <a href="../categories/health">Health</a> |
+                        <a href="../categories/math">Math</a> |
+                        <a href="../categories/converters">Converters</a> |
+                        <a href="../categories/love">Love</a> |
+                        <a href="../categories/other">Other</a>
+                    </div>
+                </section>
+            </aside>
+        </div>
+    </main>
+    <script src="../assets/js/calculators-data.js"></script>
+    <script src="../assets/js/app.js"></script>
+    <script defer="" src="../assets/js/special-tools.js"></script>
+    <script>
+                        window.PAGE_TYPE = 'calculator';
+                        window.ACTIVE_CATEGORY = 'Math';
+
+                        (function () {
+                          const HISTORY_KEY_V1 = 'ilovescalc_history_v1';
+                          const HISTORY_KEY_V2 = 'ilovescalc_history_v2';
+
+                          function saveHistory(summaryText) {
+                            try {
+                              const v1 = JSON.parse(localStorage.getItem(HISTORY_KEY_V1) || '[]');
+                              if (v1[0] !== summaryText) {
+                                v1.unshift(summaryText);
+                                localStorage.setItem(HISTORY_KEY_V1, JSON.stringify(v1.slice(0, 10)));
+                              }
+                              const v2 = JSON.parse(localStorage.getItem(HISTORY_KEY_V2) || '[]');
+                              v2.unshift({
+                                tool: 'Exponent & Power Calculator',
+                                summary: summaryText,
+                                time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
+                              });
+                              localStorage.setItem(HISTORY_KEY_V2, JSON.stringify(v2.slice(0, 10)));
+                            } catch (e) {}
+                          }
+
+                          function renderPowerShell() {
+                            const slot = document.getElementById('calculator-interactive-slot');
+                            if (!slot) return;
+                            slot.innerHTML = `
+                              <div class="ep-grid">
+                                <div class="ep-inputs">
+                                  <div class="ep-field">
+                                    <label for="pow-base">Base Number (x)</label>
+                                    <input type="number" id="pow-base" value="2" step="any" />
+                                  </div>
+                                  <div class="ep-field">
+                                    <label for="pow-exp">Exponent / Power (n)</label>
+                                    <input type="number" id="pow-exp" value="10" step="any" />
+                                  </div>
+                                </div>
+                                <div class="ep-result-box" aria-live="polite">
+                                  <span id="pow-expr" class="ep-expr">2 ^ 10</span>
+                                  <div id="pow-res" data-primary-result class="ep-res">1,024</div>
+                                  <div id="pow-sci" class="ep-sci">Scientific Notation: 1.0240e+3</div>
+                                </div>
+                              </div>
+                            `;
+
+                            const baseEl = document.getElementById('pow-base');
+                            const expEl = document.getElementById('pow-exp');
+                            const errEl = document.getElementById('engine-error');
+
+                            function syncErrorVisibility() {
+                              if (!errEl) return;
+                              errEl.style.display = errEl.textContent.trim() ? 'block' : 'none';
+                            }
+
+                            function computeAndRecord(record) {
+                              if (typeof runPower === 'function') runPower();
+                              syncErrorVisibility();
+                              if (record && errEl && !errEl.textContent.trim()) {
+                                const expr = document.getElementById('pow-expr')?.textContent || '';
+                                const res = document.getElementById('pow-res')?.textContent || '';
+                                if (expr && res) saveHistory(`${expr} = ${res}`);
+                              }
+                            }
+
+                            baseEl.addEventListener('input', () => computeAndRecord(true));
+                            expEl.addEventListener('input', () => computeAndRecord(true));
+                            computeAndRecord(false);
+
+                            document.querySelectorAll('.ep-preset-btn').forEach((btn) => {
+                              btn.addEventListener('click', () => {
+                                document.querySelectorAll('.ep-preset-btn').forEach((b) => b.classList.remove('is-active'));
+                                btn.classList.add('is-active');
+                                baseEl.value = btn.dataset.b;
+                                expEl.value = btn.dataset.e;
+                                computeAndRecord(true);
+                              });
+                            });
+
+                            document.getElementById('ep-swap')?.addEventListener('click', () => {
+                              const tmp = baseEl.value;
+                              baseEl.value = expEl.value;
+                              expEl.value = tmp;
+                              computeAndRecord(true);
+                            });
+
+                            document.getElementById('ep-copy')?.addEventListener('click', () => {
+                              const resText = document.getElementById('pow-res')?.textContent || '';
+                              if (!resText || !navigator.clipboard) return;
+                              navigator.clipboard.writeText(resText).then(() => {
+                                const copyBtn = document.getElementById('ep-copy');
+                                if (!copyBtn) return;
+                                const prev = copyBtn.textContent;
+                                copyBtn.textContent = 'Copied!';
+                                setTimeout(() => { copyBtn.textContent = prev; }, 1200);
+                              }).catch(() => {});
+                            });
+                          }
+
+                          if (document.readyState === 'loading') {
+                            document.addEventListener('DOMContentLoaded', renderPowerShell);
+                          } else {
+                            renderPowerShell();
+                          }
+                        })();
+    </script>
+
+    <footer class="ilc-footer" aria-label="Site footer">
+        <div class="ilc-footer-inner">
+            <div class="ilc-footer-grid">
+                <div>
+                    <a class="ilc-footer-brand" href="../index">
+                        <span class="ilc-footer-mark" aria-hidden="true">ic</span>
+                        <span>
+                            <span class="ilc-footer-title">iLoves<span>Calc</span></span><br />
+                            <span class="ilc-footer-sub">Accurate Calculators. Clear Answers.</span>
+                        </span>
+                    </a>
+                    <p class="ilc-footer-desc">Free, fast, and easy-to-use online calculators for your everyday needs.</p>
+                    <div class="ilc-footer-badge">
+                        <span class="us-flag">US</span>
+                        <span>Supports USD ($) &amp; U.S. Customary Units</span>
+                    </div>
+                </div>
+
+                <div>
+                    <h3>Popular U.S. Tools</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="./mortgage-loan-calculator">Mortgage Calculator</a></li>
+                        <li><a href="./auto-loan-calculator">Auto Loan / APR</a></li>
+                        <li><a href="./401k-compound-interest-calculator">Compound Interest</a></li>
+                        <li><a href="./bmi-calculator">BMI Calculator</a></li>
+                        <li><a href="./percentage-calculator">Percentage Calculator</a></li>
+                        <li><a href="../categories/converters">Unit Converter</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>Explore Categories</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="../categories/math">Math</a></li>
+                        <li><a href="../categories/finance">Finance</a></li>
+                        <li><a href="../categories/health">Health</a></li>
+                        <li><a href="../categories/converters">Converters</a></li>
+                        <li><a href="../categories/love">Love</a></li>
+                        <li><a href="../categories/other">Other Tools</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>About &amp; Policies</h3>
+                    <ul class="ilc-footer-links">
+                        <li><a href="../pages/about">About iLovesCalc</a></li>
+                        <li><a href="../pages/contact">Contact Us</a></li>
+                        <li><a href="../pages/privacy-policy">Privacy Policy</a></li>
+                        <li><a href="../pages/terms-and-conditions">Terms of Use</a></li>
+                        <li><a href="../sitemap.xml">XML Sitemap</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="ilc-footer-bottom">
+                <span>© 2026 iLovesCalc. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+</body>
 </html>
