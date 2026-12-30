@@ -3,11 +3,14 @@
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
-    <title>Other Calculators – Tip Splitter, Age, Gas Cost &amp; kWh | iLovesCalc</title>
-    <meta content="Free U.S. utility calculators for restaurant tip splitting, chronological age, password generation, word counts, road trip gas cost, business days, and electricity kWh." name="description" />
+    <title>Utility Calculators – Tip Splitter, Age, Gas Cost &amp; kWh | iLovesCalc</title>
+    <meta content="Free U.S. utility calculators on iLovesCalc: restaurant tip splitter, chronological age, password generator, word counter, gas cost, business days, and electricity kWh." name="description" />
+    <meta content="utility calc, tip calculator, age calculator, password generator, word counter, gas cost calculator, electricity kWh calculator, ilovescalc other, ilovescal other" name="keywords" />
     <meta content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1" name="robots" />
     <meta content="#1d4ed8" name="theme-color" />
     <link href="https://ilovescalc.com/categories/other" rel="canonical" />
+    <link href="https://ilovescalc.com/categories/other" hreflang="en-US" rel="alternate" />
+    <link href="https://ilovescalc.com/categories/other" hreflang="x-default" rel="alternate" />
     <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
     <link href="../assets/css/style.css" rel="stylesheet" />
     <link href="../assets/css/common.css" rel="stylesheet" />
@@ -16,10 +19,12 @@
     <meta content="iLovesCalc" property="og:site_name" />
     <meta content="en_US" property="og:locale" />
     <meta content="website" property="og:type" />
-    <meta content="Other Calculators – Tip Splitter, Age, Gas Cost &amp; kWh | iLovesCalc" property="og:title" />
+    <meta content="Utility Calculators – Tip Splitter, Age, Gas Cost &amp; kWh | iLovesCalc" property="og:title" />
     <meta content="Useful everyday tools for dates, text, secure password generation, travel costs, and household energy estimates." property="og:description" />
     <meta content="https://ilovescalc.com/categories/other" property="og:url" />
     <meta content="summary_large_image" name="twitter:card" />
+    <meta content="Utility Calculators – Tip Splitter, Age, Gas Cost &amp; kWh | iLovesCalc" name="twitter:title" />
+    <meta content="Calculate tips, chronological age, road trip gas costs, business days, word counts, passwords, and kWh usage on iLovesCalc." name="twitter:description" />
 
     <script type="application/ld+json">
         {
@@ -27,7 +32,8 @@
           "@graph": [
             {
               "@type": "CollectionPage",
-              "name": "Other Calculators | iLovesCalc",
+              "name": "Utility Calculators – Tip Splitter, Age, Gas Cost & kWh | iLovesCalc",
+              "alternateName": ["Other Calculators", "iLovesCalc Utility Tools", "ilovescal other"],
               "inLanguage": "en-US",
               "url": "https://ilovescalc.com/categories/other",
               "description": "Useful everyday tools for dates, text, secure password generation, travel costs, and household energy estimates."
@@ -87,6 +93,14 @@
                   "acceptedAnswer": {
                     "@type": "Answer",
                     "text": "Calendar days include every day in the span, while weekday estimates exclude Saturdays and Sundays (and do not automatically deduct federal or state holidays)."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What does iLovesCalc Utility Calculators cover?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "iLovesCalc Utility Calculators includes 8 browser-based tools: exact age, password generator, word & character counter, tip & bill splitter, road trip gas cost, days between dates, kWh electricity cost, and age difference."
                   }
                 }
               ]
@@ -329,7 +343,7 @@
                 </span>
             </a>
             <div class="header-search">
-                <input aria-label="Search calculators" id="site-search" placeholder="Search calculators (e.g., Mortgage, BMI, APR)…" type="search" />
+                <input aria-label="Search calculators" id="site-search" placeholder="Search Utility Tools (e.g., Tip, Age, Gas, kWh)…" type="search" />
                 <div class="search-results" hidden="" id="site-search-results" role="listbox"></div>
             </div>
             <div class="header-actions">
@@ -363,7 +377,7 @@
             <div class="category-intro">
                 <span aria-hidden="true" class="category-icon">⋯</span>
                 <div>
-                    <h1>Everyday Utility Calculators</h1>
+                    <h1>Utility Calculators – Tip, Age, Gas &amp; kWh Tools</h1>
                     <p>Useful everyday calculators for checking your exact age, counting business days, splitting restaurant bills, estimating road trip fuel costs and electricity usage, counting words and characters, and generating secure passwords.</p>
                 </div>
             </div>
@@ -523,6 +537,11 @@
                         <h3>What is the difference between calendar days and business days?</h3>
                         <p>Calendar days include every day of the week, including Saturdays and Sundays. Business days usually count Monday through Friday and exclude weekends. Public holidays may also affect the actual number of working days, depending on the location.</p>
                     </div>
+
+                    <div class="oth-faq-item">
+                        <h3>What does iLovesCalc Utility Calculators cover?</h3>
+                        <p><strong>iLovesCalc Utility Calculators</strong> provides 8 U.S.-friendly tools: exact age, password generator, word &amp; character counter, tip &amp; bill splitter, road trip gas cost, days between dates, kWh electricity cost, and age difference.</p>
+                    </div>
                 </section>
             </div>
 
@@ -553,48 +572,48 @@
     </main>
 
     <script>
-                (function () {
-                  function calcTip() {
-                    const bill = Math.max(0, Number(document.getElementById('oq-bill')?.value) || 0);
-                    const tipPct = Math.max(0, Number(document.getElementById('oq-tip')?.value) || 0);
-                    const people = Math.max(1, Math.floor(Number(document.getElementById('oq-split')?.value) || 1));
-                    const total = bill * (1 + tipPct / 100);
-                    const perPerson = total / people;
-                    const out = document.getElementById('oq-out');
-                    if (out) out.textContent = perPerson.toLocaleString('en-US', { style: 'currency', currency: 'USD' });
-                  }
+                        (function () {
+                          function calcTip() {
+                            const bill = Math.max(0, Number(document.getElementById('oq-bill')?.value) || 0);
+                            const tipPct = Math.max(0, Number(document.getElementById('oq-tip')?.value) || 0);
+                            const people = Math.max(1, Math.floor(Number(document.getElementById('oq-split')?.value) || 1));
+                            const total = bill * (1 + tipPct / 100);
+                            const perPerson = total / people;
+                            const out = document.getElementById('oq-out');
+                            if (out) out.textContent = perPerson.toLocaleString('en-US', { style: 'currency', currency: 'USD' });
+                          }
 
-                  function applyFilter() {
-                    const activeGroup = document.querySelector('.oth-chip.is-active')?.dataset.group || 'all';
-                    const q = (document.getElementById('oth-filter')?.value || '').trim().toLowerCase();
-                    const cards = Array.from(document.querySelectorAll('#oth-grid .tool-card'));
-                    let visible = 0;
-                    cards.forEach((card) => {
-                      const gMatch = activeGroup === 'all' || card.dataset.group === activeGroup;
-                      const tMatch = !q || card.textContent.toLowerCase().includes(q);
-                      const show = gMatch && tMatch;
-                      card.style.display = show ? '' : 'none';
-                      if (show) visible++;
-                    });
-                    const countEl = document.getElementById('oth-count');
-                    if (countEl) countEl.textContent = `Showing ${visible} of ${cards.length} utility tools.`;
-                  }
+                          function applyFilter() {
+                            const activeGroup = document.querySelector('.oth-chip.is-active')?.dataset.group || 'all';
+                            const q = (document.getElementById('oth-filter')?.value || '').trim().toLowerCase();
+                            const cards = Array.from(document.querySelectorAll('#oth-grid .tool-card'));
+                            let visible = 0;
+                            cards.forEach((card) => {
+                              const gMatch = activeGroup === 'all' || card.dataset.group === activeGroup;
+                              const tMatch = !q || card.textContent.toLowerCase().includes(q);
+                              const show = gMatch && tMatch;
+                              card.style.display = show ? '' : 'none';
+                              if (show) visible++;
+                            });
+                            const countEl = document.getElementById('oth-count');
+                            if (countEl) countEl.textContent = `Showing ${visible} of ${cards.length} utility tools.`;
+                          }
 
-                  window.addEventListener('DOMContentLoaded', () => {
-                    ['oq-bill', 'oq-tip', 'oq-split'].forEach((id) => document.getElementById(id)?.addEventListener('input', calcTip));
-                    document.getElementById('oq-tip')?.addEventListener('change', calcTip);
-                    calcTip();
+                          window.addEventListener('DOMContentLoaded', () => {
+                            ['oq-bill', 'oq-tip', 'oq-split'].forEach((id) => document.getElementById(id)?.addEventListener('input', calcTip));
+                            document.getElementById('oq-tip')?.addEventListener('change', calcTip);
+                            calcTip();
 
-                    document.querySelectorAll('.oth-chip').forEach((chip) => {
-                      chip.addEventListener('click', () => {
-                        document.querySelectorAll('.oth-chip').forEach((c) => c.classList.remove('is-active'));
-                        chip.classList.add('is-active');
-                        applyFilter();
-                      });
-                    });
-                    document.getElementById('oth-filter')?.addEventListener('input', applyFilter);
-                  });
-                })();
+                            document.querySelectorAll('.oth-chip').forEach((chip) => {
+                              chip.addEventListener('click', () => {
+                                document.querySelectorAll('.oth-chip').forEach((c) => c.classList.remove('is-active'));
+                                chip.classList.add('is-active');
+                                applyFilter();
+                              });
+                            });
+                            document.getElementById('oth-filter')?.addEventListener('input', applyFilter);
+                          });
+                        })();
     </script>
 
     <footer class="ilc-footer" aria-label="Site footer">

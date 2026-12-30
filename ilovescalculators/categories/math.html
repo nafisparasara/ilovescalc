@@ -3,11 +3,14 @@
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
-    <title>Math Calculators – Exponents, Percentages, Ratios &amp; Algebra | iLovesCalc</title>
-    <meta content="Free online math calculators for exponents, percentages, ratios, quadratic equations, mean/standard deviation, LCM/GCD, geometry, and scientific math." name="description" />
+    <title>Math Calc – Exponents, Percentages, Ratios &amp; Algebra | iLovesCalc</title>
+    <meta content="Free online math calculators on iLovesCalc: exponents, percentages, ratios, quadratic equations, mean/standard deviation, LCM/GCD, geometry, and scientific math." name="description" />
+    <meta content="math calc, math calculator, percentage calculator, exponent calculator, quadratic equation solver, lcm gcd calculator, scientific calculator, ilovescalc math, ilovescal math" name="keywords" />
     <meta content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1" name="robots" />
     <meta content="#1d4ed8" name="theme-color" />
     <link href="https://ilovescalc.com/categories/math" rel="canonical" />
+    <link href="https://ilovescalc.com/categories/math" hreflang="en-US" rel="alternate" />
+    <link href="https://ilovescalc.com/categories/math" hreflang="x-default" rel="alternate" />
     <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
     <link href="../assets/css/style.css" rel="stylesheet" />
     <link href="../assets/css/common.css" rel="stylesheet" />
@@ -16,10 +19,12 @@
     <meta content="iLovesCalc" property="og:site_name" />
     <meta content="en_US" property="og:locale" />
     <meta content="website" property="og:type" />
-    <meta content="Math Calculators – Exponents, Percentages, Ratios &amp; Algebra | iLovesCalc" property="og:title" />
+    <meta content="Math Calc – Exponents, Percentages, Ratios &amp; Algebra | iLovesCalc" property="og:title" />
     <meta content="Solve everyday arithmetic, algebra, powers, percentages, ratios, and statistics with clear formulas." property="og:description" />
     <meta content="https://ilovescalc.com/categories/math" property="og:url" />
     <meta content="summary_large_image" name="twitter:card" />
+    <meta content="Math Calc – Exponents, Percentages, Ratios &amp; Algebra | iLovesCalc" name="twitter:title" />
+    <meta content="Solve exponents, percentages, ratios, quadratics, stats, geometry, and scientific math on iLovesCalc." name="twitter:description" />
 
     <script type="application/ld+json">
         {
@@ -27,7 +32,8 @@
           "@graph": [
             {
               "@type": "CollectionPage",
-              "name": "Math Calculators | iLovesCalc",
+              "name": "Math Calc – Exponents, Percentages, Ratios & Algebra | iLovesCalc",
+              "alternateName": ["Math Calculator", "iLovesCalc Math", "ilovescal math"],
               "inLanguage": "en-US",
               "url": "https://ilovescalc.com/categories/math",
               "description": "Solve everyday arithmetic, algebra, powers, percentages, ratios, and statistics with clear formulas."
@@ -89,6 +95,14 @@
                   "acceptedAnswer": {
                     "@type": "Answer",
                     "text": "IEEE 754 double-precision arithmetic caps near ~1.79e+308; beyond that threshold, calculators report Infinity or prompt for smaller inputs."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What does iLovesCalc Math Calc cover?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "iLovesCalc Math Calc includes 10 browser-based tools: exponents & roots, ratios & proportions, percentage solver, quadratic equation solver, mean/SD stats, LCM/GCF, area/volume, RNG, basic, and scientific calculators."
                   }
                 }
               ]
@@ -333,7 +347,7 @@
                 </span>
             </a>
             <div class="header-search">
-                <input aria-label="Search calculators" id="site-search" placeholder="Search calculators (e.g., Mortgage, BMI, APR)…" type="search" />
+                <input aria-label="Search calculators" id="site-search" placeholder="Search Math Calc (e.g., %, Exponents, Quadratic, Sci)…" type="search" />
                 <div class="search-results" hidden="" id="site-search-results" role="listbox"></div>
             </div>
             <div class="header-actions">
@@ -367,7 +381,7 @@
             <div class="category-intro">
                 <span aria-hidden="true" class="category-icon">∑</span>
                 <div>
-                    <h1>Math Calculators</h1>
+                    <h1>Math Calc – Algebra, Percentages, Ratios &amp; Stats</h1>
                     <p>Use free online math calculators to solve arithmetic, algebra, quadratic equations, exponents, percentages, ratios, proportions, and statistics with simple formulas and accurate results.</p>
                 </div>
             </div>
@@ -525,6 +539,10 @@
                         <h3>What happens when a number is too large for a calculator?</h3>
                         <p>If a result exceeds a calculator's supported range, it may display <code>Infinity</code> or an overflow error. Scientific notation helps display very large and very small numbers in a shorter format.</p>
                     </div>
+                    <div class="mth-faq-item">
+                        <h3>What does iLovesCalc Math Calc cover?</h3>
+                        <p><strong>iLovesCalc Math Calc</strong> provides 10 browser-based tools: exponents &amp; roots, ratios &amp; proportions, percentage solver, quadratic solver, stats, LCM/GCF, geometry, RNG, basic, and scientific calculators.</p>
+                    </div>
                 </section>
             </div>
 
@@ -555,56 +573,56 @@
     </main>
 
     <script>
-                (function () {
-                  function calcPower() {
-                    const x = Number(document.getElementById('mq-base')?.value);
-                    const n = Number(document.getElementById('mq-exp')?.value);
-                    const out = document.getElementById('mq-out');
-                    if (!out) return;
-                    if (!Number.isFinite(x) || !Number.isFinite(n)) {
-                      out.textContent = '—';
-                      return;
-                    }
-                    const res = Math.pow(x, n);
-                    if (!Number.isFinite(res)) {
-                      out.textContent = 'Overflow (∞)';
-                    } else if (Math.abs(res) >= 1e12 || (res !== 0 && Math.abs(res) < 1e-6)) {
-                      out.textContent = res.toExponential(4);
-                    } else {
-                      out.textContent = res.toLocaleString('en-US', { maximumFractionDigits: 6 });
-                    }
-                  }
+                        (function () {
+                          function calcPower() {
+                            const x = Number(document.getElementById('mq-base')?.value);
+                            const n = Number(document.getElementById('mq-exp')?.value);
+                            const out = document.getElementById('mq-out');
+                            if (!out) return;
+                            if (!Number.isFinite(x) || !Number.isFinite(n)) {
+                              out.textContent = '—';
+                              return;
+                            }
+                            const res = Math.pow(x, n);
+                            if (!Number.isFinite(res)) {
+                              out.textContent = 'Overflow (∞)';
+                            } else if (Math.abs(res) >= 1e12 || (res !== 0 && Math.abs(res) < 1e-6)) {
+                              out.textContent = res.toExponential(4);
+                            } else {
+                              out.textContent = res.toLocaleString('en-US', { maximumFractionDigits: 6 });
+                            }
+                          }
 
-                  function applyFilter() {
-                    const activeGroup = document.querySelector('.mth-chip.is-active')?.dataset.group || 'all';
-                    const q = (document.getElementById('mth-filter')?.value || '').trim().toLowerCase();
-                    const cards = Array.from(document.querySelectorAll('#mth-grid .tool-card'));
-                    let visible = 0;
-                    cards.forEach((card) => {
-                      const gMatch = activeGroup === 'all' || card.dataset.group === activeGroup;
-                      const tMatch = !q || card.textContent.toLowerCase().includes(q);
-                      const show = gMatch && tMatch;
-                      card.style.display = show ? '' : 'none';
-                      if (show) visible++;
-                    });
-                    const countEl = document.getElementById('mth-count');
-                    if (countEl) countEl.textContent = `Showing ${visible} of ${cards.length} math calculators.`;
-                  }
+                          function applyFilter() {
+                            const activeGroup = document.querySelector('.mth-chip.is-active')?.dataset.group || 'all';
+                            const q = (document.getElementById('mth-filter')?.value || '').trim().toLowerCase();
+                            const cards = Array.from(document.querySelectorAll('#mth-grid .tool-card'));
+                            let visible = 0;
+                            cards.forEach((card) => {
+                              const gMatch = activeGroup === 'all' || card.dataset.group === activeGroup;
+                              const tMatch = !q || card.textContent.toLowerCase().includes(q);
+                              const show = gMatch && tMatch;
+                              card.style.display = show ? '' : 'none';
+                              if (show) visible++;
+                            });
+                            const countEl = document.getElementById('mth-count');
+                            if (countEl) countEl.textContent = `Showing ${visible} of ${cards.length} math calculators.`;
+                          }
 
-                  window.addEventListener('DOMContentLoaded', () => {
-                    ['mq-base', 'mq-exp'].forEach((id) => document.getElementById(id)?.addEventListener('input', calcPower));
-                    calcPower();
+                          window.addEventListener('DOMContentLoaded', () => {
+                            ['mq-base', 'mq-exp'].forEach((id) => document.getElementById(id)?.addEventListener('input', calcPower));
+                            calcPower();
 
-                    document.querySelectorAll('.mth-chip').forEach((chip) => {
-                      chip.addEventListener('click', () => {
-                        document.querySelectorAll('.mth-chip').forEach((c) => c.classList.remove('is-active'));
-                        chip.classList.add('is-active');
-                        applyFilter();
-                      });
-                    });
-                    document.getElementById('mth-filter')?.addEventListener('input', applyFilter);
-                  });
-                })();
+                            document.querySelectorAll('.mth-chip').forEach((chip) => {
+                              chip.addEventListener('click', () => {
+                                document.querySelectorAll('.mth-chip').forEach((c) => c.classList.remove('is-active'));
+                                chip.classList.add('is-active');
+                                applyFilter();
+                              });
+                            });
+                            document.getElementById('mth-filter')?.addEventListener('input', applyFilter);
+                          });
+                        })();
     </script>
 
     <footer class="ilc-footer" aria-label="Site footer">

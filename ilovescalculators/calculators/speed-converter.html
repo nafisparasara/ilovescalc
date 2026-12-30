@@ -1,13 +1,16 @@
 <!DOCTYPE html>
-<html data-site-root="../" lang="en">
+<html data-site-root="../" lang="en-US">
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
-    <title>Speed Converter (mph, km/h, m/s, knots) – Free Online Calc | iLovesCalc</title>
-    <meta content="Convert U.S. miles per hour (mph) to km/h, meters per second (m/s), feet per second (ft/s), and knots with pace helper, chart, and FAQs." name="description" />
-    <meta content="index,follow,max-image-preview:large" name="robots" />
+    <title>Speed Converter (mph to km/h, m/s, ft/s, knots &amp; Pace) | iLovesCalc</title>
+    <meta content="Free online speed converter and velocity calc to convert mph to km/h, meters per second (m/s), feet per second (ft/s), knots, and running pace with chart and FAQs." name="description" />
+    <meta content="speed converter, speed calc, mph to kmh, kmh to mph, mph to m/s, mph to knots, velocity converter, pace calculator, running pace min/mi, 60 mph to ft/s" name="keywords" />
+    <meta content="index,follow,max-image-preview:large,max-snippet:-1" name="robots" />
     <meta content="#2457d6" name="theme-color" />
     <link href="https://ilovescalc.com/calculators/speed-converter" rel="canonical" />
+    <link href="https://ilovescalc.com/calculators/speed-converter" hreflang="en-US" rel="alternate" />
+    <link href="https://ilovescalc.com/calculators/speed-converter" hreflang="x-default" rel="alternate" />
     <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
     <link href="../assets/css/style.css" rel="stylesheet" />
     <link href="../assets/css/common.css" rel="stylesheet" />
@@ -15,10 +18,13 @@
 
     <meta content="iLovesCalc" property="og:site_name" />
     <meta content="website" property="og:type" />
-    <meta content="Speed Converter (mph, km/h, m/s, knots)" property="og:title" />
-    <meta content="Convert mph, km/h, m/s, ft/s, and knots with pace readouts and FAQs." property="og:description" />
+    <meta content="Speed Converter (mph to km/h, m/s, ft/s, knots &amp; Pace) | iLovesCalc" property="og:title" />
+    <meta content="Convert mph, km/h, m/s, ft/s, and nautical knots with instant pace readouts, comparison chart, and FAQs." property="og:description" />
     <meta content="https://ilovescalc.com/calculators/speed-converter" property="og:url" />
+    <meta content="en_US" property="og:locale" />
     <meta content="summary_large_image" name="twitter:card" />
+    <meta content="Speed Converter &amp; Velocity Calc" name="twitter:title" />
+    <meta content="Instant speed calc for mph, km/h, m/s, ft/s, knots, and min/mi pace." name="twitter:description" />
 
     <script type="application/ld+json">
         {
@@ -26,12 +32,19 @@
           "@graph": [
             {
               "@type": "WebApplication",
-              "name": "Speed Converter (mph, km/h, m/s, knots)",
+              "name": "Speed Converter (mph, km/h, m/s, ft/s, knots)",
+              "alternateName": ["Speed Calc", "Velocity Converter", "MPH to KMH Converter"],
               "applicationCategory": "UtilitiesApplication",
               "operatingSystem": "Any",
               "inLanguage": "en-US",
               "url": "https://ilovescalc.com/calculators/speed-converter",
-              "description": "Free U.S. speed and velocity converter for mph, km/h, m/s, ft/s, and knots.",
+              "description": "Free U.S. speed and velocity converter for mph, km/h, m/s, ft/s, knots, and running pace.",
+              "featureList": [
+                "Bidirectional conversion across mph, km/h, m/s, ft/s, and knots",
+                "Instant running pace readout (min/mi)",
+                "Interactive unit comparison bar chart",
+                "One-click presets, swap, save & copy"
+              ],
               "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
             },
             {
@@ -67,6 +80,14 @@
                   "acceptedAnswer": {
                     "@type": "Answer",
                     "text": "Multiply meters per second by 3.6 to get kilometers per hour."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do I convert mph to running pace (min/mile)?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Divide 60 by your speed in mph. For example, 6 mph equals a 10.00 min/mile pace."
                   }
                 },
                 {
@@ -477,7 +498,7 @@
                 </span>
             </a>
             <div class="header-search">
-                <input aria-label="Search calculators" id="site-search" placeholder="Search calculators (e.g., Mortgage, BMI, APR)…" type="search" />
+                <input aria-label="Search calculators" id="site-search" placeholder="Search calculators (e.g., Speed Converter, Mortgage, BMI)…" type="search" />
                 <div class="search-results" hidden="" id="site-search-results" role="listbox"></div>
             </div>
             <div class="header-actions">
@@ -512,8 +533,8 @@
                 <a href="../categories/converters">Converters</a> <span aria-hidden="true">/</span>
                 <span aria-current="page">Speed Converter</span>
             </nav>
-            <h1>Speed Converter (mph, km/h, m/s, knots)</h1>
-            <p>Convert miles per hour (mph) to km/h, meters per second, feet per second, and nautical knots—with instant pace and unit breakdowns.</p>
+            <h1>Speed Converter &amp; Velocity Calc (mph, km/h, m/s, knots)</h1>
+            <p>Instant speed converter to change miles per hour (mph) to km/h, m/s, ft/s, and nautical knots—with running pace (min/mi) and unit comparison chart.</p>
         </section>
 
         <div class="sc-layout">
@@ -605,7 +626,7 @@
                 </section>
 
                 <section class="content-panel sp-panel-gap">
-                    <h2>How Speed Conversions Work</h2>
+                    <h2>How Speed &amp; Velocity Conversions Work</h2>
                     <p>Multiply mph by <code>1.609344</code> for km/h, <code>0.44704</code> for m/s, and use nautical miles per hour (<code>1.852 km/h</code>) for knots.</p>
                     <div class="sp-formula-box">1 mph = 1.609344 km/h = 0.44704 m/s = 1.466667 ft/s = 0.868976 kn</div>
                     <div class="sp-grid-2">
@@ -621,7 +642,7 @@
                 </section>
 
                 <section class="content-panel" aria-labelledby="sp-faq-heading">
-                    <h2 id="sp-faq-heading">Frequently Asked Questions</h2>
+                    <h2 id="sp-faq-heading">Frequently Asked Questions About Speed Conversion</h2>
                     <div class="sp-faq-item">
                         <h3>How fast is 60 mph in feet per second?</h3>
                         <p><code>60 mph</code> is <code>88 ft/s</code> (since <code>5,280 ft ÷ 3,600 s = 22/15 ft/s</code>).</p>
@@ -636,7 +657,7 @@
                     </div>
                     <div class="sp-faq-item">
                         <h3>How do I convert mph to running pace (min/mile)?</h3>
-                        <p>Divide <code>60</code> by your speed in mph. For example, <code>6 mph</code> is a <code>10:00 min/mile</code> pace.</p>
+                        <p>Divide <code>60</code> by your speed in mph. For example, <code>6 mph</code> is a <code>10.00 min/mile</code> pace.</p>
                     </div>
                     <div class="sp-note" role="note">
                         <strong>Note:</strong> Ground speed isn't the same as airspeed in wind, and Mach numbers change with air temperature and altitude.
@@ -670,184 +691,184 @@
     <script src="../assets/js/calculators-data.js"></script>
     <script src="../assets/js/app.js"></script>
     <script>
-                        window.PAGE_TYPE = 'calculator';
-                        window.ACTIVE_CATEGORY = 'Converters';
+                                window.PAGE_TYPE = 'calculator';
+                                window.ACTIVE_CATEGORY = 'Converters';
 
-                        (function () {
-                          let barsMeta = [];
+                                (function () {
+                                  let barsMeta = [];
 
-                          const TO_MPS = {
-                            ms: 1,
-                            kmh: 1000 / 3600,
-                            mph: 1609.344 / 3600,
-                            fts: 0.3048,
-                            kn: 1852 / 3600
-                          };
+                                  const TO_MPS = {
+                                    ms: 1,
+                                    kmh: 1000 / 3600,
+                                    mph: 1609.344 / 3600,
+                                    fts: 0.3048,
+                                    kn: 1852 / 3600
+                                  };
 
-                          function fmt(n, unit) {
-                            if (!Number.isFinite(n)) return '—';
-                            const abs = Math.abs(n);
-                            const s = (abs !== 0 && (abs < 1e-4 || abs >= 1e9))
-                              ? n.toExponential(4)
-                              : Number(n.toPrecision(6)).toLocaleString('en-US');
-                            return unit ? `${s} ${unit}` : s;
-                          }
+                                  function fmt(n, unit) {
+                                    if (!Number.isFinite(n)) return '—';
+                                    const abs = Math.abs(n);
+                                    const s = (abs !== 0 && (abs < 1e-4 || abs >= 1e9))
+                                      ? n.toExponential(4)
+                                      : Number(n.toPrecision(6)).toLocaleString('en-US');
+                                    return unit ? `${s} ${unit}` : s;
+                                  }
 
-                          function drawBars(items) {
-                            const canvas = document.getElementById('sp-chart');
-                            if (!canvas) return;
-                            const ctx = canvas.getContext('2d');
-                            const rect = canvas.getBoundingClientRect();
-                            const dpr = window.devicePixelRatio || 1;
-                            canvas.width = Math.max(1, Math.floor(rect.width * dpr));
-                            canvas.height = Math.max(1, Math.floor(rect.height * dpr));
-                            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+                                  function drawBars(items) {
+                                    const canvas = document.getElementById('sp-chart');
+                                    if (!canvas) return;
+                                    const ctx = canvas.getContext('2d');
+                                    const rect = canvas.getBoundingClientRect();
+                                    const dpr = window.devicePixelRatio || 1;
+                                    canvas.width = Math.max(1, Math.floor(rect.width * dpr));
+                                    canvas.height = Math.max(1, Math.floor(rect.height * dpr));
+                                    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-                            const w = rect.width, h = rect.height;
-                            ctx.clearRect(0, 0, w, h);
+                                    const w = rect.width, h = rect.height;
+                                    ctx.clearRect(0, 0, w, h);
 
-                            const maxV = Math.max(...items.map((x) => x.val), 1);
-                            const padL = 16, padR = 16, padT = 20, padB = 30;
-                            const plotW = Math.max(40, w - padL - padR);
-                            const plotH = Math.max(40, h - padT - padB);
-                            const slotW = plotW / items.length;
-                            const barW = Math.min(82, slotW * 0.58);
+                                    const maxV = Math.max(...items.map((x) => x.val), 1);
+                                    const padL = 16, padR = 16, padT = 20, padB = 30;
+                                    const plotW = Math.max(40, w - padL - padR);
+                                    const plotH = Math.max(40, h - padT - padB);
+                                    const slotW = plotW / items.length;
+                                    const barW = Math.min(82, slotW * 0.58);
 
-                            barsMeta = [];
-                            ctx.font = '700 11.5px Inter, system-ui, sans-serif';
-                            ctx.textAlign = 'center';
+                                    barsMeta = [];
+                                    ctx.font = '700 11.5px Inter, system-ui, sans-serif';
+                                    ctx.textAlign = 'center';
 
-                            items.forEach((item, i) => {
-                              const bh = (item.val / maxV) * plotH;
-                              const x = padL + i * slotW + (slotW - barW) / 2;
-                              const y = padT + (plotH - bh);
+                                    items.forEach((item, i) => {
+                                      const bh = (item.val / maxV) * plotH;
+                                      const x = padL + i * slotW + (slotW - barW) / 2;
+                                      const y = padT + (plotH - bh);
 
-                              ctx.fillStyle = item.color;
-                              ctx.beginPath();
-                              ctx.roundRect(x, y, barW, bh, [8, 8, 0, 0]);
-                              ctx.fill();
+                                      ctx.fillStyle = item.color;
+                                      ctx.beginPath();
+                                      ctx.roundRect(x, y, barW, bh, [8, 8, 0, 0]);
+                                      ctx.fill();
 
-                              ctx.fillStyle = '#0f172a';
-                              ctx.fillText(fmt(item.val, ''), x + barW / 2, Math.max(12, y - 6));
+                                      ctx.fillStyle = '#0f172a';
+                                      ctx.fillText(fmt(item.val, ''), x + barW / 2, Math.max(12, y - 6));
 
-                              ctx.fillStyle = '#64748b';
-                              ctx.fillText(item.unit, x + barW / 2, padT + plotH + 10);
+                                      ctx.fillStyle = '#64748b';
+                                      ctx.fillText(item.unit, x + barW / 2, padT + plotH + 10);
 
-                              barsMeta.push({ x, y, w: barW, h: bh, item });
-                            });
-                          }
+                                      barsMeta.push({ x, y, w: barW, h: bh, item });
+                                    });
+                                  }
 
-                          function bindHover() {
-                            const canvas = document.getElementById('sp-chart');
-                            const tip = document.getElementById('sp-tooltip');
-                            if (!canvas || !tip) return;
-                            canvas.addEventListener('mousemove', (e) => {
-                              const rect = canvas.getBoundingClientRect();
-                              const mx = e.clientX - rect.left;
-                              const my = e.clientY - rect.top;
-                              const hit = barsMeta.find((b) => mx >= b.x && mx <= b.x + b.w && my >= 0 && my <= rect.height);
-                              if (!hit) { tip.style.display = 'none'; return; }
-                              tip.innerHTML = `<strong>${hit.item.label}</strong><br>${fmt(hit.item.val, hit.item.unit)}`;
-                              tip.style.display = 'block';
-                              tip.style.left = `${Math.min(rect.width - 150, Math.max(8, mx + 10))}px`;
-                              tip.style.top = '10px';
-                            });
-                            canvas.addEventListener('mouseleave', () => { tip.style.display = 'none'; });
-                          }
+                                  function bindHover() {
+                                    const canvas = document.getElementById('sp-chart');
+                                    const tip = document.getElementById('sp-tooltip');
+                                    if (!canvas || !tip) return;
+                                    canvas.addEventListener('mousemove', (e) => {
+                                      const rect = canvas.getBoundingClientRect();
+                                      const mx = e.clientX - rect.left;
+                                      const my = e.clientY - rect.top;
+                                      const hit = barsMeta.find((b) => mx >= b.x && mx <= b.x + b.w && my >= 0 && my <= rect.height);
+                                      if (!hit) { tip.style.display = 'none'; return; }
+                                      tip.innerHTML = `<strong>${hit.item.label}</strong><br>${fmt(hit.item.val, hit.item.unit)}`;
+                                      tip.style.display = 'block';
+                                      tip.style.left = `${Math.min(rect.width - 150, Math.max(8, mx + 10))}px`;
+                                      tip.style.top = '10px';
+                                    });
+                                    canvas.addEventListener('mouseleave', () => { tip.style.display = 'none'; });
+                                  }
 
-                          function recalculate() {
-                            const val = Math.max(0, parseFloat(document.getElementById('sp-val')?.value) || 0);
-                            const fromUnit = document.getElementById('sp-from')?.value || 'mph';
-                            const toUnit = document.getElementById('sp-to')?.value || 'kmh';
+                                  function recalculate() {
+                                    const val = Math.max(0, parseFloat(document.getElementById('sp-val')?.value) || 0);
+                                    const fromUnit = document.getElementById('sp-from')?.value || 'mph';
+                                    const toUnit = document.getElementById('sp-to')?.value || 'kmh';
 
-                            const mps = val * (TO_MPS[fromUnit] || TO_MPS.mph);
-                            const out = mps / (TO_MPS[toUnit] || TO_MPS.kmh);
+                                    const mps = val * (TO_MPS[fromUnit] || TO_MPS.mph);
+                                    const out = mps / (TO_MPS[toUnit] || TO_MPS.kmh);
 
-                            const mph = mps / TO_MPS.mph;
-                            const kmh = mps / TO_MPS.kmh;
-                            const fts = mps / TO_MPS.fts;
-                            const kn = mps / TO_MPS.kn;
+                                    const mph = mps / TO_MPS.mph;
+                                    const kmh = mps / TO_MPS.kmh;
+                                    const fts = mps / TO_MPS.fts;
+                                    const kn = mps / TO_MPS.kn;
 
-                            document.getElementById('sp-out').textContent = fmt(out, toUnit);
-                            document.getElementById('sp-k-mph').textContent = fmt(mph, 'mph');
-                            document.getElementById('sp-k-kmh').textContent = fmt(kmh, 'km/h');
-                            document.getElementById('sp-k-ms').textContent = fmt(mps, 'm/s');
-                            document.getElementById('sp-k-fts').textContent = fmt(fts, 'ft/s');
-                            document.getElementById('sp-k-kn').textContent = fmt(kn, 'kn');
+                                    document.getElementById('sp-out').textContent = fmt(out, toUnit);
+                                    document.getElementById('sp-k-mph').textContent = fmt(mph, 'mph');
+                                    document.getElementById('sp-k-kmh').textContent = fmt(kmh, 'km/h');
+                                    document.getElementById('sp-k-ms').textContent = fmt(mps, 'm/s');
+                                    document.getElementById('sp-k-fts').textContent = fmt(fts, 'ft/s');
+                                    document.getElementById('sp-k-kn').textContent = fmt(kn, 'kn');
 
-                            const paceEl = document.getElementById('sp-k-pace');
-                            if (paceEl) {
-                              paceEl.textContent = mph > 0 ? `${(60 / mph).toFixed(2)} min/mi` : '—';
-                            }
+                                    const paceEl = document.getElementById('sp-k-pace');
+                                    if (paceEl) {
+                                      paceEl.textContent = mph > 0 ? `${(60 / mph).toFixed(2)} min/mi` : '—';
+                                    }
 
-                            drawBars([
-                              { label: 'mph', unit: 'mph', val: mph, color: '#2457d6' },
-                              { label: 'km/h', unit: 'km/h', val: kmh, color: '#0ea5e9' },
-                              { label: 'ft/s', unit: 'ft/s', val: fts, color: '#16a34a' },
-                              { label: 'knots', unit: 'kn', val: kn, color: '#f59e0b' }
-                            ]);
-                          }
+                                    drawBars([
+                                      { label: 'mph', unit: 'mph', val: mph, color: '#2457d6' },
+                                      { label: 'km/h', unit: 'km/h', val: kmh, color: '#0ea5e9' },
+                                      { label: 'ft/s', unit: 'ft/s', val: fts, color: '#16a34a' },
+                                      { label: 'knots', unit: 'kn', val: kn, color: '#f59e0b' }
+                                    ]);
+                                  }
 
-                          window.addEventListener('DOMContentLoaded', () => {
-                            bindHover();
-                            ['sp-val', 'sp-from', 'sp-to'].forEach((id) => {
-                              document.getElementById(id)?.addEventListener('input', recalculate);
-                              document.getElementById(id)?.addEventListener('change', recalculate);
-                            });
+                                  window.addEventListener('DOMContentLoaded', () => {
+                                    bindHover();
+                                    ['sp-val', 'sp-from', 'sp-to'].forEach((id) => {
+                                      document.getElementById(id)?.addEventListener('input', recalculate);
+                                      document.getElementById(id)?.addEventListener('change', recalculate);
+                                    });
 
-                            document.querySelectorAll('[data-preset]').forEach((chip) => {
-                              chip.addEventListener('click', () => {
-                                const [v, u] = (chip.dataset.preset || '65|mph').split('|');
-                                document.getElementById('sp-val').value = v;
-                                document.getElementById('sp-from').value = u;
-                                recalculate();
-                              });
-                            });
+                                    document.querySelectorAll('[data-preset]').forEach((chip) => {
+                                      chip.addEventListener('click', () => {
+                                        const [v, u] = (chip.dataset.preset || '65|mph').split('|');
+                                        document.getElementById('sp-val').value = v;
+                                        document.getElementById('sp-from').value = u;
+                                        recalculate();
+                                      });
+                                    });
 
-                            document.getElementById('sp-swap')?.addEventListener('click', () => {
-                              const fromEl = document.getElementById('sp-from');
-                              const toEl = document.getElementById('sp-to');
-                              const tmp = fromEl.value;
-                              fromEl.value = toEl.value;
-                              toEl.value = tmp;
-                              recalculate();
-                            });
+                                    document.getElementById('sp-swap')?.addEventListener('click', () => {
+                                      const fromEl = document.getElementById('sp-from');
+                                      const toEl = document.getElementById('sp-to');
+                                      const tmp = fromEl.value;
+                                      fromEl.value = toEl.value;
+                                      toEl.value = tmp;
+                                      recalculate();
+                                    });
 
-                            document.getElementById('sp-reset')?.addEventListener('click', () => {
-                              document.getElementById('sp-val').value = 65;
-                              document.getElementById('sp-from').value = 'mph';
-                              document.getElementById('sp-to').value = 'kmh';
-                              recalculate();
-                            });
+                                    document.getElementById('sp-reset')?.addEventListener('click', () => {
+                                      document.getElementById('sp-val').value = 65;
+                                      document.getElementById('sp-from').value = 'mph';
+                                      document.getElementById('sp-to').value = 'kmh';
+                                      recalculate();
+                                    });
 
-                            document.getElementById('sp-save')?.addEventListener('click', () => {
-                              const entry = `Speed: ${document.getElementById('sp-out').textContent} (${document.getElementById('sp-k-mph').textContent})`;
-                              try {
-                                const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
-                                list.unshift(entry);
-                                localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
-                              } catch (e) {}
-                              const btn = document.getElementById('sp-save');
-                              const prev = btn.textContent;
-                              btn.textContent = 'Saved!';
-                              setTimeout(() => { btn.textContent = prev; }, 1200);
-                            });
+                                    document.getElementById('sp-save')?.addEventListener('click', () => {
+                                      const entry = `Speed: ${document.getElementById('sp-out').textContent} (${document.getElementById('sp-k-mph').textContent})`;
+                                      try {
+                                        const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
+                                        list.unshift(entry);
+                                        localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
+                                      } catch (e) {}
+                                      const btn = document.getElementById('sp-save');
+                                      const prev = btn.textContent;
+                                      btn.textContent = 'Saved!';
+                                      setTimeout(() => { btn.textContent = prev; }, 1200);
+                                    });
 
-                            document.getElementById('sp-copy')?.addEventListener('click', () => {
-                              const text = `${document.getElementById('sp-out').textContent} | ${document.getElementById('sp-k-mph').textContent} | ${document.getElementById('sp-k-kn').textContent}`;
-                              if (!navigator.clipboard) return;
-                              navigator.clipboard.writeText(text).then(() => {
-                                const btn = document.getElementById('sp-copy');
-                                const prev = btn.textContent;
-                                btn.textContent = 'Copied!';
-                                setTimeout(() => { btn.textContent = prev; }, 1200);
-                              }).catch(() => {});
-                            });
+                                    document.getElementById('sp-copy')?.addEventListener('click', () => {
+                                      const text = `${document.getElementById('sp-out').textContent} | ${document.getElementById('sp-k-mph').textContent} | ${document.getElementById('sp-k-kn').textContent}`;
+                                      if (!navigator.clipboard) return;
+                                      navigator.clipboard.writeText(text).then(() => {
+                                        const btn = document.getElementById('sp-copy');
+                                        const prev = btn.textContent;
+                                        btn.textContent = 'Copied!';
+                                        setTimeout(() => { btn.textContent = prev; }, 1200);
+                                      }).catch(() => {});
+                                    });
 
-                            window.addEventListener('resize', recalculate);
-                            recalculate();
-                          });
-                        })();
+                                    window.addEventListener('resize', recalculate);
+                                    recalculate();
+                                  });
+                                })();
     </script>
 
     <footer class="ilc-footer" aria-label="Site footer">

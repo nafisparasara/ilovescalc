@@ -1,13 +1,16 @@
 <!DOCTYPE html>
-<html data-site-root="../" lang="en">
+<html data-site-root="../" lang="en-US">
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
-    <title>2026 US Federal Income Tax Calculator &amp; Take-Home Pay Estimate | iLovesCalc</title>
-    <meta content="Estimate 2026 U.S. federal income tax, FICA payroll taxes, effective rate, paycheck schedules, and take-home pay on W-2 income with an interactive graph." name="description" />
-    <meta content="index,follow,max-image-preview:large" name="robots" />
+    <title>2026 US Federal Income Tax Calculator (W-2 Paycheck &amp; FICA) | iLovesCalc</title>
+    <meta content="Free 2026 U.S. federal income tax calculator for W-2 paychecks. Estimate brackets, FICA payroll taxes, effective rate, 401(k) impact, and take-home pay." name="description" />
+    <meta content="2026 federal income tax calculator, US tax brackets 2026, W-2 paycheck calculator, FICA tax calculator, take-home pay estimator, effective tax rate" name="keywords" />
+    <meta content="index,follow,max-image-preview:large,max-snippet:-1" name="robots" />
     <meta content="#2457d6" name="theme-color" />
     <link href="https://ilovescalc.com/calculators/us-federal-income-tax-calculator" rel="canonical" />
+    <link href="https://ilovescalc.com/calculators/us-federal-income-tax-calculator" hreflang="en-US" rel="alternate" />
+    <link href="https://ilovescalc.com/calculators/us-federal-income-tax-calculator" hreflang="x-default" rel="alternate" />
     <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
     <link href="../assets/css/style.css" rel="stylesheet" />
     <link href="../assets/css/common.css" rel="stylesheet" />
@@ -18,7 +21,10 @@
     <meta content="2026 US Federal Income Tax Calculator &amp; Take-Home Pay Estimate" property="og:title" />
     <meta content="Calculate progressive US Federal income tax brackets, FICA payroll taxes, effective tax rate, and net take-home pay." property="og:description" />
     <meta content="https://ilovescalc.com/calculators/us-federal-income-tax-calculator" property="og:url" />
+    <meta content="en_US" property="og:locale" />
     <meta content="summary_large_image" name="twitter:card" />
+    <meta content="2026 US Federal Income Tax Calculator" name="twitter:title" />
+    <meta content="Estimate 2026 federal brackets, FICA, effective rate, and W-2 take-home pay." name="twitter:description" />
 
     <script type="application/ld+json">
         {
@@ -27,11 +33,18 @@
             {
               "@type": "WebApplication",
               "name": "2026 US Federal Income Tax & Take-Home Pay Estimate",
+              "alternateName": ["2026 US Tax Calculator", "W-2 Paycheck Calculator", "Federal Income Tax Estimator"],
               "applicationCategory": "FinanceApplication",
               "operatingSystem": "Any",
               "inLanguage": "en-US",
               "url": "https://ilovescalc.com/calculators/us-federal-income-tax-calculator",
               "description": "Estimate 2026 U.S. federal income tax, employee FICA, marginal/effective rates, paycheck schedules, and take-home pay.",
+              "featureList": [
+                "2026 Single and Married Filing Jointly bracket modeling",
+                "FICA Social Security ($184,500 cap) and Medicare estimation",
+                "Traditional 401(k) pre-tax deduction impact",
+                "Annual, monthly, and biweekly stacked breakdown chart"
+              ],
               "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
             },
             {
@@ -75,6 +88,14 @@
                   "acceptedAnswer": {
                     "@type": "Answer",
                     "text": "This model excludes state and local income taxes, Head of Household and Married Filing Separately tables, itemized deductions, tax credits, investment income, and self-employment tax."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How does biweekly take-home pay compare to monthly?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Annual net pay is divided by 26 for biweekly paychecks and by 12 for monthly averages, so months with three paychecks are purely calendar timing."
                   }
                 }
               ]
@@ -531,7 +552,7 @@
                 </span>
             </a>
             <div class="header-search">
-                <input aria-label="Search calculators" id="site-search" placeholder="Search calculators (e.g., Mortgage, BMI, APR)…" type="search" />
+                <input aria-label="Search calculators" id="site-search" placeholder="Search calculators (e.g., 2026 Tax, 401k, Mortgage, APR)…" type="search" />
                 <div class="search-results" hidden="" id="site-search-results" role="listbox"></div>
             </div>
             <div class="header-actions">
@@ -566,7 +587,7 @@
                 <a href="../categories/finance">Finance</a> <span aria-hidden="true">/</span>
                 <span aria-current="page">2026 US Federal Income Tax Calculator</span>
             </nav>
-            <h1>2026 US Federal Income Tax &amp; Take-Home Pay Calculator</h1>
+            <h1>2026 US Federal Income Tax &amp; W-2 Paycheck Calculator</h1>
             <p>Estimate 2026 federal income tax, FICA payroll taxes, effective tax rate, and W-2 take-home pay by paycheck frequency.</p>
         </section>
 
@@ -713,6 +734,10 @@
                         <h3>What's left out of this estimate?</h3>
                         <p>State and local taxes, Head of Household and Married Filing Separately tables, itemized deductions, tax credits, investment gains, and self-employment tax are excluded.</p>
                     </div>
+                    <div class="tx-faq-item">
+                        <h3>How does biweekly take-home pay compare to monthly?</h3>
+                        <p>Annual take-home is divided by <code>26</code> for biweekly paychecks and by <code>12</code> for monthly averages—the total annual net remains the same.</p>
+                    </div>
                 </section>
             </div>
 
@@ -746,171 +771,171 @@
     <script src="../assets/js/calculators-data.js"></script>
     <script src="../assets/js/app.js"></script>
     <script>
-                        window.PAGE_TYPE = 'calculator';
-                        window.ACTIVE_CATEGORY = 'Finance';
+                                window.PAGE_TYPE = 'calculator';
+                                window.ACTIVE_CATEGORY = 'Finance';
 
-                        (function () {
-                          const grossEl = document.getElementById('tax-gross');
-                          const statusEl = document.getElementById('tax-status');
-                          const k401El = document.getElementById('tax-401k');
-                          const saveBtn = document.getElementById('ilc-tax-save-btn');
-                          const copyBtn = document.getElementById('ilc-tax-copy-btn');
-                          let activePeriod = 'annual';
-                          let latest = { gross: 95000, k401: 6000, fed: 0, fica: 0, annualNet: 0, eff: 0, marg: 0 };
+                                (function () {
+                                  const grossEl = document.getElementById('tax-gross');
+                                  const statusEl = document.getElementById('tax-status');
+                                  const k401El = document.getElementById('tax-401k');
+                                  const saveBtn = document.getElementById('ilc-tax-save-btn');
+                                  const copyBtn = document.getElementById('ilc-tax-copy-btn');
+                                  let activePeriod = 'annual';
+                                  let latest = { gross: 95000, k401: 6000, fed: 0, fica: 0, annualNet: 0, eff: 0, marg: 0 };
 
-                          const fmtUSD = (n) => new Intl.NumberFormat('en-US', {
-                            style: 'currency', currency: 'USD', maximumFractionDigits: 0
-                          }).format(Math.max(0, n || 0));
+                                  const fmtUSD = (n) => new Intl.NumberFormat('en-US', {
+                                    style: 'currency', currency: 'USD', maximumFractionDigits: 0
+                                  }).format(Math.max(0, n || 0));
 
-                          function calcFedTax2026(taxable, status) {
-                            const brackets = status === 'married'
-                              ? [[24800, 0.10], [100800, 0.12], [211400, 0.22], [403550, 0.24], [512450, 0.32], [768700, 0.35], [Infinity, 0.37]]
-                              : [[12400, 0.10], [50400, 0.12], [105700, 0.22], [201775, 0.24], [256225, 0.32], [640600, 0.35], [Infinity, 0.37]];
-                            let prev = 0, tax = 0, marg = 0.10;
-                            for (const [cap, rate] of brackets) {
-                              if (taxable <= prev) break;
-                              marg = rate;
-                              tax += (Math.min(taxable, cap) - prev) * rate;
-                              prev = cap;
-                            }
-                            return { tax, marg };
-                          }
+                                  function calcFedTax2026(taxable, status) {
+                                    const brackets = status === 'married'
+                                      ? [[24800, 0.10], [100800, 0.12], [211400, 0.22], [403550, 0.24], [512450, 0.32], [768700, 0.35], [Infinity, 0.37]]
+                                      : [[12400, 0.10], [50400, 0.12], [105700, 0.22], [201775, 0.24], [256225, 0.32], [640600, 0.35], [Infinity, 0.37]];
+                                    let prev = 0, tax = 0, marg = 0.10;
+                                    for (const [cap, rate] of brackets) {
+                                      if (taxable <= prev) break;
+                                      marg = rate;
+                                      tax += (Math.min(taxable, cap) - prev) * rate;
+                                      prev = cap;
+                                    }
+                                    return { tax, marg };
+                                  }
 
-                          function drawChart() {
-                            const canvas = document.getElementById('tx-chart');
-                            if (!canvas) return;
-                            const ctx = canvas.getContext('2d');
-                            const rect = canvas.getBoundingClientRect();
-                            const dpr = window.devicePixelRatio || 1;
-                            canvas.width = Math.max(1, Math.floor(rect.width * dpr));
-                            canvas.height = Math.max(1, Math.floor(rect.height * dpr));
-                            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+                                  function drawChart() {
+                                    const canvas = document.getElementById('tx-chart');
+                                    if (!canvas) return;
+                                    const ctx = canvas.getContext('2d');
+                                    const rect = canvas.getBoundingClientRect();
+                                    const dpr = window.devicePixelRatio || 1;
+                                    canvas.width = Math.max(1, Math.floor(rect.width * dpr));
+                                    canvas.height = Math.max(1, Math.floor(rect.height * dpr));
+                                    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-                            const w = rect.width;
-                            const h = rect.height;
-                            ctx.clearRect(0, 0, w, h);
+                                    const w = rect.width;
+                                    const h = rect.height;
+                                    ctx.clearRect(0, 0, w, h);
 
-                            const div = activePeriod === 'monthly' ? 12 : activePeriod === 'biweekly' ? 26 : 1;
-                            const parts = [
-                              { label: 'Take-Home', val: latest.annualNet / div, color: '#16a34a' },
-                              { label: 'Fed Tax', val: latest.fed / div, color: '#2457d6' },
-                              { label: 'FICA', val: latest.fica / div, color: '#f59e0b' },
-                              { label: '401(k)', val: latest.k401 / div, color: '#6366f1' }
-                            ];
-                            const total = Math.max(1, latest.gross / div);
+                                    const div = activePeriod === 'monthly' ? 12 : activePeriod === 'biweekly' ? 26 : 1;
+                                    const parts = [
+                                      { label: 'Take-Home', val: latest.annualNet / div, color: '#16a34a' },
+                                      { label: 'Fed Tax', val: latest.fed / div, color: '#2457d6' },
+                                      { label: 'FICA', val: latest.fica / div, color: '#f59e0b' },
+                                      { label: '401(k)', val: latest.k401 / div, color: '#6366f1' }
+                                    ];
+                                    const total = Math.max(1, latest.gross / div);
 
-                            const padL = 18;
-                            const padR = 18;
-                            const barY = 24;
-                            const barH = 42;
-                            const barW = Math.max(40, w - padL - padR);
+                                    const padL = 18;
+                                    const padR = 18;
+                                    const barY = 24;
+                                    const barH = 42;
+                                    const barW = Math.max(40, w - padL - padR);
 
-                            let x = padL;
-                            parts.forEach((p) => {
-                              const segW = (p.val / total) * barW;
-                              ctx.fillStyle = p.color;
-                              ctx.fillRect(x, barY, segW, barH);
-                              x += segW;
-                            });
+                                    let x = padL;
+                                    parts.forEach((p) => {
+                                      const segW = (p.val / total) * barW;
+                                      ctx.fillStyle = p.color;
+                                      ctx.fillRect(x, barY, segW, barH);
+                                      x += segW;
+                                    });
 
-                            const maxVal = Math.max(...parts.map((p) => p.val), 1);
-                            parts.forEach((p, idx) => {
-                              const y = 94 + idx * 34;
-                              ctx.fillStyle = '#334155';
-                              ctx.font = '600 12px Inter, system-ui, sans-serif';
-                              ctx.fillText(p.label, padL, y + 13);
+                                    const maxVal = Math.max(...parts.map((p) => p.val), 1);
+                                    parts.forEach((p, idx) => {
+                                      const y = 94 + idx * 34;
+                                      ctx.fillStyle = '#334155';
+                                      ctx.font = '600 12px Inter, system-ui, sans-serif';
+                                      ctx.fillText(p.label, padL, y + 13);
 
-                              const trackX = padL + 84;
-                              const trackW = Math.max(60, w - trackX - 104);
-                              ctx.fillStyle = '#e2e8f0';
-                              ctx.fillRect(trackX, y + 2, trackW, 14);
+                                      const trackX = padL + 84;
+                                      const trackW = Math.max(60, w - trackX - 104);
+                                      ctx.fillStyle = '#e2e8f0';
+                                      ctx.fillRect(trackX, y + 2, trackW, 14);
 
-                              ctx.fillStyle = p.color;
-                              ctx.fillRect(trackX, y + 2, (p.val / maxVal) * trackW, 14);
+                                      ctx.fillStyle = p.color;
+                                      ctx.fillRect(trackX, y + 2, (p.val / maxVal) * trackW, 14);
 
-                              ctx.fillStyle = '#0f172a';
-                              ctx.font = '700 12px Inter, system-ui, sans-serif';
-                              ctx.fillText(fmtUSD(p.val), trackX + trackW + 10, y + 13);
-                            });
-                          }
+                                      ctx.fillStyle = '#0f172a';
+                                      ctx.font = '700 12px Inter, system-ui, sans-serif';
+                                      ctx.fillText(fmtUSD(p.val), trackX + trackW + 10, y + 13);
+                                    });
+                                  }
 
-                          function updateTaxCard() {
-                            const gross = Math.max(0, parseFloat(grossEl.value) || 0);
-                            const status = statusEl.value;
-                            const k401 = Math.max(0, Math.min(gross, parseFloat(k401El.value) || 0));
-                            const stdDed = status === 'married' ? 32200 : 16100;
-                            const taxable = Math.max(0, gross - stdDed - k401);
-                            const { tax: fed, marg } = calcFedTax2026(taxable, status);
-                            const ss = Math.min(gross, 184500) * 0.062;
-                            const med = gross * 0.0145 + Math.max(0, gross - 200000) * 0.009;
-                            const fica = ss + med;
-                            const annualNet = Math.max(0, gross - k401 - fed - fica);
-                            const eff = gross > 0 ? ((fed + fica) / gross) * 100 : 0;
+                                  function updateTaxCard() {
+                                    const gross = Math.max(0, parseFloat(grossEl.value) || 0);
+                                    const status = statusEl.value;
+                                    const k401 = Math.max(0, Math.min(gross, parseFloat(k401El.value) || 0));
+                                    const stdDed = status === 'married' ? 32200 : 16100;
+                                    const taxable = Math.max(0, gross - stdDed - k401);
+                                    const { tax: fed, marg } = calcFedTax2026(taxable, status);
+                                    const ss = Math.min(gross, 184500) * 0.062;
+                                    const med = gross * 0.0145 + Math.max(0, gross - 200000) * 0.009;
+                                    const fica = ss + med;
+                                    const annualNet = Math.max(0, gross - k401 - fed - fica);
+                                    const eff = gross > 0 ? ((fed + fica) / gross) * 100 : 0;
 
-                            latest = { gross, k401, fed, fica, annualNet, eff, marg };
+                                    latest = { gross, k401, fed, fica, annualNet, eff, marg };
 
-                            document.getElementById('tax-net-monthly').textContent = `${fmtUSD(annualNet / 12)}/mo`;
-                            document.getElementById('tax-fed').textContent = fmtUSD(fed);
-                            document.getElementById('tax-fica').textContent = fmtUSD(fica);
-                            document.getElementById('tax-eff').textContent = `${eff.toFixed(1)}%`;
-                            document.getElementById('tax-net-annual').textContent = fmtUSD(annualNet);
+                                    document.getElementById('tax-net-monthly').textContent = `${fmtUSD(annualNet / 12)}/mo`;
+                                    document.getElementById('tax-fed').textContent = fmtUSD(fed);
+                                    document.getElementById('tax-fica').textContent = fmtUSD(fica);
+                                    document.getElementById('tax-eff').textContent = `${eff.toFixed(1)}%`;
+                                    document.getElementById('tax-net-annual').textContent = fmtUSD(annualNet);
 
-                            document.getElementById('pc-annual').textContent = fmtUSD(annualNet);
-                            document.getElementById('pc-monthly').textContent = fmtUSD(annualNet / 12);
-                            document.getElementById('pc-biweekly').textContent = fmtUSD(annualNet / 26);
-                            document.getElementById('pc-marg').textContent = taxable > 0 ? `${(marg * 100).toFixed(0)}%` : '0%';
+                                    document.getElementById('pc-annual').textContent = fmtUSD(annualNet);
+                                    document.getElementById('pc-monthly').textContent = fmtUSD(annualNet / 12);
+                                    document.getElementById('pc-biweekly').textContent = fmtUSD(annualNet / 26);
+                                    document.getElementById('pc-marg').textContent = taxable > 0 ? `${(marg * 100).toFixed(0)}%` : '0%';
 
-                            drawChart();
-                          }
+                                    drawChart();
+                                  }
 
-                          [grossEl, k401El].forEach((el) => el.addEventListener('input', updateTaxCard));
-                          statusEl.addEventListener('change', updateTaxCard);
+                                  [grossEl, k401El].forEach((el) => el.addEventListener('input', updateTaxCard));
+                                  statusEl.addEventListener('change', updateTaxCard);
 
-                          document.querySelectorAll('.tx-mode-btn').forEach((btn) => {
-                            btn.addEventListener('click', () => {
-                              document.querySelectorAll('.tx-mode-btn').forEach((b) => b.classList.remove('is-active'));
-                              btn.classList.add('is-active');
-                              activePeriod = btn.dataset.period || 'annual';
-                              drawChart();
-                            });
-                          });
+                                  document.querySelectorAll('.tx-mode-btn').forEach((btn) => {
+                                    btn.addEventListener('click', () => {
+                                      document.querySelectorAll('.tx-mode-btn').forEach((b) => b.classList.remove('is-active'));
+                                      btn.classList.add('is-active');
+                                      activePeriod = btn.dataset.period || 'annual';
+                                      drawChart();
+                                    });
+                                  });
 
-                          document.querySelectorAll('.tx-preset-btn').forEach((btn) => {
-                            btn.addEventListener('click', () => {
-                              document.querySelectorAll('.tx-preset-btn').forEach((b) => b.classList.remove('is-active'));
-                              btn.classList.add('is-active');
-                              grossEl.value = btn.dataset.inc;
-                              k401El.value = btn.dataset.k;
-                              statusEl.value = btn.dataset.status;
-                              updateTaxCard();
-                            });
-                          });
+                                  document.querySelectorAll('.tx-preset-btn').forEach((btn) => {
+                                    btn.addEventListener('click', () => {
+                                      document.querySelectorAll('.tx-preset-btn').forEach((b) => b.classList.remove('is-active'));
+                                      btn.classList.add('is-active');
+                                      grossEl.value = btn.dataset.inc;
+                                      k401El.value = btn.dataset.k;
+                                      statusEl.value = btn.dataset.status;
+                                      updateTaxCard();
+                                    });
+                                  });
 
-                          saveBtn?.addEventListener('click', () => {
-                            const summary = `2026 Tax (${statusEl.value}): Gross ${fmtUSD(latest.gross)} → Net ${fmtUSD(latest.annualNet)}/yr`;
-                            try {
-                              const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
-                              list.unshift(summary);
-                              localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
-                            } catch (e) {}
-                            const prev = saveBtn.textContent;
-                            saveBtn.textContent = 'Saved!';
-                            setTimeout(() => { saveBtn.textContent = prev; }, 1200);
-                          });
+                                  saveBtn?.addEventListener('click', () => {
+                                    const summary = `2026 Tax (${statusEl.value}): Gross ${fmtUSD(latest.gross)} → Net ${fmtUSD(latest.annualNet)}/yr`;
+                                    try {
+                                      const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
+                                      list.unshift(summary);
+                                      localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
+                                    } catch (e) {}
+                                    const prev = saveBtn.textContent;
+                                    saveBtn.textContent = 'Saved!';
+                                    setTimeout(() => { saveBtn.textContent = prev; }, 1200);
+                                  });
 
-                          copyBtn?.addEventListener('click', () => {
-                            const text = `Gross: ${fmtUSD(latest.gross)} | Fed Tax: ${fmtUSD(latest.fed)} | FICA: ${fmtUSD(latest.fica)} | Effective: ${latest.eff.toFixed(1)}% | Net: ${fmtUSD(latest.annualNet)}/yr (${fmtUSD(latest.annualNet / 12)}/mo)`;
-                            if (!navigator.clipboard) return;
-                            navigator.clipboard.writeText(text).then(() => {
-                              const prev = copyBtn.textContent;
-                              copyBtn.textContent = 'Copied!';
-                              setTimeout(() => { copyBtn.textContent = prev; }, 1200);
-                            }).catch(() => {});
-                          });
+                                  copyBtn?.addEventListener('click', () => {
+                                    const text = `Gross: ${fmtUSD(latest.gross)} | Fed Tax: ${fmtUSD(latest.fed)} | FICA: ${fmtUSD(latest.fica)} | Effective: ${latest.eff.toFixed(1)}% | Net: ${fmtUSD(latest.annualNet)}/yr (${fmtUSD(latest.annualNet / 12)}/mo)`;
+                                    if (!navigator.clipboard) return;
+                                    navigator.clipboard.writeText(text).then(() => {
+                                      const prev = copyBtn.textContent;
+                                      copyBtn.textContent = 'Copied!';
+                                      setTimeout(() => { copyBtn.textContent = prev; }, 1200);
+                                    }).catch(() => {});
+                                  });
 
-                          window.addEventListener('resize', drawChart);
-                          updateTaxCard();
-                        })();
+                                  window.addEventListener('resize', drawChart);
+                                  updateTaxCard();
+                                })();
     </script>
 
     <footer class="ilc-footer" aria-label="Site footer">

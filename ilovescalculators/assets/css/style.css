@@ -1,4 +1,3 @@
-
 /*:root {
     --ink: #142238;
     --muted: #64748b;
@@ -13,6 +12,7 @@
     --radius: 18px
 }*/
 :root {
+    color-scheme: light;
     --ink: #111d30; /* Deepened slightly for maximum readability */
     --muted: #4b5a6f; /* Darkened from #64748b so it passes 4.5:1 on white, --paper & --soft */
     --line: #d4dde8; /* Slightly stronger border for clearer UI separation */
@@ -25,6 +25,7 @@
     --shadow: 0 12px 34px rgba(17, 29, 48, 0.08);
     --radius: 18px;
 }
+
 * {
     box-sizing: border-box
 }
@@ -386,18 +387,6 @@ main {
     max-width: 1180px !important
 }
 
-.dark .bg-white, .dark .bg-white\/95 {
-    background-color: var(--surface) !important
-}
-
-.dark .bg-slate-50, .dark .bg-\[\#F8FAFC\] {
-    background-color: var(--paper) !important
-}
-
-.dark .border-slate-200, .dark .border-slate-100 {
-    border-color: var(--line) !important
-}
-
 body > div, main > div {
     min-width: 0
 }
@@ -408,19 +397,9 @@ body > div, main > div {
     box-shadow: var(--shadow) !important
 }
 
-.dark .text-slate-900, .dark .text-slate-800 {
-    color: var(--ink) !important
-}
-
-.dark .text-slate-600, .dark .text-slate-500
 input:not([type=checkbox]):not([type=radio]):not([type=range]), select, textarea {
-    max-width: 100%
-}
-
-.dark input, .dark select, .dark textarea {
-    background-color: #101b2c !important;
-    color: var(--ink) !important;
-    border-color: var(--line) !important
+    max-width: 100%;
+    color-scheme: light;
 }
 
 #currency-select {

@@ -1,13 +1,16 @@
 <!DOCTYPE html>
-<html data-site-root="../" lang="en">
+<html data-site-root="../" lang="en-US">
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
-    <title>ROI (Return on Investment) &amp; CAGR Calculator – Free Online Calc | iLovesCalc</title>
-    <meta content="Calculate total percentage ROI, CAGR, net dollar profit or loss, investment multiple (MOIC), and after-tax U.S. gains with interactive charts and FAQs." name="description" />
-    <meta content="index,follow,max-image-preview:large" name="robots" />
+    <title>ROI &amp; CAGR Calculator (Return on Investment, MOIC &amp; Taxes) | iLovesCalc</title>
+    <meta content="Free ROI and CAGR calculator for U.S. investments. Calculate total return on investment, annualized CAGR, net profit or loss, MOIC multiple, and after-tax gains." name="description" />
+    <meta content="ROI calculator, CAGR calculator, return on investment calc, MOIC multiple, annualized return, capital gains tax ROI, investment profit calculator" name="keywords" />
+    <meta content="index,follow,max-image-preview:large,max-snippet:-1" name="robots" />
     <meta content="#2457d6" name="theme-color" />
     <link href="https://ilovescalc.com/calculators/roi-investment-return-calculator" rel="canonical" />
+    <link href="https://ilovescalc.com/calculators/roi-investment-return-calculator" hreflang="en-US" rel="alternate" />
+    <link href="https://ilovescalc.com/calculators/roi-investment-return-calculator" hreflang="x-default" rel="alternate" />
     <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
     <link href="../assets/css/style.css" rel="stylesheet" />
     <link href="../assets/css/common.css" rel="stylesheet" />
@@ -18,7 +21,10 @@
     <meta content="ROI (Return on Investment) &amp; CAGR Calculator" property="og:title" />
     <meta content="Measure total percentage Return on Investment (ROI), CAGR, and net dollar profit or loss." property="og:description" />
     <meta content="https://ilovescalc.com/calculators/roi-investment-return-calculator" property="og:url" />
+    <meta content="en_US" property="og:locale" />
     <meta content="summary_large_image" name="twitter:card" />
+    <meta content="ROI &amp; CAGR Calculator (Return on Investment)" name="twitter:title" />
+    <meta content="Calculate percentage ROI, annualized CAGR, MOIC, and estimated after-tax U.S. gains." name="twitter:description" />
 
     <script type="application/ld+json">
         {
@@ -27,11 +33,18 @@
             {
               "@type": "WebApplication",
               "name": "ROI (Return on Investment) & CAGR Calculator",
+              "alternateName": ["ROI Calc", "CAGR Calculator", "MOIC Return Calculator"],
               "applicationCategory": "FinanceApplication",
               "operatingSystem": "Any",
               "inLanguage": "en-US",
               "url": "https://ilovescalc.com/calculators/roi-investment-return-calculator",
               "description": "Free U.S. ROI and CAGR calculator with fee adjustments, MOIC multiple, estimated capital gains snapshot, and interactive growth chart.",
+              "featureList": [
+                "Total percentage ROI and net profit/loss calculation",
+                "Smoothed CAGR annualized return projection",
+                "Fee-adjusted cost basis and MOIC multiple",
+                "Optional U.S. capital gains tax estimator"
+              ],
               "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
             },
             {
@@ -75,6 +88,14 @@
                   "acceptedAnswer": {
                     "@type": "Answer",
                     "text": "Dividing by zero initial cost is undefined for percentage ROI; very large or fractional-year inputs can hit IEEE-754 floating-point precision or overflow limits."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How does MOIC differ from percentage ROI?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "MOIC (Multiple on Invested Capital) is Ending Value divided by Total Cost (for example, 2.50x), whereas ROI subtracts 1 and expresses the net gain as a percentage."
                   }
                 }
               ]
@@ -539,7 +560,7 @@
                 </span>
             </a>
             <div class="header-search">
-                <input aria-label="Search calculators" id="site-search" placeholder="Search calculators (e.g., Mortgage, BMI, APR)…" type="search" />
+                <input aria-label="Search calculators" id="site-search" placeholder="Search calculators (e.g., ROI, CAGR, Mortgage, APR)…" type="search" />
                 <div class="search-results" hidden="" id="site-search-results" role="listbox"></div>
             </div>
             <div class="header-actions">
@@ -574,7 +595,7 @@
                 <a href="../categories/finance">Finance</a> <span aria-hidden="true">/</span>
                 <span aria-current="page">ROI &amp; CAGR Calculator</span>
             </nav>
-            <h1>ROI &amp; CAGR Calculator</h1>
+            <h1>ROI &amp; CAGR Calculator (Return on Investment)</h1>
             <p>Calculate total return on investment (ROI), annualized growth (CAGR), net profit, return multiple, and estimated after-tax US gains.</p>
         </section>
 
@@ -677,7 +698,7 @@
                 </section>
 
                 <section class="content-panel roi-panel-gap">
-                    <h2>ROI &amp; CAGR Formulas</h2>
+                    <h2>ROI, CAGR &amp; MOIC Formulas</h2>
                     <p>ROI measures your overall percentage gain after fees, while CAGR smooths that growth into a steady annual rate so you can compare investments held for different lengths of time.</p>
                     <div class="roi-formula-box">ROI % = [(Final − Cost) ÷ Cost] × 100 &nbsp;|&nbsp; CAGR = (Final ÷ Cost)^(1 ÷ Years) − 1</div>
 
@@ -696,7 +717,7 @@
                 </section>
 
                 <section class="content-panel roi-panel-gap">
-                    <h2>Common Examples</h2>
+                    <h2>Common ROI &amp; CAGR Examples</h2>
                     <div class="roi-grid-2">
                         <div class="roi-card">
                             <strong>$10,000 Growing to $16,500</strong>
@@ -726,6 +747,10 @@
                     <div class="roi-faq-item">
                         <h3>What happens if the starting investment is zero?</h3>
                         <p>Percentage ROI divides by your starting cost, so a <code>$0</code> baseline can't produce a finite percentage return.</p>
+                    </div>
+                    <div class="roi-faq-item">
+                        <h3>How does MOIC differ from percentage ROI?</h3>
+                        <p>MOIC (Multiple on Invested Capital) is Ending Value divided by Total Cost (for example, <code>2.50x</code>), whereas ROI measures the net gain or loss as a percentage.</p>
                     </div>
                 </section>
             </div>
@@ -760,248 +785,248 @@
     <script src="../assets/js/calculators-data.js"></script>
     <script src="../assets/js/app.js"></script>
     <script>
-                        window.PAGE_TYPE = 'calculator';
-                        window.ACTIVE_CATEGORY = 'Finance';
+                                window.PAGE_TYPE = 'calculator';
+                                window.ACTIVE_CATEGORY = 'Finance';
 
-                        (function () {
-                          const DEFAULTS = { init: 10000, final: 16500, fees: 100, yrs: 5, tax: 15 };
-                          let chartMeta = null;
-                          let hoverIdx = null;
+                                (function () {
+                                  const DEFAULTS = { init: 10000, final: 16500, fees: 100, yrs: 5, tax: 15 };
+                                  let chartMeta = null;
+                                  let hoverIdx = null;
 
-                          const fmtUSD = (n) => new Intl.NumberFormat('en-US', {
-                            style: 'currency', currency: 'USD', maximumFractionDigits: 0
-                          }).format(Math.abs(Number.isFinite(n) ? n : 0));
+                                  const fmtUSD = (n) => new Intl.NumberFormat('en-US', {
+                                    style: 'currency', currency: 'USD', maximumFractionDigits: 0
+                                  }).format(Math.abs(Number.isFinite(n) ? n : 0));
 
-                          const fmtSignedUSD = (n) => `${n < 0 ? '-' : n > 0 ? '+' : ''}${fmtUSD(n)}`;
+                                  const fmtSignedUSD = (n) => `${n < 0 ? '-' : n > 0 ? '+' : ''}${fmtUSD(n)}`;
 
-                          const fmtCompact = (n) => {
-                            const v = Math.max(0, Number(n) || 0);
-                            if (v >= 1000000) return `$${(v / 1000000).toFixed(1)}M`;
-                            if (v >= 1000) return `$${Math.round(v / 1000)}k`;
-                            return `$${Math.round(v)}`;
-                          };
+                                  const fmtCompact = (n) => {
+                                    const v = Math.max(0, Number(n) || 0);
+                                    if (v >= 1000000) return `$${(v / 1000000).toFixed(1)}M`;
+                                    if (v >= 1000) return `$${Math.round(v / 1000)}k`;
+                                    return `$${Math.round(v)}`;
+                                  };
 
-                          function drawChart(labels, pathVals, costVals) {
-                            const canvas = document.getElementById('roi-chart');
-                            if (!canvas) return;
-                            const ctx = canvas.getContext('2d');
-                            const rect = canvas.getBoundingClientRect();
-                            const dpr = window.devicePixelRatio || 1;
-                            canvas.width = Math.max(1, Math.floor(rect.width * dpr));
-                            canvas.height = Math.max(1, Math.floor(rect.height * dpr));
-                            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+                                  function drawChart(labels, pathVals, costVals) {
+                                    const canvas = document.getElementById('roi-chart');
+                                    if (!canvas) return;
+                                    const ctx = canvas.getContext('2d');
+                                    const rect = canvas.getBoundingClientRect();
+                                    const dpr = window.devicePixelRatio || 1;
+                                    canvas.width = Math.max(1, Math.floor(rect.width * dpr));
+                                    canvas.height = Math.max(1, Math.floor(rect.height * dpr));
+                                    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-                            const w = rect.width, h = rect.height;
-                            ctx.clearRect(0, 0, w, h);
+                                    const w = rect.width, h = rect.height;
+                                    ctx.clearRect(0, 0, w, h);
 
-                            const maxLen = Math.max(labels.length, 2);
-                            const rawMax = Math.max(...pathVals, ...costVals, 100);
-                            const niceMax = Math.ceil(rawMax / 1000) * 1000 || rawMax;
-                            const padL = 62, padR = 18, padT = 16, padB = 32;
-                            const plotW = Math.max(40, w - padL - padR);
-                            const plotH = Math.max(40, h - padT - padB);
+                                    const maxLen = Math.max(labels.length, 2);
+                                    const rawMax = Math.max(...pathVals, ...costVals, 100);
+                                    const niceMax = Math.ceil(rawMax / 1000) * 1000 || rawMax;
+                                    const padL = 62, padR = 18, padT = 16, padB = 32;
+                                    const plotW = Math.max(40, w - padL - padR);
+                                    const plotH = Math.max(40, h - padT - padB);
 
-                            ctx.font = '600 11px Inter, system-ui, sans-serif';
-                            ctx.textAlign = 'right';
-                            ctx.textBaseline = 'middle';
-                            for (let i = 0; i <= 4; i += 1) {
-                              const y = padT + (plotH * i) / 4;
-                              ctx.strokeStyle = 'rgba(148,163,184,0.22)';
-                              ctx.beginPath(); ctx.moveTo(padL, y); ctx.lineTo(w - padR, y); ctx.stroke();
-                              ctx.fillStyle = '#64748b';
-                              ctx.fillText(fmtCompact(niceMax * (1 - i / 4)), padL - 10, y);
-                            }
+                                    ctx.font = '600 11px Inter, system-ui, sans-serif';
+                                    ctx.textAlign = 'right';
+                                    ctx.textBaseline = 'middle';
+                                    for (let i = 0; i <= 4; i += 1) {
+                                      const y = padT + (plotH * i) / 4;
+                                      ctx.strokeStyle = 'rgba(148,163,184,0.22)';
+                                      ctx.beginPath(); ctx.moveTo(padL, y); ctx.lineTo(w - padR, y); ctx.stroke();
+                                      ctx.fillStyle = '#64748b';
+                                      ctx.fillText(fmtCompact(niceMax * (1 - i / 4)), padL - 10, y);
+                                    }
 
-                            ctx.textAlign = 'center';
-                            ctx.textBaseline = 'top';
-                            for (let i = 0; i < maxLen; i += 1) {
-                              const x = padL + (i / (maxLen - 1)) * plotW;
-                              ctx.fillStyle = '#64748b';
-                              ctx.fillText(labels[i] || '', x, padT + plotH + 8);
-                            }
+                                    ctx.textAlign = 'center';
+                                    ctx.textBaseline = 'top';
+                                    for (let i = 0; i < maxLen; i += 1) {
+                                      const x = padL + (i / (maxLen - 1)) * plotW;
+                                      ctx.fillStyle = '#64748b';
+                                      ctx.fillText(labels[i] || '', x, padT + plotH + 8);
+                                    }
 
-                            const toX = (i) => padL + (i / (maxLen - 1)) * plotW;
-                            const toY = (v) => padT + (1 - Math.min(Math.max(0, v), niceMax) / niceMax) * plotH;
+                                    const toX = (i) => padL + (i / (maxLen - 1)) * plotW;
+                                    const toY = (v) => padT + (1 - Math.min(Math.max(0, v), niceMax) / niceMax) * plotH;
 
-                            ctx.save();
-                            ctx.strokeStyle = '#94a3b8';
-                            ctx.lineWidth = 2;
-                            ctx.setLineDash([5, 4]);
-                            ctx.beginPath();
-                            costVals.forEach((v, i) => {
-                              const x = toX(i), y = toY(v);
-                              if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
-                            });
-                            ctx.stroke();
-                            ctx.restore();
+                                    ctx.save();
+                                    ctx.strokeStyle = '#94a3b8';
+                                    ctx.lineWidth = 2;
+                                    ctx.setLineDash([5, 4]);
+                                    ctx.beginPath();
+                                    costVals.forEach((v, i) => {
+                                      const x = toX(i), y = toY(v);
+                                      if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+                                    });
+                                    ctx.stroke();
+                                    ctx.restore();
 
-                            const isNeg = pathVals[pathVals.length - 1] < costVals[costVals.length - 1];
-                            ctx.strokeStyle = isNeg ? '#dc2626' : '#2457d6';
-                            ctx.lineWidth = 2.6;
-                            ctx.beginPath();
-                            pathVals.forEach((v, i) => {
-                              const x = toX(i), y = toY(v);
-                              if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
-                            });
-                            ctx.stroke();
+                                    const isNeg = pathVals[pathVals.length - 1] < costVals[costVals.length - 1];
+                                    ctx.strokeStyle = isNeg ? '#dc2626' : '#2457d6';
+                                    ctx.lineWidth = 2.6;
+                                    ctx.beginPath();
+                                    pathVals.forEach((v, i) => {
+                                      const x = toX(i), y = toY(v);
+                                      if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+                                    });
+                                    ctx.stroke();
 
-                            if (hoverIdx !== null) {
-                              const hx = toX(hoverIdx);
-                              ctx.strokeStyle = 'rgba(15,23,42,0.35)';
-                              ctx.beginPath(); ctx.moveTo(hx, padT); ctx.lineTo(hx, padT + plotH); ctx.stroke();
-                            }
+                                    if (hoverIdx !== null) {
+                                      const hx = toX(hoverIdx);
+                                      ctx.strokeStyle = 'rgba(15,23,42,0.35)';
+                                      ctx.beginPath(); ctx.moveTo(hx, padT); ctx.lineTo(hx, padT + plotH); ctx.stroke();
+                                    }
 
-                            chartMeta = { labels, pathVals, costVals, padL, plotW, maxLen };
-                          }
+                                    chartMeta = { labels, pathVals, costVals, padL, plotW, maxLen };
+                                  }
 
-                          function bindHover() {
-                            const canvas = document.getElementById('roi-chart');
-                            const tip = document.getElementById('roi-tooltip');
-                            if (!canvas || !tip) return;
-                            canvas.addEventListener('mousemove', (e) => {
-                              if (!chartMeta) return;
-                              const rect = canvas.getBoundingClientRect();
-                              const mx = e.clientX - rect.left;
-                              const { labels, pathVals, costVals, padL, plotW, maxLen } = chartMeta;
-                              if (mx < padL || mx > padL + plotW) {
-                                hoverIdx = null; tip.style.display = 'none';
-                                drawChart(labels, pathVals, costVals);
-                                return;
-                              }
-                              const idx = Math.max(0, Math.min(maxLen - 1, Math.round(((mx - padL) / plotW) * (maxLen - 1))));
-                              hoverIdx = idx;
-                              tip.innerHTML = `<strong>${labels[idx]}</strong><br><span style="color:#93c5fd">Value:</span> ${fmtUSD(pathVals[idx])}<br><span style="color:#cbd5e1">Cost Basis:</span> ${fmtUSD(costVals[idx])}`;
-                              tip.style.display = 'block';
-                              tip.style.left = `${Math.min(rect.width - 144, Math.max(8, mx + 12))}px`;
-                              tip.style.top = '12px';
-                              drawChart(labels, pathVals, costVals);
-                            });
-                            canvas.addEventListener('mouseleave', () => {
-                              hoverIdx = null; tip.style.display = 'none';
-                              if (chartMeta) drawChart(chartMeta.labels, chartMeta.pathVals, chartMeta.costVals);
-                            });
-                          }
+                                  function bindHover() {
+                                    const canvas = document.getElementById('roi-chart');
+                                    const tip = document.getElementById('roi-tooltip');
+                                    if (!canvas || !tip) return;
+                                    canvas.addEventListener('mousemove', (e) => {
+                                      if (!chartMeta) return;
+                                      const rect = canvas.getBoundingClientRect();
+                                      const mx = e.clientX - rect.left;
+                                      const { labels, pathVals, costVals, padL, plotW, maxLen } = chartMeta;
+                                      if (mx < padL || mx > padL + plotW) {
+                                        hoverIdx = null; tip.style.display = 'none';
+                                        drawChart(labels, pathVals, costVals);
+                                        return;
+                                      }
+                                      const idx = Math.max(0, Math.min(maxLen - 1, Math.round(((mx - padL) / plotW) * (maxLen - 1))));
+                                      hoverIdx = idx;
+                                      tip.innerHTML = `<strong>${labels[idx]}</strong><br><span style="color:#93c5fd">Value:</span> ${fmtUSD(pathVals[idx])}<br><span style="color:#cbd5e1">Cost Basis:</span> ${fmtUSD(costVals[idx])}`;
+                                      tip.style.display = 'block';
+                                      tip.style.left = `${Math.min(rect.width - 144, Math.max(8, mx + 12))}px`;
+                                      tip.style.top = '12px';
+                                      drawChart(labels, pathVals, costVals);
+                                    });
+                                    canvas.addEventListener('mouseleave', () => {
+                                      hoverIdx = null; tip.style.display = 'none';
+                                      if (chartMeta) drawChart(chartMeta.labels, chartMeta.pathVals, chartMeta.costVals);
+                                    });
+                                  }
 
-                          function recalculate() {
-                            const init = Math.max(0, parseFloat(document.getElementById('roi-init')?.value) || 0);
-                            const finalVal = Math.max(0, parseFloat(document.getElementById('roi-final')?.value) || 0);
-                            const fees = Math.max(0, parseFloat(document.getElementById('roi-fees')?.value) || 0);
-                            const yrs = Math.max(0.1, parseFloat(document.getElementById('roi-yrs')?.value) || 1);
-                            const taxPct = Math.max(0, parseFloat(document.getElementById('roi-tax')?.value) || 0);
+                                  function recalculate() {
+                                    const init = Math.max(0, parseFloat(document.getElementById('roi-init')?.value) || 0);
+                                    const finalVal = Math.max(0, parseFloat(document.getElementById('roi-final')?.value) || 0);
+                                    const fees = Math.max(0, parseFloat(document.getElementById('roi-fees')?.value) || 0);
+                                    const yrs = Math.max(0.1, parseFloat(document.getElementById('roi-yrs')?.value) || 1);
+                                    const taxPct = Math.max(0, parseFloat(document.getElementById('roi-tax')?.value) || 0);
 
-                            const costBasis = init + fees;
-                            const alertEl = document.getElementById('roi-alert');
-                            const pctEl = document.getElementById('roi-pct');
-                            const pillEl = document.getElementById('roi-cagr-pill');
+                                    const costBasis = init + fees;
+                                    const alertEl = document.getElementById('roi-alert');
+                                    const pctEl = document.getElementById('roi-pct');
+                                    const pillEl = document.getElementById('roi-cagr-pill');
 
-                            if (costBasis <= 0) {
-                              alertEl.textContent = 'Initial cost plus fees must be greater than $0 to compute ROI and CAGR.';
-                              alertEl.style.display = 'block';
-                              return;
-                            }
-                            alertEl.style.display = 'none';
+                                    if (costBasis <= 0) {
+                                      alertEl.textContent = 'Initial cost plus fees must be greater than $0 to compute ROI and CAGR.';
+                                      alertEl.style.display = 'block';
+                                      return;
+                                    }
+                                    alertEl.style.display = 'none';
 
-                            const netGain = finalVal - costBasis;
-                            const roiPct = (netGain / costBasis) * 100;
-                            const moic = finalVal / costBasis;
-                            const cagr = (Math.pow(finalVal / costBasis, 1 / yrs) - 1) * 100;
-                            const taxAmt = netGain > 0 ? netGain * (taxPct / 100) : 0;
-                            const afterTax = netGain - taxAmt;
-                            const isNeg = netGain < 0;
+                                    const netGain = finalVal - costBasis;
+                                    const roiPct = (netGain / costBasis) * 100;
+                                    const moic = finalVal / costBasis;
+                                    const cagr = (Math.pow(finalVal / costBasis, 1 / yrs) - 1) * 100;
+                                    const taxAmt = netGain > 0 ? netGain * (taxPct / 100) : 0;
+                                    const afterTax = netGain - taxAmt;
+                                    const isNeg = netGain < 0;
 
-                            pctEl.textContent = `${roiPct >= 0 ? '+' : ''}${roiPct.toFixed(2)}%`;
-                            pctEl.classList.toggle('is-neg', isNeg);
-                            pillEl.textContent = `CAGR: ${cagr >= 0 ? '+' : ''}${cagr.toFixed(2)}% / yr`;
-                            pillEl.classList.toggle('is-neg', isNeg);
+                                    pctEl.textContent = `${roiPct >= 0 ? '+' : ''}${roiPct.toFixed(2)}%`;
+                                    pctEl.classList.toggle('is-neg', isNeg);
+                                    pillEl.textContent = `CAGR: ${cagr >= 0 ? '+' : ''}${cagr.toFixed(2)}% / yr`;
+                                    pillEl.classList.toggle('is-neg', isNeg);
 
-                            document.getElementById('roi-net').textContent = fmtSignedUSD(netGain);
-                            document.getElementById('roi-moic').textContent = `${moic.toFixed(2)}x`;
-                            document.getElementById('roi-tax-amt').textContent = fmtUSD(taxAmt);
-                            document.getElementById('roi-after-tax').textContent = fmtSignedUSD(afterTax);
+                                    document.getElementById('roi-net').textContent = fmtSignedUSD(netGain);
+                                    document.getElementById('roi-moic').textContent = `${moic.toFixed(2)}x`;
+                                    document.getElementById('roi-tax-amt').textContent = fmtUSD(taxAmt);
+                                    document.getElementById('roi-after-tax').textContent = fmtSignedUSD(afterTax);
 
-                            const steps = Math.min(10, Math.max(1, Math.ceil(yrs)));
-                            const labels = [], pathVals = [], costVals = [];
-                            const tbody = document.querySelector('#roi-schedule tbody');
-                            if (tbody) tbody.innerHTML = '';
+                                    const steps = Math.min(10, Math.max(1, Math.ceil(yrs)));
+                                    const labels = [], pathVals = [], costVals = [];
+                                    const tbody = document.querySelector('#roi-schedule tbody');
+                                    if (tbody) tbody.innerHTML = '';
 
-                            for (let i = 0; i <= steps; i += 1) {
-                              const t = (yrs * i) / steps;
-                              const val = costBasis * Math.pow(1 + cagr / 100, t);
-                              const gain = val - costBasis;
-                              const lbl = `Yr ${t.toFixed(t % 1 === 0 ? 0 : 1)}`;
-                              labels.push(lbl);
-                              pathVals.push(val);
-                              costVals.push(costBasis);
-                              if (tbody && i > 0) {
-                                const tr = document.createElement('tr');
-                                tr.innerHTML = `<td>${lbl}</td><td>${fmtUSD(val)}</td><td>${fmtSignedUSD(gain)}</td>`;
-                                tbody.appendChild(tr);
-                              }
-                            }
-                            drawChart(labels, pathVals, costVals);
-                          }
+                                    for (let i = 0; i <= steps; i += 1) {
+                                      const t = (yrs * i) / steps;
+                                      const val = costBasis * Math.pow(1 + cagr / 100, t);
+                                      const gain = val - costBasis;
+                                      const lbl = `Yr ${t.toFixed(t % 1 === 0 ? 0 : 1)}`;
+                                      labels.push(lbl);
+                                      pathVals.push(val);
+                                      costVals.push(costBasis);
+                                      if (tbody && i > 0) {
+                                        const tr = document.createElement('tr');
+                                        tr.innerHTML = `<td>${lbl}</td><td>${fmtUSD(val)}</td><td>${fmtSignedUSD(gain)}</td>`;
+                                        tbody.appendChild(tr);
+                                      }
+                                    }
+                                    drawChart(labels, pathVals, costVals);
+                                  }
 
-                          window.addEventListener('DOMContentLoaded', () => {
-                            bindHover();
-                            ['roi-init', 'roi-final', 'roi-fees', 'roi-yrs', 'roi-tax'].forEach((id) => {
-                              document.getElementById(id)?.addEventListener('input', recalculate);
-                            });
+                                  window.addEventListener('DOMContentLoaded', () => {
+                                    bindHover();
+                                    ['roi-init', 'roi-final', 'roi-fees', 'roi-yrs', 'roi-tax'].forEach((id) => {
+                                      document.getElementById(id)?.addEventListener('input', recalculate);
+                                    });
 
-                            document.querySelectorAll('.roi-preset-btn').forEach((btn) => {
-                              btn.addEventListener('click', () => {
-                                document.querySelectorAll('.roi-preset-btn').forEach((b) => b.classList.remove('is-active'));
-                                btn.classList.add('is-active');
-                                document.getElementById('roi-init').value = btn.dataset.init;
-                                document.getElementById('roi-final').value = btn.dataset.final;
-                                document.getElementById('roi-fees').value = btn.dataset.fees;
-                                document.getElementById('roi-yrs').value = btn.dataset.yrs;
-                                document.getElementById('roi-tax').value = btn.dataset.tax;
-                                recalculate();
-                              });
-                            });
+                                    document.querySelectorAll('.roi-preset-btn').forEach((btn) => {
+                                      btn.addEventListener('click', () => {
+                                        document.querySelectorAll('.roi-preset-btn').forEach((b) => b.classList.remove('is-active'));
+                                        btn.classList.add('is-active');
+                                        document.getElementById('roi-init').value = btn.dataset.init;
+                                        document.getElementById('roi-final').value = btn.dataset.final;
+                                        document.getElementById('roi-fees').value = btn.dataset.fees;
+                                        document.getElementById('roi-yrs').value = btn.dataset.yrs;
+                                        document.getElementById('roi-tax').value = btn.dataset.tax;
+                                        recalculate();
+                                      });
+                                    });
 
-                            document.getElementById('roi-reset')?.addEventListener('click', () => {
-                              document.getElementById('roi-init').value = DEFAULTS.init;
-                              document.getElementById('roi-final').value = DEFAULTS.final;
-                              document.getElementById('roi-fees').value = DEFAULTS.fees;
-                              document.getElementById('roi-yrs').value = DEFAULTS.yrs;
-                              document.getElementById('roi-tax').value = DEFAULTS.tax;
-                              recalculate();
-                            });
+                                    document.getElementById('roi-reset')?.addEventListener('click', () => {
+                                      document.getElementById('roi-init').value = DEFAULTS.init;
+                                      document.getElementById('roi-final').value = DEFAULTS.final;
+                                      document.getElementById('roi-fees').value = DEFAULTS.fees;
+                                      document.getElementById('roi-yrs').value = DEFAULTS.yrs;
+                                      document.getElementById('roi-tax').value = DEFAULTS.tax;
+                                      recalculate();
+                                    });
 
-                            document.getElementById('roi-save')?.addEventListener('click', () => {
-                              const entry = `ROI: ${document.getElementById('roi-pct').textContent} (${document.getElementById('roi-net').textContent}, ${document.getElementById('roi-moic').textContent})`;
-                              try {
-                                const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
-                                list.unshift(entry);
-                                localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
-                              } catch (e) {}
-                              const btn = document.getElementById('roi-save');
-                              const prev = btn.textContent;
-                              btn.textContent = 'Saved!';
-                              setTimeout(() => { btn.textContent = prev; }, 1200);
-                            });
+                                    document.getElementById('roi-save')?.addEventListener('click', () => {
+                                      const entry = `ROI: ${document.getElementById('roi-pct').textContent} (${document.getElementById('roi-net').textContent}, ${document.getElementById('roi-moic').textContent})`;
+                                      try {
+                                        const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
+                                        list.unshift(entry);
+                                        localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
+                                      } catch (e) {}
+                                      const btn = document.getElementById('roi-save');
+                                      const prev = btn.textContent;
+                                      btn.textContent = 'Saved!';
+                                      setTimeout(() => { btn.textContent = prev; }, 1200);
+                                    });
 
-                            document.getElementById('roi-copy')?.addEventListener('click', () => {
-                              const text = [
-                                `ROI: ${document.getElementById('roi-pct').textContent}`,
-                                document.getElementById('roi-cagr-pill').textContent,
-                                `Net: ${document.getElementById('roi-net').textContent}`,
-                                `MOIC: ${document.getElementById('roi-moic').textContent}`
-                              ].join(' | ');
-                              if (!navigator.clipboard) return;
-                              navigator.clipboard.writeText(text).then(() => {
-                                const btn = document.getElementById('roi-copy');
-                                const prev = btn.textContent;
-                                btn.textContent = 'Copied!';
-                                setTimeout(() => { btn.textContent = prev; }, 1200);
-                              }).catch(() => {});
-                            });
+                                    document.getElementById('roi-copy')?.addEventListener('click', () => {
+                                      const text = [
+                                        `ROI: ${document.getElementById('roi-pct').textContent}`,
+                                        document.getElementById('roi-cagr-pill').textContent,
+                                        `Net: ${document.getElementById('roi-net').textContent}`,
+                                        `MOIC: ${document.getElementById('roi-moic').textContent}`
+                                      ].join(' | ');
+                                      if (!navigator.clipboard) return;
+                                      navigator.clipboard.writeText(text).then(() => {
+                                        const btn = document.getElementById('roi-copy');
+                                        const prev = btn.textContent;
+                                        btn.textContent = 'Copied!';
+                                        setTimeout(() => { btn.textContent = prev; }, 1200);
+                                      }).catch(() => {});
+                                    });
 
-                            window.addEventListener('resize', recalculate);
-                            recalculate();
-                          });
-                        })();
+                                    window.addEventListener('resize', recalculate);
+                                    recalculate();
+                                  });
+                                })();
     </script>
 
     <footer class="ilc-footer" aria-label="Site footer">

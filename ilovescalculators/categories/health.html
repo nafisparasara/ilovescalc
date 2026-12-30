@@ -3,11 +3,14 @@
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
-    <title>Health Calculators – BMI, BMR/TDEE, Hydration &amp; Heart Rate | iLovesCalc</title>
-    <meta content="Free U.S. health calculators for adult BMI (lbs, ft/in), BMR and TDEE calories, daily hydration (fl oz), Devine ideal weight, Zone 2 heart rate, and protein." name="description" />
+    <title>Health Calc – BMI, BMR/TDEE, Hydration &amp; Zone 2 Heart Rate | iLovesCalc</title>
+    <meta content="Free U.S. health calculators on iLovesCalc: adult BMI (lbs, ft/in), BMR &amp; TDEE calories, daily water intake, Devine ideal weight, Zone 2 heart rate, and protein." name="description" />
+    <meta content="health calc, health calculator, bmi calculator, tdee calculator, bmr calculator, zone 2 heart rate calculator, protein calculator, ilovescalc health, ilovescal health" name="keywords" />
     <meta content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1" name="robots" />
     <meta content="#1d4ed8" name="theme-color" />
     <link href="https://ilovescalc.com/categories/health" rel="canonical" />
+    <link href="https://ilovescalc.com/categories/health" hreflang="en-US" rel="alternate" />
+    <link href="https://ilovescalc.com/categories/health" hreflang="x-default" rel="alternate" />
     <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
     <link href="../assets/css/style.css" rel="stylesheet" />
     <link href="../assets/css/common.css" rel="stylesheet" />
@@ -16,10 +19,12 @@
     <meta content="iLovesCalc" property="og:site_name" />
     <meta content="en_US" property="og:locale" />
     <meta content="website" property="og:type" />
-    <meta content="Health Calculators – BMI, BMR/TDEE, Hydration &amp; Heart Rate | iLovesCalc" property="og:title" />
+    <meta content="Health Calc – BMI, BMR/TDEE, Hydration &amp; Zone 2 Heart Rate | iLovesCalc" property="og:title" />
     <meta content="Explore general wellness estimates for BMI, calories, hydration, heart-rate zones, and daily protein intake." property="og:description" />
     <meta content="https://ilovescalc.com/categories/health" property="og:url" />
     <meta content="summary_large_image" name="twitter:card" />
+    <meta content="Health Calc – BMI, BMR/TDEE, Hydration &amp; Zone 2 Heart Rate | iLovesCalc" name="twitter:title" />
+    <meta content="Estimate adult BMI, BMR/TDEE calories, water intake, ideal weight, Zone 2 heart rate, and protein on iLovesCalc." name="twitter:description" />
 
     <script type="application/ld+json">
         {
@@ -27,7 +32,8 @@
           "@graph": [
             {
               "@type": "CollectionPage",
-              "name": "Health Calculators | iLovesCalc",
+              "name": "Health Calc – BMI, BMR/TDEE, Hydration & Zone 2 Heart Rate | iLovesCalc",
+              "alternateName": ["Health Calculator", "iLovesCalc Health", "ilovescal health"],
               "inLanguage": "en-US",
               "url": "https://ilovescalc.com/categories/health",
               "description": "Explore general wellness estimates for BMI, calories, hydration, heart-rate zones, and daily protein intake."
@@ -330,7 +336,7 @@
                 </span>
             </a>
             <div class="header-search">
-                <input aria-label="Search calculators" id="site-search" placeholder="Search calculators (e.g., Mortgage, BMI, APR)…" type="search" />
+                <input aria-label="Search calculators" id="site-search" placeholder="Search Health Calc (e.g., BMI, TDEE, Zone 2, Protein)…" type="search" />
                 <div class="search-results" hidden="" id="site-search-results" role="listbox"></div>
             </div>
             <div class="header-actions">
@@ -364,7 +370,7 @@
             <div class="category-intro">
                 <span aria-hidden="true" class="category-icon">＋</span>
                 <div>
-                    <h1>Health &amp; Wellness Calculators</h1>
+                    <h1>Health Calc – BMI, TDEE, Hydration &amp; Heart Rate</h1>
                     <p>Explore free health and wellness calculators for adult BMI, BMR, TDEE, daily calorie needs, water intake, ideal body weight, Zone 2 heart rate, and daily protein intake using U.S. customary units.</p>
                 </div>
             </div>
@@ -492,6 +498,10 @@
                         <h3>Are water intake and protein calculators medically accurate?</h3>
                         <p>These calculators provide general estimates, not personalized medical recommendations. Your hydration and protein needs may vary based on health, activity, and other factors. Consult a healthcare professional or registered dietitian for personalized guidance.</p>
                     </div>
+                    <div class="hlt-faq-item">
+                        <h3>What does iLovesCalc Health Calc cover?</h3>
+                        <p><strong>iLovesCalc Health Calc</strong> provides 6 U.S.-friendly tools: BMI, BMR &amp; TDEE calories, daily water intake, Devine ideal body weight, Zone 2 heart rate, and daily protein intake.</p>
+                    </div>
                 </section>
             </div>
 
@@ -522,56 +532,56 @@
     </main>
 
     <script>
-                (function () {
-                  function calcBmi() {
-                    const ft = Math.max(0, Number(document.getElementById('hq-ft')?.value) || 0);
-                    const inch = Math.max(0, Number(document.getElementById('hq-in')?.value) || 0);
-                    const lbs = Math.max(0, Number(document.getElementById('hq-lbs')?.value) || 0);
-                    const totalIn = ft * 12 + inch;
-                    const out = document.getElementById('hq-out');
-                    if (!out) return;
-                    if (totalIn <= 0 || lbs <= 0) {
-                      out.textContent = '—';
-                      return;
-                    }
-                    const bmi = (703 * lbs) / (totalIn * totalIn);
-                    let cat = 'Healthy';
-                    if (bmi < 18.5) cat = 'Underweight';
-                    else if (bmi >= 25 && bmi < 30) cat = 'Overweight';
-                    else if (bmi >= 30) cat = 'Obesity';
-                    out.textContent = `${bmi.toFixed(1)} · ${cat}`;
-                  }
+                        (function () {
+                          function calcBmi() {
+                            const ft = Math.max(0, Number(document.getElementById('hq-ft')?.value) || 0);
+                            const inch = Math.max(0, Number(document.getElementById('hq-in')?.value) || 0);
+                            const lbs = Math.max(0, Number(document.getElementById('hq-lbs')?.value) || 0);
+                            const totalIn = ft * 12 + inch;
+                            const out = document.getElementById('hq-out');
+                            if (!out) return;
+                            if (totalIn <= 0 || lbs <= 0) {
+                              out.textContent = '—';
+                              return;
+                            }
+                            const bmi = (703 * lbs) / (totalIn * totalIn);
+                            let cat = 'Healthy';
+                            if (bmi < 18.5) cat = 'Underweight';
+                            else if (bmi >= 25 && bmi < 30) cat = 'Overweight';
+                            else if (bmi >= 30) cat = 'Obesity';
+                            out.textContent = `${bmi.toFixed(1)} · ${cat}`;
+                          }
 
-                  function applyFilter() {
-                    const activeGroup = document.querySelector('.hlt-chip.is-active')?.dataset.group || 'all';
-                    const q = (document.getElementById('hlt-filter')?.value || '').trim().toLowerCase();
-                    const cards = Array.from(document.querySelectorAll('#hlt-grid .tool-card'));
-                    let visible = 0;
-                    cards.forEach((card) => {
-                      const gMatch = activeGroup === 'all' || card.dataset.group === activeGroup;
-                      const tMatch = !q || card.textContent.toLowerCase().includes(q);
-                      const show = gMatch && tMatch;
-                      card.style.display = show ? '' : 'none';
-                      if (show) visible++;
-                    });
-                    const countEl = document.getElementById('hlt-count');
-                    if (countEl) countEl.textContent = `Showing ${visible} of ${cards.length} health calculators.`;
-                  }
+                          function applyFilter() {
+                            const activeGroup = document.querySelector('.hlt-chip.is-active')?.dataset.group || 'all';
+                            const q = (document.getElementById('hlt-filter')?.value || '').trim().toLowerCase();
+                            const cards = Array.from(document.querySelectorAll('#hlt-grid .tool-card'));
+                            let visible = 0;
+                            cards.forEach((card) => {
+                              const gMatch = activeGroup === 'all' || card.dataset.group === activeGroup;
+                              const tMatch = !q || card.textContent.toLowerCase().includes(q);
+                              const show = gMatch && tMatch;
+                              card.style.display = show ? '' : 'none';
+                              if (show) visible++;
+                            });
+                            const countEl = document.getElementById('hlt-count');
+                            if (countEl) countEl.textContent = `Showing ${visible} of ${cards.length} health calculators.`;
+                          }
 
-                  window.addEventListener('DOMContentLoaded', () => {
-                    ['hq-ft', 'hq-in', 'hq-lbs'].forEach((id) => document.getElementById(id)?.addEventListener('input', calcBmi));
-                    calcBmi();
+                          window.addEventListener('DOMContentLoaded', () => {
+                            ['hq-ft', 'hq-in', 'hq-lbs'].forEach((id) => document.getElementById(id)?.addEventListener('input', calcBmi));
+                            calcBmi();
 
-                    document.querySelectorAll('.hlt-chip').forEach((chip) => {
-                      chip.addEventListener('click', () => {
-                        document.querySelectorAll('.hlt-chip').forEach((c) => c.classList.remove('is-active'));
-                        chip.classList.add('is-active');
-                        applyFilter();
-                      });
-                    });
-                    document.getElementById('hlt-filter')?.addEventListener('input', applyFilter);
-                  });
-                })();
+                            document.querySelectorAll('.hlt-chip').forEach((chip) => {
+                              chip.addEventListener('click', () => {
+                                document.querySelectorAll('.hlt-chip').forEach((c) => c.classList.remove('is-active'));
+                                chip.classList.add('is-active');
+                                applyFilter();
+                              });
+                            });
+                            document.getElementById('hlt-filter')?.addEventListener('input', applyFilter);
+                          });
+                        })();
     </script>
 
     <footer class="ilc-footer" aria-label="Site footer">

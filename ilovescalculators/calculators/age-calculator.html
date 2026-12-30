@@ -1,13 +1,16 @@
 <!DOCTYPE html>
-<html data-site-root="../" lang="en">
+<html data-site-root="../" lang="en-US">
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
-    <title>Exact Age &amp; Time Difference Calculator (MM-DD-YYYY) – Free Online Calc | iLovesCalc</title>
-    <meta content="Calculate exact U.S. chronological age (MM-DD-YYYY) with calendar picker, watch time-difference calculator (from time to time), weeks lived, and FAQs." name="description" />
-    <meta content="index,follow,max-image-preview:large" name="robots" />
+    <title>Age Calculator (MM-DD-YYYY) – Exact Age, Time Difference &amp; U.S. Retirement | iLovesCalc</title>
+    <meta content="Free exact age calculator in U.S. MM-DD-YYYY format. Find your age in years, months, days, weeks, next birthday countdown, watch-based time difference, leap-year birthdays, and U.S. retirement FAQs." name="description" />
+    <meta content="age calculator, exact age calculator, chronological age calculator, how old am I, age in years months days, MM-DD-YYYY age calculator, next birthday calculator, time difference calculator, leap year birthday calculator, Medicare age 65, Social Security FRA" name="keywords" />
+    <meta content="index,follow,max-image-preview:large,max-snippet:-1" name="robots" />
     <meta content="#2457d6" name="theme-color" />
     <link href="https://ilovescalc.com/calculators/age-calculator" rel="canonical" />
+    <link href="https://ilovescalc.com/calculators/age-calculator" hreflang="en-US" rel="alternate" />
+    <link href="https://ilovescalc.com/calculators/age-calculator" hreflang="x-default" rel="alternate" />
     <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
     <link href="../assets/css/style.css" rel="stylesheet" />
     <link href="../assets/css/common.css" rel="stylesheet" />
@@ -15,10 +18,13 @@
 
     <meta content="iLovesCalc" property="og:site_name" />
     <meta content="website" property="og:type" />
-    <meta content="Exact Age &amp; Time Difference Calculator (MM-DD-YYYY)" property="og:title" />
-    <meta content="Exact age calculator in MM-DD-YYYY format with watch-based time difference tool and U.S. retirement FAQs." property="og:description" />
+    <meta content="Age Calculator (MM-DD-YYYY) – Exact Age &amp; Time Difference | iLovesCalc" property="og:title" />
+    <meta content="Calculate exact U.S. chronological age (MM-DD-YYYY), weeks lived, next birthday countdown, watch time difference, and retirement milestones." property="og:description" />
     <meta content="https://ilovescalc.com/calculators/age-calculator" property="og:url" />
+    <meta content="en_US" property="og:locale" />
     <meta content="summary_large_image" name="twitter:card" />
+    <meta content="Age Calculator (MM-DD-YYYY) – Exact Age &amp; Time Difference" name="twitter:title" />
+    <meta content="Free U.S. chronological age calculator with calendar picker, watch time difference tool, and retirement FAQs." name="twitter:description" />
 
     <script type="application/ld+json">
         {
@@ -30,8 +36,16 @@
               "applicationCategory": "UtilitiesApplication",
               "operatingSystem": "Any",
               "inLanguage": "en-US",
+              "areaServed": "US",
               "url": "https://ilovescalc.com/calculators/age-calculator",
-              "description": "Free U.S. chronological age calculator (MM-DD-YYYY) and watch-based time difference calculator.",
+              "description": "Free U.S. chronological age calculator (MM-DD-YYYY), weeks and days lived, next birthday countdown, and watch-based time difference calculator.",
+              "featureList": [
+                "Exact chronological age in years, months, and days (MM-DD-YYYY)",
+                "Total weeks, days, and next birthday countdown",
+                "Leap-year February 29 validation",
+                "Watch-based time difference calculator (12-hour and 24-hour)",
+                "U.S. Social Security FRA, Medicare, and IRA milestone estimates"
+              ],
               "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
             },
             {
@@ -39,7 +53,7 @@
               "itemListElement": [
                 { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ilovescalc.com/" },
                 { "@type": "ListItem", "position": 2, "name": "Other Calculators", "item": "https://ilovescalc.com/categories/other" },
-                { "@type": "ListItem", "position": 3, "name": "Exact Age & Time Difference Calculator", "item": "https://ilovescalc.com/calculators/age-calculator" }
+                { "@type": "ListItem", "position": 3, "name": "Age Calculator", "item": "https://ilovescalc.com/calculators/age-calculator" }
               ]
             },
             {
@@ -75,6 +89,14 @@
                   "acceptedAnswer": {
                     "@type": "Answer",
                     "text": "Calendar pickers validate Gregorian leap years (including February 29), and the time difference tool supports both same-day and next-day overnight spans."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do I calculate my exact age in years, months, and days?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Select your date of birth and target date in MM-DD-YYYY format. The calculator subtracts the birth year, month, and day from the target date, borrowing days from the previous month when needed."
                   }
                 }
               ]
@@ -391,7 +413,6 @@
             padding: 14px;
         }
 
-        /* Theme-compatible Analog Watch Modal */
         .watch-modal {
             position: fixed;
             inset: 0;
@@ -637,9 +658,9 @@
 
     <main id="main-content" class="container">
         <section class="page-hero">
-            <div class="breadcrumbs"><a href="../index">Home</a> / <a href="../categories/other">Other Calculators</a> / Exact Age &amp; Time Difference Calculator</div>
-            <h1>Exact Age &amp; Time Difference Calculator</h1>
-            <p>Calculate your exact age in years, months, and days (MM-DD-YYYY), or find the exact hours, minutes, and seconds between any two times.</p>
+            <div class="breadcrumbs"><a href="../index">Home</a> / <a href="../categories/other">Other Calculators</a> / Age Calculator</div>
+            <h1>Age Calculator (MM-DD-YYYY) – Exact Chronological Age &amp; Time Difference</h1>
+            <p>Find out how old you are in exact years, months, and days (MM-DD-YYYY), check weeks lived and next birthday countdowns, or calculate hours, minutes, and seconds between two times.</p>
         </section>
 
         <div class="sc-layout">
@@ -647,7 +668,7 @@
                 <section aria-label="Interactive Age Calculator" class="ag-shell">
                     <div class="ag-head">
                         <div>
-                            <h2 class="ag-title">Exact Age</h2>
+                            <h2 class="ag-title">Exact Age Calculator</h2>
                             <p class="ag-sub">Pick your birth date and target date using U.S. MM-DD-YYYY formatting.</p>
                         </div>
                         <div class="ag-toolbar">
@@ -720,7 +741,7 @@
                 <section class="tm-card" aria-labelledby="tm-heading">
                     <div class="tm-head">
                         <div>
-                            <span class="ag-badge">Time Calculator</span>
+                            <span class="ag-badge">Time Difference Calculator</span>
                             <h2 id="tm-heading">Time Between Two Times</h2>
                         </div>
                         <div class="ag-toolbar">
@@ -768,8 +789,8 @@
                 </section>
 
                 <section class="content-panel" style="margin-bottom:20px;">
-                    <h2>How It Works &amp; U.S. Retirement Rules (2026–2027)</h2>
-                    <p>This calculator subtracts your birth year from the target year, adjusts for the exact month and day, and applies the Social Security Administration's January 1 rule when estimating Full Retirement Age.</p>
+                    <h2>How Age Calculation Works &amp; U.S. Retirement Rules (2026–2027)</h2>
+                    <p>This chronological age calculator subtracts your birth year from the target year, adjusts for the exact month and day, and applies the Social Security Administration's January 1 rule when estimating Full Retirement Age.</p>
 
                     <div class="ag-formula-box">
                         <strong>Age:</strong> Target Year − Birth Year (adjusted for MM-DD) &nbsp;|&nbsp; <strong>Time Difference:</strong> End Time − Start Time (+24 hrs if overnight)
@@ -788,7 +809,7 @@
                 </section>
 
                 <section class="content-panel" aria-labelledby="ag-faq-heading">
-                    <h2 id="ag-faq-heading">Frequently Asked Questions</h2>
+                    <h2 id="ag-faq-heading">Frequently Asked Questions About Age &amp; Time Calculations</h2>
 
                     <div class="ag-faq-item">
                         <h3>When does standard U.S. Medicare eligibility start?</h3>
@@ -808,6 +829,11 @@
                     <div class="ag-faq-item">
                         <h3>How are leap-year birthdays and overnight times handled?</h3>
                         <p>The date pickers account for Gregorian leap years, including <strong>February 29</strong>, and the time calculator handles both same-day and overnight (past midnight) spans accurately.</p>
+                    </div>
+
+                    <div class="ag-faq-item">
+                        <h3>How do I calculate my exact age in years, months, and days?</h3>
+                        <p>Pick your date of birth and target date in <strong>MM-DD-YYYY</strong> format. The tool subtracts years, months, and days accurately and also shows total weeks, days, and your next birthday countdown.</p>
                     </div>
                 </section>
             </div>
@@ -879,231 +905,231 @@
     <script src="../assets/js/calculators-data.js"></script>
     <script src="../assets/js/app.js"></script>
     <script>
-                window.PAGE_TYPE = 'calculator';
-                window.ACTIVE_CATEGORY = 'Other';
+                        window.PAGE_TYPE = 'calculator';
+                        window.ACTIVE_CATEGORY = 'Other';
 
-                (function () {
-                  let activeWatchTarget = null;
+                        (function () {
+                          let activeWatchTarget = null;
 
-                  function pad2(n) { return String(n).padStart(2, '0'); }
+                          function pad2(n) { return String(n).padStart(2, '0'); }
 
-                  function isoToUS(iso) {
-                    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec((iso || '').trim());
-                    return m ? `${m[2]}-${m[3]}-${m[1]}` : '';
-                  }
+                          function isoToUS(iso) {
+                            const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec((iso || '').trim());
+                            return m ? `${m[2]}-${m[3]}-${m[1]}` : '';
+                          }
 
-                  function parseISO(iso) {
-                    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec((iso || '').trim());
-                    if (!m) return null;
-                    const dt = new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
-                    return Number.isNaN(dt.getTime()) ? null : dt;
-                  }
+                          function parseISO(iso) {
+                            const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec((iso || '').trim());
+                            if (!m) return null;
+                            const dt = new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+                            return Number.isNaN(dt.getTime()) ? null : dt;
+                          }
 
-                  function addMonthsSafe(dob, totalMonths) {
-                    const y = dob.getFullYear() + Math.floor(totalMonths / 12);
-                    const m = dob.getMonth() + (totalMonths % 12);
-                    const lastDay = new Date(y, m + 1, 0).getDate();
-                    return new Date(y, m, Math.min(dob.getDate(), lastDay));
-                  }
+                          function addMonthsSafe(dob, totalMonths) {
+                            const y = dob.getFullYear() + Math.floor(totalMonths / 12);
+                            const m = dob.getMonth() + (totalMonths % 12);
+                            const lastDay = new Date(y, m + 1, 0).getDate();
+                            return new Date(y, m, Math.min(dob.getDate(), lastDay));
+                          }
 
-                  function getFraMonths(dob, mode) {
-                    let y = dob.getFullYear();
-                    if (mode === 'ssa' && dob.getMonth() === 0 && dob.getDate() === 1) y -= 1;
-                    if (y <= 1954) return 66 * 12;
-                    if (y === 1955) return 66 * 12 + 2;
-                    if (y === 1956) return 66 * 12 + 4;
-                    if (y === 1957) return 66 * 12 + 6;
-                    if (y === 1958) return 66 * 12 + 8;
-                    if (y === 1959) return 66 * 12 + 10;
-                    return 67 * 12;
-                  }
+                          function getFraMonths(dob, mode) {
+                            let y = dob.getFullYear();
+                            if (mode === 'ssa' && dob.getMonth() === 0 && dob.getDate() === 1) y -= 1;
+                            if (y <= 1954) return 66 * 12;
+                            if (y === 1955) return 66 * 12 + 2;
+                            if (y === 1956) return 66 * 12 + 4;
+                            if (y === 1957) return 66 * 12 + 6;
+                            if (y === 1958) return 66 * 12 + 8;
+                            if (y === 1959) return 66 * 12 + 10;
+                            return 67 * 12;
+                          }
 
-                  function recalculateAge() {
-                    const dobIso = document.getElementById('ag-dob')?.value || '1995-06-15';
-                    const tgtIso = document.getElementById('ag-target')?.value || '2026-12-27';
-                    document.getElementById('ag-dob-us').textContent = isoToUS(dobIso);
-                    document.getElementById('ag-target-us').textContent = isoToUS(tgtIso);
+                          function recalculateAge() {
+                            const dobIso = document.getElementById('ag-dob')?.value || '1995-06-15';
+                            const tgtIso = document.getElementById('ag-target')?.value || '2026-12-27';
+                            document.getElementById('ag-dob-us').textContent = isoToUS(dobIso);
+                            document.getElementById('ag-target-us').textContent = isoToUS(tgtIso);
 
-                    const dob = parseISO(dobIso);
-                    const tgt = parseISO(tgtIso);
-                    if (!dob || !tgt || tgt < dob) return;
+                            const dob = parseISO(dobIso);
+                            const tgt = parseISO(tgtIso);
+                            if (!dob || !tgt || tgt < dob) return;
 
-                    const mode = document.getElementById('ag-fra-mode')?.value || 'ssa';
-                    let years = tgt.getFullYear() - dob.getFullYear();
-                    let months = tgt.getMonth() - dob.getMonth();
-                    let days = tgt.getDate() - dob.getDate();
-                    if (days < 0) { days += new Date(tgt.getFullYear(), tgt.getMonth(), 0).getDate(); months -= 1; }
-                    if (months < 0) { months += 12; years -= 1; }
+                            const mode = document.getElementById('ag-fra-mode')?.value || 'ssa';
+                            let years = tgt.getFullYear() - dob.getFullYear();
+                            let months = tgt.getMonth() - dob.getMonth();
+                            let days = tgt.getDate() - dob.getDate();
+                            if (days < 0) { days += new Date(tgt.getFullYear(), tgt.getMonth(), 0).getDate(); months -= 1; }
+                            if (months < 0) { months += 12; years -= 1; }
 
-                    const diffDays = Math.floor((tgt - dob) / 86400000);
-                    let nextBday = new Date(tgt.getFullYear(), dob.getMonth(), dob.getDate());
-                    if (nextBday < tgt) nextBday = new Date(tgt.getFullYear() + 1, dob.getMonth(), dob.getDate());
+                            const diffDays = Math.floor((tgt - dob) / 86400000);
+                            let nextBday = new Date(tgt.getFullYear(), dob.getMonth(), dob.getDate());
+                            if (nextBday < tgt) nextBday = new Date(tgt.getFullYear() + 1, dob.getMonth(), dob.getDate());
 
-                    const fraMonths = getFraMonths(dob, mode);
-                    const medDate = addMonthsSafe(dob, 65 * 12);
-                    const iraDate = addMonthsSafe(dob, 59 * 12 + 6);
+                            const fraMonths = getFraMonths(dob, mode);
+                            const medDate = addMonthsSafe(dob, 65 * 12);
+                            const iraDate = addMonthsSafe(dob, 59 * 12 + 6);
 
-                    document.getElementById('ag-out').textContent = `${years} yrs, ${months} mos, ${days} days`;
-                    document.getElementById('ag-k-weeks').textContent = `${Math.floor(diffDays / 7).toLocaleString('en-US')} wks`;
-                    document.getElementById('ag-k-days').textContent = `${diffDays.toLocaleString('en-US')} days`;
-                    document.getElementById('ag-k-next').textContent = `${Math.round((nextBday - tgt) / 86400000)} days`;
-                    document.getElementById('ag-k-fra').textContent = `${Math.floor(fraMonths / 12)}y ${fraMonths % 12}m`;
-                    document.getElementById('ag-k-med').textContent = `${pad2(medDate.getMonth() + 1)}-${pad2(medDate.getDate())}-${medDate.getFullYear()}`;
-                    document.getElementById('ag-k-ira').textContent = `${pad2(iraDate.getMonth() + 1)}-${pad2(iraDate.getDate())}-${iraDate.getFullYear()}`;
-                  }
+                            document.getElementById('ag-out').textContent = `${years} yrs, ${months} mos, ${days} days`;
+                            document.getElementById('ag-k-weeks').textContent = `${Math.floor(diffDays / 7).toLocaleString('en-US')} wks`;
+                            document.getElementById('ag-k-days').textContent = `${diffDays.toLocaleString('en-US')} days`;
+                            document.getElementById('ag-k-next').textContent = `${Math.round((nextBday - tgt) / 86400000)} days`;
+                            document.getElementById('ag-k-fra').textContent = `${Math.floor(fraMonths / 12)}y ${fraMonths % 12}m`;
+                            document.getElementById('ag-k-med').textContent = `${pad2(medDate.getMonth() + 1)}-${pad2(medDate.getDate())}-${medDate.getFullYear()}`;
+                            document.getElementById('ag-k-ira').textContent = `${pad2(iraDate.getMonth() + 1)}-${pad2(iraDate.getDate())}-${iraDate.getFullYear()}`;
+                          }
 
-                  function parseHMS(val) {
-                    const p = (val || '00:00:00').split(':').map(Number);
-                    return ((p[0] || 0) * 3600) + ((p[1] || 0) * 60) + (p[2] || 0);
-                  }
+                          function parseHMS(val) {
+                            const p = (val || '00:00:00').split(':').map(Number);
+                            return ((p[0] || 0) * 3600) + ((p[1] || 0) * 60) + (p[2] || 0);
+                          }
 
-                  function fmtSecClock(totalSec, fmt12) {
-                    const sNorm = ((totalSec % 86400) + 86400) % 86400;
-                    const hh = Math.floor(sNorm / 3600);
-                    const mm = Math.floor((sNorm % 3600) / 60);
-                    const ss = sNorm % 60;
-                    if (!fmt12) return `${pad2(hh)}:${pad2(mm)}:${pad2(ss)}`;
-                    return `${hh % 12 || 12}:${pad2(mm)}:${pad2(ss)} ${hh >= 12 ? 'PM' : 'AM'}`;
-                  }
+                          function fmtSecClock(totalSec, fmt12) {
+                            const sNorm = ((totalSec % 86400) + 86400) % 86400;
+                            const hh = Math.floor(sNorm / 3600);
+                            const mm = Math.floor((sNorm % 3600) / 60);
+                            const ss = sNorm % 60;
+                            if (!fmt12) return `${pad2(hh)}:${pad2(mm)}:${pad2(ss)}`;
+                            return `${hh % 12 || 12}:${pad2(mm)}:${pad2(ss)} ${hh >= 12 ? 'PM' : 'AM'}`;
+                          }
 
-                  function recalculateTime() {
-                    const fromSec = parseHMS(document.getElementById('tm-from-time')?.value);
-                    const toSec = parseHMS(document.getElementById('tm-to-time')?.value);
-                    const overnight = Boolean(document.getElementById('tm-overnight')?.checked);
-                    const fmt12 = (document.getElementById('tm-clock-fmt')?.value || '12') === '12';
+                          function recalculateTime() {
+                            const fromSec = parseHMS(document.getElementById('tm-from-time')?.value);
+                            const toSec = parseHMS(document.getElementById('tm-to-time')?.value);
+                            const overnight = Boolean(document.getElementById('tm-overnight')?.checked);
+                            const fmt12 = (document.getElementById('tm-clock-fmt')?.value || '12') === '12';
 
-                    let diff = toSec - fromSec;
-                    if (diff < 0 || overnight) diff += 86400;
-                    diff %= 86400;
+                            let diff = toSec - fromSec;
+                            if (diff < 0 || overnight) diff += 86400;
+                            diff %= 86400;
 
-                    const hrs = Math.floor(diff / 3600);
-                    const mins = Math.floor((diff % 3600) / 60);
-                    const secs = diff % 60;
+                            const hrs = Math.floor(diff / 3600);
+                            const mins = Math.floor((diff % 3600) / 60);
+                            const secs = diff % 60;
 
-                    document.getElementById('tm-elapsed').textContent = `${hrs}h ${pad2(mins)}m ${pad2(secs)}s`;
-                    document.getElementById('tm-dec-hrs').textContent = `${(diff / 3600).toFixed(2)} hrs`;
-                    document.getElementById('tm-window').textContent = `${fmtSecClock(fromSec, fmt12)} → ${fmtSecClock(toSec, fmt12)}`;
-                  }
+                            document.getElementById('tm-elapsed').textContent = `${hrs}h ${pad2(mins)}m ${pad2(secs)}s`;
+                            document.getElementById('tm-dec-hrs').textContent = `${(diff / 3600).toFixed(2)} hrs`;
+                            document.getElementById('tm-window').textContent = `${fmtSecClock(fromSec, fmt12)} → ${fmtSecClock(toSec, fmt12)}`;
+                          }
 
-                  function renderWatchHands() {
-                    const h12 = Math.min(12, Math.max(1, Number(document.getElementById('wm-hour').value) || 12));
-                    const min = Math.min(59, Math.max(0, Number(document.getElementById('wm-min').value) || 0));
-                    document.getElementById('wh-hour').style.transform = `rotate(${((h12 % 12) + min / 60) * 30}deg)`;
-                    document.getElementById('wh-min').style.transform = `rotate(${min * 6}deg)`;
-                    document.getElementById('wh-sec').style.transform = 'rotate(0deg)';
-                  }
+                          function renderWatchHands() {
+                            const h12 = Math.min(12, Math.max(1, Number(document.getElementById('wm-hour').value) || 12));
+                            const min = Math.min(59, Math.max(0, Number(document.getElementById('wm-min').value) || 0));
+                            document.getElementById('wh-hour').style.transform = `rotate(${((h12 % 12) + min / 60) * 30}deg)`;
+                            document.getElementById('wh-min').style.transform = `rotate(${min * 6}deg)`;
+                            document.getElementById('wh-sec').style.transform = 'rotate(0deg)';
+                          }
 
-                  function openWatch(targetId) {
-                    activeWatchTarget = targetId;
-                    const parts = (document.getElementById(targetId)?.value || '09:00:00').split(':').map(Number);
-                    const hh24 = parts[0] || 0;
-                    document.getElementById('wm-ampm').value = hh24 >= 12 ? 'PM' : 'AM';
-                    document.getElementById('wm-hour').value = hh24 % 12 || 12;
-                    document.getElementById('wm-min').value = parts[1] || 0;
-                    renderWatchHands();
-                    document.getElementById('watch-modal').classList.add('is-open');
-                  }
+                          function openWatch(targetId) {
+                            activeWatchTarget = targetId;
+                            const parts = (document.getElementById(targetId)?.value || '09:00:00').split(':').map(Number);
+                            const hh24 = parts[0] || 0;
+                            document.getElementById('wm-ampm').value = hh24 >= 12 ? 'PM' : 'AM';
+                            document.getElementById('wm-hour').value = hh24 % 12 || 12;
+                            document.getElementById('wm-min').value = parts[1] || 0;
+                            renderWatchHands();
+                            document.getElementById('watch-modal').classList.add('is-open');
+                          }
 
-                  window.addEventListener('DOMContentLoaded', () => {
-                    ['ag-dob', 'ag-target', 'ag-fra-mode'].forEach((id) => {
-                      document.getElementById(id)?.addEventListener('input', recalculateAge);
-                      document.getElementById(id)?.addEventListener('change', recalculateAge);
-                    });
+                          window.addEventListener('DOMContentLoaded', () => {
+                            ['ag-dob', 'ag-target', 'ag-fra-mode'].forEach((id) => {
+                              document.getElementById(id)?.addEventListener('input', recalculateAge);
+                              document.getElementById(id)?.addEventListener('change', recalculateAge);
+                            });
 
-                    document.querySelectorAll('[data-dob]').forEach((chip) => {
-                      chip.addEventListener('click', () => {
-                        document.querySelectorAll('[data-dob]').forEach((c) => c.classList.remove('is-active'));
-                        chip.classList.add('is-active');
-                        document.getElementById('ag-dob').value = chip.dataset.dob || '1995-06-15';
-                        recalculateAge();
-                      });
-                    });
+                            document.querySelectorAll('[data-dob]').forEach((chip) => {
+                              chip.addEventListener('click', () => {
+                                document.querySelectorAll('[data-dob]').forEach((c) => c.classList.remove('is-active'));
+                                chip.classList.add('is-active');
+                                document.getElementById('ag-dob').value = chip.dataset.dob || '1995-06-15';
+                                recalculateAge();
+                              });
+                            });
 
-                    document.getElementById('ag-today')?.addEventListener('click', () => {
-                      const now = new Date();
-                      document.getElementById('ag-target').value = `${now.getFullYear()}-${pad2(now.getMonth() + 1)}-${pad2(now.getDate())}`;
-                      recalculateAge();
-                    });
+                            document.getElementById('ag-today')?.addEventListener('click', () => {
+                              const now = new Date();
+                              document.getElementById('ag-target').value = `${now.getFullYear()}-${pad2(now.getMonth() + 1)}-${pad2(now.getDate())}`;
+                              recalculateAge();
+                            });
 
-                    document.getElementById('ag-reset')?.addEventListener('click', () => {
-                      document.getElementById('ag-dob').value = '1995-06-15';
-                      document.getElementById('ag-target').value = '2026-12-27';
-                      document.getElementById('ag-fra-mode').value = 'ssa';
-                      recalculateAge();
-                    });
+                            document.getElementById('ag-reset')?.addEventListener('click', () => {
+                              document.getElementById('ag-dob').value = '1995-06-15';
+                              document.getElementById('ag-target').value = '2026-12-27';
+                              document.getElementById('ag-fra-mode').value = 'ssa';
+                              recalculateAge();
+                            });
 
-                    document.getElementById('ag-save')?.addEventListener('click', () => {
-                      const entry = `Age: ${document.getElementById('ag-out').textContent} | DOB ${isoToUS(document.getElementById('ag-dob').value)}`;
-                      try {
-                        const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
-                        list.unshift(entry);
-                        localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
-                      } catch (e) {}
-                      const btn = document.getElementById('ag-save');
-                      const prev = btn.textContent;
-                      btn.textContent = 'Saved!';
-                      setTimeout(() => { btn.textContent = prev; }, 1200);
-                    });
+                            document.getElementById('ag-save')?.addEventListener('click', () => {
+                              const entry = `Age: ${document.getElementById('ag-out').textContent} | DOB ${isoToUS(document.getElementById('ag-dob').value)}`;
+                              try {
+                                const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
+                                list.unshift(entry);
+                                localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
+                              } catch (e) {}
+                              const btn = document.getElementById('ag-save');
+                              const prev = btn.textContent;
+                              btn.textContent = 'Saved!';
+                              setTimeout(() => { btn.textContent = prev; }, 1200);
+                            });
 
-                    document.getElementById('ag-copy')?.addEventListener('click', () => {
-                      const text = `${document.getElementById('ag-out').textContent} | Time Δ: ${document.getElementById('tm-elapsed').textContent}`;
-                      if (!navigator.clipboard) return;
-                      navigator.clipboard.writeText(text).then(() => {
-                        const btn = document.getElementById('ag-copy');
-                        const prev = btn.textContent;
-                        btn.textContent = 'Copied!';
-                        setTimeout(() => { btn.textContent = prev; }, 1200);
-                      }).catch(() => {});
-                    });
+                            document.getElementById('ag-copy')?.addEventListener('click', () => {
+                              const text = `${document.getElementById('ag-out').textContent} | Time Δ: ${document.getElementById('tm-elapsed').textContent}`;
+                              if (!navigator.clipboard) return;
+                              navigator.clipboard.writeText(text).then(() => {
+                                const btn = document.getElementById('ag-copy');
+                                const prev = btn.textContent;
+                                btn.textContent = 'Copied!';
+                                setTimeout(() => { btn.textContent = prev; }, 1200);
+                              }).catch(() => {});
+                            });
 
-                    ['tm-from-time', 'tm-to-time', 'tm-overnight', 'tm-clock-fmt'].forEach((id) => {
-                      document.getElementById(id)?.addEventListener('input', recalculateTime);
-                      document.getElementById(id)?.addEventListener('change', recalculateTime);
-                    });
+                            ['tm-from-time', 'tm-to-time', 'tm-overnight', 'tm-clock-fmt'].forEach((id) => {
+                              document.getElementById(id)?.addEventListener('input', recalculateTime);
+                              document.getElementById(id)?.addEventListener('change', recalculateTime);
+                            });
 
-                    document.querySelectorAll('[data-watch]').forEach((btn) => {
-                      btn.addEventListener('click', () => openWatch(btn.dataset.watch));
-                    });
+                            document.querySelectorAll('[data-watch]').forEach((btn) => {
+                              btn.addEventListener('click', () => openWatch(btn.dataset.watch));
+                            });
 
-                    ['wm-hour', 'wm-min', 'wm-ampm'].forEach((id) => {
-                      document.getElementById(id)?.addEventListener('input', renderWatchHands);
-                      document.getElementById(id)?.addEventListener('change', renderWatchHands);
-                    });
+                            ['wm-hour', 'wm-min', 'wm-ampm'].forEach((id) => {
+                              document.getElementById(id)?.addEventListener('input', renderWatchHands);
+                              document.getElementById(id)?.addEventListener('change', renderWatchHands);
+                            });
 
-                    document.getElementById('watch-close')?.addEventListener('click', () => {
-                      document.getElementById('watch-modal').classList.remove('is-open');
-                    });
+                            document.getElementById('watch-close')?.addEventListener('click', () => {
+                              document.getElementById('watch-modal').classList.remove('is-open');
+                            });
 
-                    document.getElementById('watch-apply')?.addEventListener('click', () => {
-                      if (!activeWatchTarget) return;
-                      const h12 = Math.min(12, Math.max(1, Number(document.getElementById('wm-hour').value) || 12));
-                      const ampm = document.getElementById('wm-ampm').value;
-                      const hh24 = ampm === 'PM' ? (h12 === 12 ? 12 : h12 + 12) : (h12 === 12 ? 0 : h12);
-                      const mm = Math.min(59, Math.max(0, Number(document.getElementById('wm-min').value) || 0));
-                      document.getElementById(activeWatchTarget).value = `${pad2(hh24)}:${pad2(mm)}:00`;
-                      document.getElementById('watch-modal').classList.remove('is-open');
-                      recalculateTime();
-                    });
+                            document.getElementById('watch-apply')?.addEventListener('click', () => {
+                              if (!activeWatchTarget) return;
+                              const h12 = Math.min(12, Math.max(1, Number(document.getElementById('wm-hour').value) || 12));
+                              const ampm = document.getElementById('wm-ampm').value;
+                              const hh24 = ampm === 'PM' ? (h12 === 12 ? 12 : h12 + 12) : (h12 === 12 ? 0 : h12);
+                              const mm = Math.min(59, Math.max(0, Number(document.getElementById('wm-min').value) || 0));
+                              document.getElementById(activeWatchTarget).value = `${pad2(hh24)}:${pad2(mm)}:00`;
+                              document.getElementById('watch-modal').classList.remove('is-open');
+                              recalculateTime();
+                            });
 
-                    document.getElementById('tm-now')?.addEventListener('click', () => {
-                      const now = new Date();
-                      document.getElementById('tm-from-time').value = `${pad2(now.getHours())}:${pad2(now.getMinutes())}:${pad2(now.getSeconds())}`;
-                      recalculateTime();
-                    });
+                            document.getElementById('tm-now')?.addEventListener('click', () => {
+                              const now = new Date();
+                              document.getElementById('tm-from-time').value = `${pad2(now.getHours())}:${pad2(now.getMinutes())}:${pad2(now.getSeconds())}`;
+                              recalculateTime();
+                            });
 
-                    document.querySelectorAll('[data-shift]').forEach((btn) => {
-                      btn.addEventListener('click', () => {
-                        const fromSec = parseHMS(document.getElementById('tm-from-time')?.value);
-                        const toSec = (fromSec + Number(btn.dataset.shift || 0) * 3600) % 86400;
-                        document.getElementById('tm-to-time').value = `${pad2(Math.floor(toSec / 3600))}:${pad2(Math.floor((toSec % 3600) / 60))}:${pad2(toSec % 60)}`;
-                        recalculateTime();
-                      });
-                    });
+                            document.querySelectorAll('[data-shift]').forEach((btn) => {
+                              btn.addEventListener('click', () => {
+                                const fromSec = parseHMS(document.getElementById('tm-from-time')?.value);
+                                const toSec = (fromSec + Number(btn.dataset.shift || 0) * 3600) % 86400;
+                                document.getElementById('tm-to-time').value = `${pad2(Math.floor(toSec / 3600))}:${pad2(Math.floor((toSec % 3600) / 60))}:${pad2(toSec % 60)}`;
+                                recalculateTime();
+                              });
+                            });
 
-                    recalculateAge();
-                    recalculateTime();
-                  });
-                })();
+                            recalculateAge();
+                            recalculateTime();
+                          });
+                        })();
     </script>
 
     <footer class="ilc-footer" aria-label="Site footer">

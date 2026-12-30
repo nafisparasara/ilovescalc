@@ -1,13 +1,16 @@
 <!DOCTYPE html>
-<html data-site-root="../" lang="en">
+<html data-site-root="../" lang="en-US">
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
-    <title>Simple Interest &amp; Treasury Note Calculator – Free Online Calc | iLovesCalc</title>
-    <meta content="Compute non-compounding simple interest for short-term notes, bridge loans, and US Treasury bills with day-count conventions, comparison chart, and FAQs." name="description" />
-    <meta content="index,follow,max-image-preview:large" name="robots" />
+    <title>Simple Interest Calculator &amp; T-Bill Calc (I = Prt) | iLovesCalc</title>
+    <meta content="Free online simple interest calculator and US Treasury note calc (I = Prt) with Actual/365, Actual/360, 30/360 day counts, compound comparison chart, and FAQs." name="description" />
+    <meta content="simple interest calculator, simple interest calc, I = Prt calculator, treasury bill calculator, T-bill yield calc, actual 365 actual 360 calculator, 30 360 day count calculator, simple vs compound interest calculator, USD interest calculator" name="keywords" />
+    <meta content="index,follow,max-image-preview:large,max-snippet:-1" name="robots" />
     <meta content="#2457d6" name="theme-color" />
     <link href="https://ilovescalc.com/calculators/simple-interest-calculator" rel="canonical" />
+    <link href="https://ilovescalc.com/calculators/simple-interest-calculator" hreflang="en-US" rel="alternate" />
+    <link href="https://ilovescalc.com/calculators/simple-interest-calculator" hreflang="x-default" rel="alternate" />
     <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
     <link href="../assets/css/style.css" rel="stylesheet" />
     <link href="../assets/css/common.css" rel="stylesheet" />
@@ -15,10 +18,13 @@
 
     <meta content="iLovesCalc" property="og:site_name" />
     <meta content="website" property="og:type" />
-    <meta content="Simple Interest &amp; Treasury Note Calculator" property="og:title" />
-    <meta content="Compute non-compounding simple interest for short-term notes, bridge loans, and Treasury bills." property="og:description" />
+    <meta content="Simple Interest Calculator &amp; T-Bill Calc (I = Prt) | iLovesCalc" property="og:title" />
+    <meta content="Compute non-compounding simple interest for short-term notes, bridge loans, and US Treasury bills with interactive chart." property="og:description" />
     <meta content="https://ilovescalc.com/calculators/simple-interest-calculator" property="og:url" />
+    <meta content="en_US" property="og:locale" />
     <meta content="summary_large_image" name="twitter:card" />
+    <meta content="Simple Interest Calculator &amp; T-Bill Calc" name="twitter:title" />
+    <meta content="Free simple interest calc with Actual/365, Actual/360, 30/360 conventions, and compound comparison." name="twitter:description" />
 
     <script type="application/ld+json">
         {
@@ -26,12 +32,20 @@
           "@graph": [
             {
               "@type": "WebApplication",
-              "name": "Simple Interest & Treasury Note Calculator",
+              "name": "Simple Interest Calculator & Treasury Note Calc (I = Prt)",
+              "alternateName": ["Simple Interest Calc", "T-Bill Calculator", "I = Prt Calculator"],
               "applicationCategory": "FinanceApplication",
               "operatingSystem": "Any",
               "inLanguage": "en-US",
               "url": "https://ilovescalc.com/calculators/simple-interest-calculator",
               "description": "Free US simple interest and Treasury note calculator with Actual/365, Actual/360, 30/360 conventions, compound comparison, and interactive chart.",
+              "featureList": [
+                "Simple interest formula calculator (I = P × r × t)",
+                "Actual/365, Actual/360, and 30/360 day-count conventions",
+                "Interactive simple vs. annual compound maturity chart",
+                "One-click US note & T-bill presets",
+                "Local history save & copy summary"
+              ],
               "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
             },
             {
@@ -75,6 +89,14 @@
                   "acceptedAnswer": {
                     "@type": "Answer",
                     "text": "Zero rate or zero time yields zero interest (maturity equals principal); extremely large inputs can overflow standard IEEE-754 floating-point display limits."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do you calculate simple interest using I = Prt?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Multiply principal (P) by annual interest rate in decimal form (r) and time in years (t), adjusting for your day-count basis."
                   }
                 }
               ]
@@ -527,7 +549,7 @@
                 </span>
             </a>
             <div class="header-search">
-                <input aria-label="Search calculators" id="site-search" placeholder="Search calculators (e.g., Mortgage, BMI, APR)…" type="search" />
+                <input aria-label="Search calculators" id="site-search" placeholder="Search calculators (e.g., Simple Interest, Mortgage, BMI)…" type="search" />
                 <div class="search-results" hidden="" id="site-search-results" role="listbox"></div>
             </div>
             <div class="header-actions">
@@ -562,8 +584,8 @@
                 <a href="../categories/finance">Finance</a> <span aria-hidden="true">/</span>
                 <span aria-current="page">Simple Interest Calculator</span>
             </nav>
-            <h1>Simple Interest &amp; Treasury Note Calculator</h1>
-            <p>Calculate flat simple interest for short-term notes, bridge loans, and US Treasury bills—with day-count options and a simple vs. compound chart.</p>
+            <h1>Simple Interest &amp; Treasury Note Calculator (I = Prt)</h1>
+            <p>Instant USD simple interest calc for short-term notes, bridge loans, and US Treasury bills—with Actual/365, Actual/360, and 30/360 day counts plus a compound chart.</p>
         </section>
 
         <div class="sc-layout">
@@ -641,7 +663,7 @@
 
                 <section class="si-chart-card" aria-label="Principal vs maturity growth graph">
                     <div class="si-chart-head">
-                        <h2>Simple vs. Compound Maturity</h2>
+                        <h2>Simple vs. Compound Maturity Chart</h2>
                         <span id="si-chart-sub" class="si-chart-sub">Hover to inspect values</span>
                     </div>
                     <div class="si-canvas-wrap">
@@ -656,8 +678,8 @@
                 </section>
 
                 <section class="content-panel si-panel-gap">
-                    <h2>Simple Interest Formula &amp; Day Counts</h2>
-                    <p>Simple interest is calculated strictly on your starting principal—not on previously earned interest. Day-count rules change how fractional years are priced.</p>
+                    <h2>Simple Interest Formula (I = Prt) &amp; Day Counts</h2>
+                    <p>Simple interest is calculated strictly on your starting principal—not on previously earned interest. Day-count rules change how fractional years are priced in US notes and T-bills.</p>
                     <div class="si-formula-box">I = P × r × t &nbsp;|&nbsp; Maturity = P + I &nbsp;|&nbsp; Day-Count Factor = (t × 365) ÷ Basis</div>
 
                     <div class="si-table-wrap">
@@ -691,7 +713,7 @@
                 </section>
 
                 <section class="content-panel si-panel-gap">
-                    <h2>Common Examples</h2>
+                    <h2>Common Simple Interest &amp; T-Bill Examples</h2>
                     <div class="si-grid-2">
                         <div class="si-card">
                             <strong>$20,000 Note at 5.0% for 3 Years</strong>
@@ -705,7 +727,7 @@
                 </section>
 
                 <section class="content-panel" aria-labelledby="si-faq-heading">
-                    <h2 id="si-faq-heading">Frequently Asked Questions</h2>
+                    <h2 id="si-faq-heading">Frequently Asked Questions About Simple Interest</h2>
                     <div class="si-faq-item">
                         <h3>How is simple interest different from compound interest?</h3>
                         <p>Simple interest only builds on your original principal. Compound interest rolls earned interest back into the balance so future periods earn interest on interest.</p>
@@ -721,6 +743,10 @@
                     <div class="si-faq-item">
                         <h3>What happens if the rate or term is 0?</h3>
                         <p>If either is <code>0</code>, interest is <code>$0</code> and your maturity value equals your starting principal.</p>
+                    </div>
+                    <div class="si-faq-item">
+                        <h3>How do I calculate simple interest using I = Prt?</h3>
+                        <p>Multiply principal (<code>P</code>) by annual rate in decimal (<code>r</code>) and term in years (<code>t</code>), then adjust for your chosen day-count basis.</p>
                     </div>
                 </section>
             </div>
@@ -755,217 +781,217 @@
     <script src="../assets/js/calculators-data.js"></script>
     <script src="../assets/js/app.js"></script>
     <script>
-                        window.PAGE_TYPE = 'calculator';
-                        window.ACTIVE_CATEGORY = 'Finance';
+                                window.PAGE_TYPE = 'calculator';
+                                window.ACTIVE_CATEGORY = 'Finance';
 
-                        (function () {
-                          const DEFAULTS = { p: 20000, r: 5.0, t: 3, basis: '365' };
-                          let chartMeta = null;
-                          let hoverIdx = null;
+                                (function () {
+                                  const DEFAULTS = { p: 20000, r: 5.0, t: 3, basis: '365' };
+                                  let chartMeta = null;
+                                  let hoverIdx = null;
 
-                          const fmtUSD = (n) => new Intl.NumberFormat('en-US', {
-                            style: 'currency', currency: 'USD', maximumFractionDigits: 0
-                          }).format(Math.max(0, Number.isFinite(n) ? n : 0));
+                                  const fmtUSD = (n) => new Intl.NumberFormat('en-US', {
+                                    style: 'currency', currency: 'USD', maximumFractionDigits: 0
+                                  }).format(Math.max(0, Number.isFinite(n) ? n : 0));
 
-                          const fmtCompact = (n) => {
-                            const v = Math.max(0, Number(n) || 0);
-                            if (v >= 1000000) return `$${(v / 1000000).toFixed(1)}M`;
-                            if (v >= 1000) return `$${Math.round(v / 1000)}k`;
-                            return `$${Math.round(v)}`;
-                          };
+                                  const fmtCompact = (n) => {
+                                    const v = Math.max(0, Number(n) || 0);
+                                    if (v >= 1000000) return `$${(v / 1000000).toFixed(1)}M`;
+                                    if (v >= 1000) return `$${Math.round(v / 1000)}k`;
+                                    return `$${Math.round(v)}`;
+                                  };
 
-                          function drawChart(labels, principalArr, simpleArr, compArr) {
-                            const canvas = document.getElementById('si-chart');
-                            if (!canvas) return;
-                            const ctx = canvas.getContext('2d');
-                            const rect = canvas.getBoundingClientRect();
-                            const dpr = window.devicePixelRatio || 1;
-                            canvas.width = Math.max(1, Math.floor(rect.width * dpr));
-                            canvas.height = Math.max(1, Math.floor(rect.height * dpr));
-                            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+                                  function drawChart(labels, principalArr, simpleArr, compArr) {
+                                    const canvas = document.getElementById('si-chart');
+                                    if (!canvas) return;
+                                    const ctx = canvas.getContext('2d');
+                                    const rect = canvas.getBoundingClientRect();
+                                    const dpr = window.devicePixelRatio || 1;
+                                    canvas.width = Math.max(1, Math.floor(rect.width * dpr));
+                                    canvas.height = Math.max(1, Math.floor(rect.height * dpr));
+                                    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-                            const w = rect.width, h = rect.height;
-                            ctx.clearRect(0, 0, w, h);
+                                    const w = rect.width, h = rect.height;
+                                    ctx.clearRect(0, 0, w, h);
 
-                            const maxLen = Math.max(labels.length, 2);
-                            const rawMax = Math.max(...compArr, ...simpleArr, ...principalArr, 100);
-                            const niceMax = Math.ceil(rawMax / 1000) * 1000 || rawMax;
-                            const padL = 62, padR = 18, padT = 16, padB = 32;
-                            const plotW = Math.max(40, w - padL - padR);
-                            const plotH = Math.max(40, h - padT - padB);
+                                    const maxLen = Math.max(labels.length, 2);
+                                    const rawMax = Math.max(...compArr, ...simpleArr, ...principalArr, 100);
+                                    const niceMax = Math.ceil(rawMax / 1000) * 1000 || rawMax;
+                                    const padL = 62, padR = 18, padT = 16, padB = 32;
+                                    const plotW = Math.max(40, w - padL - padR);
+                                    const plotH = Math.max(40, h - padT - padB);
 
-                            ctx.font = '600 11px Inter, system-ui, sans-serif';
-                            ctx.textAlign = 'right';
-                            ctx.textBaseline = 'middle';
-                            for (let i = 0; i <= 4; i += 1) {
-                              const y = padT + (plotH * i) / 4;
-                              ctx.strokeStyle = 'rgba(148,163,184,0.22)';
-                              ctx.beginPath(); ctx.moveTo(padL, y); ctx.lineTo(w - padR, y); ctx.stroke();
-                              ctx.fillStyle = '#64748b';
-                              ctx.fillText(fmtCompact(niceMax * (1 - i / 4)), padL - 10, y);
-                            }
+                                    ctx.font = '600 11px Inter, system-ui, sans-serif';
+                                    ctx.textAlign = 'right';
+                                    ctx.textBaseline = 'middle';
+                                    for (let i = 0; i <= 4; i += 1) {
+                                      const y = padT + (plotH * i) / 4;
+                                      ctx.strokeStyle = 'rgba(148,163,184,0.22)';
+                                      ctx.beginPath(); ctx.moveTo(padL, y); ctx.lineTo(w - padR, y); ctx.stroke();
+                                      ctx.fillStyle = '#64748b';
+                                      ctx.fillText(fmtCompact(niceMax * (1 - i / 4)), padL - 10, y);
+                                    }
 
-                            ctx.textAlign = 'center';
-                            ctx.textBaseline = 'top';
-                            for (let i = 0; i < maxLen; i += 1) {
-                              const x = padL + (i / (maxLen - 1)) * plotW;
-                              ctx.fillStyle = '#64748b';
-                              ctx.fillText(labels[i] || '', x, padT + plotH + 8);
-                            }
+                                    ctx.textAlign = 'center';
+                                    ctx.textBaseline = 'top';
+                                    for (let i = 0; i < maxLen; i += 1) {
+                                      const x = padL + (i / (maxLen - 1)) * plotW;
+                                      ctx.fillStyle = '#64748b';
+                                      ctx.fillText(labels[i] || '', x, padT + plotH + 8);
+                                    }
 
-                            const toX = (i) => padL + (i / (maxLen - 1)) * plotW;
-                            const toY = (v) => padT + (1 - Math.min(v, niceMax) / niceMax) * plotH;
+                                    const toX = (i) => padL + (i / (maxLen - 1)) * plotW;
+                                    const toY = (v) => padT + (1 - Math.min(v, niceMax) / niceMax) * plotH;
 
-                            const strokeSeries = (arr, color, dash) => {
-                              ctx.save();
-                              ctx.strokeStyle = color;
-                              ctx.lineWidth = 2.4;
-                              if (dash) ctx.setLineDash(dash);
-                              ctx.beginPath();
-                              arr.forEach((v, i) => {
-                                const x = toX(i), y = toY(v);
-                                if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
-                              });
-                              ctx.stroke();
-                              ctx.restore();
-                            };
+                                    const strokeSeries = (arr, color, dash) => {
+                                      ctx.save();
+                                      ctx.strokeStyle = color;
+                                      ctx.lineWidth = 2.4;
+                                      if (dash) ctx.setLineDash(dash);
+                                      ctx.beginPath();
+                                      arr.forEach((v, i) => {
+                                        const x = toX(i), y = toY(v);
+                                        if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+                                      });
+                                      ctx.stroke();
+                                      ctx.restore();
+                                    };
 
-                            strokeSeries(principalArr, '#94a3b8', [5, 4]);
-                            strokeSeries(simpleArr, '#2457d6', null);
-                            strokeSeries(compArr, '#16a34a', null);
+                                    strokeSeries(principalArr, '#94a3b8', [5, 4]);
+                                    strokeSeries(simpleArr, '#2457d6', null);
+                                    strokeSeries(compArr, '#16a34a', null);
 
-                            if (hoverIdx !== null) {
-                              const hx = toX(hoverIdx);
-                              ctx.strokeStyle = 'rgba(15,23,42,0.35)';
-                              ctx.beginPath(); ctx.moveTo(hx, padT); ctx.lineTo(hx, padT + plotH); ctx.stroke();
-                            }
+                                    if (hoverIdx !== null) {
+                                      const hx = toX(hoverIdx);
+                                      ctx.strokeStyle = 'rgba(15,23,42,0.35)';
+                                      ctx.beginPath(); ctx.moveTo(hx, padT); ctx.lineTo(hx, padT + plotH); ctx.stroke();
+                                    }
 
-                            chartMeta = { labels, principalArr, simpleArr, compArr, padL, plotW, maxLen };
-                          }
+                                    chartMeta = { labels, principalArr, simpleArr, compArr, padL, plotW, maxLen };
+                                  }
 
-                          function bindHover() {
-                            const canvas = document.getElementById('si-chart');
-                            const tip = document.getElementById('si-tooltip');
-                            if (!canvas || !tip) return;
-                            canvas.addEventListener('mousemove', (e) => {
-                              if (!chartMeta) return;
-                              const rect = canvas.getBoundingClientRect();
-                              const mx = e.clientX - rect.left;
-                              const { labels, principalArr, simpleArr, compArr, padL, plotW, maxLen } = chartMeta;
-                              if (mx < padL || mx > padL + plotW) {
-                                hoverIdx = null; tip.style.display = 'none';
-                                drawChart(labels, principalArr, simpleArr, compArr);
-                                return;
-                              }
-                              const idx = Math.max(0, Math.min(maxLen - 1, Math.round(((mx - padL) / plotW) * (maxLen - 1))));
-                              hoverIdx = idx;
-                              tip.innerHTML = `<strong>${labels[idx]}</strong><br><span style="color:#93c5fd">Simple:</span> ${fmtUSD(simpleArr[idx])}<br><span style="color:#86efac">Compound:</span> ${fmtUSD(compArr[idx])}<br><span style="color:#cbd5e1">Principal:</span> ${fmtUSD(principalArr[idx])}`;
-                              tip.style.display = 'block';
-                              tip.style.left = `${Math.min(rect.width - 154, Math.max(8, mx + 12))}px`;
-                              tip.style.top = '12px';
-                              drawChart(labels, principalArr, simpleArr, compArr);
-                            });
-                            canvas.addEventListener('mouseleave', () => {
-                              hoverIdx = null; tip.style.display = 'none';
-                              if (chartMeta) drawChart(chartMeta.labels, chartMeta.principalArr, chartMeta.simpleArr, chartMeta.compArr);
-                            });
-                          }
+                                  function bindHover() {
+                                    const canvas = document.getElementById('si-chart');
+                                    const tip = document.getElementById('si-tooltip');
+                                    if (!canvas || !tip) return;
+                                    canvas.addEventListener('mousemove', (e) => {
+                                      if (!chartMeta) return;
+                                      const rect = canvas.getBoundingClientRect();
+                                      const mx = e.clientX - rect.left;
+                                      const { labels, principalArr, simpleArr, compArr, padL, plotW, maxLen } = chartMeta;
+                                      if (mx < padL || mx > padL + plotW) {
+                                        hoverIdx = null; tip.style.display = 'none';
+                                        drawChart(labels, principalArr, simpleArr, compArr);
+                                        return;
+                                      }
+                                      const idx = Math.max(0, Math.min(maxLen - 1, Math.round(((mx - padL) / plotW) * (maxLen - 1))));
+                                      hoverIdx = idx;
+                                      tip.innerHTML = `<strong>${labels[idx]}</strong><br><span style="color:#93c5fd">Simple:</span> ${fmtUSD(simpleArr[idx])}<br><span style="color:#86efac">Compound:</span> ${fmtUSD(compArr[idx])}<br><span style="color:#cbd5e1">Principal:</span> ${fmtUSD(principalArr[idx])}`;
+                                      tip.style.display = 'block';
+                                      tip.style.left = `${Math.min(rect.width - 154, Math.max(8, mx + 12))}px`;
+                                      tip.style.top = '12px';
+                                      drawChart(labels, principalArr, simpleArr, compArr);
+                                    });
+                                    canvas.addEventListener('mouseleave', () => {
+                                      hoverIdx = null; tip.style.display = 'none';
+                                      if (chartMeta) drawChart(chartMeta.labels, chartMeta.principalArr, chartMeta.simpleArr, chartMeta.compArr);
+                                    });
+                                  }
 
-                          function recalculate() {
-                            const p = Math.max(0, parseFloat(document.getElementById('si-p')?.value) || 0);
-                            const rPct = Math.max(0, parseFloat(document.getElementById('si-r')?.value) || 0);
-                            const t = Math.max(0, parseFloat(document.getElementById('si-t')?.value) || 0);
-                            const basis = document.getElementById('si-basis')?.value || '365';
+                                  function recalculate() {
+                                    const p = Math.max(0, parseFloat(document.getElementById('si-p')?.value) || 0);
+                                    const rPct = Math.max(0, parseFloat(document.getElementById('si-r')?.value) || 0);
+                                    const t = Math.max(0, parseFloat(document.getElementById('si-t')?.value) || 0);
+                                    const basis = document.getElementById('si-basis')?.value || '365';
 
-                            const r = rPct / 100;
-                            const days = t * 365;
-                            const effectiveT = basis === '360' ? days / 360 : t;
-                            const interest = p * r * effectiveT;
-                            const maturity = p + interest;
-                            const compMaturity = p * Math.pow(1 + r, t);
-                            const compDiff = compMaturity - maturity;
-                            const effRate = p > 0 && t > 0 ? (interest / p / t) * 100 : 0;
+                                    const r = rPct / 100;
+                                    const days = t * 365;
+                                    const effectiveT = basis === '360' ? days / 360 : t;
+                                    const interest = p * r * effectiveT;
+                                    const maturity = p + interest;
+                                    const compMaturity = p * Math.pow(1 + r, t);
+                                    const compDiff = compMaturity - maturity;
+                                    const effRate = p > 0 && t > 0 ? (interest / p / t) * 100 : 0;
 
-                            document.getElementById('si-maturity').textContent = fmtUSD(maturity);
-                            document.getElementById('si-interest').textContent = fmtUSD(interest);
-                            document.getElementById('si-apy').textContent = `${effRate.toFixed(2)}%`;
-                            document.getElementById('si-comp-diff').textContent = `${compDiff >= 0 ? '+' : ''}${fmtUSD(compDiff)}`;
-                            document.getElementById('si-days').textContent = `${Math.round(days).toLocaleString('en-US')} d`;
+                                    document.getElementById('si-maturity').textContent = fmtUSD(maturity);
+                                    document.getElementById('si-interest').textContent = fmtUSD(interest);
+                                    document.getElementById('si-apy').textContent = `${effRate.toFixed(2)}%`;
+                                    document.getElementById('si-comp-diff').textContent = `${compDiff >= 0 ? '+' : ''}${fmtUSD(compDiff)}`;
+                                    document.getElementById('si-days').textContent = `${Math.round(days).toLocaleString('en-US')} d`;
 
-                            const steps = 6;
-                            const labels = [], pArr = [], sArr = [], cArr = [];
-                            for (let i = 0; i <= steps; i += 1) {
-                              const frac = i / steps;
-                              const ti = t * frac;
-                              const ei = basis === '360' ? (ti * 365) / 360 : ti;
-                              labels.push(`${ti.toFixed(ti % 1 === 0 ? 0 : 1)}y`);
-                              pArr.push(p);
-                              sArr.push(p + p * r * ei);
-                              cArr.push(p * Math.pow(1 + r, ti));
-                            }
-                            drawChart(labels, pArr, sArr, cArr);
-                          }
+                                    const steps = 6;
+                                    const labels = [], pArr = [], sArr = [], cArr = [];
+                                    for (let i = 0; i <= steps; i += 1) {
+                                      const frac = i / steps;
+                                      const ti = t * frac;
+                                      const ei = basis === '360' ? (ti * 365) / 360 : ti;
+                                      labels.push(`${ti.toFixed(ti % 1 === 0 ? 0 : 1)}y`);
+                                      pArr.push(p);
+                                      sArr.push(p + p * r * ei);
+                                      cArr.push(p * Math.pow(1 + r, ti));
+                                    }
+                                    drawChart(labels, pArr, sArr, cArr);
+                                  }
 
-                          window.addEventListener('DOMContentLoaded', () => {
-                            bindHover();
-                            ['si-p', 'si-r', 'si-t', 'si-basis'].forEach((id) => {
-                              document.getElementById(id)?.addEventListener('input', recalculate);
-                              document.getElementById(id)?.addEventListener('change', recalculate);
-                            });
+                                  window.addEventListener('DOMContentLoaded', () => {
+                                    bindHover();
+                                    ['si-p', 'si-r', 'si-t', 'si-basis'].forEach((id) => {
+                                      document.getElementById(id)?.addEventListener('input', recalculate);
+                                      document.getElementById(id)?.addEventListener('change', recalculate);
+                                    });
 
-                            document.querySelectorAll('.si-preset-btn').forEach((btn) => {
-                              btn.addEventListener('click', () => {
-                                document.querySelectorAll('.si-preset-btn').forEach((b) => b.classList.remove('is-active'));
-                                btn.classList.add('is-active');
-                                document.getElementById('si-p').value = btn.dataset.p;
-                                document.getElementById('si-r').value = btn.dataset.r;
-                                document.getElementById('si-t').value = btn.dataset.t;
-                                document.getElementById('si-basis').value = btn.dataset.basis;
-                                recalculate();
-                              });
-                            });
+                                    document.querySelectorAll('.si-preset-btn').forEach((btn) => {
+                                      btn.addEventListener('click', () => {
+                                        document.querySelectorAll('.si-preset-btn').forEach((b) => b.classList.remove('is-active'));
+                                        btn.classList.add('is-active');
+                                        document.getElementById('si-p').value = btn.dataset.p;
+                                        document.getElementById('si-r').value = btn.dataset.r;
+                                        document.getElementById('si-t').value = btn.dataset.t;
+                                        document.getElementById('si-basis').value = btn.dataset.basis;
+                                        recalculate();
+                                      });
+                                    });
 
-                            document.getElementById('si-reset')?.addEventListener('click', () => {
-                              document.getElementById('si-p').value = DEFAULTS.p;
-                              document.getElementById('si-r').value = DEFAULTS.r;
-                              document.getElementById('si-t').value = DEFAULTS.t;
-                              document.getElementById('si-basis').value = DEFAULTS.basis;
-                              recalculate();
-                            });
+                                    document.getElementById('si-reset')?.addEventListener('click', () => {
+                                      document.getElementById('si-p').value = DEFAULTS.p;
+                                      document.getElementById('si-r').value = DEFAULTS.r;
+                                      document.getElementById('si-t').value = DEFAULTS.t;
+                                      document.getElementById('si-basis').value = DEFAULTS.basis;
+                                      recalculate();
+                                    });
 
-                            document.getElementById('si-save')?.addEventListener('click', () => {
-                              const entry = `Simple Int: ${document.getElementById('si-maturity').textContent} (I: ${document.getElementById('si-interest').textContent})`;
-                              try {
-                                const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
-                                list.unshift(entry);
-                                localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
-                              } catch (e) {}
-                              const btn = document.getElementById('si-save');
-                              const prev = btn.textContent;
-                              btn.textContent = 'Saved!';
-                              setTimeout(() => { btn.textContent = prev; }, 1200);
-                            });
+                                    document.getElementById('si-save')?.addEventListener('click', () => {
+                                      const entry = `Simple Int: ${document.getElementById('si-maturity').textContent} (I: ${document.getElementById('si-interest').textContent})`;
+                                      try {
+                                        const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
+                                        list.unshift(entry);
+                                        localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
+                                      } catch (e) {}
+                                      const btn = document.getElementById('si-save');
+                                      const prev = btn.textContent;
+                                      btn.textContent = 'Saved!';
+                                      setTimeout(() => { btn.textContent = prev; }, 1200);
+                                    });
 
-                            document.getElementById('si-copy')?.addEventListener('click', () => {
-                              const text = [
-                                `Maturity: ${document.getElementById('si-maturity').textContent}`,
-                                `Interest: ${document.getElementById('si-interest').textContent}`,
-                                `Yield: ${document.getElementById('si-apy').textContent}`,
-                                `Comp Diff: ${document.getElementById('si-comp-diff').textContent}`
-                              ].join(' | ');
-                              if (!navigator.clipboard) return;
-                              navigator.clipboard.writeText(text).then(() => {
-                                const btn = document.getElementById('si-copy');
-                                const prev = btn.textContent;
-                                btn.textContent = 'Copied!';
-                                setTimeout(() => { btn.textContent = prev; }, 1200);
-                              }).catch(() => {});
-                            });
+                                    document.getElementById('si-copy')?.addEventListener('click', () => {
+                                      const text = [
+                                        `Maturity: ${document.getElementById('si-maturity').textContent}`,
+                                        `Interest: ${document.getElementById('si-interest').textContent}`,
+                                        `Yield: ${document.getElementById('si-apy').textContent}`,
+                                        `Comp Diff: ${document.getElementById('si-comp-diff').textContent}`
+                                      ].join(' | ');
+                                      if (!navigator.clipboard) return;
+                                      navigator.clipboard.writeText(text).then(() => {
+                                        const btn = document.getElementById('si-copy');
+                                        const prev = btn.textContent;
+                                        btn.textContent = 'Copied!';
+                                        setTimeout(() => { btn.textContent = prev; }, 1200);
+                                      }).catch(() => {});
+                                    });
 
-                            window.addEventListener('resize', recalculate);
-                            recalculate();
-                          });
-                        })();
+                                    window.addEventListener('resize', recalculate);
+                                    recalculate();
+                                  });
+                                })();
     </script>
 
     <footer class="ilc-footer" aria-label="Site footer">

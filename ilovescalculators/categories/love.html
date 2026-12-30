@@ -3,11 +3,14 @@
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
-    <title>Love Calculators – Name Compatibility &amp; Percentage (Fun) | iLovesCalc</title>
-    <meta content="Lighthearted online love calculators for name compatibility and fun percentages. Private in your browser and strictly for entertainment." name="description" />
+    <title>Love Calc – Name Compatibility &amp; Love Percentage (Fun) | iLovesCalc</title>
+    <meta content="Free online love calculators on iLovesCalc: name compatibility test and love percentage calculator. Private in your browser and strictly for entertainment." name="description" />
+    <meta content="love calc, love calculator, love percentage calculator, name compatibility test, relationship calculator, ilovescalc love, ilovescal love" name="keywords" />
     <meta content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1" name="robots" />
     <meta content="#1d4ed8" name="theme-color" />
     <link href="https://ilovescalc.com/categories/love" rel="canonical" />
+    <link href="https://ilovescalc.com/categories/love" hreflang="en-US" rel="alternate" />
+    <link href="https://ilovescalc.com/categories/love" hreflang="x-default" rel="alternate" />
     <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
     <link href="../assets/css/style.css" rel="stylesheet" />
     <link href="../assets/css/common.css" rel="stylesheet" />
@@ -16,10 +19,12 @@
     <meta content="iLovesCalc" property="og:site_name" />
     <meta content="en_US" property="og:locale" />
     <meta content="website" property="og:type" />
-    <meta content="Love Calculators – Name Compatibility &amp; Percentage (Fun) | iLovesCalc" property="og:title" />
+    <meta content="Love Calc – Name Compatibility &amp; Love Percentage (Fun) | iLovesCalc" property="og:title" />
     <meta content="A small collection of lighthearted tools for relationship-themed calculations. Results are for entertainment only." property="og:description" />
     <meta content="https://ilovescalc.com/categories/love" property="og:url" />
     <meta content="summary_large_image" name="twitter:card" />
+    <meta content="Love Calc – Name Compatibility &amp; Love Percentage (Fun) | iLovesCalc" name="twitter:title" />
+    <meta content="Try fun name compatibility and love percentage calculators locally in your browser on iLovesCalc." name="twitter:description" />
 
     <script type="application/ld+json">
         {
@@ -27,7 +32,8 @@
           "@graph": [
             {
               "@type": "CollectionPage",
-              "name": "Love Calculators | iLovesCalc",
+              "name": "Love Calc – Name Compatibility & Love Percentage (Fun) | iLovesCalc",
+              "alternateName": ["Love Calculator", "iLovesCalc Love", "ilovescal love"],
               "inLanguage": "en-US",
               "url": "https://ilovescalc.com/categories/love",
               "description": "A small collection of lighthearted tools for relationship-themed calculations. Results are for entertainment only."
@@ -81,6 +87,14 @@
                   "acceptedAnswer": {
                     "@type": "Answer",
                     "text": "Use the Age Difference Calculator under Other Tools to compare two dates of birth or anniversaries accurately."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What does iLovesCalc Love Calc include?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "iLovesCalc Love Calc includes 2 browser-based novelty tools: Love Compatibility Calculator and Love Percentage Calculator, strictly for entertainment."
                   }
                 }
               ]
@@ -333,7 +347,7 @@
                 </span>
             </a>
             <div class="header-search">
-                <input aria-label="Search calculators" id="site-search" placeholder="Search calculators (e.g., Mortgage, BMI, APR)…" type="search" />
+                <input aria-label="Search calculators" id="site-search" placeholder="Search Love Calc (e.g., Compatibility, Percentage)…" type="search" />
                 <div class="search-results" hidden="" id="site-search-results" role="listbox"></div>
             </div>
             <div class="header-actions">
@@ -367,7 +381,7 @@
             <div class="category-intro">
                 <span aria-hidden="true" class="category-icon">♡</span>
                 <div>
-                    <h1>Love Calculators</h1>
+                    <h1>Love Calc – Name Compatibility &amp; Percentage</h1>
                     <p>Explore fun love calculators, name compatibility tests, and love percentage calculators to see playful relationship matches. Free, easy-to-use tools for entertainment only.</p>
                 </div>
             </div>
@@ -458,6 +472,10 @@
                         <h3>How can I calculate the age difference between two people?</h3>
                         <p>Use our <a href="../calculators/age-difference-calculator">Age Difference Calculator</a> to compare two dates of birth and find the exact age gap in years, months, and days.</p>
                     </div>
+                    <div class="lov-faq-item">
+                        <h3>What does iLovesCalc Love Calc include?</h3>
+                        <p><strong>iLovesCalc Love Calc</strong> includes 2 browser-based novelty tools: Love Compatibility Calculator and Love Percentage Calculator, strictly for entertainment.</p>
+                    </div>
                 </section>
             </div>
 
@@ -487,55 +505,55 @@
     </main>
 
     <script>
-                (function () {
-                  function noveltyScore(a, b) {
-                    const pair = [a, b].map((s) => s.trim().toLowerCase()).filter(Boolean).sort().join('|');
-                    if (!pair) return '—';
-                    let h = 2166136261;
-                    for (let i = 0; i < pair.length; i++) {
-                      h ^= pair.charCodeAt(i);
-                      h = Math.imul(h, 16777619);
-                    }
-                    return `${(Math.abs(h) % 61) + 40}%`;
-                  }
+                        (function () {
+                          function noveltyScore(a, b) {
+                            const pair = [a, b].map((s) => s.trim().toLowerCase()).filter(Boolean).sort().join('|');
+                            if (!pair) return '—';
+                            let h = 2166136261;
+                            for (let i = 0; i < pair.length; i++) {
+                              h ^= pair.charCodeAt(i);
+                              h = Math.imul(h, 16777619);
+                            }
+                            return `${(Math.abs(h) % 61) + 40}%`;
+                          }
 
-                  function updatePreview() {
-                    const a = document.getElementById('lq-a')?.value || '';
-                    const b = document.getElementById('lq-b')?.value || '';
-                    const out = document.getElementById('lq-out');
-                    if (out) out.textContent = noveltyScore(a, b);
-                  }
+                          function updatePreview() {
+                            const a = document.getElementById('lq-a')?.value || '';
+                            const b = document.getElementById('lq-b')?.value || '';
+                            const out = document.getElementById('lq-out');
+                            if (out) out.textContent = noveltyScore(a, b);
+                          }
 
-                  function applyFilter() {
-                    const activeGroup = document.querySelector('.lov-chip.is-active')?.dataset.group || 'all';
-                    const q = (document.getElementById('lov-filter')?.value || '').trim().toLowerCase();
-                    const cards = Array.from(document.querySelectorAll('#lov-grid .tool-card'));
-                    let visible = 0;
-                    cards.forEach((card) => {
-                      const gMatch = activeGroup === 'all' || card.dataset.group === activeGroup;
-                      const tMatch = !q || card.textContent.toLowerCase().includes(q);
-                      const show = gMatch && tMatch;
-                      card.style.display = show ? '' : 'none';
-                      if (show) visible++;
-                    });
-                    const countEl = document.getElementById('lov-count');
-                    if (countEl) countEl.textContent = `Showing ${visible} of ${cards.length} love calculators.`;
-                  }
+                          function applyFilter() {
+                            const activeGroup = document.querySelector('.lov-chip.is-active')?.dataset.group || 'all';
+                            const q = (document.getElementById('lov-filter')?.value || '').trim().toLowerCase();
+                            const cards = Array.from(document.querySelectorAll('#lov-grid .tool-card'));
+                            let visible = 0;
+                            cards.forEach((card) => {
+                              const gMatch = activeGroup === 'all' || card.dataset.group === activeGroup;
+                              const tMatch = !q || card.textContent.toLowerCase().includes(q);
+                              const show = gMatch && tMatch;
+                              card.style.display = show ? '' : 'none';
+                              if (show) visible++;
+                            });
+                            const countEl = document.getElementById('lov-count');
+                            if (countEl) countEl.textContent = `Showing ${visible} of ${cards.length} love calculators.`;
+                          }
 
-                  window.addEventListener('DOMContentLoaded', () => {
-                    ['lq-a', 'lq-b'].forEach((id) => document.getElementById(id)?.addEventListener('input', updatePreview));
-                    updatePreview();
+                          window.addEventListener('DOMContentLoaded', () => {
+                            ['lq-a', 'lq-b'].forEach((id) => document.getElementById(id)?.addEventListener('input', updatePreview));
+                            updatePreview();
 
-                    document.querySelectorAll('.lov-chip').forEach((chip) => {
-                      chip.addEventListener('click', () => {
-                        document.querySelectorAll('.lov-chip').forEach((c) => c.classList.remove('is-active'));
-                        chip.classList.add('is-active');
-                        applyFilter();
-                      });
-                    });
-                    document.getElementById('lov-filter')?.addEventListener('input', applyFilter);
-                  });
-                })();
+                            document.querySelectorAll('.lov-chip').forEach((chip) => {
+                              chip.addEventListener('click', () => {
+                                document.querySelectorAll('.lov-chip').forEach((c) => c.classList.remove('is-active'));
+                                chip.classList.add('is-active');
+                                applyFilter();
+                              });
+                            });
+                            document.getElementById('lov-filter')?.addEventListener('input', applyFilter);
+                          });
+                        })();
     </script>
 
     <footer class="ilc-footer" aria-label="Site footer">

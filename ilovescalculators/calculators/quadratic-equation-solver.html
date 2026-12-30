@@ -1,13 +1,16 @@
 <!DOCTYPE html>
-<html data-site-root="../" lang="en">
+<html data-site-root="../" lang="en-US">
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
-    <title>Quadratic Equation Solver (ax² + bx + c = 0) – Free Online Calc | iLovesCalc</title>
-    <meta content="Free US quadratic equation solver for real and complex roots, discriminant (Δ), vertex coordinates, axis of symmetry, worked examples, and FAQs." name="description" />
-    <meta content="index,follow,max-image-preview:large" name="robots" />
+    <title>Quadratic Equation Solver &amp; Formula Calc (ax² + bx + c = 0) | iLovesCalc</title>
+    <meta content="Free online quadratic equation solver and formula calc for real and complex roots, discriminant (Δ), vertex coordinates, axis of symmetry, Vieta formulas, and FAQs." name="description" />
+    <meta content="quadratic equation solver, quadratic formula calculator, quadratic calc, solve quadratic equation, ax2 + bx + c = 0 solver, discriminant calculator, parabola vertex calculator, complex roots quadratic solver, vieta formula calculator" name="keywords" />
+    <meta content="index,follow,max-image-preview:large,max-snippet:-1" name="robots" />
     <meta content="#2457d6" name="theme-color" />
     <link href="https://ilovescalc.com/calculators/quadratic-equation-solver" rel="canonical" />
+    <link href="https://ilovescalc.com/calculators/quadratic-equation-solver" hreflang="en-US" rel="alternate" />
+    <link href="https://ilovescalc.com/calculators/quadratic-equation-solver" hreflang="x-default" rel="alternate" />
     <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
     <link href="../assets/css/style.css" rel="stylesheet" />
     <link href="../assets/css/common.css" rel="stylesheet" />
@@ -15,10 +18,13 @@
 
     <meta content="iLovesCalc" property="og:site_name" />
     <meta content="website" property="og:type" />
-    <meta content="Quadratic Equation Solver (ax² + bx + c = 0)" property="og:title" />
-    <meta content="Solve any quadratic equation for real or complex roots, discriminant (Δ), and parabola vertex coordinates." property="og:description" />
+    <meta content="Quadratic Equation Solver &amp; Formula Calc (ax² + bx + c = 0) | iLovesCalc" property="og:title" />
+    <meta content="Solve any quadratic equation for real or complex roots, discriminant (Δ), axis of symmetry, and parabola vertex coordinates." property="og:description" />
     <meta content="https://ilovescalc.com/calculators/quadratic-equation-solver" property="og:url" />
+    <meta content="en_US" property="og:locale" />
     <meta content="summary_large_image" name="twitter:card" />
+    <meta content="Quadratic Equation Solver &amp; Formula Calc" name="twitter:title" />
+    <meta content="Instant quadratic solver for real/complex roots, discriminant Δ, vertex, and Vieta sum/product." name="twitter:description" />
 
     <script type="application/ld+json">
         {
@@ -26,12 +32,20 @@
           "@graph": [
             {
               "@type": "WebApplication",
-              "name": "Quadratic Equation Solver (ax² + bx + c = 0)",
+              "name": "Quadratic Equation Solver & Formula Calc (ax² + bx + c = 0)",
+              "alternateName": ["Quadratic Calc", "Quadratic Formula Calculator", "Quadratic Roots Solver"],
               "applicationCategory": "MathApplication",
               "operatingSystem": "Any",
               "inLanguage": "en-US",
               "url": "https://ilovescalc.com/calculators/quadratic-equation-solver",
-              "description": "Free online quadratic equation solver computing real or complex roots, discriminant, vertex coordinates, and axis of symmetry.",
+              "description": "Free online quadratic equation solver computing real or complex roots, discriminant, vertex coordinates, axis of symmetry, and Vieta formulas.",
+              "featureList": [
+                "Real and complex conjugate root solver",
+                "Discriminant (Δ = b² − 4ac) classification",
+                "Parabola vertex & axis of symmetry calculator",
+                "Vieta sum and product of roots",
+                "One-click preset equations & copy"
+              ],
               "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
             },
             {
@@ -75,6 +89,14 @@
                   "acceptedAnswer": {
                     "@type": "Answer",
                     "text": "For ax² + bx + c = 0, the sum of the roots equals −b/a and the product of the roots equals c/a."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do you solve a quadratic equation with negative discriminant?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "When b² − 4ac < 0, use x = (−b ± i√(4ac − b²)) / (2a) to get two complex conjugate roots."
                   }
                 }
               ]
@@ -367,7 +389,7 @@
                 </span>
             </a>
             <div class="header-search">
-                <input aria-label="Search calculators" id="site-search" placeholder="Search calculators (e.g., Mortgage, BMI, APR)…" type="search" />
+                <input aria-label="Search calculators" id="site-search" placeholder="Search calculators (e.g., Quadratic Solver, Mortgage, BMI)…" type="search" />
                 <div class="search-results" hidden="" id="site-search-results" role="listbox"></div>
             </div>
             <div class="header-actions">
@@ -402,15 +424,15 @@
                 <a href="../categories/math">Math</a> <span aria-hidden="true">/</span>
                 <span aria-current="page">Quadratic Equation Solver</span>
             </nav>
-            <h1>Quadratic Equation Solver</h1>
-            <p>Solve quadratic equations (ax² + bx + c = 0) for real or complex roots, find the discriminant, and locate the parabola vertex.</p>
+            <h1>Quadratic Equation Solver &amp; Formula Calc</h1>
+            <p>Instant quadratic solver for ax² + bx + c = 0: compute real or complex roots, discriminant (Δ), axis of symmetry, and parabola vertex coordinates.</p>
         </section>
 
         <div class="sc-layout">
             <div class="sc-main-col">
                 <section aria-label="Interactive Quadratic Equation Solver" class="qd-shell qd-panel-gap">
                     <div class="qd-top-bar">
-                        <div class="qd-presets" role="group" aria-label="Quick quadratic examples">
+                        <div class="qd-presets" role="group" aria-label="Quick quadratic equation presets">
                             <button type="button" class="qd-preset-btn is-active" data-a="2" data-b="-7" data-c="3">2x² − 7x + 3 = 0</button>
                             <button type="button" class="qd-preset-btn" data-a="1" data-b="4" data-c="8">Complex Roots</button>
                             <button type="button" class="qd-preset-btn" data-a="1" data-b="-6" data-c="9">Double Root</button>
@@ -425,8 +447,8 @@
                 </section>
 
                 <section class="content-panel qd-panel-gap">
-                    <h2>Quadratic Formula, Discriminant &amp; Parabola Vertex</h2>
-                    <p>For any equation in standard form <code>ax² + bx + c = 0</code> (with <code>a ≠ 0</code>), the discriminant <code>Δ = b² − 4ac</code> tells you how many real solutions exist and how the graph behaves.</p>
+                    <h2>Quadratic Formula, Discriminant (Δ) &amp; Parabola Vertex</h2>
+                    <p>For any equation in standard form <code>ax² + bx + c = 0</code> (with <code>a ≠ 0</code>), the quadratic formula and discriminant <code>Δ = b² − 4ac</code> determine real vs. complex roots and graph behavior.</p>
                     <div class="qd-formula-box">x = [ −b ± √(b² − 4ac) ] ÷ (2a) &nbsp;|&nbsp; Vertex: ( −b / 2a , f(−b / 2a) )</div>
 
                     <div class="qd-table-wrap">
@@ -460,7 +482,7 @@
                 </section>
 
                 <section class="content-panel qd-panel-gap">
-                    <h2>Common Examples</h2>
+                    <h2>Common Quadratic Solver Examples</h2>
                     <div class="qd-grid-2">
                         <div class="qd-card">
                             <strong>2x² − 7x + 3 = 0</strong>
@@ -482,7 +504,7 @@
                 </section>
 
                 <section class="content-panel" aria-labelledby="qd-faq-heading">
-                    <h2 id="qd-faq-heading">Frequently Asked Questions</h2>
+                    <h2 id="qd-faq-heading">Frequently Asked Questions About Quadratic Equations</h2>
                     <div class="qd-faq-item">
                         <h3>What happens if a equals 0?</h3>
                         <p>If <code>a = 0</code>, it's no longer a quadratic equation—it simplifies to a linear equation (<code>bx + c = 0</code>) with one solution, <code>x = −c/b</code> (as long as <code>b ≠ 0</code>).</p>
@@ -498,6 +520,10 @@
                     <div class="qd-faq-item">
                         <h3>What are the sum and product of the roots?</h3>
                         <p>For <code>ax² + bx + c = 0</code>, the roots add up to <code>−b/a</code> and multiply to <code>c/a</code> (Vieta's formulas).</p>
+                    </div>
+                    <div class="qd-faq-item">
+                        <h3>How do you solve a quadratic equation with a negative discriminant?</h3>
+                        <p>When <code>b² − 4ac &lt; 0</code>, apply <code>x = (−b ± i√(4ac − b²)) ÷ (2a)</code> to obtain two complex conjugate roots.</p>
                     </div>
                 </section>
             </div>
@@ -533,129 +559,129 @@
     <script src="../assets/js/app.js"></script>
     <script defer="" src="../assets/js/special-tools.js"></script>
     <script>
-                window.PAGE_TYPE = 'calculator';
-                window.ACTIVE_CATEGORY = 'Math';
+                        window.PAGE_TYPE = 'calculator';
+                        window.ACTIVE_CATEGORY = 'Math';
 
-                (function () {
-                  const HISTORY_KEY_V1 = 'ilovescalc_history_v1';
-                  const HISTORY_KEY_V2 = 'ilovescalc_history_v2';
+                        (function () {
+                          const HISTORY_KEY_V1 = 'ilovescalc_history_v1';
+                          const HISTORY_KEY_V2 = 'ilovescalc_history_v2';
 
-                  function saveHistory(summaryText) {
-                    try {
-                      const v1 = JSON.parse(localStorage.getItem(HISTORY_KEY_V1) || '[]');
-                      if (v1[0] !== summaryText) {
-                        v1.unshift(summaryText);
-                        localStorage.setItem(HISTORY_KEY_V1, JSON.stringify(v1.slice(0, 10)));
-                      }
-                      const v2 = JSON.parse(localStorage.getItem(HISTORY_KEY_V2) || '[]');
-                      v2.unshift({
-                        tool: 'Quadratic Equation Solver',
-                        summary: summaryText,
-                        time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
-                      });
-                      localStorage.setItem(HISTORY_KEY_V2, JSON.stringify(v2.slice(0, 10)));
-                    } catch (e) {}
-                  }
+                          function saveHistory(summaryText) {
+                            try {
+                              const v1 = JSON.parse(localStorage.getItem(HISTORY_KEY_V1) || '[]');
+                              if (v1[0] !== summaryText) {
+                                v1.unshift(summaryText);
+                                localStorage.setItem(HISTORY_KEY_V1, JSON.stringify(v1.slice(0, 10)));
+                              }
+                              const v2 = JSON.parse(localStorage.getItem(HISTORY_KEY_V2) || '[]');
+                              v2.unshift({
+                                tool: 'Quadratic Equation Solver',
+                                summary: summaryText,
+                                time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
+                              });
+                              localStorage.setItem(HISTORY_KEY_V2, JSON.stringify(v2.slice(0, 10)));
+                            } catch (e) {}
+                          }
 
-                  function renderQuadraticShell() {
-                    const slot = document.getElementById('calculator-interactive-slot');
-                    if (!slot) return;
-                    slot.innerHTML = `
-                      <div class="qd-grid">
-                        <div class="qd-inputs-wrap">
-                          <div class="qd-caption">Coefficients for ax² + bx + c = 0</div>
-                          <div class="qd-coeffs">
-                            <div class="qd-field"><label for="qd-a">a</label><input type="number" id="qd-a" value="2" step="any" /></div>
-                            <div class="qd-field"><label for="qd-b">b</label><input type="number" id="qd-b" value="-7" step="any" /></div>
-                            <div class="qd-field"><label for="qd-c">c</label><input type="number" id="qd-c" value="3" step="any" /></div>
-                          </div>
-                          <div class="qd-meta-strip">
-                            <div class="qd-meta-pill"><span>Axis of Symmetry</span><strong id="qd-axis">x = 1.75</strong></div>
-                            <div class="qd-meta-pill"><span>Opening &amp; Vieta</span><strong id="qd-vieta">Up · Sum 3.5, Prod 1.5</strong></div>
-                          </div>
-                        </div>
-                        <div class="qd-result-box" aria-live="polite">
-                          <span class="qd-label">Solved Roots</span>
-                          <div id="qd-roots" data-primary-result class="qd-roots">x₁ = 3, x₂ = 0.5</div>
-                          <div id="qd-disc" class="qd-disc">Discriminant Δ = 25 • Vertex: (1.75, -3.125)</div>
-                        </div>
-                      </div>
-                    `;
+                          function renderQuadraticShell() {
+                            const slot = document.getElementById('calculator-interactive-slot');
+                            if (!slot) return;
+                            slot.innerHTML = `
+                              <div class="qd-grid">
+                                <div class="qd-inputs-wrap">
+                                  <div class="qd-caption">Coefficients for ax² + bx + c = 0</div>
+                                  <div class="qd-coeffs">
+                                    <div class="qd-field"><label for="qd-a">a</label><input type="number" id="qd-a" value="2" step="any" /></div>
+                                    <div class="qd-field"><label for="qd-b">b</label><input type="number" id="qd-b" value="-7" step="any" /></div>
+                                    <div class="qd-field"><label for="qd-c">c</label><input type="number" id="qd-c" value="3" step="any" /></div>
+                                  </div>
+                                  <div class="qd-meta-strip">
+                                    <div class="qd-meta-pill"><span>Axis of Symmetry</span><strong id="qd-axis">x = 1.75</strong></div>
+                                    <div class="qd-meta-pill"><span>Opening &amp; Vieta</span><strong id="qd-vieta">Up · Sum 3.5, Prod 1.5</strong></div>
+                                  </div>
+                                </div>
+                                <div class="qd-result-box" aria-live="polite">
+                                  <span class="qd-label">Solved Roots</span>
+                                  <div id="qd-roots" data-primary-result class="qd-roots">x₁ = 3, x₂ = 0.5</div>
+                                  <div id="qd-disc" class="qd-disc">Discriminant Δ = 25 • Vertex: (1.75, -3.125)</div>
+                                </div>
+                              </div>
+                            `;
 
-                    const aEl = document.getElementById('qd-a');
-                    const bEl = document.getElementById('qd-b');
-                    const cEl = document.getElementById('qd-c');
-                    const errEl = document.getElementById('engine-error');
+                            const aEl = document.getElementById('qd-a');
+                            const bEl = document.getElementById('qd-b');
+                            const cEl = document.getElementById('qd-c');
+                            const errEl = document.getElementById('engine-error');
 
-                    function updateMeta() {
-                      const a = parseFloat(aEl.value);
-                      const b = parseFloat(bEl.value);
-                      const c = parseFloat(cEl.value);
-                      const axisEl = document.getElementById('qd-axis');
-                      const vietaEl = document.getElementById('qd-vieta');
-                      if (!axisEl || !vietaEl) return;
-                      if (!Number.isFinite(a) || a === 0 || !Number.isFinite(b) || !Number.isFinite(c)) {
-                        axisEl.textContent = 'Linear / N/A';
-                        vietaEl.textContent = '—';
-                        return;
-                      }
-                      const h = -b / (2 * a);
-                      axisEl.textContent = `x = ${Number(h.toFixed(4))}`;
-                      const dir = a > 0 ? 'Up' : 'Down';
-                      const sum = -b / a;
-                      const prod = c / a;
-                      vietaEl.textContent = `${dir} · Σ ${Number(sum.toFixed(3))}, Π ${Number(prod.toFixed(3))}`;
-                    }
+                            function updateMeta() {
+                              const a = parseFloat(aEl.value);
+                              const b = parseFloat(bEl.value);
+                              const c = parseFloat(cEl.value);
+                              const axisEl = document.getElementById('qd-axis');
+                              const vietaEl = document.getElementById('qd-vieta');
+                              if (!axisEl || !vietaEl) return;
+                              if (!Number.isFinite(a) || a === 0 || !Number.isFinite(b) || !Number.isFinite(c)) {
+                                axisEl.textContent = 'Linear / N/A';
+                                vietaEl.textContent = '—';
+                                return;
+                              }
+                              const h = -b / (2 * a);
+                              axisEl.textContent = `x = ${Number(h.toFixed(4))}`;
+                              const dir = a > 0 ? 'Up' : 'Down';
+                              const sum = -b / a;
+                              const prod = c / a;
+                              vietaEl.textContent = `${dir} · Σ ${Number(sum.toFixed(3))}, Π ${Number(prod.toFixed(3))}`;
+                            }
 
-                    function syncErrorVisibility() {
-                      if (!errEl) return;
-                      errEl.style.display = errEl.textContent.trim() ? 'block' : 'none';
-                    }
+                            function syncErrorVisibility() {
+                              if (!errEl) return;
+                              errEl.style.display = errEl.textContent.trim() ? 'block' : 'none';
+                            }
 
-                    function computeAndRecord(record) {
-                      if (typeof runQuadratic === 'function') runQuadratic();
-                      updateMeta();
-                      syncErrorVisibility();
-                      if (record && errEl && !errEl.textContent.trim()) {
-                        const roots = document.getElementById('qd-roots')?.textContent || '';
-                        const disc = document.getElementById('qd-disc')?.textContent || '';
-                        if (roots) saveHistory(`${roots} (${disc})`);
-                      }
-                    }
+                            function computeAndRecord(record) {
+                              if (typeof runQuadratic === 'function') runQuadratic();
+                              updateMeta();
+                              syncErrorVisibility();
+                              if (record && errEl && !errEl.textContent.trim()) {
+                                const roots = document.getElementById('qd-roots')?.textContent || '';
+                                const disc = document.getElementById('qd-disc')?.textContent || '';
+                                if (roots) saveHistory(`${roots} (${disc})`);
+                              }
+                            }
 
-                    [aEl, bEl, cEl].forEach((el) => el.addEventListener('input', () => computeAndRecord(true)));
-                    computeAndRecord(false);
+                            [aEl, bEl, cEl].forEach((el) => el.addEventListener('input', () => computeAndRecord(true)));
+                            computeAndRecord(false);
 
-                    document.querySelectorAll('.qd-preset-btn').forEach((btn) => {
-                      btn.addEventListener('click', () => {
-                        document.querySelectorAll('.qd-preset-btn').forEach((b) => b.classList.remove('is-active'));
-                        btn.classList.add('is-active');
-                        aEl.value = btn.dataset.a;
-                        bEl.value = btn.dataset.b;
-                        cEl.value = btn.dataset.c;
-                        computeAndRecord(true);
-                      });
-                    });
+                            document.querySelectorAll('.qd-preset-btn').forEach((btn) => {
+                              btn.addEventListener('click', () => {
+                                document.querySelectorAll('.qd-preset-btn').forEach((b) => b.classList.remove('is-active'));
+                                btn.classList.add('is-active');
+                                aEl.value = btn.dataset.a;
+                                bEl.value = btn.dataset.b;
+                                cEl.value = btn.dataset.c;
+                                computeAndRecord(true);
+                              });
+                            });
 
-                    document.getElementById('qd-copy')?.addEventListener('click', () => {
-                      const rootsText = document.getElementById('qd-roots')?.textContent || '';
-                      if (!rootsText || !navigator.clipboard) return;
-                      navigator.clipboard.writeText(rootsText).then(() => {
-                        const copyBtn = document.getElementById('qd-copy');
-                        if (!copyBtn) return;
-                        const prev = copyBtn.textContent;
-                        copyBtn.textContent = 'Copied!';
-                        setTimeout(() => { copyBtn.textContent = prev; }, 1200);
-                      }).catch(() => {});
-                    });
-                  }
+                            document.getElementById('qd-copy')?.addEventListener('click', () => {
+                              const rootsText = document.getElementById('qd-roots')?.textContent || '';
+                              if (!rootsText || !navigator.clipboard) return;
+                              navigator.clipboard.writeText(rootsText).then(() => {
+                                const copyBtn = document.getElementById('qd-copy');
+                                if (!copyBtn) return;
+                                const prev = copyBtn.textContent;
+                                copyBtn.textContent = 'Copied!';
+                                setTimeout(() => { copyBtn.textContent = prev; }, 1200);
+                              }).catch(() => {});
+                            });
+                          }
 
-                  if (document.readyState === 'loading') {
-                    document.addEventListener('DOMContentLoaded', renderQuadraticShell);
-                  } else {
-                    renderQuadraticShell();
-                  }
-                })();
+                          if (document.readyState === 'loading') {
+                            document.addEventListener('DOMContentLoaded', renderQuadraticShell);
+                          } else {
+                            renderQuadraticShell();
+                          }
+                        })();
     </script>
 
     <footer class="ilc-footer" aria-label="Site footer">

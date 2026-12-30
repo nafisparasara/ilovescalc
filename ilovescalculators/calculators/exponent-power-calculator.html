@@ -1,13 +1,16 @@
 <!DOCTYPE html>
-<html data-site-root="../" lang="en">
+<html data-site-root="../" lang="en-US">
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
-    <title>Exponent &amp; Power Calculator (xⁿ &amp; Roots Solver) – Free Online Calc | iLovesCalc</title>
-    <meta content="Free US exponent and power calculator for x^n, negative exponents, fractional roots, scientific notation, exponent laws, worked examples, and FAQs." name="description" />
-    <meta content="index,follow,max-image-preview:large" name="robots" />
+    <title>Power Calculator &amp; Exponent Calc (xⁿ, Roots &amp; Scientific Notation) | iLovesCalc</title>
+    <meta content="Free online power calc and exponent calculator for x^n, negative exponents, fractional roots, scientific notation, exponent laws, worked examples, and FAQs." name="description" />
+    <meta content="power calc, power calculator, exponent calculator, exponent calc, x to the power of n calculator, power of a number calculator, negative exponent calculator, fractional exponent calculator, nth root calculator, scientific notation calculator" name="keywords" />
+    <meta content="index,follow,max-image-preview:large,max-snippet:-1" name="robots" />
     <meta content="#2457d6" name="theme-color" />
     <link href="https://ilovescalc.com/calculators/exponent-power-calculator" rel="canonical" />
+    <link href="https://ilovescalc.com/calculators/exponent-power-calculator" hreflang="en-US" rel="alternate" />
+    <link href="https://ilovescalc.com/calculators/exponent-power-calculator" hreflang="x-default" rel="alternate" />
     <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
     <link href="../assets/css/style.css" rel="stylesheet" />
     <link href="../assets/css/common.css" rel="stylesheet" />
@@ -15,10 +18,13 @@
 
     <meta content="iLovesCalc" property="og:site_name" />
     <meta content="website" property="og:type" />
-    <meta content="Exponent &amp; Power Calculator (xⁿ &amp; Roots Solver)" property="og:title" />
-    <meta content="Calculate any base raised to an exponent (xⁿ), negative exponents, fractional roots, and scientific notation instantly." property="og:description" />
+    <meta content="Power Calculator &amp; Exponent Calc (xⁿ &amp; Roots Solver) | iLovesCalc" property="og:title" />
+    <meta content="Free power calc and exponent calculator: solve x^n, negative exponents, fractional roots, and scientific notation instantly." property="og:description" />
     <meta content="https://ilovescalc.com/calculators/exponent-power-calculator" property="og:url" />
+    <meta content="en_US" property="og:locale" />
     <meta content="summary_large_image" name="twitter:card" />
+    <meta content="Power Calculator &amp; Exponent Calc (xⁿ)" name="twitter:title" />
+    <meta content="Instant power calc for positive/negative exponents, square &amp; cube roots, and scientific notation." name="twitter:description" />
 
     <script type="application/ld+json">
         {
@@ -26,12 +32,20 @@
           "@graph": [
             {
               "@type": "WebApplication",
-              "name": "Exponent & Power Calculator (xⁿ & Roots Solver)",
+              "name": "Power Calculator & Exponent Calc (xⁿ & Roots Solver)",
+              "alternateName": ["Power Calc", "Exponent Calc", "Power of a Number Calculator"],
               "applicationCategory": "MathApplication",
               "operatingSystem": "Any",
               "inLanguage": "en-US",
               "url": "https://ilovescalc.com/calculators/exponent-power-calculator",
-              "description": "Free online exponent and power calculator supporting positive powers, negative exponents, fractional roots, and scientific notation.",
+              "description": "Free online power calc and exponent calculator supporting positive powers, negative exponents, fractional roots, and scientific notation with safe overflow handling.",
+              "featureList": [
+                "Power calc for x^n and powers of a number",
+                "Negative exponent & reciprocal solver",
+                "Fractional exponent, square root & cube root calculator",
+                "Scientific notation output",
+                "Safe overflow handling"
+              ],
               "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
             },
             {
@@ -39,7 +53,7 @@
               "itemListElement": [
                 { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ilovescalc.com/" },
                 { "@type": "ListItem", "position": 2, "name": "Math", "item": "https://ilovescalc.com/categories/math" },
-                { "@type": "ListItem", "position": 3, "name": "Exponent & Power Calculator", "item": "https://ilovescalc.com/calculators/exponent-power-calculator" }
+                { "@type": "ListItem", "position": 3, "name": "Power & Exponent Calculator", "item": "https://ilovescalc.com/calculators/exponent-power-calculator" }
               ]
             },
             {
@@ -55,7 +69,7 @@
                 },
                 {
                   "@type": "Question",
-                  "name": "How do you calculate a negative exponent?",
+                  "name": "How do you calculate a negative exponent in a power calc?",
                   "acceptedAnswer": {
                     "@type": "Answer",
                     "text": "Take the reciprocal of the positive power: x⁻ⁿ = 1 ÷ xⁿ (for example, 10⁻³ = 1 ÷ 1,000 = 0.001)."
@@ -75,6 +89,14 @@
                   "acceptedAnswer": {
                     "@type": "Answer",
                     "text": "Real-valued nth roots of negative numbers only exist for odd integer roots; non-integer powers of negative bases produce complex numbers."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How is a power calculator different from a scientific calculator?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "A dedicated power calculator focuses directly on base x and exponent n with quick presets, swap controls, scientific notation, and exponent rules without clutter."
                   }
                 }
               ]
@@ -355,7 +377,7 @@
                 </span>
             </a>
             <div class="header-search">
-                <input aria-label="Search calculators" id="site-search" placeholder="Search calculators (e.g., Mortgage, BMI, APR)…" type="search" />
+                <input aria-label="Search calculators" id="site-search" placeholder="Search calculators (e.g., Power Calc, Mortgage, BMI)…" type="search" />
                 <div class="search-results" hidden="" id="site-search-results" role="listbox"></div>
             </div>
             <div class="header-actions">
@@ -388,17 +410,17 @@
             <nav class="breadcrumbs" aria-label="Breadcrumb">
                 <a href="../index">Home</a> <span aria-hidden="true">/</span>
                 <a href="../categories/math">Math</a> <span aria-hidden="true">/</span>
-                <span aria-current="page">Exponent Calculator</span>
+                <span aria-current="page">Power &amp; Exponent Calculator</span>
             </nav>
-            <h1>Exponent &amp; Power Calculator</h1>
-            <p>Calculate exponents, negative powers, square and cube roots, and scientific notation with safe overflow handling.</p>
+            <h1>Power Calculator &amp; Exponent Calc (xⁿ)</h1>
+            <p>Instant power calc and exponent solver for x^n, negative powers, square and cube roots, and scientific notation with safe overflow handling.</p>
         </section>
 
         <div class="sc-layout">
             <div class="sc-main-col">
-                <section aria-label="Interactive Exponent Calculator" class="ep-shell ep-panel-gap">
+                <section aria-label="Interactive Power Calculator" class="ep-shell ep-panel-gap">
                     <div class="ep-top-bar">
-                        <div class="ep-presets" role="group" aria-label="Quick exponent examples">
+                        <div class="ep-presets" role="group" aria-label="Quick power calc examples">
                             <button type="button" class="ep-preset-btn is-active" data-b="2" data-e="10">2¹⁰ = 1,024</button>
                             <button type="button" class="ep-preset-btn" data-b="10" data-e="6">10⁶ = 1M</button>
                             <button type="button" class="ep-preset-btn" data-b="5" data-e="-2">5⁻² = 0.04</button>
@@ -417,8 +439,8 @@
                 </section>
 
                 <section class="content-panel ep-panel-gap">
-                    <h2>Exponent Rules, Negative Powers &amp; Roots</h2>
-                    <p>Exponents are shorthand for repeated multiplication—used in algebra, science classes, coding, and finance.</p>
+                    <h2>Power Calc Rules, Exponent Laws &amp; Roots</h2>
+                    <p>A power calculator (or exponent calc) is shorthand for repeated multiplication—used in algebra, science classes, coding, and finance.</p>
                     <div class="ep-formula-box">xⁿ = x × x × ... × x &nbsp;|&nbsp; x⁻ⁿ = 1 ÷ xⁿ &nbsp;|&nbsp; x^(1/n) = ⁿ√x</div>
                     <div class="ep-table-wrap">
                         <table class="ep-table">
@@ -461,7 +483,7 @@
                 </section>
 
                 <section class="content-panel ep-panel-gap">
-                    <h2>Common Examples</h2>
+                    <h2>Common Power Calculator Examples</h2>
                     <div class="ep-grid-2">
                         <div class="ep-card">
                             <strong>Powers of 2 in Tech (2¹⁰ = 1,024)</strong>
@@ -483,13 +505,13 @@
                 </section>
 
                 <section class="content-panel" aria-labelledby="ep-faq-heading">
-                    <h2 id="ep-faq-heading">Frequently Asked Questions</h2>
+                    <h2 id="ep-faq-heading">Frequently Asked Questions About Power &amp; Exponent Calculators</h2>
                     <div class="ep-faq-item">
                         <h3>What is any non-zero number to the power of 0?</h3>
                         <p>It is always <code>1</code> (<code>x⁰ = 1</code> for any non-zero number <code>x</code>).</p>
                     </div>
                     <div class="ep-faq-item">
-                        <h3>How do you solve a negative exponent?</h3>
+                        <h3>How do you solve a negative exponent in a power calc?</h3>
                         <p>Flip it into a fraction under 1 and use the positive power: <code>x⁻ⁿ = 1 ÷ xⁿ</code>. For example, <code>10⁻³ = 1/1,000 = 0.001</code>.</p>
                     </div>
                     <div class="ep-faq-item">
@@ -499,6 +521,10 @@
                     <div class="ep-faq-item">
                         <h3>Why do negative bases with fractional exponents show a warning?</h3>
                         <p>Taking a fractional power of a negative number (like <code>(-4)^0.5</code>) produces a complex number rather than a real number, so the calculator flags it instead of guessing.</p>
+                    </div>
+                    <div class="ep-faq-item">
+                        <h3>When should I use a power calculator vs. a scientific calculator?</h3>
+                        <p>Use a power calc when you want fast <code>x^n</code> presets, exponent swap, scientific notation, and exponent rules without extra trig or log menus.</p>
                     </div>
                 </section>
             </div>
@@ -534,112 +560,112 @@
     <script src="../assets/js/app.js"></script>
     <script defer="" src="../assets/js/special-tools.js"></script>
     <script>
-                        window.PAGE_TYPE = 'calculator';
-                        window.ACTIVE_CATEGORY = 'Math';
+                                window.PAGE_TYPE = 'calculator';
+                                window.ACTIVE_CATEGORY = 'Math';
 
-                        (function () {
-                          const HISTORY_KEY_V1 = 'ilovescalc_history_v1';
-                          const HISTORY_KEY_V2 = 'ilovescalc_history_v2';
+                                (function () {
+                                  const HISTORY_KEY_V1 = 'ilovescalc_history_v1';
+                                  const HISTORY_KEY_V2 = 'ilovescalc_history_v2';
 
-                          function saveHistory(summaryText) {
-                            try {
-                              const v1 = JSON.parse(localStorage.getItem(HISTORY_KEY_V1) || '[]');
-                              if (v1[0] !== summaryText) {
-                                v1.unshift(summaryText);
-                                localStorage.setItem(HISTORY_KEY_V1, JSON.stringify(v1.slice(0, 10)));
-                              }
-                              const v2 = JSON.parse(localStorage.getItem(HISTORY_KEY_V2) || '[]');
-                              v2.unshift({
-                                tool: 'Exponent & Power Calculator',
-                                summary: summaryText,
-                                time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
-                              });
-                              localStorage.setItem(HISTORY_KEY_V2, JSON.stringify(v2.slice(0, 10)));
-                            } catch (e) {}
-                          }
+                                  function saveHistory(summaryText) {
+                                    try {
+                                      const v1 = JSON.parse(localStorage.getItem(HISTORY_KEY_V1) || '[]');
+                                      if (v1[0] !== summaryText) {
+                                        v1.unshift(summaryText);
+                                        localStorage.setItem(HISTORY_KEY_V1, JSON.stringify(v1.slice(0, 10)));
+                                      }
+                                      const v2 = JSON.parse(localStorage.getItem(HISTORY_KEY_V2) || '[]');
+                                      v2.unshift({
+                                        tool: 'Power & Exponent Calculator',
+                                        summary: summaryText,
+                                        time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
+                                      });
+                                      localStorage.setItem(HISTORY_KEY_V2, JSON.stringify(v2.slice(0, 10)));
+                                    } catch (e) {}
+                                  }
 
-                          function renderPowerShell() {
-                            const slot = document.getElementById('calculator-interactive-slot');
-                            if (!slot) return;
-                            slot.innerHTML = `
-                              <div class="ep-grid">
-                                <div class="ep-inputs">
-                                  <div class="ep-field">
-                                    <label for="pow-base">Base Number (x)</label>
-                                    <input type="number" id="pow-base" value="2" step="any" />
-                                  </div>
-                                  <div class="ep-field">
-                                    <label for="pow-exp">Exponent / Power (n)</label>
-                                    <input type="number" id="pow-exp" value="10" step="any" />
-                                  </div>
-                                </div>
-                                <div class="ep-result-box" aria-live="polite">
-                                  <span id="pow-expr" class="ep-expr">2 ^ 10</span>
-                                  <div id="pow-res" data-primary-result class="ep-res">1,024</div>
-                                  <div id="pow-sci" class="ep-sci">Scientific Notation: 1.0240e+3</div>
-                                </div>
-                              </div>
-                            `;
+                                  function renderPowerShell() {
+                                    const slot = document.getElementById('calculator-interactive-slot');
+                                    if (!slot) return;
+                                    slot.innerHTML = `
+                                      <div class="ep-grid">
+                                        <div class="ep-inputs">
+                                          <div class="ep-field">
+                                            <label for="pow-base">Base Number (x)</label>
+                                            <input type="number" id="pow-base" value="2" step="any" />
+                                          </div>
+                                          <div class="ep-field">
+                                            <label for="pow-exp">Exponent / Power (n)</label>
+                                            <input type="number" id="pow-exp" value="10" step="any" />
+                                          </div>
+                                        </div>
+                                        <div class="ep-result-box" aria-live="polite">
+                                          <span id="pow-expr" class="ep-expr">2 ^ 10</span>
+                                          <div id="pow-res" data-primary-result class="ep-res">1,024</div>
+                                          <div id="pow-sci" class="ep-sci">Scientific Notation: 1.0240e+3</div>
+                                        </div>
+                                      </div>
+                                    `;
 
-                            const baseEl = document.getElementById('pow-base');
-                            const expEl = document.getElementById('pow-exp');
-                            const errEl = document.getElementById('engine-error');
+                                    const baseEl = document.getElementById('pow-base');
+                                    const expEl = document.getElementById('pow-exp');
+                                    const errEl = document.getElementById('engine-error');
 
-                            function syncErrorVisibility() {
-                              if (!errEl) return;
-                              errEl.style.display = errEl.textContent.trim() ? 'block' : 'none';
-                            }
+                                    function syncErrorVisibility() {
+                                      if (!errEl) return;
+                                      errEl.style.display = errEl.textContent.trim() ? 'block' : 'none';
+                                    }
 
-                            function computeAndRecord(record) {
-                              if (typeof runPower === 'function') runPower();
-                              syncErrorVisibility();
-                              if (record && errEl && !errEl.textContent.trim()) {
-                                const expr = document.getElementById('pow-expr')?.textContent || '';
-                                const res = document.getElementById('pow-res')?.textContent || '';
-                                if (expr && res) saveHistory(`${expr} = ${res}`);
-                              }
-                            }
+                                    function computeAndRecord(record) {
+                                      if (typeof runPower === 'function') runPower();
+                                      syncErrorVisibility();
+                                      if (record && errEl && !errEl.textContent.trim()) {
+                                        const expr = document.getElementById('pow-expr')?.textContent || '';
+                                        const res = document.getElementById('pow-res')?.textContent || '';
+                                        if (expr && res) saveHistory(`${expr} = ${res}`);
+                                      }
+                                    }
 
-                            baseEl.addEventListener('input', () => computeAndRecord(true));
-                            expEl.addEventListener('input', () => computeAndRecord(true));
-                            computeAndRecord(false);
+                                    baseEl.addEventListener('input', () => computeAndRecord(true));
+                                    expEl.addEventListener('input', () => computeAndRecord(true));
+                                    computeAndRecord(false);
 
-                            document.querySelectorAll('.ep-preset-btn').forEach((btn) => {
-                              btn.addEventListener('click', () => {
-                                document.querySelectorAll('.ep-preset-btn').forEach((b) => b.classList.remove('is-active'));
-                                btn.classList.add('is-active');
-                                baseEl.value = btn.dataset.b;
-                                expEl.value = btn.dataset.e;
-                                computeAndRecord(true);
-                              });
-                            });
+                                    document.querySelectorAll('.ep-preset-btn').forEach((btn) => {
+                                      btn.addEventListener('click', () => {
+                                        document.querySelectorAll('.ep-preset-btn').forEach((b) => b.classList.remove('is-active'));
+                                        btn.classList.add('is-active');
+                                        baseEl.value = btn.dataset.b;
+                                        expEl.value = btn.dataset.e;
+                                        computeAndRecord(true);
+                                      });
+                                    });
 
-                            document.getElementById('ep-swap')?.addEventListener('click', () => {
-                              const tmp = baseEl.value;
-                              baseEl.value = expEl.value;
-                              expEl.value = tmp;
-                              computeAndRecord(true);
-                            });
+                                    document.getElementById('ep-swap')?.addEventListener('click', () => {
+                                      const tmp = baseEl.value;
+                                      baseEl.value = expEl.value;
+                                      expEl.value = tmp;
+                                      computeAndRecord(true);
+                                    });
 
-                            document.getElementById('ep-copy')?.addEventListener('click', () => {
-                              const resText = document.getElementById('pow-res')?.textContent || '';
-                              if (!resText || !navigator.clipboard) return;
-                              navigator.clipboard.writeText(resText).then(() => {
-                                const copyBtn = document.getElementById('ep-copy');
-                                if (!copyBtn) return;
-                                const prev = copyBtn.textContent;
-                                copyBtn.textContent = 'Copied!';
-                                setTimeout(() => { copyBtn.textContent = prev; }, 1200);
-                              }).catch(() => {});
-                            });
-                          }
+                                    document.getElementById('ep-copy')?.addEventListener('click', () => {
+                                      const resText = document.getElementById('pow-res')?.textContent || '';
+                                      if (!resText || !navigator.clipboard) return;
+                                      navigator.clipboard.writeText(resText).then(() => {
+                                        const copyBtn = document.getElementById('ep-copy');
+                                        if (!copyBtn) return;
+                                        const prev = copyBtn.textContent;
+                                        copyBtn.textContent = 'Copied!';
+                                        setTimeout(() => { copyBtn.textContent = prev; }, 1200);
+                                      }).catch(() => {});
+                                    });
+                                  }
 
-                          if (document.readyState === 'loading') {
-                            document.addEventListener('DOMContentLoaded', renderPowerShell);
-                          } else {
-                            renderPowerShell();
-                          }
-                        })();
+                                  if (document.readyState === 'loading') {
+                                    document.addEventListener('DOMContentLoaded', renderPowerShell);
+                                  } else {
+                                    renderPowerShell();
+                                  }
+                                })();
     </script>
 
     <footer class="ilc-footer" aria-label="Site footer">

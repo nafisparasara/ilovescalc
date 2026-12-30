@@ -1,4 +1,3 @@
-
 /* =========================================
    1. HEADER
 ========================================= */
@@ -604,3 +603,37 @@
         text-align: left;
     }
 }
+
+
+/* =========================================
+   10. GLOBAL INPUT READABILITY FIX (LIGHT ONLY)
+   Mobile & Google Search In-App Browser
+========================================= */
+
+:root {
+    color-scheme: light;
+}
+
+input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=button]):not([type=submit]):not([type=reset]),
+select,
+textarea,
+.site-header #site-search,
+.ag-input-wrap input,
+.ag-input-wrap select,
+.watch-controls input,
+.watch-controls select {
+    color-scheme: light;
+    background-color: #ffffff !important;
+    color: #111d30 !important;
+    -webkit-text-fill-color: #111d30 !important;
+    caret-color: #111d30 !important;
+    opacity: 1 !important;
+}
+
+    .site-header #site-search::placeholder,
+    input::placeholder,
+    textarea::placeholder {
+        color: #64748b !important;
+        -webkit-text-fill-color: #64748b !important;
+        opacity: 1 !important;
+    }

@@ -1,13 +1,16 @@
 <!DOCTYPE html>
-<html data-site-root="../" lang="en">
+<html data-site-root="../" lang="en-US">
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
-    <title>Auto Loan Calculator – Monthly Car Payment, APR, Taxes &amp; Amortization | iLovesCalc</title>
-    <meta content="Free US auto loan calculator for monthly car payments, APR, sales tax, trade-in credit, down payment, extra principal payments, interactive charts, and CSV export." name="description" />
-    <meta content="index,follow,max-image-preview:large" name="robots" />
+    <title>Auto Loan Calculator USA – Car Payment, APR, Sales Tax &amp; Trade-In | iLovesCalc</title>
+    <meta content="Free US auto loan &amp; car payment calculator with APR, state sales tax, trade-in credit, doc fees, 36–84 month comparisons, extra principal payoff charts, and CSV export." name="description" />
+    <meta content="auto loan calculator, car loan calculator, car payment calculator, monthly car payment calculator, auto financing calculator USA, APR car loan calculator, trade in sales tax calculator, 60 month auto loan calculator, 72 month car loan payment, 84 month auto loan, extra principal car payment" name="keywords" />
+    <meta content="index,follow,max-image-preview:large,max-snippet:-1" name="robots" />
     <meta content="#2457d6" name="theme-color" />
     <link href="https://ilovescalc.com/calculators/auto-loan-calculator" rel="canonical" />
+    <link href="https://ilovescalc.com/calculators/auto-loan-calculator" hreflang="en-US" rel="alternate" />
+    <link href="https://ilovescalc.com/calculators/auto-loan-calculator" hreflang="x-default" rel="alternate" />
     <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
     <link href="../assets/css/style.css" rel="stylesheet" />
     <link href="../assets/css/common.css" rel="stylesheet" />
@@ -15,10 +18,13 @@
 
     <meta content="iLovesCalc" property="og:site_name" />
     <meta content="website" property="og:type" />
-    <meta content="Auto Loan Calculator – Monthly Car Payment, APR &amp; Amortization" property="og:title" />
-    <meta content="Calculate US monthly car payments with sales tax, trade-in credit, doc fees, extra payments, interactive charts, and CSV export." property="og:description" />
+    <meta content="Auto Loan Calculator USA – Car Payment, APR, Sales Tax &amp; Trade-In | iLovesCalc" property="og:title" />
+    <meta content="Estimate US monthly car payments with APR, sales tax, trade-in credit, dealer fees, 36–84 month comparisons, interactive charts, and CSV export." property="og:description" />
     <meta content="https://ilovescalc.com/calculators/auto-loan-calculator" property="og:url" />
+    <meta content="en_US" property="og:locale" />
     <meta content="summary_large_image" name="twitter:card" />
+    <meta content="Auto Loan Calculator USA – Monthly Car Payment &amp; APR" name="twitter:title" />
+    <meta content="Free US car loan calculator with sales tax, trade-in credit, extra principal payoff charts, and CSV amortization export." name="twitter:description" />
 
     <script type="application/ld+json">
         {
@@ -26,12 +32,21 @@
           "@graph": [
             {
               "@type": "WebApplication",
-              "name": "Auto Loan Calculator",
+              "name": "Auto Loan Calculator USA – Car Payment & APR Estimator",
               "applicationCategory": "FinanceApplication",
               "operatingSystem": "Any",
               "inLanguage": "en-US",
+              "areaServed": "US",
               "url": "https://ilovescalc.com/calculators/auto-loan-calculator",
-              "description": "Free US auto loan calculator supporting vehicle price, down payment, trade-in credit, state sales tax, APR, 36-84 month terms, extra payments, interactive charts, and CSV export.",
+              "description": "Free US auto loan and car payment calculator supporting vehicle price, down payment, trade-in credit, state sales tax, APR, 36-84 month terms, extra principal payments, interactive charts, and CSV export.",
+              "featureList": [
+                "Monthly car payment & APR amortization calculation",
+                "U.S. trade-in sales tax credit toggle",
+                "Doc, title, and registration fee inclusion",
+                "36, 48, 60, 72, and 84-month loan term comparison",
+                "Extra monthly principal payoff savings",
+                "Interactive amortization charts and CSV export"
+              ],
               "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
             },
             {
@@ -75,6 +90,22 @@
                   "acceptedAnswer": {
                     "@type": "Answer",
                     "text": "Yes. Extra monthly principal reduces the loan balance earlier, lowering future monthly interest accruals and shortening payoff time, provided the lender has no prepayment penalty."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Which US states do not charge auto sales tax?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Alaska, Delaware, Montana, New Hampshire, and Oregon do not impose a statewide sales tax, though local rules, excise taxes, or registration fees may still apply."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Should I take manufacturer 0% APR financing or a cash-back rebate?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Compare the total out-the-door cost: a cash-back rebate can beat promotional APR financing if you have a large down payment, short term, or access to a low credit union rate."
                   }
                 }
               ]
@@ -479,8 +510,8 @@
                 <a href="../categories/finance">Finance</a> <span aria-hidden="true">/</span>
                 <span aria-current="page">Auto Loan Calculator</span>
             </nav>
-            <h1>Auto Loan Calculator</h1>
-            <p>Estimate U.S. monthly car payments with state sales tax, trade-in credit, doc and registration fees, extra principal payments, 36–84 month comparisons, interactive charts, and CSV export.</p>
+            <h1>Auto Loan Calculator USA – Monthly Car Payment &amp; APR Estimator</h1>
+            <p>Calculate U.S. monthly car payments with APR, state sales tax, trade-in credit, doc and registration fees, extra principal payments, 36–84 month comparisons, interactive charts, and CSV export.</p>
         </section>
 
         <div class="sc-layout">
@@ -552,7 +583,7 @@
                         <div class="al-kpi">
                             <div class="al-kpi-label">Total Loan Cost</div>
                             <div id="al-out-total" class="al-kpi-val">$41,218.00</div>
-                            <div class="al-kpi-sub">Principal + interest</div>
+                            <div id="al-out-total-out" class="al-kpi-sub">Principal + interest</div>
                         </div>
                     </div>
 
@@ -594,7 +625,7 @@
                     </div>
 
                     <div style="margin-top:22px;padding-top:18px;border-top:1px solid var(--line);">
-                        <h2 style="margin:0 0 8px;font-size:17px;">Side-by-Side U.S. Loan Term Comparison</h2>
+                        <h2 style="margin:0 0 8px;font-size:17px;">36, 48, 60, 72 &amp; 84-Month Auto Loan Comparison</h2>
                         <div class="al-table-wrap">
                             <table class="al-table">
                                 <thead>
@@ -612,8 +643,8 @@
                 </section>
 
                 <section class="content-panel" style="margin-bottom:20px;">
-                    <h2>Auto Loan Amortization Formula &amp; Out-the-Door Math</h2>
-                    <p>In the United States, your monthly payment is calculated from the <strong>financed principal</strong>—not just the sticker price. Factor in state sales tax, dealer documentation, title and registration fees, down payment, and net trade-in credit.</p>
+                    <h2>Auto Loan Amortization Formula &amp; Out-the-Door Car Payment Math</h2>
+                    <p>In the United States, your monthly car payment is calculated from the <strong>financed principal</strong>—not just the sticker price. Factor in state sales tax, dealer documentation, title and registration fees, down payment, and net trade-in credit.</p>
                     <div class="al-formula-box">M = [ P × r × (1 + r)^n ] ÷ [ (1 + r)^n − 1 ]</div>
                     <div class="al-grid-2">
                         <div class="al-card">
@@ -621,31 +652,31 @@
                             <p>Vehicle Price + Sales Tax + Doc, Title &amp; Reg Fees − Down Payment − Trade-In Allowance.</p>
                         </div>
                         <div class="al-card">
-                            <h3>r &amp; n (Rate &amp; Months)</h3>
+                            <h3>r &amp; n (APR &amp; Loan Term Months)</h3>
                             <p><strong>r = APR ÷ 12 ÷ 100</strong> is the monthly interest rate; <strong>n</strong> is the total number of scheduled monthly payments.</p>
                         </div>
                     </div>
                 </section>
 
                 <section class="content-panel" style="margin-bottom:20px;">
-                    <h2>Real U.S. Financing Scenarios &amp; Rate Tips</h2>
-                    <p>Average U.S. auto loan APRs depend on credit tier, whether the car is new or used, and lender type (credit union, bank, or captive finance). Compare these common scenarios before negotiating at the dealership.</p>
+                    <h2>U.S. Car Financing Scenarios, Sales Tax Rules &amp; APR Tips</h2>
+                    <p>Average U.S. auto loan APRs depend on credit tier, whether the vehicle is new or used, and lender type (credit union, bank, or captive finance). Compare these common car loan scenarios before negotiating.</p>
                     <div class="al-grid-2">
                         <div class="al-card">
-                            <h3>New Car Buyer (Prime / Super-Prime)</h3>
+                            <h3>New Car Loan (60-Month vs. 84-Month)</h3>
                             <p>Borrowing around $35,000–$44,000 on a 60-month term usually costs far less in total interest than stretching to 84 months—even when the APR difference looks small.</p>
                         </div>
                         <div class="al-card">
-                            <h3>Used Car Buyer (Higher APR Impact)</h3>
+                            <h3>Used Car Loan &amp; Extra Principal</h3>
                             <p>Used-vehicle APRs often run higher than new-car promos, so putting 15%–20% down or adding $100/month toward principal makes a noticeable dent in total interest.</p>
                         </div>
                         <div class="al-card">
-                            <h3>Trade-In Sales Tax Rules</h3>
-                            <p>Many U.S. states credit trade-in value against taxable price, while states like California tax the full purchase price—toggle <strong>U.S. trade-in sales tax credit</strong> to match your state.</p>
+                            <h3>State Sales Tax &amp; Trade-In Credit</h3>
+                            <p>Many U.S. states credit trade-in value against taxable price, while states like California tax the full purchase price—and five states (AK, DE, MT, NH, OR) have no statewide sales tax.</p>
                         </div>
                         <div class="al-card">
-                            <h3>Pre-Approval Leverage</h3>
-                            <p>Getting a bank or credit union pre-approval first separates vehicle price negotiations from dealer financing markups and protects your out-the-door budget.</p>
+                            <h3>Pre-Approval &amp; 0% APR vs. Cash Back</h3>
+                            <p>Getting a credit union or bank pre-approval first separates vehicle price negotiations from dealer markups, and helps you compare 0% APR promos against cash-back rebates.</p>
                         </div>
                     </div>
                     <div class="al-notice" role="note">
@@ -654,7 +685,7 @@
                 </section>
 
                 <section class="content-panel" aria-labelledby="al-faq-heading">
-                    <h2 id="al-faq-heading">Frequently Asked Questions</h2>
+                    <h2 id="al-faq-heading">Frequently Asked Questions About Auto Loans &amp; Car Payments</h2>
                     <div class="al-faq-item">
                         <h3>How is a monthly auto loan payment calculated in the U.S.?</h3>
                         <p>Lenders use standard amortization based on financed principal (<strong>P</strong>), monthly rate (<strong>r = APR ÷ 12</strong>), and term length (<strong>n</strong>). Extra principal payments lower the balance earlier and cut total interest.</p>
@@ -670,6 +701,14 @@
                     <div class="al-faq-item">
                         <h3>Does an extra monthly payment save money on every auto loan?</h3>
                         <p>Most U.S. simple-interest auto loans allow extra principal payments without penalty, shortening payoff time and interest. Verify with your lender that extra amounts go directly to principal.</p>
+                    </div>
+                    <div class="al-faq-item">
+                        <h3>Which U.S. states do not charge auto sales tax?</h3>
+                        <p><strong>Alaska, Delaware, Montana, New Hampshire, and Oregon</strong> do not have a statewide sales tax, though local rules, excise taxes, or registration fees may still apply.</p>
+                    </div>
+                    <div class="al-faq-item">
+                        <h3>Should I choose 0% APR financing or a cash-back rebate?</h3>
+                        <p>Compare the total out-the-door cost: a cash-back rebate can beat a promotional APR if you have a large down payment, short loan term, or strong credit union rate.</p>
                     </div>
                 </section>
             </div>
@@ -708,333 +747,334 @@
     </main>
 
     <script>
-                (function () {
-                  const usd = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
-                  const usdExact = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' });
-                  const inputIds = ['al-price', 'al-down', 'al-trade', 'al-tax', 'al-fees', 'al-apr', 'al-term', 'al-extra', 'al-tax-credit'];
-                  const els = Object.fromEntries(inputIds.map((id) => [id, document.getElementById(id)]));
-                  const canvas = document.getElementById('al-chart');
-                  const ctx = canvas.getContext('2d');
-                  const tooltip = document.getElementById('al-tooltip');
-                  const chartModeEl = document.getElementById('al-chart-mode');
-                  const termFilterEl = document.getElementById('al-term-filter');
-                  const copyStatusEl = document.getElementById('al-copy-status');
+                        (function () {
+                          const usd = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
+                          const usdExact = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' });
+                          const inputIds = ['al-price', 'al-down', 'al-trade', 'al-tax', 'al-fees', 'al-apr', 'al-term', 'al-extra', 'al-tax-credit'];
+                          const els = Object.fromEntries(inputIds.map((id) => [id, document.getElementById(id)]));
+                          const canvas = document.getElementById('al-chart');
+                          const ctx = canvas.getContext('2d');
+                          const tooltip = document.getElementById('al-tooltip');
+                          const chartModeEl = document.getElementById('al-chart-mode');
+                          const termFilterEl = document.getElementById('al-term-filter');
+                          const copyStatusEl = document.getElementById('al-copy-status');
 
-                  const HISTORY_KEY_V1 = 'ilovescalc_history_v1';
-                  const HISTORY_KEY_V2 = 'ilovescalc_history_v2';
+                          const HISTORY_KEY_V1 = 'ilovescalc_history_v1';
+                          const HISTORY_KEY_V2 = 'ilovescalc_history_v2';
 
-                  let lastSchedule = [];
-                  let lastPrincipal = 0;
-                  let lastApr = 0;
-                  let hoverTargets = [];
-                  let historyTimer = null;
+                          let lastSchedule = [];
+                          let lastPrincipal = 0;
+                          let lastApr = 0;
+                          let hoverTargets = [];
+                          let historyTimer = null;
 
-                  function saveHistory(summaryText) {
-                    try {
-                      const v1 = JSON.parse(localStorage.getItem(HISTORY_KEY_V1) || '[]');
-                      if (v1[0] !== summaryText) {
-                        v1.unshift(summaryText);
-                        localStorage.setItem(HISTORY_KEY_V1, JSON.stringify(v1.slice(0, 10)));
-                      }
-                      const v2 = JSON.parse(localStorage.getItem(HISTORY_KEY_V2) || '[]');
-                      v2.unshift({
-                        tool: 'Auto Loan Calculator',
-                        summary: summaryText,
-                        time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
-                      });
-                      localStorage.setItem(HISTORY_KEY_V2, JSON.stringify(v2.slice(0, 10)));
-                    } catch (e) {}
-                  }
+                          function saveHistory(summaryText) {
+                            try {
+                              const v1 = JSON.parse(localStorage.getItem(HISTORY_KEY_V1) || '[]');
+                              if (v1[0] !== summaryText) {
+                                v1.unshift(summaryText);
+                                localStorage.setItem(HISTORY_KEY_V1, JSON.stringify(v1.slice(0, 10)));
+                              }
+                              const v2 = JSON.parse(localStorage.getItem(HISTORY_KEY_V2) || '[]');
+                              v2.unshift({
+                                tool: 'Auto Loan Calculator',
+                                summary: summaryText,
+                                time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
+                              });
+                              localStorage.setItem(HISTORY_KEY_V2, JSON.stringify(v2.slice(0, 10)));
+                            } catch (e) {}
+                          }
 
-                  function calcPayment(principal, annualRate, months) {
-                    if (principal <= 0 || months <= 0) return 0;
-                    const r = annualRate / 100 / 12;
-                    if (r === 0) return principal / months;
-                    const f = Math.pow(1 + r, months);
-                    return (principal * r * f) / (f - 1);
-                  }
+                          function calcPayment(principal, annualRate, months) {
+                            if (principal <= 0 || months <= 0) return 0;
+                            const r = annualRate / 100 / 12;
+                            if (r === 0) return principal / months;
+                            const f = Math.pow(1 + r, months);
+                            return (principal * r * f) / (f - 1);
+                          }
 
-                  function simulate(principal, annualRate, months, extraMonthly) {
-                    const r = annualRate / 100 / 12;
-                    const basePayment = calcPayment(principal, annualRate, months);
-                    let balance = principal;
-                    let cumInterest = 0;
-                    let count = 0;
-                    const rows = [];
-                    while (balance > 0.005 && count < 480) {
-                      count += 1;
-                      const interest = r === 0 ? 0 : balance * r;
-                      let payment = basePayment + extraMonthly;
-                      if (payment > balance + interest) payment = balance + interest;
-                      const principalPaid = payment - interest;
-                      balance = Math.max(0, balance - principalPaid);
-                      cumInterest += interest;
-                      rows.push({ month: count, payment, principalPaid, interest, balance, cumInterest });
-                    }
-                    return { basePayment, totalInterest: cumInterest, monthsUsed: count, rows };
-                  }
+                          function simulate(principal, annualRate, months, extraMonthly) {
+                            const r = annualRate / 100 / 12;
+                            const basePayment = calcPayment(principal, annualRate, months);
+                            let balance = principal;
+                            let cumInterest = 0;
+                            let count = 0;
+                            const rows = [];
+                            while (balance > 0.005 && count < 480) {
+                              count += 1;
+                              const interest = r === 0 ? 0 : balance * r;
+                              let payment = basePayment + extraMonthly;
+                              if (payment > balance + interest) payment = balance + interest;
+                              const principalPaid = payment - interest;
+                              balance = Math.max(0, balance - principalPaid);
+                              cumInterest += interest;
+                              rows.push({ month: count, payment, principalPaid, interest, balance, cumInterest });
+                            }
+                            return { basePayment, totalInterest: cumInterest, monthsUsed: count, rows };
+                          }
 
-                  function getFilteredTerms() {
-                    const filter = termFilterEl.value;
-                    if (filter === 'short') return [36, 48];
-                    if (filter === 'long') return [60, 72, 84];
-                    return [36, 48, 60, 72, 84];
-                  }
+                          function getFilteredTerms() {
+                            const filter = termFilterEl.value;
+                            if (filter === 'short') return [36, 48];
+                            if (filter === 'long') return [60, 72, 84];
+                            return [36, 48, 60, 72, 84];
+                          }
 
-                  function drawChart() {
-                    const dpr = window.devicePixelRatio || 1;
-                    const cssW = canvas.clientWidth || 760;
-                    const cssH = 290;
-                    canvas.width = Math.round(cssW * dpr);
-                    canvas.height = Math.round(cssH * dpr);
-                    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-                    ctx.clearRect(0, 0, cssW, cssH);
-                    hoverTargets = [];
+                          function drawChart() {
+                            const dpr = window.devicePixelRatio || 1;
+                            const cssW = canvas.clientWidth || 760;
+                            const cssH = 290;
+                            canvas.width = Math.round(cssW * dpr);
+                            canvas.height = Math.round(cssH * dpr);
+                            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+                            ctx.clearRect(0, 0, cssW, cssH);
+                            hoverTargets = [];
 
-                    const pad = { top: 18, right: 16, bottom: 38, left: 68 };
-                    const plotW = Math.max(10, cssW - pad.left - pad.right);
-                    const plotH = Math.max(10, cssH - pad.top - pad.bottom);
-                    const mode = chartModeEl.value;
+                            const pad = { top: 18, right: 16, bottom: 38, left: 68 };
+                            const plotW = Math.max(10, cssW - pad.left - pad.right);
+                            const plotH = Math.max(10, cssH - pad.top - pad.bottom);
+                            const mode = chartModeEl.value;
 
-                    ctx.strokeStyle = '#cbd5e1';
-                    ctx.lineWidth = 1;
-                    ctx.beginPath();
-                    ctx.moveTo(pad.left, pad.top);
-                    ctx.lineTo(pad.left, pad.top + plotH);
-                    ctx.lineTo(pad.left + plotW, pad.top + plotH);
-                    ctx.stroke();
+                            ctx.strokeStyle = '#cbd5e1';
+                            ctx.lineWidth = 1;
+                            ctx.beginPath();
+                            ctx.moveTo(pad.left, pad.top);
+                            ctx.lineTo(pad.left, pad.top + plotH);
+                            ctx.lineTo(pad.left + plotW, pad.top + plotH);
+                            ctx.stroke();
 
-                    ctx.fillStyle = '#64748b';
-                    ctx.font = '11px Inter, system-ui, sans-serif';
-                    ctx.textAlign = 'right';
+                            ctx.fillStyle = '#64748b';
+                            ctx.font = '11px Inter, system-ui, sans-serif';
+                            ctx.textAlign = 'right';
 
-                    if (mode === 'terms') {
-                      const terms = getFilteredTerms();
-                      const items = terms.map((m) => {
-                        const sim = simulate(lastPrincipal, lastApr, m, 0);
-                        return { label: m + 'm', payment: sim.basePayment, interest: sim.totalInterest };
-                      });
-                      const maxVal = Math.max(1, ...items.map((i) => i.payment));
-                      for (let g = 0; g <= 4; g += 1) {
-                        const val = (maxVal * g) / 4;
-                        const y = pad.top + plotH - (g / 4) * plotH;
-                        ctx.fillText(usd.format(val), pad.left - 8, y + 4);
-                      }
-                      const slotW = plotW / Math.max(1, items.length);
-                      items.forEach((item, idx) => {
-                        const barW = Math.min(54, slotW * 0.56);
-                        const x = pad.left + idx * slotW + (slotW - barW) / 2;
-                        const h = (item.payment / maxVal) * plotH;
-                        const y = pad.top + plotH - h;
-                        ctx.fillStyle = '#0f766e';
-                        ctx.fillRect(x, y, barW, h);
-                        ctx.fillStyle = '#334155';
-                        ctx.textAlign = 'center';
-                        ctx.fillText(item.label, x + barW / 2, pad.top + plotH + 18);
-                        ctx.textAlign = 'right';
-                        hoverTargets.push({
-                          x, y, w: barW, h,
-                          html: '<strong>' + item.label + ' Term</strong><br>Monthly: ' + usdExact.format(item.payment) + '<br>Total Interest: ' + usdExact.format(item.interest)
-                        });
-                      });
-                      return;
-                    }
+                            if (mode === 'terms') {
+                              const terms = getFilteredTerms();
+                              const items = terms.map((m) => {
+                                const sim = simulate(lastPrincipal, lastApr, m, 0);
+                                return { label: m + 'm', payment: sim.basePayment, interest: sim.totalInterest };
+                              });
+                              const maxVal = Math.max(1, ...items.map((i) => i.payment));
+                              for (let g = 0; g <= 4; g += 1) {
+                                const val = (maxVal * g) / 4;
+                                const y = pad.top + plotH - (g / 4) * plotH;
+                                ctx.fillText(usd.format(val), pad.left - 8, y + 4);
+                              }
+                              const slotW = plotW / Math.max(1, items.length);
+                              items.forEach((item, idx) => {
+                                const barW = Math.min(54, slotW * 0.56);
+                                const x = pad.left + idx * slotW + (slotW - barW) / 2;
+                                const h = (item.payment / maxVal) * plotH;
+                                const y = pad.top + plotH - h;
+                                ctx.fillStyle = '#0f766e';
+                                ctx.fillRect(x, y, barW, h);
+                                ctx.fillStyle = '#334155';
+                                ctx.textAlign = 'center';
+                                ctx.fillText(item.label, x + barW / 2, pad.top + plotH + 18);
+                                ctx.textAlign = 'right';
+                                hoverTargets.push({
+                                  x, y, w: barW, h,
+                                  html: '<strong>' + item.label + ' Term</strong><br>Monthly: ' + usdExact.format(item.payment) + '<br>Total Interest: ' + usdExact.format(item.interest)
+                                });
+                              });
+                              return;
+                            }
 
-                    if (mode === 'yearly') {
-                      const years = [];
-                      for (let i = 0; i < lastSchedule.length; i += 12) {
-                        const slice = lastSchedule.slice(i, i + 12);
-                        const pSum = slice.reduce((a, r) => a + r.principalPaid, 0);
-                        const iSum = slice.reduce((a, r) => a + r.interest, 0);
-                        years.push({ label: 'Yr ' + (Math.floor(i / 12) + 1), pSum, iSum });
-                      }
-                      const maxVal = Math.max(1, ...years.map((y) => y.pSum + y.iSum));
-                      for (let g = 0; g <= 4; g += 1) {
-                        const val = (maxVal * g) / 4;
-                        const y = pad.top + plotH - (g / 4) * plotH;
-                        ctx.fillText(usd.format(val), pad.left - 8, y + 4);
-                      }
-                      const slotW = plotW / Math.max(1, years.length);
-                      years.forEach((yr, idx) => {
-                        const barW = Math.min(36, slotW * 0.62);
-                        const x = pad.left + idx * slotW + (slotW - barW) / 2;
-                        const pH = (yr.pSum / maxVal) * plotH;
-                        const iH = (yr.iSum / maxVal) * plotH;
-                        ctx.fillStyle = '#2457d6';
-                        ctx.fillRect(x, pad.top + plotH - pH, barW, pH);
-                        ctx.fillStyle = '#0f766e';
-                        ctx.fillRect(x, pad.top + plotH - pH - iH, barW, iH);
-                        ctx.fillStyle = '#334155';
-                        ctx.textAlign = 'center';
-                        ctx.fillText(yr.label, x + barW / 2, pad.top + plotH + 18);
-                        ctx.textAlign = 'right';
-                        hoverTargets.push({
-                          x, y: pad.top + plotH - pH - iH, w: barW, h: pH + iH,
-                          html: '<strong>' + yr.label + '</strong><br>Principal: ' + usdExact.format(yr.pSum) + '<br>Interest: ' + usdExact.format(yr.iSum)
-                        });
-                      });
-                      return;
-                    }
+                            if (mode === 'yearly') {
+                              const years = [];
+                              for (let i = 0; i < lastSchedule.length; i += 12) {
+                                const slice = lastSchedule.slice(i, i + 12);
+                                const pSum = slice.reduce((a, r) => a + r.principalPaid, 0);
+                                const iSum = slice.reduce((a, r) => a + r.interest, 0);
+                                years.push({ label: 'Yr ' + (Math.floor(i / 12) + 1), pSum, iSum });
+                              }
+                              const maxVal = Math.max(1, ...years.map((y) => y.pSum + y.iSum));
+                              for (let g = 0; g <= 4; g += 1) {
+                                const val = (maxVal * g) / 4;
+                                const y = pad.top + plotH - (g / 4) * plotH;
+                                ctx.fillText(usd.format(val), pad.left - 8, y + 4);
+                              }
+                              const slotW = plotW / Math.max(1, years.length);
+                              years.forEach((yr, idx) => {
+                                const barW = Math.min(36, slotW * 0.62);
+                                const x = pad.left + idx * slotW + (slotW - barW) / 2;
+                                const pH = (yr.pSum / maxVal) * plotH;
+                                const iH = (yr.iSum / maxVal) * plotH;
+                                ctx.fillStyle = '#2457d6';
+                                ctx.fillRect(x, pad.top + plotH - pH, barW, pH);
+                                ctx.fillStyle = '#0f766e';
+                                ctx.fillRect(x, pad.top + plotH - pH - iH, barW, iH);
+                                ctx.fillStyle = '#334155';
+                                ctx.textAlign = 'center';
+                                ctx.fillText(yr.label, x + barW / 2, pad.top + plotH + 18);
+                                ctx.textAlign = 'right';
+                                hoverTargets.push({
+                                  x, y: pad.top + plotH - pH - iH, w: barW, h: pH + iH,
+                                  html: '<strong>' + yr.label + '</strong><br>Principal: ' + usdExact.format(yr.pSum) + '<br>Interest: ' + usdExact.format(yr.iSum)
+                                });
+                              });
+                              return;
+                            }
 
-                    const rows = lastSchedule.length ? lastSchedule : [{ month: 1, balance: 0, cumInterest: 0 }];
-                    const maxVal = Math.max(1, ...rows.map((r) => Math.max(r.balance, r.cumInterest)));
-                    for (let g = 0; g <= 4; g += 1) {
-                      const val = (maxVal * g) / 4;
-                      const y = pad.top + plotH - (g / 4) * plotH;
-                      ctx.fillText(usd.format(val), pad.left - 8, y + 4);
-                    }
+                            const rows = lastSchedule.length ? lastSchedule : [{ month: 1, balance: 0, cumInterest: 0 }];
+                            const maxVal = Math.max(1, ...rows.map((r) => Math.max(r.balance, r.cumInterest)));
+                            for (let g = 0; g <= 4; g += 1) {
+                              const val = (maxVal * g) / 4;
+                              const y = pad.top + plotH - (g / 4) * plotH;
+                              ctx.fillText(usd.format(val), pad.left - 8, y + 4);
+                            }
 
-                    const drawSeries = (key, color) => {
-                      ctx.strokeStyle = color;
-                      ctx.lineWidth = 2.5;
-                      ctx.beginPath();
-                      rows.forEach((r, idx) => {
-                        const x = pad.left + (idx / Math.max(1, rows.length - 1)) * plotW;
-                        const y = pad.top + plotH - (r[key] / maxVal) * plotH;
-                        if (idx === 0) ctx.moveTo(x, y);
-                        else ctx.lineTo(x, y);
-                      });
-                      ctx.stroke();
-                    };
+                            const drawSeries = (key, color) => {
+                              ctx.strokeStyle = color;
+                              ctx.lineWidth = 2.5;
+                              ctx.beginPath();
+                              rows.forEach((r, idx) => {
+                                const x = pad.left + (idx / Math.max(1, rows.length - 1)) * plotW;
+                                const y = pad.top + plotH - (r[key] / maxVal) * plotH;
+                                if (idx === 0) ctx.moveTo(x, y);
+                                else ctx.lineTo(x, y);
+                              });
+                              ctx.stroke();
+                            };
 
-                    drawSeries('balance', '#2457d6');
-                    drawSeries('cumInterest', '#0f766e');
+                            drawSeries('balance', '#2457d6');
+                            drawSeries('cumInterest', '#0f766e');
 
-                    rows.forEach((r, idx) => {
-                      const x = pad.left + (idx / Math.max(1, rows.length - 1)) * plotW;
-                      hoverTargets.push({
-                        x: x - 8, y: pad.top, w: 16, h: plotH,
-                        html: '<strong>Month ' + r.month + '</strong><br>Balance: ' + usdExact.format(r.balance) + '<br>Cum. Interest: ' + usdExact.format(r.cumInterest)
-                      });
-                    });
+                            rows.forEach((r, idx) => {
+                              const x = pad.left + (idx / Math.max(1, rows.length - 1)) * plotW;
+                              hoverTargets.push({
+                                x: x - 8, y: pad.top, w: 16, h: plotH,
+                                html: '<strong>Month ' + r.month + '</strong><br>Balance: ' + usdExact.format(r.balance) + '<br>Cum. Interest: ' + usdExact.format(r.cumInterest)
+                              });
+                            });
 
-                    ctx.textAlign = 'center';
-                    ctx.fillStyle = '#334155';
-                    ctx.fillText('Month 1', pad.left, pad.top + plotH + 18);
-                    ctx.fillText('Month ' + rows.length, pad.left + plotW, pad.top + plotH + 18);
-                  }
+                            ctx.textAlign = 'center';
+                            ctx.fillStyle = '#334155';
+                            ctx.fillText('Month 1', pad.left, pad.top + plotH + 18);
+                            ctx.fillText('Month ' + rows.length, pad.left + plotW, pad.top + plotH + 18);
+                          }
 
-                  function render(recordHistory) {
-                    const price = Math.max(0, parseFloat(els['al-price'].value) || 0);
-                    const down = Math.max(0, parseFloat(els['al-down'].value) || 0);
-                    const trade = Math.max(0, parseFloat(els['al-trade'].value) || 0);
-                    const taxRate = Math.max(0, parseFloat(els['al-tax'].value) || 0);
-                    const fees = Math.max(0, parseFloat(els['al-fees'].value) || 0);
-                    const apr = Math.max(0, parseFloat(els['al-apr'].value) || 0);
-                    const term = parseInt(els['al-term'].value, 10) || 60;
-                    const extra = Math.max(0, parseFloat(els['al-extra'].value) || 0);
-                    const taxCredit = Boolean(els['al-tax-credit'].checked);
+                          function render(recordHistory) {
+                            const price = Math.max(0, parseFloat(els['al-price'].value) || 0);
+                            const down = Math.max(0, parseFloat(els['al-down'].value) || 0);
+                            const trade = Math.max(0, parseFloat(els['al-trade'].value) || 0);
+                            const taxRate = Math.max(0, parseFloat(els['al-tax'].value) || 0);
+                            const fees = Math.max(0, parseFloat(els['al-fees'].value) || 0);
+                            const apr = Math.max(0, parseFloat(els['al-apr'].value) || 0);
+                            const term = parseInt(els['al-term'].value, 10) || 60;
+                            const extra = Math.max(0, parseFloat(els['al-extra'].value) || 0);
+                            const taxCredit = Boolean(els['al-tax-credit'].checked);
 
-                    const taxableBase = taxCredit ? Math.max(0, price - trade) : price;
-                    const salesTax = taxableBase * (taxRate / 100);
-                    const principal = Math.max(0, price + salesTax + fees - down - trade);
+                            const taxableBase = taxCredit ? Math.max(0, price - trade) : price;
+                            const salesTax = taxableBase * (taxRate / 100);
+                            const principal = Math.max(0, price + salesTax + fees - down - trade);
 
-                    const baseSim = simulate(principal, apr, term, 0);
-                    const activeSim = extra > 0 ? simulate(principal, apr, term, extra) : baseSim;
-                    const savedInterest = Math.max(0, baseSim.totalInterest - activeSim.totalInterest);
-                    const monthlyTotal = activeSim.basePayment + (extra > 0 ? extra : 0);
+                            const baseSim = simulate(principal, apr, term, 0);
+                            const activeSim = extra > 0 ? simulate(principal, apr, term, extra) : baseSim;
+                            const savedInterest = Math.max(0, baseSim.totalInterest - activeSim.totalInterest);
+                            const monthlyTotal = activeSim.basePayment + (extra > 0 ? extra : 0);
 
-                    lastSchedule = activeSim.rows;
-                    lastPrincipal = principal;
-                    lastApr = apr;
+                            lastSchedule = activeSim.rows;
+                            lastPrincipal = principal;
+                            lastApr = apr;
 
-                    document.getElementById('al-out-monthly').textContent = usdExact.format(monthlyTotal);
-                    document.getElementById('al-out-payoff').textContent = 'Payoff: ' + activeSim.monthsUsed + ' months';
-                    document.getElementById('al-out-principal').textContent = usdExact.format(principal);
-                    document.getElementById('al-out-tax-amt').textContent = 'Sales tax: ' + usdExact.format(salesTax);
-                    document.getElementById('al-out-interest').textContent = usdExact.format(activeSim.totalInterest);
-                    document.getElementById('al-out-saved').textContent = 'Extra savings: ' + usdExact.format(savedInterest);
-                    document.getElementById('al-out-total').textContent = usdExact.format(principal + activeSim.totalInterest);
+                            document.getElementById('al-out-monthly').textContent = usdExact.format(monthlyTotal);
+                            document.getElementById('al-out-payoff').textContent = 'Payoff: ' + activeSim.monthsUsed + ' months';
+                            document.getElementById('al-out-principal').textContent = usdExact.format(principal);
+                            document.getElementById('al-out-tax-amt').textContent = 'Sales tax: ' + usdExact.format(salesTax);
+                            document.getElementById('al-out-interest').textContent = usdExact.format(activeSim.totalInterest);
+                            document.getElementById('al-out-saved').textContent = 'Extra savings: ' + usdExact.format(savedInterest);
+                            document.getElementById('al-out-total').textContent = usdExact.format(principal + activeSim.totalInterest);
 
-                    document.getElementById('al-term-table').innerHTML = getFilteredTerms().map((m) => {
-                      const sim = simulate(principal, apr, m, 0);
-                      const activeClass = m === term ? ' class="al-row-active"' : '';
-                      return '<tr' + activeClass + '>' +
-                        '<td>' + m + ' mo</td>' +
-                        '<td>' + usdExact.format(sim.basePayment) + '</td>' +
-                        '<td>' + usdExact.format(sim.totalInterest) + '</td>' +
-                        '<td>' + usdExact.format(principal + sim.totalInterest) + '</td>' +
-                        '</tr>';
-                    }).join('');
+                            document.getElementById('al-term-table').innerHTML = getFilteredTerms().map((m) => {
+                              const sim = simulate(principal, apr, m, 0);
+                              const activeClass = m === term ? ' class="al-row-active"' : '';
+                              return '<tr' + activeClass + '>' +
+                                '<td>' + m + ' mo</td>' +
+                                '<td>' + usdExact.format(sim.basePayment) + '</td>' +
+                                '<td>' + usdExact.format(sim.totalInterest) + '</td>' +
+                                '<td>' + usdExact.format(principal + sim.totalInterest) + '</td>' +
+                                '</tr>';
+                            }).join('');
 
-                    drawChart();
+                            drawChart();
 
-                    if (recordHistory) {
-                      clearTimeout(historyTimer);
-                      historyTimer = setTimeout(() => {
-                        saveHistory(usdExact.format(monthlyTotal) + '/mo on ' + usd.format(principal) + ' @ ' + apr + '% (' + term + 'm)');
-                      }, 700);
-                    }
-                  }
+                            if (recordHistory) {
+                              clearTimeout(historyTimer);
+                              historyTimer = setTimeout(() => {
+                                saveHistory(usdExact.format(monthlyTotal) + '/mo on ' + usd.format(principal) + ' @ ' + apr + '% (' + term + 'm)');
+                              }, 700);
+                            }
+                          }
 
-                  canvas.addEventListener('mousemove', (e) => {
-                    const rect = canvas.getBoundingClientRect();
-                    const x = e.clientX - rect.left;
-                    const y = e.clientY - rect.top;
-                    const hit = hoverTargets.find((t) => x >= t.x && x <= t.x + t.w && y >= t.y && y <= t.y + t.h);
-                    if (!hit) {
-                      tooltip.style.display = 'none';
-                      return;
-                    }
-                    tooltip.innerHTML = hit.html;
-                    tooltip.style.display = 'block';
-                    tooltip.style.left = Math.min(rect.width - 195, Math.max(8, x + 12)) + 'px';
-                    tooltip.style.top = Math.max(8, y - 12) + 'px';
-                  });
-                  canvas.addEventListener('mouseleave', () => {
-                    tooltip.style.display = 'none';
-                  });
+                          canvas.addEventListener('mousemove', (e) => {
+                            const rect = canvas.getBoundingClientRect();
+                            const x = e.clientX - rect.left;
+                            const y = e.clientY - rect.top;
+                            const hit = hoverTargets.find((t) => x >= t.x && x <= t.x + t.w && y >= t.y && y <= t.y + t.h);
+                            if (!hit) {
+                              tooltip.style.display = 'none';
+                              return;
+                            }
+                            tooltip.innerHTML = hit.html;
+                            tooltip.style.display = 'block';
+                            tooltip.style.left = Math.min(rect.width - 195, Math.max(8, x + 12)) + 'px';
+                            tooltip.style.top = Math.max(8, y - 12) + 'px';
+                          });
+                          canvas.addEventListener('mouseleave', () => {
+                            tooltip.style.display = 'none';
+                          });
 
-                  inputIds.forEach((id) => els[id].addEventListener('input', () => render(true)));
-                  els['al-term'].addEventListener('change', () => render(true));
-                  els['al-tax-credit'].addEventListener('change', () => render(true));
-                  chartModeEl.addEventListener('change', drawChart);
-                  termFilterEl.addEventListener('change', () => render(false));
-                  window.addEventListener('resize', drawChart);
+                          inputIds.forEach((id) => els[id].addEventListener('input', () => render(true)));
+                          els['al-term'].addEventListener('change', () => render(true));
+                          els['al-tax-credit'].addEventListener('change', () => render(true));
+                          chartModeEl.addEventListener('change', drawChart);
+                          termFilterEl.addEventListener('change', () => render(false));
+                          window.addEventListener('resize', drawChart);
 
-                  document.getElementById('al-reset-btn').addEventListener('click', () => {
-                    els['al-price'].value = '36000';
-                    els['al-down'].value = '4000';
-                    els['al-trade'].value = '0';
-                    els['al-tax'].value = '7.0';
-                    els['al-fees'].value = '650';
-                    els['al-apr'].value = '6.35';
-                    els['al-term'].value = '60';
-                    els['al-extra'].value = '0';
-                    els['al-tax-credit'].checked = true;
-                    chartModeEl.value = 'balance';
-                    termFilterEl.value = 'all';
-                    copyStatusEl.textContent = '';
-                    render(false);
-                  });
+                          document.getElementById('al-reset-btn').addEventListener('click', () => {
+                            els['al-price'].value = '36000';
+                            els['al-down'].value = '4000';
+                            els['al-trade'].value = '0';
+                            els['al-tax'].value = '7.0';
+                            els['al-fees'].value = '650';
+                            els['al-apr'].value = '6.35';
+                            els['al-term'].value = '60';
+                            els['al-extra'].value = '0';
+                            els['al-tax-credit'].checked = true;
+                            chartModeEl.value = 'balance';
+                            termFilterEl.value = 'all';
+                            copyStatusEl.textContent = '';
+                            render(false);
+                          });
 
-                  document.getElementById('al-copy-btn').addEventListener('click', () => {
-                    const text = document.getElementById('al-out-monthly').textContent + '/mo | ' +
-                      document.getElementById('al-out-principal').textContent + ' principal | ' +
-                      document.getElementById('al-out-interest').textContent + ' interest';
-                    if (navigator.clipboard) {
-                      navigator.clipboard.writeText(text).then(() => {
-                        copyStatusEl.textContent = 'Copied summary!';
-                        setTimeout(() => { copyStatusEl.textContent = ''; }, 1500);
-                      }).catch(() => {});
-                    }
-                  });
+                          document.getElementById('al-copy-btn').addEventListener('click', () => {
+                            const text = document.getElementById('al-out-monthly').textContent + '/mo | ' +
+                              document.getElementById('al-out-principal').textContent + ' principal | ' +
+                              document.getElementById('al-out-interest').textContent + ' interest';
+                            if (navigator.clipboard) {
+                              navigator.clipboard.writeText(text).then(() => {
+                                copyStatusEl.textContent = 'Copied summary!';
+                                setTimeout(() => { copyStatusEl.textContent = ''; }, 1500);
+                              }).catch(() => {});
+                            }
+                          });
 
-                  document.getElementById('al-csv-btn').addEventListener('click', () => {
-                    const csv = ['Month,Payment,Principal,Interest,RemainingBalance']
-                      .concat(lastSchedule.map((r) => [r.month, r.payment.toFixed(2), r.principalPaid.toFixed(2), r.interest.toFixed(2), r.balance.toFixed(2)].join(',')))
-                      .join('\n');
-                    const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
-                    const url = URL.createObjectURL(blob);
-                    const a = document.createElement('a');
-                    a.href = url;
-                    a.download = 'auto-loan-amortization.csv';
-                    a.click();
-                    URL.revokeObjectURL(url);
-                  });
+                          document.getElementById('al-csv-btn').addEventListener('click', () => {
+                            const csv = ['Month,Payment,Principal,Interest,RemainingBalance']
+                              .concat(lastSchedule.map((r) => [r.month, r.payment.toFixed(2), r.principalPaid.toFixed(2), r.interest.toFixed(2), r.balance.toFixed(2)].join(',')))
+                              .join('
+');
+                            const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+                            const url = URL.createObjectURL(blob);
+                            const a = document.createElement('a');
+                            a.href = url;
+                            a.download = 'auto-loan-amortization.csv';
+                            a.click();
+                            URL.revokeObjectURL(url);
+                          });
 
-                  render(false);
-                })();
+                          render(false);
+                        })();
     </script>
 
     <script defer="" src="../assets/js/special-tools.js"></script>

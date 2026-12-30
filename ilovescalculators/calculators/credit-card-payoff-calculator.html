@@ -1,13 +1,16 @@
 <!DOCTYPE html>
-<html data-site-root="../" lang="en">
+<html data-site-root="../" lang="en-US">
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
-    <title>Credit Card Debt Payoff Calculator – Free Online Calc | iLovesCalc</title>
-    <meta content="Calculate months to become debt-free, credit utilization impact, extra-payment interest savings, and payoff dates on US credit card balances." name="description" />
-    <meta content="index,follow,max-image-preview:large" name="robots" />
+    <title>Credit Card Payoff Calculator (APR, Extra Payments &amp; FICO) | iLovesCalc</title>
+    <meta content="Free US credit card debt payoff calculator. Estimate months to debt-free, extra-payment interest savings, credit utilization impact, payoff curve, and FAQs." name="description" />
+    <meta content="credit card payoff calculator, credit card debt calculator, APR payoff calc, extra payment savings, credit utilization calculator, debt avalanche vs snowball, 0% balance transfer calc" name="keywords" />
+    <meta content="index,follow,max-image-preview:large,max-snippet:-1" name="robots" />
     <meta content="#2457d6" name="theme-color" />
     <link href="https://ilovescalc.com/calculators/credit-card-payoff-calculator" rel="canonical" />
+    <link href="https://ilovescalc.com/calculators/credit-card-payoff-calculator" hreflang="en-US" rel="alternate" />
+    <link href="https://ilovescalc.com/calculators/credit-card-payoff-calculator" hreflang="x-default" rel="alternate" />
     <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
     <link href="../assets/css/style.css" rel="stylesheet" />
     <link href="../assets/css/common.css" rel="stylesheet" />
@@ -15,10 +18,13 @@
 
     <meta content="iLovesCalc" property="og:site_name" />
     <meta content="website" property="og:type" />
-    <meta content="Credit Card Debt Payoff Calculator" property="og:title" />
-    <meta content="Calculate months to become debt-free and total interest saved when paying off high-APR credit card balances." property="og:description" />
+    <meta content="Credit Card Payoff Calculator (APR, Extra Payments &amp; FICO) | iLovesCalc" property="og:title" />
+    <meta content="Calculate months to become debt-free, extra-payment interest savings, and credit utilization on US credit cards." property="og:description" />
     <meta content="https://ilovescalc.com/calculators/credit-card-payoff-calculator" property="og:url" />
+    <meta content="en_US" property="og:locale" />
     <meta content="summary_large_image" name="twitter:card" />
+    <meta content="Credit Card Debt Payoff Calculator" name="twitter:title" />
+    <meta content="Interactive USD payoff simulator with extra-payment savings, utilization meter, and hover chart." name="twitter:description" />
 
     <script type="application/ld+json">
         {
@@ -27,11 +33,18 @@
             {
               "@type": "WebApplication",
               "name": "Credit Card Debt Payoff Calculator",
+              "alternateName": ["Credit Card Payoff Calc", "APR Debt Simulator", "Credit Utilization Payoff Calculator"],
               "applicationCategory": "FinanceApplication",
               "operatingSystem": "Any",
               "inLanguage": "en-US",
               "url": "https://ilovescalc.com/calculators/credit-card-payoff-calculator",
               "description": "Free US credit card payoff calculator with extra-payment savings, utilization estimator, debt-free date, and interactive payoff curve.",
+              "featureList": [
+                "Baseline vs. extra monthly payment payoff simulation",
+                "Real-time credit utilization ratio calculation",
+                "Interactive balance payoff curve with hover tooltips",
+                "0% promo APR and debt avalanche/snowball presets"
+              ],
               "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
             },
             {
@@ -75,6 +88,14 @@
                   "acceptedAnswer": {
                     "@type": "Answer",
                     "text": "The balance grows rather than amortizes; raise your payment above monthly interest (Balance × APR ÷ 12) to set a payoff timeline."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How do extra monthly payments affect credit card payoff dates?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Extra payments go directly toward principal, shrinking the interest-bearing balance each cycle and cutting both payoff months and total interest."
                   }
                 }
               ]
@@ -568,7 +589,7 @@
                 </span>
             </a>
             <div class="header-search">
-                <input aria-label="Search calculators" id="site-search" placeholder="Search calculators (e.g., Mortgage, BMI, APR)…" type="search" />
+                <input aria-label="Search calculators" id="site-search" placeholder="Search calculators (e.g., Credit Card Payoff, Mortgage, APR)…" type="search" />
                 <div class="search-results" hidden="" id="site-search-results" role="listbox"></div>
             </div>
             <div class="header-actions">
@@ -603,8 +624,8 @@
                 <a href="../categories/finance">Finance</a> <span aria-hidden="true">/</span>
                 <span aria-current="page">Credit Card Debt Payoff Calculator</span>
             </nav>
-            <h1>Credit Card Debt Payoff Calculator</h1>
-            <p>See how long it takes to pay off credit card debt, how much interest extra payments save, and how lower balances affect your FICO utilization.</p>
+            <h1>Credit Card Payoff &amp; APR Debt Calculator</h1>
+            <p>Calculate months to become debt-free, extra-payment interest savings, payoff dates, and credit utilization impact on US credit card balances.</p>
         </section>
 
         <div class="sc-layout">
@@ -723,7 +744,7 @@
                 </section>
 
                 <section class="content-panel cc-panel-gap">
-                    <h2>How Credit Card Amortization Works</h2>
+                    <h2>How Credit Card Amortization &amp; Interest Savings Work</h2>
                     <p>This calculator estimates how many months it takes to clear a revolving balance at a fixed monthly payment, assuming no new charges are added.</p>
                     <div class="cc-formula-box">Months = −ln(1 − (r × Balance) ÷ Payment) ÷ ln(1 + r) &nbsp;|&nbsp; r = APR ÷ 12</div>
 
@@ -758,7 +779,7 @@
                 </section>
 
                 <section class="content-panel cc-panel-gap">
-                    <h2>Common Scenarios</h2>
+                    <h2>Common Payoff &amp; Credit Utilization Scenarios</h2>
                     <div class="cc-grid-2">
                         <div class="cc-card">
                             <strong>$8,500 at 21.99% APR</strong>
@@ -772,7 +793,7 @@
                 </section>
 
                 <section class="content-panel" aria-labelledby="cc-faq-heading">
-                    <h2 id="cc-faq-heading">Frequently Asked Questions</h2>
+                    <h2 id="cc-faq-heading">Frequently Asked Questions About Credit Card Payoff</h2>
                     <div class="cc-faq-item">
                         <h3>How does paying down credit cards help my FICO score?</h3>
                         <p>Credit utilization is a major scoring factor. Getting below <code>30%</code>—and ideally under <code>10%</code>—can improve your score after the statement closes.</p>
@@ -788,6 +809,10 @@
                     <div class="cc-faq-item">
                         <h3>What if my payment doesn't cover monthly interest?</h3>
                         <p>Your balance keeps growing. Raise your payment above monthly interest (<code>Balance × APR ÷ 12</code>) so principal actually declines.</p>
+                    </div>
+                    <div class="cc-faq-item">
+                        <h3>How do extra monthly payments affect credit card payoff dates?</h3>
+                        <p>Extra payments reduce principal faster each cycle, cutting both total interest charges and the months remaining until you are debt-free.</p>
                     </div>
                 </section>
             </div>
@@ -823,312 +848,312 @@
     <script src="../assets/js/calculators-data.js"></script>
     <script src="../assets/js/app.js"></script>
     <script>
-                window.PAGE_TYPE = 'calculator';
-                window.ACTIVE_CATEGORY = 'Finance';
+                        window.PAGE_TYPE = 'calculator';
+                        window.ACTIVE_CATEGORY = 'Finance';
 
-                (function () {
-                  let chartMeta = null;
-                  let hoverIdx = null;
-                  const DEFAULTS = { bal: 8500, apr: 21.99, pmt: 450, extra: 150, lim: 15000 };
+                        (function () {
+                          let chartMeta = null;
+                          let hoverIdx = null;
+                          const DEFAULTS = { bal: 8500, apr: 21.99, pmt: 450, extra: 150, lim: 15000 };
 
-                  const fmtUSD = (n) => new Intl.NumberFormat('en-US', {
-                    style: 'currency', currency: 'USD', maximumFractionDigits: 0
-                  }).format(Math.max(0, n || 0));
+                          const fmtUSD = (n) => new Intl.NumberFormat('en-US', {
+                            style: 'currency', currency: 'USD', maximumFractionDigits: 0
+                          }).format(Math.max(0, n || 0));
 
-                  const fmtCompactUSD = (n) => {
-                    const v = Math.max(0, Number(n) || 0);
-                    if (v >= 1000000) return `$${(v / 1000000).toFixed(1)}M`;
-                    if (v >= 1000) return `$${Math.round(v / 1000)}k`;
-                    return `$${Math.round(v)}`;
-                  };
+                          const fmtCompactUSD = (n) => {
+                            const v = Math.max(0, Number(n) || 0);
+                            if (v >= 1000000) return `$${(v / 1000000).toFixed(1)}M`;
+                            if (v >= 1000) return `$${Math.round(v / 1000)}k`;
+                            return `$${Math.round(v)}`;
+                          };
 
-                  function simulatePayoff(balance, apr, payment, maxMonths = 600) {
-                    const r = Math.max(0, apr) / 100 / 12;
-                    let bal = balance;
-                    let totalInterest = 0;
-                    let months = 0;
-                    const curve = [bal];
-                    while (bal > 0.01 && months < maxMonths) {
-                      const interest = bal * r;
-                      if (payment <= interest && r > 0) return { impossible: true, months: Infinity, totalInterest: Infinity, curve };
-                      const principal = Math.min(bal, payment - interest);
-                      bal = Math.max(0, bal - principal);
-                      totalInterest += interest;
-                      months += 1;
-                      curve.push(bal);
-                    }
-                    return { impossible: bal > 0.01, months, totalInterest, curve };
-                  }
+                          function simulatePayoff(balance, apr, payment, maxMonths = 600) {
+                            const r = Math.max(0, apr) / 100 / 12;
+                            let bal = balance;
+                            let totalInterest = 0;
+                            let months = 0;
+                            const curve = [bal];
+                            while (bal > 0.01 && months < maxMonths) {
+                              const interest = bal * r;
+                              if (payment <= interest && r > 0) return { impossible: true, months: Infinity, totalInterest: Infinity, curve };
+                              const principal = Math.min(bal, payment - interest);
+                              bal = Math.max(0, bal - principal);
+                              totalInterest += interest;
+                              months += 1;
+                              curve.push(bal);
+                            }
+                            return { impossible: bal > 0.01, months, totalInterest, curve };
+                          }
 
-                  function drawChart(baseCurve, extraCurve) {
-                    const canvas = document.getElementById('cc-chart');
-                    if (!canvas) return;
-                    const ctx = canvas.getContext('2d');
-                    const rect = canvas.getBoundingClientRect();
-                    const dpr = window.devicePixelRatio || 1;
-                    canvas.width = Math.max(1, Math.floor(rect.width * dpr));
-                    canvas.height = Math.max(1, Math.floor(rect.height * dpr));
-                    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+                          function drawChart(baseCurve, extraCurve) {
+                            const canvas = document.getElementById('cc-chart');
+                            if (!canvas) return;
+                            const ctx = canvas.getContext('2d');
+                            const rect = canvas.getBoundingClientRect();
+                            const dpr = window.devicePixelRatio || 1;
+                            canvas.width = Math.max(1, Math.floor(rect.width * dpr));
+                            canvas.height = Math.max(1, Math.floor(rect.height * dpr));
+                            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-                    const w = rect.width;
-                    const h = rect.height;
-                    const isDark = document.documentElement.classList.contains('dark') ||
-                      window.matchMedia('(prefers-color-scheme: dark)').matches;
+                            const w = rect.width;
+                            const h = rect.height;
+                            const isDark = document.documentElement.classList.contains('dark') ||
+                              window.matchMedia('(prefers-color-scheme: dark)').matches;
 
-                    ctx.clearRect(0, 0, w, h);
+                            ctx.clearRect(0, 0, w, h);
 
-                    const maxLen = Math.max(baseCurve.length, extraCurve.length, 2);
-                    const rawMax = Math.max(...baseCurve, ...extraCurve, 100);
-                    const niceMax = Math.ceil(rawMax / 1000) * 1000 || rawMax;
+                            const maxLen = Math.max(baseCurve.length, extraCurve.length, 2);
+                            const rawMax = Math.max(...baseCurve, ...extraCurve, 100);
+                            const niceMax = Math.ceil(rawMax / 1000) * 1000 || rawMax;
 
-                    const padL = 62, padR = 18, padT = 18, padB = 34;
-                    const plotW = Math.max(40, w - padL - padR);
-                    const plotH = Math.max(40, h - padT - padB);
+                            const padL = 62, padR = 18, padT = 18, padB = 34;
+                            const plotW = Math.max(40, w - padL - padR);
+                            const plotH = Math.max(40, h - padT - padB);
 
-                    const gridColor = isDark ? 'rgba(148,163,184,0.16)' : 'rgba(15,23,42,0.08)';
-                    const axisColor = isDark ? '#94a3b8' : '#475569';
+                            const gridColor = isDark ? 'rgba(148,163,184,0.16)' : 'rgba(15,23,42,0.08)';
+                            const axisColor = isDark ? '#94a3b8' : '#475569';
 
-                    ctx.lineWidth = 1;
-                    ctx.font = '600 11px Inter, system-ui, sans-serif';
-                    ctx.textAlign = 'right';
-                    ctx.textBaseline = 'middle';
-                    for (let i = 0; i <= 4; i += 1) {
-                      const ratio = i / 4;
-                      const y = padT + plotH * ratio;
-                      ctx.strokeStyle = gridColor;
-                      ctx.beginPath();
-                      ctx.moveTo(padL, y);
-                      ctx.lineTo(w - padR, y);
-                      ctx.stroke();
-                      ctx.fillStyle = axisColor;
-                      ctx.fillText(fmtCompactUSD(niceMax * (1 - ratio)), padL - 10, y);
-                    }
+                            ctx.lineWidth = 1;
+                            ctx.font = '600 11px Inter, system-ui, sans-serif';
+                            ctx.textAlign = 'right';
+                            ctx.textBaseline = 'middle';
+                            for (let i = 0; i <= 4; i += 1) {
+                              const ratio = i / 4;
+                              const y = padT + plotH * ratio;
+                              ctx.strokeStyle = gridColor;
+                              ctx.beginPath();
+                              ctx.moveTo(padL, y);
+                              ctx.lineTo(w - padR, y);
+                              ctx.stroke();
+                              ctx.fillStyle = axisColor;
+                              ctx.fillText(fmtCompactUSD(niceMax * (1 - ratio)), padL - 10, y);
+                            }
 
-                    ctx.textAlign = 'center';
-                    ctx.textBaseline = 'top';
-                    const tickCount = Math.min(6, maxLen - 1);
-                    for (let t = 0; t <= tickCount; t += 1) {
-                      const idx = Math.round((t / Math.max(1, tickCount)) * (maxLen - 1));
-                      const x = padL + (idx / (maxLen - 1)) * plotW;
-                      ctx.fillStyle = axisColor;
-                      ctx.fillText(`Mo ${idx}`, x, padT + plotH + 9);
-                    }
+                            ctx.textAlign = 'center';
+                            ctx.textBaseline = 'top';
+                            const tickCount = Math.min(6, maxLen - 1);
+                            for (let t = 0; t <= tickCount; t += 1) {
+                              const idx = Math.round((t / Math.max(1, tickCount)) * (maxLen - 1));
+                              const x = padL + (idx / (maxLen - 1)) * plotW;
+                              ctx.fillStyle = axisColor;
+                              ctx.fillText(`Mo ${idx}`, x, padT + plotH + 9);
+                            }
 
-                    const toX = (i) => padL + (i / (maxLen - 1)) * plotW;
-                    const toY = (v) => padT + (1 - Math.min(v, niceMax) / niceMax) * plotH;
+                            const toX = (i) => padL + (i / (maxLen - 1)) * plotW;
+                            const toY = (v) => padT + (1 - Math.min(v, niceMax) / niceMax) * plotH;
 
-                    const grad = ctx.createLinearGradient(0, padT, 0, padT + plotH);
-                    grad.addColorStop(0, 'rgba(22, 163, 74, 0.22)');
-                    grad.addColorStop(1, 'rgba(22, 163, 74, 0.01)');
-                    ctx.beginPath();
-                    extraCurve.forEach((val, i) => {
-                      const x = toX(i), y = toY(val);
-                      if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
-                    });
-                    ctx.lineTo(toX(extraCurve.length - 1), padT + plotH);
-                    ctx.lineTo(toX(0), padT + plotH);
-                    ctx.closePath();
-                    ctx.fillStyle = grad;
-                    ctx.fill();
+                            const grad = ctx.createLinearGradient(0, padT, 0, padT + plotH);
+                            grad.addColorStop(0, 'rgba(22, 163, 74, 0.22)');
+                            grad.addColorStop(1, 'rgba(22, 163, 74, 0.01)');
+                            ctx.beginPath();
+                            extraCurve.forEach((val, i) => {
+                              const x = toX(i), y = toY(val);
+                              if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+                            });
+                            ctx.lineTo(toX(extraCurve.length - 1), padT + plotH);
+                            ctx.lineTo(toX(0), padT + plotH);
+                            ctx.closePath();
+                            ctx.fillStyle = grad;
+                            ctx.fill();
 
-                    const drawCurve = (curve, color) => {
-                      ctx.strokeStyle = color;
-                      ctx.lineWidth = 2.5;
-                      ctx.beginPath();
-                      curve.forEach((val, i) => {
-                        const x = toX(i), y = toY(val);
-                        if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
-                      });
-                      ctx.stroke();
-                    };
+                            const drawCurve = (curve, color) => {
+                              ctx.strokeStyle = color;
+                              ctx.lineWidth = 2.5;
+                              ctx.beginPath();
+                              curve.forEach((val, i) => {
+                                const x = toX(i), y = toY(val);
+                                if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+                              });
+                              ctx.stroke();
+                            };
 
-                    drawCurve(baseCurve, '#2457d6');
-                    drawCurve(extraCurve, '#16a34a');
+                            drawCurve(baseCurve, '#2457d6');
+                            drawCurve(extraCurve, '#16a34a');
 
-                    const drawDot = (idx, val, color) => {
-                      const x = toX(idx), y = toY(val);
-                      ctx.fillStyle = color;
-                      ctx.beginPath();
-                      ctx.arc(x, y, 4.5, 0, Math.PI * 2);
-                      ctx.fill();
-                      ctx.strokeStyle = '#ffffff';
-                      ctx.lineWidth = 1.5;
-                      ctx.stroke();
-                    };
+                            const drawDot = (idx, val, color) => {
+                              const x = toX(idx), y = toY(val);
+                              ctx.fillStyle = color;
+                              ctx.beginPath();
+                              ctx.arc(x, y, 4.5, 0, Math.PI * 2);
+                              ctx.fill();
+                              ctx.strokeStyle = '#ffffff';
+                              ctx.lineWidth = 1.5;
+                              ctx.stroke();
+                            };
 
-                    drawDot(baseCurve.length - 1, baseCurve[baseCurve.length - 1], '#2457d6');
-                    drawDot(extraCurve.length - 1, extraCurve[extraCurve.length - 1], '#16a34a');
+                            drawDot(baseCurve.length - 1, baseCurve[baseCurve.length - 1], '#2457d6');
+                            drawDot(extraCurve.length - 1, extraCurve[extraCurve.length - 1], '#16a34a');
 
-                    if (hoverIdx !== null) {
-                      const hx = toX(hoverIdx);
-                      ctx.strokeStyle = isDark ? 'rgba(226,232,240,0.45)' : 'rgba(15,23,42,0.35)';
-                      ctx.setLineDash([4, 4]);
-                      ctx.beginPath();
-                      ctx.moveTo(hx, padT);
-                      ctx.lineTo(hx, padT + plotH);
-                      ctx.stroke();
-                      ctx.setLineDash([]);
-                      drawDot(Math.min(hoverIdx, baseCurve.length - 1), baseCurve[Math.min(hoverIdx, baseCurve.length - 1)] ?? 0, '#2457d6');
-                      drawDot(Math.min(hoverIdx, extraCurve.length - 1), extraCurve[Math.min(hoverIdx, extraCurve.length - 1)] ?? 0, '#16a34a');
-                    }
+                            if (hoverIdx !== null) {
+                              const hx = toX(hoverIdx);
+                              ctx.strokeStyle = isDark ? 'rgba(226,232,240,0.45)' : 'rgba(15,23,42,0.35)';
+                              ctx.setLineDash([4, 4]);
+                              ctx.beginPath();
+                              ctx.moveTo(hx, padT);
+                              ctx.lineTo(hx, padT + plotH);
+                              ctx.stroke();
+                              ctx.setLineDash([]);
+                              drawDot(Math.min(hoverIdx, baseCurve.length - 1), baseCurve[Math.min(hoverIdx, baseCurve.length - 1)] ?? 0, '#2457d6');
+                              drawDot(Math.min(hoverIdx, extraCurve.length - 1), extraCurve[Math.min(hoverIdx, extraCurve.length - 1)] ?? 0, '#16a34a');
+                            }
 
-                    chartMeta = { baseCurve, extraCurve, padL, plotW, maxLen };
-                  }
+                            chartMeta = { baseCurve, extraCurve, padL, plotW, maxLen };
+                          }
 
-                  function bindChartHover() {
-                    const canvas = document.getElementById('cc-chart');
-                    const tip = document.getElementById('cc-tooltip');
-                    if (!canvas || !tip) return;
+                          function bindChartHover() {
+                            const canvas = document.getElementById('cc-chart');
+                            const tip = document.getElementById('cc-tooltip');
+                            if (!canvas || !tip) return;
 
-                    canvas.addEventListener('mousemove', (e) => {
-                      if (!chartMeta) return;
-                      const rect = canvas.getBoundingClientRect();
-                      const mx = e.clientX - rect.left;
-                      const { baseCurve, extraCurve, padL, plotW, maxLen } = chartMeta;
-                      if (mx < padL || mx > padL + plotW) {
-                        hoverIdx = null;
-                        tip.style.display = 'none';
-                        drawChart(baseCurve, extraCurve);
-                        return;
-                      }
-                      const idx = Math.max(0, Math.min(maxLen - 1, Math.round(((mx - padL) / plotW) * (maxLen - 1))));
-                      hoverIdx = idx;
-                      const bVal = baseCurve[Math.min(idx, baseCurve.length - 1)] ?? 0;
-                      const eVal = extraCurve[Math.min(idx, extraCurve.length - 1)] ?? 0;
-                      tip.innerHTML = `<strong>Month ${idx}</strong><br><span style="color:#93c5fd">Base:</span> ${fmtUSD(bVal)}<br><span style="color:#86efac">Extra:</span> ${fmtUSD(eVal)}<br><span style="color:#fde68a">Ahead:</span> ${fmtUSD(Math.max(0, bVal - eVal))}`;
-                      tip.style.display = 'block';
-                      tip.style.left = `${Math.min(rect.width - 154, Math.max(8, mx + 12))}px`;
-                      tip.style.top = '14px';
-                      drawChart(baseCurve, extraCurve);
-                    });
+                            canvas.addEventListener('mousemove', (e) => {
+                              if (!chartMeta) return;
+                              const rect = canvas.getBoundingClientRect();
+                              const mx = e.clientX - rect.left;
+                              const { baseCurve, extraCurve, padL, plotW, maxLen } = chartMeta;
+                              if (mx < padL || mx > padL + plotW) {
+                                hoverIdx = null;
+                                tip.style.display = 'none';
+                                drawChart(baseCurve, extraCurve);
+                                return;
+                              }
+                              const idx = Math.max(0, Math.min(maxLen - 1, Math.round(((mx - padL) / plotW) * (maxLen - 1))));
+                              hoverIdx = idx;
+                              const bVal = baseCurve[Math.min(idx, baseCurve.length - 1)] ?? 0;
+                              const eVal = extraCurve[Math.min(idx, extraCurve.length - 1)] ?? 0;
+                              tip.innerHTML = `<strong>Month ${idx}</strong><br><span style="color:#93c5fd">Base:</span> ${fmtUSD(bVal)}<br><span style="color:#86efac">Extra:</span> ${fmtUSD(eVal)}<br><span style="color:#fde68a">Ahead:</span> ${fmtUSD(Math.max(0, bVal - eVal))}`;
+                              tip.style.display = 'block';
+                              tip.style.left = `${Math.min(rect.width - 154, Math.max(8, mx + 12))}px`;
+                              tip.style.top = '14px';
+                              drawChart(baseCurve, extraCurve);
+                            });
 
-                    canvas.addEventListener('mouseleave', () => {
-                      hoverIdx = null;
-                      tip.style.display = 'none';
-                      if (chartMeta) drawChart(chartMeta.baseCurve, chartMeta.extraCurve);
-                    });
-                  }
+                            canvas.addEventListener('mouseleave', () => {
+                              hoverIdx = null;
+                              tip.style.display = 'none';
+                              if (chartMeta) drawChart(chartMeta.baseCurve, chartMeta.extraCurve);
+                            });
+                          }
 
-                  function recalculate() {
-                    const bal = Math.max(0, parseFloat(document.getElementById('cc-bal')?.value) || 0);
-                    const apr = Math.max(0, parseFloat(document.getElementById('cc-apr')?.value) || 0);
-                    const pmt = Math.max(0, parseFloat(document.getElementById('cc-pmt')?.value) || 0);
-                    const extra = Math.max(0, parseFloat(document.getElementById('cc-extra')?.value) || 0);
-                    const lim = Math.max(1, parseFloat(document.getElementById('cc-lim')?.value) || 1);
+                          function recalculate() {
+                            const bal = Math.max(0, parseFloat(document.getElementById('cc-bal')?.value) || 0);
+                            const apr = Math.max(0, parseFloat(document.getElementById('cc-apr')?.value) || 0);
+                            const pmt = Math.max(0, parseFloat(document.getElementById('cc-pmt')?.value) || 0);
+                            const extra = Math.max(0, parseFloat(document.getElementById('cc-extra')?.value) || 0);
+                            const lim = Math.max(1, parseFloat(document.getElementById('cc-lim')?.value) || 1);
 
-                    document.getElementById('cc-util').value = `${((bal / lim) * 100).toFixed(1)}%`;
-                    document.getElementById('cc-principal').textContent = fmtUSD(bal);
+                            document.getElementById('cc-util').value = `${((bal / lim) * 100).toFixed(1)}%`;
+                            document.getElementById('cc-principal').textContent = fmtUSD(bal);
 
-                    const alertEl = document.getElementById('cc-alert');
-                    if (bal === 0) {
-                      alertEl.style.display = 'none';
-                      document.getElementById('cc-months').textContent = '0 mos';
-                      document.getElementById('cc-int').textContent = '$0';
-                      document.getElementById('cc-total').textContent = '$0';
-                      document.getElementById('cc-save-pill').textContent = 'Debt-free';
-                      document.getElementById('cc-time-saved').textContent = 'No balance';
-                      drawChart([0, 0], [0, 0]);
-                      return;
-                    }
+                            const alertEl = document.getElementById('cc-alert');
+                            if (bal === 0) {
+                              alertEl.style.display = 'none';
+                              document.getElementById('cc-months').textContent = '0 mos';
+                              document.getElementById('cc-int').textContent = '$0';
+                              document.getElementById('cc-total').textContent = '$0';
+                              document.getElementById('cc-save-pill').textContent = 'Debt-free';
+                              document.getElementById('cc-time-saved').textContent = 'No balance';
+                              drawChart([0, 0], [0, 0]);
+                              return;
+                            }
 
-                    const base = simulatePayoff(bal, apr, pmt);
-                    if (base.impossible) {
-                      alertEl.textContent = 'Monthly payment does not cover monthly interest. Raise your payment above monthly interest.';
-                      alertEl.style.display = 'block';
-                      document.getElementById('cc-months').textContent = 'Never';
-                      document.getElementById('cc-int').textContent = '∞';
-                      document.getElementById('cc-total').textContent = '∞';
-                      return;
-                    }
-                    alertEl.style.display = 'none';
+                            const base = simulatePayoff(bal, apr, pmt);
+                            if (base.impossible) {
+                              alertEl.textContent = 'Monthly payment does not cover monthly interest. Raise your payment above monthly interest.';
+                              alertEl.style.display = 'block';
+                              document.getElementById('cc-months').textContent = 'Never';
+                              document.getElementById('cc-int').textContent = '∞';
+                              document.getElementById('cc-total').textContent = '∞';
+                              return;
+                            }
+                            alertEl.style.display = 'none';
 
-                    const extraSim = simulatePayoff(bal, apr, pmt + extra);
-                    const saved = Math.max(0, base.totalInterest - extraSim.totalInterest);
-                    const monthsSaved = Math.max(0, base.months - extraSim.months);
-                    const totalCost = bal + base.totalInterest;
-                    const pPct = totalCost > 0 ? Math.round((bal / totalCost) * 100) : 100;
+                            const extraSim = simulatePayoff(bal, apr, pmt + extra);
+                            const saved = Math.max(0, base.totalInterest - extraSim.totalInterest);
+                            const monthsSaved = Math.max(0, base.months - extraSim.months);
+                            const totalCost = bal + base.totalInterest;
+                            const pPct = totalCost > 0 ? Math.round((bal / totalCost) * 100) : 100;
 
-                    const payoffDate = new Date();
-                    payoffDate.setMonth(payoffDate.getMonth() + extraSim.months);
+                            const payoffDate = new Date();
+                            payoffDate.setMonth(payoffDate.getMonth() + extraSim.months);
 
-                    document.getElementById('cc-months').textContent = `${base.months} mos`;
-                    document.getElementById('cc-int').textContent = fmtUSD(base.totalInterest);
-                    document.getElementById('cc-total').textContent = fmtUSD(totalCost);
-                    document.getElementById('cc-save-pill').textContent = extra > 0
-                      ? `Saves ${fmtUSD(saved)} & ${monthsSaved} mos!`
-                      : 'Add extra payment to see savings';
-                    document.getElementById('cc-bar-label').textContent = `Principal ${pPct}%`;
-                    document.getElementById('cc-bar-p').style.width = `${pPct}%`;
-                    document.getElementById('cc-bar-i').style.width = `${100 - pPct}%`;
-                    document.getElementById('cc-date').textContent = `Free ${payoffDate.toLocaleDateString('en-US', { month: 'short', year: 'numeric' })}`;
-                    document.getElementById('cc-time-saved').textContent = extra > 0
-                      ? `With +$${extra}/mo: ${extraSim.months} mos (${fmtUSD(saved)} saved)`
-                      : `${base.months} mos payoff`;
+                            document.getElementById('cc-months').textContent = `${base.months} mos`;
+                            document.getElementById('cc-int').textContent = fmtUSD(base.totalInterest);
+                            document.getElementById('cc-total').textContent = fmtUSD(totalCost);
+                            document.getElementById('cc-save-pill').textContent = extra > 0
+                              ? `Saves ${fmtUSD(saved)} & ${monthsSaved} mos!`
+                              : 'Add extra payment to see savings';
+                            document.getElementById('cc-bar-label').textContent = `Principal ${pPct}%`;
+                            document.getElementById('cc-bar-p').style.width = `${pPct}%`;
+                            document.getElementById('cc-bar-i').style.width = `${100 - pPct}%`;
+                            document.getElementById('cc-date').textContent = `Free ${payoffDate.toLocaleDateString('en-US', { month: 'short', year: 'numeric' })}`;
+                            document.getElementById('cc-time-saved').textContent = extra > 0
+                              ? `With +$${extra}/mo: ${extraSim.months} mos (${fmtUSD(saved)} saved)`
+                              : `${base.months} mos payoff`;
 
-                    drawChart(base.curve, extraSim.curve);
-                  }
+                            drawChart(base.curve, extraSim.curve);
+                          }
 
-                  window.addEventListener('DOMContentLoaded', () => {
-                    bindChartHover();
-                    ['cc-bal', 'cc-apr', 'cc-pmt', 'cc-extra', 'cc-lim'].forEach((id) => {
-                      document.getElementById(id)?.addEventListener('input', recalculate);
-                    });
+                          window.addEventListener('DOMContentLoaded', () => {
+                            bindChartHover();
+                            ['cc-bal', 'cc-apr', 'cc-pmt', 'cc-extra', 'cc-lim'].forEach((id) => {
+                              document.getElementById(id)?.addEventListener('input', recalculate);
+                            });
 
-                    document.querySelectorAll('.cc-preset-btn').forEach((btn) => {
-                      btn.addEventListener('click', () => {
-                        document.querySelectorAll('.cc-preset-btn').forEach((b) => b.classList.remove('is-active'));
-                        btn.classList.add('is-active');
-                        document.getElementById('cc-bal').value = btn.dataset.bal;
-                        document.getElementById('cc-apr').value = btn.dataset.apr;
-                        document.getElementById('cc-pmt').value = btn.dataset.pmt;
-                        document.getElementById('cc-extra').value = btn.dataset.extra;
-                        document.getElementById('cc-lim').value = btn.dataset.lim;
-                        recalculate();
-                      });
-                    });
+                            document.querySelectorAll('.cc-preset-btn').forEach((btn) => {
+                              btn.addEventListener('click', () => {
+                                document.querySelectorAll('.cc-preset-btn').forEach((b) => b.classList.remove('is-active'));
+                                btn.classList.add('is-active');
+                                document.getElementById('cc-bal').value = btn.dataset.bal;
+                                document.getElementById('cc-apr').value = btn.dataset.apr;
+                                document.getElementById('cc-pmt').value = btn.dataset.pmt;
+                                document.getElementById('cc-extra').value = btn.dataset.extra;
+                                document.getElementById('cc-lim').value = btn.dataset.lim;
+                                recalculate();
+                              });
+                            });
 
-                    document.getElementById('cc-reset')?.addEventListener('click', () => {
-                      document.getElementById('cc-bal').value = DEFAULTS.bal;
-                      document.getElementById('cc-apr').value = DEFAULTS.apr;
-                      document.getElementById('cc-pmt').value = DEFAULTS.pmt;
-                      document.getElementById('cc-extra').value = DEFAULTS.extra;
-                      document.getElementById('cc-lim').value = DEFAULTS.lim;
-                      recalculate();
-                    });
+                            document.getElementById('cc-reset')?.addEventListener('click', () => {
+                              document.getElementById('cc-bal').value = DEFAULTS.bal;
+                              document.getElementById('cc-apr').value = DEFAULTS.apr;
+                              document.getElementById('cc-pmt').value = DEFAULTS.pmt;
+                              document.getElementById('cc-extra').value = DEFAULTS.extra;
+                              document.getElementById('cc-lim').value = DEFAULTS.lim;
+                              recalculate();
+                            });
 
-                    document.getElementById('cc-save')?.addEventListener('click', () => {
-                      const entry = `CC Payoff: ${document.getElementById('cc-principal').textContent} @ ${document.getElementById('cc-apr').value}% → ${document.getElementById('cc-months').textContent}`;
-                      try {
-                        const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
-                        list.unshift(entry);
-                        localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
-                      } catch (e) {}
-                      const btn = document.getElementById('cc-save');
-                      const prev = btn.textContent;
-                      btn.textContent = 'Saved!';
-                      setTimeout(() => { btn.textContent = prev; }, 1200);
-                    });
+                            document.getElementById('cc-save')?.addEventListener('click', () => {
+                              const entry = `CC Payoff: ${document.getElementById('cc-principal').textContent} @ ${document.getElementById('cc-apr').value}% → ${document.getElementById('cc-months').textContent}`;
+                              try {
+                                const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
+                                list.unshift(entry);
+                                localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
+                              } catch (e) {}
+                              const btn = document.getElementById('cc-save');
+                              const prev = btn.textContent;
+                              btn.textContent = 'Saved!';
+                              setTimeout(() => { btn.textContent = prev; }, 1200);
+                            });
 
-                    document.getElementById('cc-copy')?.addEventListener('click', () => {
-                      const text = [
-                        `Balance: ${document.getElementById('cc-principal').textContent}`,
-                        `Payoff: ${document.getElementById('cc-months').textContent}`,
-                        `Interest: ${document.getElementById('cc-int').textContent}`,
-                        `Total: ${document.getElementById('cc-total').textContent}`
-                      ].join(' | ');
-                      if (!navigator.clipboard) return;
-                      navigator.clipboard.writeText(text).then(() => {
-                        const btn = document.getElementById('cc-copy');
-                        const prev = btn.textContent;
-                        btn.textContent = 'Copied!';
-                        setTimeout(() => { btn.textContent = prev; }, 1200);
-                      }).catch(() => {});
-                    });
+                            document.getElementById('cc-copy')?.addEventListener('click', () => {
+                              const text = [
+                                `Balance: ${document.getElementById('cc-principal').textContent}`,
+                                `Payoff: ${document.getElementById('cc-months').textContent}`,
+                                `Interest: ${document.getElementById('cc-int').textContent}`,
+                                `Total: ${document.getElementById('cc-total').textContent}`
+                              ].join(' | ');
+                              if (!navigator.clipboard) return;
+                              navigator.clipboard.writeText(text).then(() => {
+                                const btn = document.getElementById('cc-copy');
+                                const prev = btn.textContent;
+                                btn.textContent = 'Copied!';
+                                setTimeout(() => { btn.textContent = prev; }, 1200);
+                              }).catch(() => {});
+                            });
 
-                    window.addEventListener('resize', recalculate);
-                    recalculate();
-                  });
-                })();
+                            window.addEventListener('resize', recalculate);
+                            recalculate();
+                          });
+                        })();
     </script>
 
     <footer class="ilc-footer" aria-label="Site footer">
