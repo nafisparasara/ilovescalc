@@ -146,6 +146,11 @@
                 opacity: 1 !important;
             }
 
+                select option {
+                    background-color: var(--hc-surface);
+                    color: var(--hc-ink);
+                }
+
                 input::placeholder,
                 textarea::placeholder,
                 .site-header #site-search::placeholder {
@@ -307,7 +312,7 @@
             margin-bottom: 5px;
         }
 
-        .h2o-input-wrap, .h2o-select {
+        .h2o-input-wrap {
             display: flex;
             align-items: center;
             height: 42px;
@@ -318,12 +323,17 @@
             gap: 6px;
         }
 
-            .h2o-input-wrap:focus-within,
-            .h2o-select:focus {
+            .h2o-input-wrap:focus-within {
                 border-color: var(--hc-blue);
                 box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.16);
                 outline: none;
             }
+
+        .h2o-select-wrap {
+            position: relative;
+            padding: 0;
+            overflow: hidden;
+        }
 
         .h2o-suffix {
             font-size: 12.5px;
@@ -345,10 +355,21 @@
 
         .h2o-select {
             width: 100%;
+            height: 100%;
+            border: 0;
+            border-radius: 12px;
+            background-color: var(--hc-surface) !important;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23334155' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 11px center;
+            padding: 0 32px 0 11px;
             color: var(--hc-ink);
             font-size: 13.5px;
             font-weight: 700;
+            appearance: none;
+            -webkit-appearance: none;
             outline: none;
+            cursor: pointer;
         }
 
         .h2o-results {
@@ -660,11 +681,13 @@
                                 </div>
                                 <div class="h2o-field h2o-field-full">
                                     <label for="h2o-climate">Climate / Weather</label>
-                                    <select class="h2o-select" id="h2o-climate">
-                                        <option value="0" selected>Mild / Indoor (0 fl oz)</option>
-                                        <option value="16">Warm / Humid (+16 fl oz)</option>
-                                        <option value="24">Hot / High Altitude / Heavy Sweat (+24 fl oz)</option>
-                                    </select>
+                                    <div class="h2o-input-wrap h2o-select-wrap">
+                                        <select class="h2o-select" id="h2o-climate">
+                                            <option value="0" selected>Mild / Indoor (0 fl oz)</option>
+                                            <option value="16">Warm / Humid (+16 fl oz)</option>
+                                            <option value="24">Hot / High Altitude / Heavy Sweat (+24 fl oz)</option>
+                                        </select>
+                                    </div>
                                 </div>
                             </div>
 
@@ -762,168 +785,168 @@
     <script src="../assets/js/calculators-data.js"></script>
     <script src="../assets/js/app.js"></script>
     <script>
-                window.PAGE_TYPE = 'calculator';
-                window.ACTIVE_CATEGORY = 'Health';
+                        window.PAGE_TYPE = 'calculator';
+                        window.ACTIVE_CATEGORY = 'Health';
 
-                (function () {
-                  let unit = 'imperial';
-                  let barsMeta = [];
+                        (function () {
+                          let unit = 'imperial';
+                          let barsMeta = [];
 
-                  function drawBars(items) {
-                    const canvas = document.getElementById('h2o-chart');
-                    if (!canvas) return;
-                    const ctx = canvas.getContext('2d');
-                    const rect = canvas.getBoundingClientRect();
-                    const dpr = window.devicePixelRatio || 1;
-                    canvas.width = Math.max(1, Math.floor(rect.width * dpr));
-                    canvas.height = Math.max(1, Math.floor(rect.height * dpr));
-                    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+                          function drawBars(items) {
+                            const canvas = document.getElementById('h2o-chart');
+                            if (!canvas) return;
+                            const ctx = canvas.getContext('2d');
+                            const rect = canvas.getBoundingClientRect();
+                            const dpr = window.devicePixelRatio || 1;
+                            canvas.width = Math.max(1, Math.floor(rect.width * dpr));
+                            canvas.height = Math.max(1, Math.floor(rect.height * dpr));
+                            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-                    const w = rect.width, h = rect.height;
-                    ctx.clearRect(0, 0, w, h);
+                            const w = rect.width, h = rect.height;
+                            ctx.clearRect(0, 0, w, h);
 
-                    const maxVal = Math.max(...items.map((x) => x.value), 20);
-                    const padL = 16, padR = 16, padT = 20, padB = 30;
-                    const plotW = Math.max(40, w - padL - padR);
-                    const plotH = Math.max(40, h - padT - padB);
-                    const slotW = plotW / items.length;
-                    const barW = Math.min(84, slotW * 0.58);
+                            const maxVal = Math.max(...items.map((x) => x.value), 20);
+                            const padL = 16, padR = 16, padT = 20, padB = 30;
+                            const plotW = Math.max(40, w - padL - padR);
+                            const plotH = Math.max(40, h - padT - padB);
+                            const slotW = plotW / items.length;
+                            const barW = Math.min(84, slotW * 0.58);
 
-                    barsMeta = [];
-                    ctx.font = '700 11.5px Inter, system-ui, sans-serif';
-                    ctx.textAlign = 'center';
+                            barsMeta = [];
+                            ctx.font = '700 11.5px Inter, system-ui, sans-serif';
+                            ctx.textAlign = 'center';
 
-                    items.forEach((item, i) => {
-                      const bh = (Math.max(0, item.value) / maxVal) * plotH;
-                      const x = padL + i * slotW + (slotW - barW) / 2;
-                      const y = padT + (plotH - bh);
+                            items.forEach((item, i) => {
+                              const bh = (Math.max(0, item.value) / maxVal) * plotH;
+                              const x = padL + i * slotW + (slotW - barW) / 2;
+                              const y = padT + (plotH - bh);
 
-                      ctx.fillStyle = item.color;
-                      ctx.beginPath();
-                      ctx.roundRect(x, y, barW, bh, [8, 8, 0, 0]);
-                      ctx.fill();
+                              ctx.fillStyle = item.color;
+                              ctx.beginPath();
+                              ctx.roundRect(x, y, barW, bh, [8, 8, 0, 0]);
+                              ctx.fill();
 
-                      ctx.fillStyle = '#0f172a';
-                      ctx.fillText(`${Math.round(item.value)} oz`, x + barW / 2, Math.max(12, y - 6));
+                              ctx.fillStyle = '#0f172a';
+                              ctx.fillText(`${Math.round(item.value)} oz`, x + barW / 2, Math.max(12, y - 6));
 
-                      ctx.fillStyle = '#334155';
-                      ctx.fillText(item.label, x + barW / 2, padT + plotH + 10);
+                              ctx.fillStyle = '#334155';
+                              ctx.fillText(item.label, x + barW / 2, padT + plotH + 10);
 
-                      barsMeta.push({ x, y, w: barW, h: bh, item });
-                    });
-                  }
+                              barsMeta.push({ x, y, w: barW, h: bh, item });
+                            });
+                          }
 
-                  function bindHover() {
-                    const canvas = document.getElementById('h2o-chart');
-                    const tip = document.getElementById('h2o-tooltip');
-                    if (!canvas || !tip) return;
-                    canvas.addEventListener('mousemove', (e) => {
-                      const rect = canvas.getBoundingClientRect();
-                      const mx = e.clientX - rect.left;
-                      const my = e.clientY - rect.top;
-                      const hit = barsMeta.find((b) => mx >= b.x && mx <= b.x + b.w && my >= 0 && my <= rect.height);
-                      if (!hit) { tip.style.display = 'none'; return; }
-                      tip.innerHTML = `<strong>${hit.item.label}</strong><br>${hit.item.value.toFixed(1)} fl oz (${(hit.item.value * 0.0295735).toFixed(2)} L)`;
-                      tip.style.display = 'block';
-                      tip.style.left = `${Math.min(rect.width - 150, Math.max(8, mx + 10))}px`;
-                      tip.style.top = '10px';
-                    });
-                    canvas.addEventListener('mouseleave', () => { tip.style.display = 'none'; });
-                  }
+                          function bindHover() {
+                            const canvas = document.getElementById('h2o-chart');
+                            const tip = document.getElementById('h2o-tooltip');
+                            if (!canvas || !tip) return;
+                            canvas.addEventListener('mousemove', (e) => {
+                              const rect = canvas.getBoundingClientRect();
+                              const mx = e.clientX - rect.left;
+                              const my = e.clientY - rect.top;
+                              const hit = barsMeta.find((b) => mx >= b.x && mx <= b.x + b.w && my >= 0 && my <= rect.height);
+                              if (!hit) { tip.style.display = 'none'; return; }
+                              tip.innerHTML = `<strong>${hit.item.label}</strong><br>${hit.item.value.toFixed(1)} fl oz (${(hit.item.value * 0.0295735).toFixed(2)} L)`;
+                              tip.style.display = 'block';
+                              tip.style.left = `${Math.min(rect.width - 150, Math.max(8, mx + 10))}px`;
+                              tip.style.top = '10px';
+                            });
+                            canvas.addEventListener('mouseleave', () => { tip.style.display = 'none'; });
+                          }
 
-                  function recalculate() {
-                    const rawW = Math.max(0, parseFloat(document.getElementById('h2o-weight')?.value) || 0);
-                    const mins = Math.max(0, parseFloat(document.getElementById('h2o-mins')?.value) || 0);
-                    const climateOz = Math.max(0, parseFloat(document.getElementById('h2o-climate')?.value) || 0);
+                          function recalculate() {
+                            const rawW = Math.max(0, parseFloat(document.getElementById('h2o-weight')?.value) || 0);
+                            const mins = Math.max(0, parseFloat(document.getElementById('h2o-mins')?.value) || 0);
+                            const climateOz = Math.max(0, parseFloat(document.getElementById('h2o-climate')?.value) || 0);
 
-                    const lbs = unit === 'imperial' ? rawW : rawW * 2.20462262;
-                    const baseOz = lbs * 0.5;
-                    const workoutOz = (mins / 30) * 12;
-                    const totalOz = rawW > 0 ? baseOz + workoutOz + climateOz : 0;
+                            const lbs = unit === 'imperial' ? rawW : rawW * 2.20462262;
+                            const baseOz = lbs * 0.5;
+                            const workoutOz = (mins / 30) * 12;
+                            const totalOz = rawW > 0 ? baseOz + workoutOz + climateOz : 0;
 
-                    const cups = totalOz / 8;
-                    const liters = totalOz * 0.0295735295;
-                    const bottles = totalOz / 16.9;
+                            const cups = totalOz / 8;
+                            const liters = totalOz * 0.0295735295;
+                            const bottles = totalOz / 16.9;
 
-                    document.getElementById('h2o-total').textContent = unit === 'imperial'
-                      ? `${Math.round(totalOz)} fl oz`
-                      : `${liters.toFixed(2)} L`;
-                    document.getElementById('h2o-cups').textContent = `${cups.toFixed(1)} cups`;
-                    document.getElementById('h2o-liters').textContent = `${liters.toFixed(2)} L`;
-                    document.getElementById('h2o-bottles').textContent = `${bottles.toFixed(1)} bottles`;
-                    document.getElementById('h2o-workout').textContent = `+${Math.round(workoutOz)} fl oz`;
+                            document.getElementById('h2o-total').textContent = unit === 'imperial'
+                              ? `${Math.round(totalOz)} fl oz`
+                              : `${liters.toFixed(2)} L`;
+                            document.getElementById('h2o-cups').textContent = `${cups.toFixed(1)} cups`;
+                            document.getElementById('h2o-liters').textContent = `${liters.toFixed(2)} L`;
+                            document.getElementById('h2o-bottles').textContent = `${bottles.toFixed(1)} bottles`;
+                            document.getElementById('h2o-workout').textContent = `+${Math.round(workoutOz)} fl oz`;
 
-                    drawBars([
-                      { label: 'Baseline', value: baseOz, color: '#64748b' },
-                      { label: 'Workout', value: workoutOz, color: '#0284c7' },
-                      { label: 'Climate', value: climateOz, color: '#15803d' },
-                      { label: 'Total', value: totalOz, color: '#1d4ed8' }
-                    ]);
-                  }
+                            drawBars([
+                              { label: 'Baseline', value: baseOz, color: '#64748b' },
+                              { label: 'Workout', value: workoutOz, color: '#0284c7' },
+                              { label: 'Climate', value: climateOz, color: '#15803d' },
+                              { label: 'Total', value: totalOz, color: '#1d4ed8' }
+                            ]);
+                          }
 
-                  window.addEventListener('DOMContentLoaded', () => {
-                    bindHover();
-                    ['h2o-weight', 'h2o-mins', 'h2o-climate'].forEach((id) => {
-                      document.getElementById(id)?.addEventListener('input', recalculate);
-                      document.getElementById(id)?.addEventListener('change', recalculate);
-                    });
+                          window.addEventListener('DOMContentLoaded', () => {
+                            bindHover();
+                            ['h2o-weight', 'h2o-mins', 'h2o-climate'].forEach((id) => {
+                              document.getElementById(id)?.addEventListener('input', recalculate);
+                              document.getElementById(id)?.addEventListener('change', recalculate);
+                            });
 
-                    document.querySelectorAll('[data-unit]').forEach((btn) => {
-                      btn.addEventListener('click', () => {
-                        document.querySelectorAll('[data-unit]').forEach((b) => b.classList.remove('is-active'));
-                        btn.classList.add('is-active');
-                        const prevUnit = unit;
-                        unit = btn.dataset.unit || 'imperial';
-                        const input = document.getElementById('h2o-weight');
-                        const val = parseFloat(input.value) || 0;
-                        if (prevUnit !== unit) {
-                          input.value = unit === 'metric' ? (val * 0.45359237).toFixed(1) : Math.round(val * 2.20462262);
-                        }
-                        document.getElementById('h2o-weight-label').textContent = unit === 'imperial' ? 'Body Weight (lbs)' : 'Body Weight (kg)';
-                        document.getElementById('h2o-weight-unit').textContent = unit === 'imperial' ? 'lbs' : 'kg';
-                        recalculate();
-                      });
-                    });
+                            document.querySelectorAll('[data-unit]').forEach((btn) => {
+                              btn.addEventListener('click', () => {
+                                document.querySelectorAll('[data-unit]').forEach((b) => b.classList.remove('is-active'));
+                                btn.classList.add('is-active');
+                                const prevUnit = unit;
+                                unit = btn.dataset.unit || 'imperial';
+                                const input = document.getElementById('h2o-weight');
+                                const val = parseFloat(input.value) || 0;
+                                if (prevUnit !== unit) {
+                                  input.value = unit === 'metric' ? (val * 0.45359237).toFixed(1) : Math.round(val * 2.20462262);
+                                }
+                                document.getElementById('h2o-weight-label').textContent = unit === 'imperial' ? 'Body Weight (lbs)' : 'Body Weight (kg)';
+                                document.getElementById('h2o-weight-unit').textContent = unit === 'imperial' ? 'lbs' : 'kg';
+                                recalculate();
+                              });
+                            });
 
-                    document.getElementById('h2o-reset')?.addEventListener('click', () => {
-                      unit = 'imperial';
-                      document.querySelectorAll('[data-unit]').forEach((b) => b.classList.toggle('is-active', b.dataset.unit === 'imperial'));
-                      document.getElementById('h2o-weight-label').textContent = 'Body Weight (lbs)';
-                      document.getElementById('h2o-weight-unit').textContent = 'lbs';
-                      document.getElementById('h2o-weight').value = 160;
-                      document.getElementById('h2o-mins').value = 45;
-                      document.getElementById('h2o-climate').value = '0';
-                      recalculate();
-                    });
+                            document.getElementById('h2o-reset')?.addEventListener('click', () => {
+                              unit = 'imperial';
+                              document.querySelectorAll('[data-unit]').forEach((b) => b.classList.toggle('is-active', b.dataset.unit === 'imperial'));
+                              document.getElementById('h2o-weight-label').textContent = 'Body Weight (lbs)';
+                              document.getElementById('h2o-weight-unit').textContent = 'lbs';
+                              document.getElementById('h2o-weight').value = 160;
+                              document.getElementById('h2o-mins').value = 45;
+                              document.getElementById('h2o-climate').value = '0';
+                              recalculate();
+                            });
 
-                    document.getElementById('h2o-save')?.addEventListener('click', () => {
-                      const entry = `Water: ${document.getElementById('h2o-total').textContent} (${document.getElementById('h2o-cups').textContent})`;
-                      try {
-                        const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
-                        list.unshift(entry);
-                        localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
-                      } catch (e) {}
-                      const btn = document.getElementById('h2o-save');
-                      const prev = btn.textContent;
-                      btn.textContent = 'Saved!';
-                      setTimeout(() => { btn.textContent = prev; }, 1200);
-                    });
+                            document.getElementById('h2o-save')?.addEventListener('click', () => {
+                              const entry = `Water: ${document.getElementById('h2o-total').textContent} (${document.getElementById('h2o-cups').textContent})`;
+                              try {
+                                const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
+                                list.unshift(entry);
+                                localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
+                              } catch (e) {}
+                              const btn = document.getElementById('h2o-save');
+                              const prev = btn.textContent;
+                              btn.textContent = 'Saved!';
+                              setTimeout(() => { btn.textContent = prev; }, 1200);
+                            });
 
-                    document.getElementById('h2o-copy')?.addEventListener('click', () => {
-                      const text = `Daily Water: ${document.getElementById('h2o-total').textContent} | ${document.getElementById('h2o-cups').textContent} | ${document.getElementById('h2o-liters').textContent} | ${document.getElementById('h2o-bottles').textContent}`;
-                      if (!navigator.clipboard) return;
-                      navigator.clipboard.writeText(text).then(() => {
-                        const btn = document.getElementById('h2o-copy');
-                        const prev = btn.textContent;
-                        btn.textContent = 'Copied!';
-                        setTimeout(() => { btn.textContent = prev; }, 1200);
-                      }).catch(() => {});
-                    });
+                            document.getElementById('h2o-copy')?.addEventListener('click', () => {
+                              const text = `Daily Water: ${document.getElementById('h2o-total').textContent} | ${document.getElementById('h2o-cups').textContent} | ${document.getElementById('h2o-liters').textContent} | ${document.getElementById('h2o-bottles').textContent}`;
+                              if (!navigator.clipboard) return;
+                              navigator.clipboard.writeText(text).then(() => {
+                                const btn = document.getElementById('h2o-copy');
+                                const prev = btn.textContent;
+                                btn.textContent = 'Copied!';
+                                setTimeout(() => { btn.textContent = prev; }, 1200);
+                              }).catch(() => {});
+                            });
 
-                    window.addEventListener('resize', recalculate);
-                    recalculate();
-                  });
-                })();
+                            window.addEventListener('resize', recalculate);
+                            recalculate();
+                          });
+                        })();
     </script>
 
     <footer class="ilc-footer" aria-label="Site footer">

@@ -146,6 +146,11 @@
                 opacity: 1 !important;
             }
 
+                select option {
+                    background-color: var(--hc-surface);
+                    color: var(--hc-ink);
+                }
+
                 input::placeholder,
                 textarea::placeholder,
                 .site-header #site-search::placeholder {
@@ -303,7 +308,7 @@
             margin-bottom: 5px;
         }
 
-        .bmr-input-wrap, .bmr-select {
+        .bmr-input-wrap {
             display: flex;
             align-items: center;
             height: 42px;
@@ -314,12 +319,17 @@
             gap: 6px;
         }
 
-            .bmr-input-wrap:focus-within,
-            .bmr-select:focus {
+            .bmr-input-wrap:focus-within {
                 border-color: var(--hc-blue);
                 box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.16);
                 outline: none;
             }
+
+        .bmr-select-wrap {
+            position: relative;
+            padding: 0;
+            overflow: hidden;
+        }
 
         .bmr-suffix {
             font-size: 12.5px;
@@ -341,10 +351,21 @@
 
         .bmr-select {
             width: 100%;
+            height: 100%;
+            border: 0;
+            border-radius: 12px;
+            background-color: var(--hc-surface) !important;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23334155' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 11px center;
+            padding: 0 32px 0 11px;
             color: var(--hc-ink);
             font-size: 13.5px;
             font-weight: 700;
+            appearance: none;
+            -webkit-appearance: none;
             outline: none;
+            cursor: pointer;
         }
 
         .bmr-results {
@@ -666,13 +687,15 @@
                                 </div>
                                 <div class="bmr-field">
                                     <label for="bmr-activity">Activity Level</label>
-                                    <select class="bmr-select" id="bmr-activity">
-                                        <option value="1.2">Sedentary (little or no exercise)</option>
-                                        <option value="1.375">Lightly Active (1–3 days/week)</option>
-                                        <option value="1.55">Moderately Active (3–5 days/week)</option>
-                                        <option value="1.725" selected>Very Active (6–7 days/week)</option>
-                                        <option value="1.9">Extra Active (physical job / athlete)</option>
-                                    </select>
+                                    <div class="bmr-input-wrap bmr-select-wrap">
+                                        <select class="bmr-select" id="bmr-activity">
+                                            <option value="1.2">Sedentary (little or no exercise)</option>
+                                            <option value="1.375">Lightly Active (1–3 days/week)</option>
+                                            <option value="1.55">Moderately Active (3–5 days/week)</option>
+                                            <option value="1.725" selected>Very Active (6–7 days/week)</option>
+                                            <option value="1.9">Extra Active (physical job / athlete)</option>
+                                        </select>
+                                    </div>
                                 </div>
 
                                 <div class="bmr-field" id="bmr-imp-h">
@@ -808,192 +831,192 @@
     <script src="../assets/js/calculators-data.js"></script>
     <script src="../assets/js/app.js"></script>
     <script>
-                window.PAGE_TYPE = 'calculator';
-                window.ACTIVE_CATEGORY = 'Health';
+                        window.PAGE_TYPE = 'calculator';
+                        window.ACTIVE_CATEGORY = 'Health';
 
-                (function () {
-                  let unit = 'imperial';
-                  let sex = 'male';
-                  let barsMeta = [];
+                        (function () {
+                          let unit = 'imperial';
+                          let sex = 'male';
+                          let barsMeta = [];
 
-                  const fmtKcal = (n) => `${Math.max(0, Math.round(n)).toLocaleString('en-US')} kcal`;
+                          const fmtKcal = (n) => `${Math.max(0, Math.round(n)).toLocaleString('en-US')} kcal`;
 
-                  function drawBars(items) {
-                    const canvas = document.getElementById('bmr-chart');
-                    if (!canvas) return;
-                    const ctx = canvas.getContext('2d');
-                    const rect = canvas.getBoundingClientRect();
-                    const dpr = window.devicePixelRatio || 1;
-                    canvas.width = Math.max(1, Math.floor(rect.width * dpr));
-                    canvas.height = Math.max(1, Math.floor(rect.height * dpr));
-                    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+                          function drawBars(items) {
+                            const canvas = document.getElementById('bmr-chart');
+                            if (!canvas) return;
+                            const ctx = canvas.getContext('2d');
+                            const rect = canvas.getBoundingClientRect();
+                            const dpr = window.devicePixelRatio || 1;
+                            canvas.width = Math.max(1, Math.floor(rect.width * dpr));
+                            canvas.height = Math.max(1, Math.floor(rect.height * dpr));
+                            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-                    const w = rect.width, h = rect.height;
-                    ctx.clearRect(0, 0, w, h);
+                            const w = rect.width, h = rect.height;
+                            ctx.clearRect(0, 0, w, h);
 
-                    const maxVal = Math.max(...items.map((x) => x.value), 500);
-                    const padL = 16, padR = 16, padT = 20, padB = 30;
-                    const plotW = Math.max(40, w - padL - padR);
-                    const plotH = Math.max(40, h - padT - padB);
-                    const slotW = plotW / items.length;
-                    const barW = Math.min(84, slotW * 0.58);
+                            const maxVal = Math.max(...items.map((x) => x.value), 500);
+                            const padL = 16, padR = 16, padT = 20, padB = 30;
+                            const plotW = Math.max(40, w - padL - padR);
+                            const plotH = Math.max(40, h - padT - padB);
+                            const slotW = plotW / items.length;
+                            const barW = Math.min(84, slotW * 0.58);
 
-                    barsMeta = [];
-                    ctx.font = '700 11.5px Inter, system-ui, sans-serif';
-                    ctx.textAlign = 'center';
+                            barsMeta = [];
+                            ctx.font = '700 11.5px Inter, system-ui, sans-serif';
+                            ctx.textAlign = 'center';
 
-                    items.forEach((item, i) => {
-                      const bh = (Math.max(0, item.value) / maxVal) * plotH;
-                      const x = padL + i * slotW + (slotW - barW) / 2;
-                      const y = padT + (plotH - bh);
+                            items.forEach((item, i) => {
+                              const bh = (Math.max(0, item.value) / maxVal) * plotH;
+                              const x = padL + i * slotW + (slotW - barW) / 2;
+                              const y = padT + (plotH - bh);
 
-                      ctx.fillStyle = item.color;
-                      ctx.beginPath();
-                      ctx.roundRect(x, y, barW, bh, [8, 8, 0, 0]);
-                      ctx.fill();
+                              ctx.fillStyle = item.color;
+                              ctx.beginPath();
+                              ctx.roundRect(x, y, barW, bh, [8, 8, 0, 0]);
+                              ctx.fill();
 
-                      ctx.fillStyle = '#0f172a';
-                      ctx.fillText(Math.round(item.value).toLocaleString('en-US'), x + barW / 2, Math.max(12, y - 6));
+                              ctx.fillStyle = '#0f172a';
+                              ctx.fillText(Math.round(item.value).toLocaleString('en-US'), x + barW / 2, Math.max(12, y - 6));
 
-                      ctx.fillStyle = '#334155';
-                      ctx.fillText(item.label, x + barW / 2, padT + plotH + 10);
+                              ctx.fillStyle = '#334155';
+                              ctx.fillText(item.label, x + barW / 2, padT + plotH + 10);
 
-                      barsMeta.push({ x, y, w: barW, h: bh, item });
-                    });
-                  }
+                              barsMeta.push({ x, y, w: barW, h: bh, item });
+                            });
+                          }
 
-                  function bindHover() {
-                    const canvas = document.getElementById('bmr-chart');
-                    const tip = document.getElementById('bmr-tooltip');
-                    if (!canvas || !tip) return;
-                    canvas.addEventListener('mousemove', (e) => {
-                      const rect = canvas.getBoundingClientRect();
-                      const mx = e.clientX - rect.left;
-                      const my = e.clientY - rect.top;
-                      const hit = barsMeta.find((b) => mx >= b.x && mx <= b.x + b.w && my >= 0 && my <= rect.height);
-                      if (!hit) { tip.style.display = 'none'; return; }
-                      tip.innerHTML = `<strong>${hit.item.label}</strong><br>${fmtKcal(hit.item.value)}/day`;
-                      tip.style.display = 'block';
-                      tip.style.left = `${Math.min(rect.width - 135, Math.max(8, mx + 10))}px`;
-                      tip.style.top = '10px';
-                    });
-                    canvas.addEventListener('mouseleave', () => { tip.style.display = 'none'; });
-                  }
+                          function bindHover() {
+                            const canvas = document.getElementById('bmr-chart');
+                            const tip = document.getElementById('bmr-tooltip');
+                            if (!canvas || !tip) return;
+                            canvas.addEventListener('mousemove', (e) => {
+                              const rect = canvas.getBoundingClientRect();
+                              const mx = e.clientX - rect.left;
+                              const my = e.clientY - rect.top;
+                              const hit = barsMeta.find((b) => mx >= b.x && mx <= b.x + b.w && my >= 0 && my <= rect.height);
+                              if (!hit) { tip.style.display = 'none'; return; }
+                              tip.innerHTML = `<strong>${hit.item.label}</strong><br>${fmtKcal(hit.item.value)}/day`;
+                              tip.style.display = 'block';
+                              tip.style.left = `${Math.min(rect.width - 135, Math.max(8, mx + 10))}px`;
+                              tip.style.top = '10px';
+                            });
+                            canvas.addEventListener('mouseleave', () => { tip.style.display = 'none'; });
+                          }
 
-                  function recalculate() {
-                    const age = Math.max(15, parseFloat(document.getElementById('bmr-age')?.value) || 32);
-                    const mult = parseFloat(document.getElementById('bmr-activity')?.value) || 1.725;
+                          function recalculate() {
+                            const age = Math.max(15, parseFloat(document.getElementById('bmr-age')?.value) || 32);
+                            const mult = parseFloat(document.getElementById('bmr-activity')?.value) || 1.725;
 
-                    let kg, cm, lbs;
-                    if (unit === 'imperial') {
-                      const ft = Math.max(0, parseFloat(document.getElementById('bmr-ft')?.value) || 5);
-                      const inch = Math.max(0, parseFloat(document.getElementById('bmr-in')?.value) || 11);
-                      lbs = Math.max(40, parseFloat(document.getElementById('bmr-lbs')?.value) || 180);
-                      cm = (ft * 12 + inch) * 2.54;
-                      kg = lbs * 0.45359237;
-                    } else {
-                      cm = Math.max(80, parseFloat(document.getElementById('bmr-cm')?.value) || 180.3);
-                      kg = Math.max(20, parseFloat(document.getElementById('bmr-kg')?.value) || 81.6);
-                      lbs = kg * 2.20462262;
-                    }
+                            let kg, cm, lbs;
+                            if (unit === 'imperial') {
+                              const ft = Math.max(0, parseFloat(document.getElementById('bmr-ft')?.value) || 5);
+                              const inch = Math.max(0, parseFloat(document.getElementById('bmr-in')?.value) || 11);
+                              lbs = Math.max(40, parseFloat(document.getElementById('bmr-lbs')?.value) || 180);
+                              cm = (ft * 12 + inch) * 2.54;
+                              kg = lbs * 0.45359237;
+                            } else {
+                              cm = Math.max(80, parseFloat(document.getElementById('bmr-cm')?.value) || 180.3);
+                              kg = Math.max(20, parseFloat(document.getElementById('bmr-kg')?.value) || 81.6);
+                              lbs = kg * 2.20462262;
+                            }
 
-                    const s = sex === 'male' ? 5 : -161;
-                    const bmr = 10 * kg + 6.25 * cm - 5 * age + s;
-                    const tdee = bmr * mult;
-                    const cut = Math.max(1200, tdee - 500);
-                    const mild = Math.max(1200, tdee - 250);
-                    const bulk = tdee + 300;
+                            const s = sex === 'male' ? 5 : -161;
+                            const bmr = 10 * kg + 6.25 * cm - 5 * age + s;
+                            const tdee = bmr * mult;
+                            const cut = Math.max(1200, tdee - 500);
+                            const mild = Math.max(1200, tdee - 250);
+                            const bulk = tdee + 300;
 
-                    const proteinG = Math.round(lbs * 0.9);
-                    const fatG = Math.round((tdee * 0.25) / 9);
-                    const carbG = Math.max(0, Math.round((tdee - proteinG * 4 - fatG * 9) / 4));
+                            const proteinG = Math.round(lbs * 0.9);
+                            const fatG = Math.round((tdee * 0.25) / 9);
+                            const carbG = Math.max(0, Math.round((tdee - proteinG * 4 - fatG * 9) / 4));
 
-                    document.getElementById('bmr-tdee').textContent = `${fmtKcal(tdee)}/day`;
-                    document.getElementById('bmr-val').textContent = fmtKcal(bmr);
-                    document.getElementById('bmr-cut').textContent = fmtKcal(cut);
-                    document.getElementById('bmr-mild').textContent = fmtKcal(mild);
-                    document.getElementById('bmr-bulk').textContent = fmtKcal(bulk);
-                    document.getElementById('bmr-macro-text').textContent = `P: ${proteinG}g · C: ${carbG}g · F: ${fatG}g`;
+                            document.getElementById('bmr-tdee').textContent = `${fmtKcal(tdee)}/day`;
+                            document.getElementById('bmr-val').textContent = fmtKcal(bmr);
+                            document.getElementById('bmr-cut').textContent = fmtKcal(cut);
+                            document.getElementById('bmr-mild').textContent = fmtKcal(mild);
+                            document.getElementById('bmr-bulk').textContent = fmtKcal(bulk);
+                            document.getElementById('bmr-macro-text').textContent = `P: ${proteinG}g · C: ${carbG}g · F: ${fatG}g`;
 
-                    drawBars([
-                      { label: 'BMR', value: bmr, color: '#64748b' },
-                      { label: 'Cut -500', value: cut, color: '#d97706' },
-                      { label: 'TDEE', value: tdee, color: '#1d4ed8' },
-                      { label: 'Bulk +300', value: bulk, color: '#15803d' }
-                    ]);
-                  }
+                            drawBars([
+                              { label: 'BMR', value: bmr, color: '#64748b' },
+                              { label: 'Cut -500', value: cut, color: '#d97706' },
+                              { label: 'TDEE', value: tdee, color: '#1d4ed8' },
+                              { label: 'Bulk +300', value: bulk, color: '#15803d' }
+                            ]);
+                          }
 
-                  window.addEventListener('DOMContentLoaded', () => {
-                    bindHover();
-                    ['bmr-age', 'bmr-activity', 'bmr-ft', 'bmr-in', 'bmr-lbs', 'bmr-cm', 'bmr-kg'].forEach((id) => {
-                      document.getElementById(id)?.addEventListener('input', recalculate);
-                      document.getElementById(id)?.addEventListener('change', recalculate);
-                    });
+                          window.addEventListener('DOMContentLoaded', () => {
+                            bindHover();
+                            ['bmr-age', 'bmr-activity', 'bmr-ft', 'bmr-in', 'bmr-lbs', 'bmr-cm', 'bmr-kg'].forEach((id) => {
+                              document.getElementById(id)?.addEventListener('input', recalculate);
+                              document.getElementById(id)?.addEventListener('change', recalculate);
+                            });
 
-                    document.querySelectorAll('[data-unit]').forEach((btn) => {
-                      btn.addEventListener('click', () => {
-                        document.querySelectorAll('[data-unit]').forEach((b) => b.classList.remove('is-active'));
-                        btn.classList.add('is-active');
-                        unit = btn.dataset.unit || 'imperial';
-                        const isImp = unit === 'imperial';
-                        const impH = document.getElementById('bmr-imp-h');
-                        const impW = document.getElementById('bmr-imp-w');
-                        const metH = document.getElementById('bmr-met-h');
-                        const metW = document.getElementById('bmr-met-w');
-                        if (impH) { impH.hidden = !isImp; impH.style.display = isImp ? 'block' : 'none'; }
-                        if (impW) { impW.hidden = !isImp; impW.style.display = isImp ? 'block' : 'none'; }
-                        if (metH) { metH.hidden = isImp; metH.style.display = isImp ? 'none' : 'block'; }
-                        if (metW) { metW.hidden = isImp; metW.style.display = isImp ? 'none' : 'block'; }
-                        recalculate();
-                      });
-                    });
+                            document.querySelectorAll('[data-unit]').forEach((btn) => {
+                              btn.addEventListener('click', () => {
+                                document.querySelectorAll('[data-unit]').forEach((b) => b.classList.remove('is-active'));
+                                btn.classList.add('is-active');
+                                unit = btn.dataset.unit || 'imperial';
+                                const isImp = unit === 'imperial';
+                                const impH = document.getElementById('bmr-imp-h');
+                                const impW = document.getElementById('bmr-imp-w');
+                                const metH = document.getElementById('bmr-met-h');
+                                const metW = document.getElementById('bmr-met-w');
+                                if (impH) { impH.hidden = !isImp; impH.style.display = isImp ? 'block' : 'none'; }
+                                if (impW) { impW.hidden = !isImp; impW.style.display = isImp ? 'block' : 'none'; }
+                                if (metH) { metH.hidden = isImp; metH.style.display = isImp ? 'none' : 'block'; }
+                                if (metW) { metW.hidden = isImp; metW.style.display = isImp ? 'none' : 'block'; }
+                                recalculate();
+                              });
+                            });
 
-                    document.querySelectorAll('[data-sex]').forEach((btn) => {
-                      btn.addEventListener('click', () => {
-                        document.querySelectorAll('[data-sex]').forEach((b) => b.classList.remove('is-active'));
-                        btn.classList.add('is-active');
-                        sex = btn.dataset.sex || 'male';
-                        recalculate();
-                      });
-                    });
+                            document.querySelectorAll('[data-sex]').forEach((btn) => {
+                              btn.addEventListener('click', () => {
+                                document.querySelectorAll('[data-sex]').forEach((b) => b.classList.remove('is-active'));
+                                btn.classList.add('is-active');
+                                sex = btn.dataset.sex || 'male';
+                                recalculate();
+                              });
+                            });
 
-                    document.getElementById('bmr-reset')?.addEventListener('click', () => {
-                      document.getElementById('bmr-age').value = 32;
-                      document.getElementById('bmr-ft').value = 5;
-                      document.getElementById('bmr-in').value = 11;
-                      document.getElementById('bmr-lbs').value = 180;
-                      document.getElementById('bmr-activity').value = '1.725';
-                      recalculate();
-                    });
+                            document.getElementById('bmr-reset')?.addEventListener('click', () => {
+                              document.getElementById('bmr-age').value = 32;
+                              document.getElementById('bmr-ft').value = 5;
+                              document.getElementById('bmr-in').value = 11;
+                              document.getElementById('bmr-lbs').value = 180;
+                              document.getElementById('bmr-activity').value = '1.725';
+                              recalculate();
+                            });
 
-                    document.getElementById('bmr-save')?.addEventListener('click', () => {
-                      const entry = `TDEE: ${document.getElementById('bmr-tdee').textContent} (BMR ${document.getElementById('bmr-val').textContent})`;
-                      try {
-                        const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
-                        list.unshift(entry);
-                        localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
-                      } catch (e) {}
-                      const btn = document.getElementById('bmr-save');
-                      const prev = btn.textContent;
-                      btn.textContent = 'Saved!';
-                      setTimeout(() => { btn.textContent = prev; }, 1200);
-                    });
+                            document.getElementById('bmr-save')?.addEventListener('click', () => {
+                              const entry = `TDEE: ${document.getElementById('bmr-tdee').textContent} (BMR ${document.getElementById('bmr-val').textContent})`;
+                              try {
+                                const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
+                                list.unshift(entry);
+                                localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
+                              } catch (e) {}
+                              const btn = document.getElementById('bmr-save');
+                              const prev = btn.textContent;
+                              btn.textContent = 'Saved!';
+                              setTimeout(() => { btn.textContent = prev; }, 1200);
+                            });
 
-                    document.getElementById('bmr-copy')?.addEventListener('click', () => {
-                      const text = `TDEE: ${document.getElementById('bmr-tdee').textContent} | BMR: ${document.getElementById('bmr-val').textContent} | Cut: ${document.getElementById('bmr-cut').textContent} | ${document.getElementById('bmr-macro-text').textContent}`;
-                      if (!navigator.clipboard) return;
-                      navigator.clipboard.writeText(text).then(() => {
-                        const btn = document.getElementById('bmr-copy');
-                        const prev = btn.textContent;
-                        btn.textContent = 'Copied!';
-                        setTimeout(() => { btn.textContent = prev; }, 1200);
-                      }).catch(() => {});
-                    });
+                            document.getElementById('bmr-copy')?.addEventListener('click', () => {
+                              const text = `TDEE: ${document.getElementById('bmr-tdee').textContent} | BMR: ${document.getElementById('bmr-val').textContent} | Cut: ${document.getElementById('bmr-cut').textContent} | ${document.getElementById('bmr-macro-text').textContent}`;
+                              if (!navigator.clipboard) return;
+                              navigator.clipboard.writeText(text).then(() => {
+                                const btn = document.getElementById('bmr-copy');
+                                const prev = btn.textContent;
+                                btn.textContent = 'Copied!';
+                                setTimeout(() => { btn.textContent = prev; }, 1200);
+                              }).catch(() => {});
+                            });
 
-                    window.addEventListener('resize', recalculate);
-                    recalculate();
-                  });
-                })();
+                            window.addEventListener('resize', recalculate);
+                            recalculate();
+                          });
+                        })();
     </script>
 
     <footer class="ilc-footer" aria-label="Site footer">
