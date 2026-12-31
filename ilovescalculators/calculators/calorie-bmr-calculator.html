@@ -4,6 +4,7 @@
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
     <meta content="light" name="color-scheme" />
+    <meta content="only light" name="supported-color-schemes" />
     <title>Daily Calorie &amp; BMR (TDEE) Calculator – Free Online Calc | iLovesCalc</title>
     <meta content="Estimate Basal Metabolic Rate (Mifflin-St Jeor) and Total Daily Energy Expenditure (TDEE) for fat loss, maintenance, or muscle gain with macros and FAQs." name="description" />
     <meta content="tdee calculator, bmr calculator, calorie calculator, mifflin st jeor, BMR TDEE calculator Mifflin-St Jeor US units USA, daily calorie deficit weight loss maintenance macros, resting metabolic rate activity multiplier, lean bulk calorie surplus calculator" name="keywords" />
@@ -109,7 +110,15 @@
         }
 
         html, body {
-            color-scheme: light !important;
+            color-scheme: light only !important;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            html, body, .bmr-shell, .bmr-inputs, .bmr-input-wrap, .bmr-select-wrap, select, select.bmr-select, #bmr-activity {
+                background-color: #ffffff !important;
+                color: #0f172a !important;
+                color-scheme: light only !important;
+            }
         }
 
         body {
@@ -137,18 +146,20 @@
             textarea,
             .site-header #site-search,
             .bmr-input-wrap input,
-            .bmr-select {
-                color-scheme: light !important;
-                background-color: var(--hc-surface) !important;
-                color: var(--hc-ink) !important;
-                -webkit-text-fill-color: var(--hc-ink) !important;
-                caret-color: var(--hc-ink) !important;
+            .bmr-select,
+            #bmr-activity {
+                color-scheme: light only !important;
+                background-color: #ffffff !important;
+                color: #0f172a !important;
+                -webkit-text-fill-color: #0f172a !important;
+                caret-color: #0f172a !important;
                 opacity: 1 !important;
             }
 
-                select option {
-                    background-color: var(--hc-surface);
-                    color: var(--hc-ink);
+                select option,
+                #bmr-activity option {
+                    background-color: #ffffff !important;
+                    color: #0f172a !important;
                 }
 
                 input::placeholder,
@@ -314,7 +325,7 @@
             height: 42px;
             border: 1px solid var(--hc-line);
             border-radius: 12px;
-            background: var(--hc-surface);
+            background: #ffffff;
             padding: 0 11px;
             gap: 6px;
         }
@@ -328,6 +339,7 @@
         .bmr-select-wrap {
             position: relative;
             padding: 0;
+            background: #ffffff !important;
             overflow: hidden;
         }
 
@@ -341,7 +353,7 @@
         .bmr-input-wrap input {
             width: 100%;
             border: 0;
-            background: var(--hc-surface) !important;
+            background: #ffffff !important;
             color: var(--hc-ink);
             font-size: 14.5px;
             font-weight: 700;
@@ -349,21 +361,23 @@
             outline: none;
         }
 
-        .bmr-select {
+        select.bmr-select,
+        #bmr-activity {
+            display: block;
             width: 100%;
             height: 100%;
-            border: 0;
+            min-height: 40px;
+            border: 0 !important;
             border-radius: 12px;
-            background-color: var(--hc-surface) !important;
-            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23334155' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
-            background-repeat: no-repeat;
-            background-position: right 11px center;
-            padding: 0 32px 0 11px;
-            color: var(--hc-ink);
+            background: #ffffff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23334155' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E") no-repeat right 11px center / 16px 16px !important;
+            padding: 0 34px 0 11px !important;
+            color: #0f172a !important;
+            -webkit-text-fill-color: #0f172a !important;
             font-size: 13.5px;
             font-weight: 700;
-            appearance: none;
-            -webkit-appearance: none;
+            appearance: none !important;
+            -webkit-appearance: none !important;
+            -moz-appearance: none !important;
             outline: none;
             cursor: pointer;
         }
@@ -671,7 +685,7 @@
                         </div>
                         <div class="bmr-seg" role="group" aria-label="Biological sex">
                             <button type="button" class="is-active" data-sex="male">Male</button>
-                            <button type="button" data-sex="female">Female</button>
+                            <button type="button" class="is-active" data-sex="female">Female</button>
                         </div>
                     </div>
 
