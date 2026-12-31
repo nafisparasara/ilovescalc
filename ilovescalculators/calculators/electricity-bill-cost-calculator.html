@@ -3,11 +3,15 @@
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <meta content="light" name="color-scheme" />
     <title>Appliance Electricity &amp; kWh Cost Calculator – Free Online Calc | iLovesCalc</title>
     <meta content="Estimate daily, monthly, and annual U.S. electric bill costs for appliances by wattage, runtime, quantity, and $/kWh rate. Includes presets and FAQs." name="description" />
-    <meta content="index,follow,max-image-preview:large" name="robots" />
+    <meta content="electricity cost calculator, kwh calculator, appliance electricity kwh cost calculator wattage electric bill USA, space heater central ac monthly cost, residential electricity rate per kwh" name="keywords" />
+    <meta content="index,follow,max-image-preview:large,max-snippet:-1" name="robots" />
     <meta content="#2457d6" name="theme-color" />
     <link href="https://ilovescalc.com/calculators/electricity-bill-cost-calculator" rel="canonical" />
+    <link href="https://ilovescalc.com/calculators/electricity-bill-cost-calculator" hreflang="en-US" rel="alternate" />
+    <link href="https://ilovescalc.com/calculators/electricity-bill-cost-calculator" hreflang="x-default" rel="alternate" />
     <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
     <link href="../assets/css/style.css" rel="stylesheet" />
     <link href="../assets/css/common.css" rel="stylesheet" />
@@ -18,6 +22,7 @@
     <meta content="Appliance Electricity &amp; kWh Cost Calculator" property="og:title" />
     <meta content="Calculate kWh usage and USD electric bill cost for heaters, AC units, PCs, and EV chargers." property="og:description" />
     <meta content="https://ilovescalc.com/calculators/electricity-bill-cost-calculator" property="og:url" />
+    <meta content="en_US" property="og:locale" />
     <meta content="summary_large_image" name="twitter:card" />
 
     <script type="application/ld+json">
@@ -27,6 +32,12 @@
             {
               "@type": "WebApplication",
               "name": "Appliance Electricity & kWh Cost Calculator",
+              "alternateName": [
+                "Electricity Cost Calculator",
+                "kWh Usage Calculator",
+                "U.S. Appliance Wattage & Bill Calc",
+                "Electric Bill Estimator USA"
+              ],
               "applicationCategory": "UtilitiesApplication",
               "operatingSystem": "Any",
               "inLanguage": "en-US",
@@ -84,6 +95,73 @@
     </script>
 
     <style>
+        /* High-Contrast Tokens & Mobile Light-Mode Hardening */
+        :root {
+            --hc-ink: #0f172a;
+            --hc-body: #1e293b;
+            --hc-muted: #334155;
+            --hc-blue: #1d4ed8;
+            --hc-blue-dark: #1e3a8a;
+            --hc-soft-bg: #dbeafe;
+            --hc-line: #cbd5e1;
+            --hc-surface: #ffffff;
+            --hc-paper: #f1f5f9;
+        }
+
+        html, body {
+            color-scheme: light !important;
+        }
+
+        body {
+            color: var(--hc-ink);
+        }
+
+        .site-header,
+        .category-nav {
+            color-scheme: light !important;
+            background: var(--hc-surface) !important;
+            border-color: var(--hc-line) !important;
+            backdrop-filter: none !important;
+        }
+
+            .site-header .header-actions a,
+            .site-header .header-actions button,
+            .site-header #history-toggle,
+            .site-header #theme-toggle,
+            .category-nav .category-pill {
+                color: var(--hc-blue-dark);
+            }
+
+            input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=button]):not([type=submit]):not([type=reset]),
+            select,
+            textarea,
+            .site-header #site-search,
+            .el-input-wrap input {
+                color-scheme: light !important;
+                background-color: var(--hc-surface) !important;
+                color: var(--hc-ink) !important;
+                -webkit-text-fill-color: var(--hc-ink) !important;
+                caret-color: var(--hc-ink) !important;
+                opacity: 1 !important;
+            }
+
+                input::placeholder,
+                textarea::placeholder,
+                .site-header #site-search::placeholder {
+                    color: var(--hc-muted) !important;
+                    -webkit-text-fill-color: var(--hc-muted) !important;
+                    opacity: 1 !important;
+                }
+
+        .el-prefix,
+        .el-suffix {
+            font-size: 12.5px;
+            font-weight: 800;
+            color: var(--hc-muted);
+            user-select: none;
+            white-space: nowrap;
+        }
+
         .sc-layout {
             display: grid;
             grid-template-columns: minmax(0, 1fr) 336px;
@@ -96,15 +174,16 @@
             min-width: 0;
             font-size: 16px;
             line-height: 1.65;
+            color: var(--hc-body);
         }
 
         .el-shell {
             position: relative;
-            background: var(--surface);
-            border: 1px solid var(--line);
+            background: var(--hc-surface);
+            border: 1px solid var(--hc-line);
             border-radius: 22px;
             padding: 24px;
-            box-shadow: var(--shadow), 0 18px 40px -28px rgba(36, 87, 214, 0.35);
+            box-shadow: var(--shadow), 0 18px 40px -28px rgba(29, 78, 216, 0.35);
             margin-bottom: 20px;
             overflow: hidden;
         }
@@ -114,7 +193,7 @@
                 position: absolute;
                 inset: 0 0 auto 0;
                 height: 3px;
-                background: linear-gradient(90deg, var(--blue), #0ea5e9, #10b981);
+                background: linear-gradient(90deg, var(--hc-blue), #0284c7, #15803d);
             }
 
         .el-head {
@@ -124,7 +203,7 @@
             align-items: flex-start;
             gap: 12px;
             padding-bottom: 14px;
-            border-bottom: 1px solid var(--line);
+            border-bottom: 1px solid var(--hc-line);
         }
 
         .el-badge {
@@ -133,8 +212,8 @@
             font-weight: 800;
             text-transform: uppercase;
             letter-spacing: 0.06em;
-            color: var(--blue);
-            background: var(--soft);
+            color: var(--hc-blue-dark);
+            background: var(--hc-soft-bg);
             padding: 4px 10px;
             border-radius: 999px;
             margin-bottom: 6px;
@@ -144,13 +223,13 @@
             margin: 0;
             font-size: clamp(20px, 2.4vw, 24px);
             font-weight: 800;
-            color: var(--ink);
+            color: var(--hc-ink);
         }
 
         .el-sub {
             margin: 4px 0 0;
             font-size: 13px;
-            color: var(--muted);
+            color: var(--hc-muted);
         }
 
         .el-toolbar {
@@ -167,21 +246,21 @@
             font-size: 12px;
             font-weight: 700;
             cursor: pointer;
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--ink);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-ink);
             transition: all 0.15s ease;
         }
 
             .el-btn:hover {
-                border-color: var(--blue);
-                color: var(--blue);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
                 transform: translateY(-1px);
             }
 
             .el-btn.primary {
-                background: linear-gradient(135deg, var(--blue), #1d4ed8);
-                border-color: var(--blue);
+                background: linear-gradient(135deg, var(--hc-blue), var(--hc-blue-dark));
+                border-color: var(--hc-blue);
                 color: #fff;
             }
 
@@ -193,9 +272,9 @@
         }
 
         .el-chip {
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--muted);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-muted);
             font-size: 12px;
             font-weight: 700;
             padding: 5px 12px;
@@ -204,9 +283,9 @@
         }
 
             .el-chip:hover, .el-chip.is-active {
-                border-color: var(--blue);
-                color: var(--blue);
-                background: var(--soft);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
+                background: var(--hc-soft-bg);
             }
 
         .el-body {
@@ -220,8 +299,8 @@
             display: grid;
             grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 12px;
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 16px;
             padding: 16px;
         }
@@ -230,7 +309,7 @@
             display: block;
             font-size: 11.5px;
             font-weight: 800;
-            color: var(--muted);
+            color: var(--hc-muted);
             margin-bottom: 5px;
         }
 
@@ -238,34 +317,28 @@
             display: flex;
             align-items: center;
             height: 42px;
-            border: 1px solid var(--line);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
-            background: var(--surface);
+            background: var(--hc-surface);
             padding: 0 11px;
             gap: 6px;
         }
 
             .el-input-wrap:focus-within {
-                border-color: var(--blue);
-                box-shadow: 0 0 0 3px rgba(36, 87, 214, 0.12);
+                border-color: var(--hc-blue);
+                box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.16);
             }
 
-        .el-prefix {
-            font-size: 12.5px;
-            font-weight: 800;
-            color: var(--muted);
-        }
-
-        .el-input-wrap input {
-            width: 100%;
-            border: 0;
-            background: transparent;
-            color: var(--ink);
-            font-size: 14.5px;
-            font-weight: 700;
-            font-variant-numeric: tabular-nums;
-            outline: none;
-        }
+            .el-input-wrap input {
+                width: 100%;
+                border: 0;
+                background: var(--hc-surface) !important;
+                color: var(--hc-ink);
+                font-size: 14.5px;
+                font-weight: 700;
+                font-variant-numeric: tabular-nums;
+                outline: none;
+            }
 
         .el-results {
             display: flex;
@@ -274,8 +347,8 @@
         }
 
         .el-hero {
-            background: linear-gradient(135deg, rgba(36, 87, 214, 0.1), rgba(14, 165, 233, 0.08));
-            border: 1px solid rgba(36, 87, 214, 0.25);
+            background: linear-gradient(135deg, rgba(29, 78, 216, 0.1), rgba(2, 132, 199, 0.08));
+            border: 1px solid rgba(29, 78, 216, 0.25);
             border-radius: 16px;
             padding: 16px 18px;
         }
@@ -284,7 +357,7 @@
                 display: block;
                 font-size: 12px;
                 font-weight: 700;
-                color: var(--muted);
+                color: var(--hc-muted);
             }
 
             .el-hero strong {
@@ -292,7 +365,7 @@
                 margin-top: 4px;
                 font-size: clamp(24px, 3vw, 32px);
                 font-weight: 800;
-                color: var(--blue);
+                color: var(--hc-blue-dark);
                 font-variant-numeric: tabular-nums;
             }
 
@@ -303,8 +376,8 @@
         }
 
         .el-kpi {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 14px;
             padding: 11px 12px;
         }
@@ -313,7 +386,7 @@
                 display: block;
                 font-size: 11px;
                 font-weight: 700;
-                color: var(--muted);
+                color: var(--hc-muted);
             }
 
             .el-kpi strong {
@@ -321,35 +394,37 @@
                 margin-top: 3px;
                 font-size: 14px;
                 font-weight: 800;
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-variant-numeric: tabular-nums;
             }
 
         .el-table-wrap {
             overflow-x: auto;
-            border: 1px solid var(--line);
+            border: 1px solid var(--hc-line);
             border-radius: 14px;
             margin-top: 14px;
+            background: var(--hc-surface);
         }
 
         .el-table {
             width: 100%;
             border-collapse: collapse;
             font-size: 13px;
+            color: var(--hc-ink);
         }
 
             .el-table th, .el-table td {
                 padding: 9px 12px;
-                border-bottom: 1px solid var(--line);
+                border-bottom: 1px solid var(--hc-line);
                 text-align: left;
                 font-variant-numeric: tabular-nums;
             }
 
             .el-table th {
-                background: var(--paper);
+                background: var(--hc-paper);
                 font-size: 11.5px;
                 text-transform: uppercase;
-                color: var(--muted);
+                color: var(--hc-muted);
                 font-weight: 800;
             }
 
@@ -359,7 +434,7 @@
 
         .el-formula-box {
             background: #0f172a;
-            color: #bfdbfe;
+            color: #e0f2fe;
             border-radius: 14px;
             padding: 14px 16px;
             font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -375,8 +450,8 @@
         }
 
         .el-card {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
             padding: 14px 16px;
         }
@@ -384,19 +459,19 @@
             .el-card strong {
                 display: block;
                 margin-bottom: 4px;
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-size: 15px;
             }
 
             .el-card p {
                 margin: 0;
                 font-size: 14px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 line-height: 1.55;
             }
 
         .el-faq-item {
-            border-top: 1px solid var(--line);
+            border-top: 1px solid var(--hc-line);
             padding: 14px 0;
         }
 
@@ -408,13 +483,13 @@
             .el-faq-item h3 {
                 margin: 0 0 6px;
                 font-size: 16px;
-                color: var(--ink);
+                color: var(--hc-ink);
             }
 
             .el-faq-item p {
                 margin: 0;
                 font-size: 15px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 line-height: 1.6;
             }
 
@@ -479,7 +554,7 @@
             <strong>Recent calculations</strong>
             <button id="history-clear" type="button">Clear history</button>
         </div>
-        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div>
+        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--hc-muted)">No saved calculations yet.</div>
     </aside>
 
     <main id="main-content" class="container">
@@ -489,7 +564,7 @@
                 <a href="../categories/other">Other Calculators</a> <span aria-hidden="true">/</span>
                 <span aria-current="page">Electricity Cost Calculator</span>
             </nav>
-            <h1>Electricity &amp; Appliance Cost Calculator</h1>
+            <h1>Electricity &amp; Appliance Cost Calculator (kWh &amp; Electric Bill – USA)</h1>
             <p>Estimate daily, monthly, and yearly electric bill costs for any appliance using wattage, hours of use, and your $/kWh utility rate.</p>
         </section>
 
@@ -639,108 +714,108 @@
     <script src="../assets/js/calculators-data.js"></script>
     <script src="../assets/js/app.js"></script>
     <script>
-                        window.PAGE_TYPE = 'calculator';
-                        window.ACTIVE_CATEGORY = 'Other';
+                window.PAGE_TYPE = 'calculator';
+                window.ACTIVE_CATEGORY = 'Other';
 
-                        (function () {
-                          function fmtUSD(n) {
-                            if (!Number.isFinite(n)) return '$0.00';
-                            if (Math.abs(n) >= 1e12) return `$${n.toExponential(2)}`;
-                            return n.toLocaleString('en-US', { style: 'currency', currency: 'USD' });
-                          }
+                (function () {
+                  function fmtUSD(n) {
+                    if (!Number.isFinite(n)) return '$0.00';
+                    if (Math.abs(n) >= 1e12) return `$${n.toExponential(2)}`;
+                    return n.toLocaleString('en-US', { style: 'currency', currency: 'USD' });
+                  }
 
-                          function fmtNum(n, dec = 1) {
-                            if (!Number.isFinite(n)) return '0';
-                            if (Math.abs(n) >= 1e12) return n.toExponential(2);
-                            return n.toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec });
-                          }
+                  function fmtNum(n, dec = 1) {
+                    if (!Number.isFinite(n)) return '0';
+                    if (Math.abs(n) >= 1e12) return n.toExponential(2);
+                    return n.toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+                  }
 
-                          function recalculate() {
-                            const watts = Math.max(0, Number(document.getElementById('el-watts')?.value) || 0);
-                            const hours = Math.min(24, Math.max(0, Number(document.getElementById('el-hours')?.value) || 0));
-                            const rate = Math.max(0, Number(document.getElementById('el-rate')?.value) || 0);
-                            const units = Math.max(1, Math.floor(Number(document.getElementById('el-units')?.value) || 1));
+                  function recalculate() {
+                    const watts = Math.max(0, Number(document.getElementById('el-watts')?.value) || 0);
+                    const hours = Math.min(24, Math.max(0, Number(document.getElementById('el-hours')?.value) || 0));
+                    const rate = Math.max(0, Number(document.getElementById('el-rate')?.value) || 0);
+                    const units = Math.max(1, Math.floor(Number(document.getElementById('el-units')?.value) || 1));
 
-                            const kwhMonth = (watts / 1000) * hours * 30 * units;
-                            const monthlyCost = kwhMonth * rate;
-                            const dailyCost = (watts / 1000) * hours * units * rate;
-                            const annualCost = monthlyCost * 12;
+                    const kwhMonth = (watts / 1000) * hours * 30 * units;
+                    const monthlyCost = kwhMonth * rate;
+                    const dailyCost = (watts / 1000) * hours * units * rate;
+                    const annualCost = monthlyCost * 12;
 
-                            document.getElementById('el-monthly').textContent = fmtUSD(monthlyCost);
-                            document.getElementById('el-kwh').textContent = `${fmtNum(kwhMonth, 1)} kWh`;
-                            document.getElementById('el-annual').textContent = fmtUSD(annualCost);
-                            document.getElementById('el-daily').textContent = fmtUSD(dailyCost);
+                    document.getElementById('el-monthly').textContent = fmtUSD(monthlyCost);
+                    document.getElementById('el-kwh').textContent = `${fmtNum(kwhMonth, 1)} kWh`;
+                    document.getElementById('el-annual').textContent = fmtUSD(annualCost);
+                    document.getElementById('el-daily').textContent = fmtUSD(dailyCost);
 
-                            const tbody = document.getElementById('el-table-body');
-                            if (tbody) {
-                              const tiers = [
-                                ['Low Tariff ($0.12/kWh)', 0.12],
-                                ['U.S. Avg ($0.17/kWh)', 0.17],
-                                ['High Tier ($0.25/kWh)', 0.25],
-                                ['Peak / Coastal ($0.35/kWh)', 0.35]
-                              ];
-                              tbody.innerHTML = tiers.map(([label, r]) => {
-                                const m = kwhMonth * r;
-                                return `<tr>
-                                  <td>${label}</td>
-                                  <td><strong>${fmtUSD(m)}</strong></td>
-                                  <td>${fmtUSD(m * 12)}</td>
-                                </tr>`;
-                              }).join('');
-                            }
-                          }
+                    const tbody = document.getElementById('el-table-body');
+                    if (tbody) {
+                      const tiers = [
+                        ['Low Tariff ($0.12/kWh)', 0.12],
+                        ['U.S. Avg ($0.17/kWh)', 0.17],
+                        ['High Tier ($0.25/kWh)', 0.25],
+                        ['Peak / Coastal ($0.35/kWh)', 0.35]
+                      ];
+                      tbody.innerHTML = tiers.map(([label, r]) => {
+                        const m = kwhMonth * r;
+                        return `<tr>
+                          <td>${label}</td>
+                          <td><strong>${fmtUSD(m)}</strong></td>
+                          <td>${fmtUSD(m * 12)}</td>
+                        </tr>`;
+                      }).join('');
+                    }
+                  }
 
-                          window.addEventListener('DOMContentLoaded', () => {
-                            ['el-watts', 'el-hours', 'el-rate', 'el-units'].forEach((id) => {
-                              document.getElementById(id)?.addEventListener('input', recalculate);
-                              document.getElementById(id)?.addEventListener('change', recalculate);
-                            });
+                  window.addEventListener('DOMContentLoaded', () => {
+                    ['el-watts', 'el-hours', 'el-rate', 'el-units'].forEach((id) => {
+                      document.getElementById(id)?.addEventListener('input', recalculate);
+                      document.getElementById(id)?.addEventListener('change', recalculate);
+                    });
 
-                            document.querySelectorAll('[data-watts]').forEach((chip) => {
-                              chip.addEventListener('click', () => {
-                                document.querySelectorAll('[data-watts]').forEach((c) => c.classList.remove('is-active'));
-                                chip.classList.add('is-active');
-                                document.getElementById('el-watts').value = chip.dataset.watts || '1500';
-                                document.getElementById('el-hours').value = chip.dataset.hours || '6';
-                                recalculate();
-                              });
-                            });
+                    document.querySelectorAll('[data-watts]').forEach((chip) => {
+                      chip.addEventListener('click', () => {
+                        document.querySelectorAll('[data-watts]').forEach((c) => c.classList.remove('is-active'));
+                        chip.classList.add('is-active');
+                        document.getElementById('el-watts').value = chip.dataset.watts || '1500';
+                        document.getElementById('el-hours').value = chip.dataset.hours || '6';
+                        recalculate();
+                      });
+                    });
 
-                            document.getElementById('el-reset')?.addEventListener('click', () => {
-                              document.getElementById('el-watts').value = '1500';
-                              document.getElementById('el-hours').value = '6';
-                              document.getElementById('el-rate').value = '0.17';
-                              document.getElementById('el-units').value = '1';
-                              recalculate();
-                            });
+                    document.getElementById('el-reset')?.addEventListener('click', () => {
+                      document.getElementById('el-watts').value = '1500';
+                      document.getElementById('el-hours').value = '6';
+                      document.getElementById('el-rate').value = '0.17';
+                      document.getElementById('el-units').value = '1';
+                      recalculate();
+                    });
 
-                            document.getElementById('el-save')?.addEventListener('click', () => {
-                              const entry = `Electric: ${document.getElementById('el-monthly').textContent}/mo (${document.getElementById('el-kwh').textContent})`;
-                              try {
-                                const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
-                                list.unshift(entry);
-                                localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
-                              } catch (e) {}
-                              const btn = document.getElementById('el-save');
-                              const prev = btn.textContent;
-                              btn.textContent = 'Saved!';
-                              setTimeout(() => { btn.textContent = prev; }, 1200);
-                            });
+                    document.getElementById('el-save')?.addEventListener('click', () => {
+                      const entry = `Electric: ${document.getElementById('el-monthly').textContent}/mo (${document.getElementById('el-kwh').textContent})`;
+                      try {
+                        const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
+                        list.unshift(entry);
+                        localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
+                      } catch (e) {}
+                      const btn = document.getElementById('el-save');
+                      const prev = btn.textContent;
+                      btn.textContent = 'Saved!';
+                      setTimeout(() => { btn.textContent = prev; }, 1200);
+                    });
 
-                            document.getElementById('el-copy')?.addEventListener('click', () => {
-                              const text = `Electric Bill: ${document.getElementById('el-monthly').textContent}/mo | ${document.getElementById('el-annual').textContent}/yr | ${document.getElementById('el-kwh').textContent}`;
-                              if (!navigator.clipboard) return;
-                              navigator.clipboard.writeText(text).then(() => {
-                                const btn = document.getElementById('el-copy');
-                                const prev = btn.textContent;
-                                btn.textContent = 'Copied!';
-                                setTimeout(() => { btn.textContent = prev; }, 1200);
-                              }).catch(() => {});
-                            });
+                    document.getElementById('el-copy')?.addEventListener('click', () => {
+                      const text = `Electric Bill: ${document.getElementById('el-monthly').textContent}/mo | ${document.getElementById('el-annual').textContent}/yr | ${document.getElementById('el-kwh').textContent}`;
+                      if (!navigator.clipboard) return;
+                      navigator.clipboard.writeText(text).then(() => {
+                        const btn = document.getElementById('el-copy');
+                        const prev = btn.textContent;
+                        btn.textContent = 'Copied!';
+                        setTimeout(() => { btn.textContent = prev; }, 1200);
+                      }).catch(() => {});
+                    });
 
-                            recalculate();
-                          });
-                        })();
+                    recalculate();
+                  });
+                })();
     </script>
 
     <footer class="ilc-footer" aria-label="Site footer">

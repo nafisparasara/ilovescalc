@@ -3,11 +3,15 @@
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <meta content="light" name="color-scheme" />
     <title>Days &amp; Business Weekdays Counter – Free Online Calc | iLovesCalc</title>
     <meta content="Calculate exact days between dates, weeks, Monday–Friday business weekdays, and +30/+60/+90 day deadlines for U.S. escrow, notices, and sprints." name="description" />
-    <meta content="index,follow,max-image-preview:large" name="robots" />
+    <meta content="days between dates, business days calculator, days between dates business weekdays calculator escrow notice USA, 90 day deadline calculator, date difference weeks" name="keywords" />
+    <meta content="index,follow,max-image-preview:large,max-snippet:-1" name="robots" />
     <meta content="#2457d6" name="theme-color" />
     <link href="https://ilovescalc.com/calculators/days-between-dates-calculator" rel="canonical" />
+    <link href="https://ilovescalc.com/calculators/days-between-dates-calculator" hreflang="en-US" rel="alternate" />
+    <link href="https://ilovescalc.com/calculators/days-between-dates-calculator" hreflang="x-default" rel="alternate" />
     <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
     <link href="../assets/css/style.css" rel="stylesheet" />
     <link href="../assets/css/common.css" rel="stylesheet" />
@@ -18,6 +22,7 @@
     <meta content="Days &amp; Business Weekdays Counter" property="og:title" />
     <meta content="Count calendar days, weeks, and business weekdays between any two dates locally." property="og:description" />
     <meta content="https://ilovescalc.com/calculators/days-between-dates-calculator" property="og:url" />
+    <meta content="en_US" property="og:locale" />
     <meta content="summary_large_image" name="twitter:card" />
 
     <script type="application/ld+json">
@@ -27,6 +32,12 @@
             {
               "@type": "WebApplication",
               "name": "Days & Business Weekdays Counter",
+              "alternateName": [
+                "Days Between Dates Calculator",
+                "Business Days Counter",
+                "U.S. Escrow & Notice Deadline Calc",
+                "Date Difference & Weeks Calculator"
+              ],
               "applicationCategory": "UtilitiesApplication",
               "operatingSystem": "Any",
               "inLanguage": "en-US",
@@ -84,6 +95,64 @@
     </script>
 
     <style>
+        /* High-Contrast Tokens & Mobile Light-Mode Hardening */
+        :root {
+            --hc-ink: #0f172a;
+            --hc-body: #1e293b;
+            --hc-muted: #334155;
+            --hc-blue: #1d4ed8;
+            --hc-blue-dark: #1e3a8a;
+            --hc-soft-bg: #dbeafe;
+            --hc-line: #cbd5e1;
+            --hc-surface: #ffffff;
+            --hc-paper: #f1f5f9;
+        }
+
+        html, body {
+            color-scheme: light !important;
+        }
+
+        body {
+            color: var(--hc-ink);
+        }
+
+        .site-header,
+        .category-nav {
+            color-scheme: light !important;
+            background: var(--hc-surface) !important;
+            border-color: var(--hc-line) !important;
+            backdrop-filter: none !important;
+        }
+
+            .site-header .header-actions a,
+            .site-header .header-actions button,
+            .site-header #history-toggle,
+            .site-header #theme-toggle,
+            .category-nav .category-pill {
+                color: var(--hc-blue-dark);
+            }
+
+            input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=button]):not([type=submit]):not([type=reset]),
+            select,
+            textarea,
+            .site-header #site-search,
+            .dt-field input[type="date"] {
+                color-scheme: light !important;
+                background-color: var(--hc-surface) !important;
+                color: var(--hc-ink) !important;
+                -webkit-text-fill-color: var(--hc-ink) !important;
+                caret-color: var(--hc-ink) !important;
+                opacity: 1 !important;
+            }
+
+                input::placeholder,
+                textarea::placeholder,
+                .site-header #site-search::placeholder {
+                    color: var(--hc-muted) !important;
+                    -webkit-text-fill-color: var(--hc-muted) !important;
+                    opacity: 1 !important;
+                }
+
         .sc-layout {
             display: grid;
             grid-template-columns: minmax(0, 1fr) 336px;
@@ -96,15 +165,16 @@
             min-width: 0;
             font-size: 16px;
             line-height: 1.65;
+            color: var(--hc-body);
         }
 
         .dt-shell {
             position: relative;
-            background: var(--surface);
-            border: 1px solid var(--line);
+            background: var(--hc-surface);
+            border: 1px solid var(--hc-line);
             border-radius: 22px;
             padding: 24px;
-            box-shadow: var(--shadow), 0 18px 40px -28px rgba(36, 87, 214, 0.35);
+            box-shadow: var(--shadow), 0 18px 40px -28px rgba(29, 78, 216, 0.35);
             margin-bottom: 20px;
             overflow: hidden;
         }
@@ -114,7 +184,7 @@
                 position: absolute;
                 inset: 0 0 auto 0;
                 height: 3px;
-                background: linear-gradient(90deg, var(--blue), #0ea5e9, #10b981);
+                background: linear-gradient(90deg, var(--hc-blue), #0284c7, #15803d);
             }
 
         .dt-head {
@@ -124,7 +194,7 @@
             align-items: flex-start;
             gap: 12px;
             padding-bottom: 14px;
-            border-bottom: 1px solid var(--line);
+            border-bottom: 1px solid var(--hc-line);
         }
 
         .dt-badge {
@@ -133,8 +203,8 @@
             font-weight: 800;
             text-transform: uppercase;
             letter-spacing: 0.06em;
-            color: var(--blue);
-            background: var(--soft);
+            color: var(--hc-blue-dark);
+            background: var(--hc-soft-bg);
             padding: 4px 10px;
             border-radius: 999px;
             margin-bottom: 6px;
@@ -144,13 +214,13 @@
             margin: 0;
             font-size: clamp(20px, 2.4vw, 24px);
             font-weight: 800;
-            color: var(--ink);
+            color: var(--hc-ink);
         }
 
         .dt-sub {
             margin: 4px 0 0;
             font-size: 13px;
-            color: var(--muted);
+            color: var(--hc-muted);
         }
 
         .dt-toolbar {
@@ -167,21 +237,21 @@
             font-size: 12px;
             font-weight: 700;
             cursor: pointer;
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--ink);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-ink);
             transition: all 0.15s ease;
         }
 
             .dt-btn:hover {
-                border-color: var(--blue);
-                color: var(--blue);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
                 transform: translateY(-1px);
             }
 
             .dt-btn.primary {
-                background: linear-gradient(135deg, var(--blue), #1d4ed8);
-                border-color: var(--blue);
+                background: linear-gradient(135deg, var(--hc-blue), var(--hc-blue-dark));
+                border-color: var(--hc-blue);
                 color: #fff;
             }
 
@@ -193,9 +263,9 @@
         }
 
         .dt-chip {
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--muted);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-muted);
             font-size: 12px;
             font-weight: 700;
             padding: 5px 12px;
@@ -204,9 +274,9 @@
         }
 
             .dt-chip:hover {
-                border-color: var(--blue);
-                color: var(--blue);
-                background: var(--soft);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
+                background: var(--hc-soft-bg);
             }
 
         .dt-body {
@@ -220,8 +290,8 @@
             display: grid;
             grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 12px;
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 16px;
             padding: 16px;
         }
@@ -230,21 +300,27 @@
             display: block;
             font-size: 11.5px;
             font-weight: 800;
-            color: var(--muted);
+            color: var(--hc-muted);
             margin-bottom: 5px;
         }
 
         .dt-field input[type="date"] {
             width: 100%;
             height: 42px;
-            border: 1px solid var(--line);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
-            background: var(--surface);
-            color: var(--ink);
+            background: var(--hc-surface) !important;
+            color: var(--hc-ink);
             padding: 0 11px;
             font-size: 14px;
             font-weight: 700;
+            outline: none;
         }
+
+            .dt-field input[type="date"]:focus {
+                border-color: var(--hc-blue);
+                box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.16);
+            }
 
         .dt-toggles {
             grid-column: 1 / -1;
@@ -259,9 +335,9 @@
             gap: 6px;
             font-size: 12px;
             font-weight: 700;
-            color: var(--ink);
-            background: var(--surface);
-            border: 1px solid var(--line);
+            color: var(--hc-ink);
+            background: var(--hc-surface);
+            border: 1px solid var(--hc-line);
             border-radius: 999px;
             padding: 5px 11px;
             cursor: pointer;
@@ -274,8 +350,8 @@
         }
 
         .dt-hero {
-            background: linear-gradient(135deg, rgba(36, 87, 214, 0.1), rgba(14, 165, 233, 0.08));
-            border: 1px solid rgba(36, 87, 214, 0.25);
+            background: linear-gradient(135deg, rgba(29, 78, 216, 0.1), rgba(2, 132, 199, 0.08));
+            border: 1px solid rgba(29, 78, 216, 0.25);
             border-radius: 16px;
             padding: 16px 18px;
         }
@@ -284,7 +360,7 @@
                 display: block;
                 font-size: 12px;
                 font-weight: 700;
-                color: var(--muted);
+                color: var(--hc-muted);
             }
 
             .dt-hero strong {
@@ -292,7 +368,7 @@
                 margin-top: 4px;
                 font-size: clamp(24px, 3vw, 32px);
                 font-weight: 800;
-                color: var(--blue);
+                color: var(--hc-blue-dark);
                 font-variant-numeric: tabular-nums;
             }
 
@@ -303,8 +379,8 @@
         }
 
         .dt-kpi {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 14px;
             padding: 11px 12px;
         }
@@ -313,7 +389,7 @@
                 display: block;
                 font-size: 11px;
                 font-weight: 700;
-                color: var(--muted);
+                color: var(--hc-muted);
             }
 
             .dt-kpi strong {
@@ -321,13 +397,13 @@
                 margin-top: 3px;
                 font-size: 14px;
                 font-weight: 800;
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-variant-numeric: tabular-nums;
             }
 
         .dt-formula-box {
             background: #0f172a;
-            color: #bfdbfe;
+            color: #e0f2fe;
             border-radius: 14px;
             padding: 14px 16px;
             font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -343,8 +419,8 @@
         }
 
         .dt-card {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
             padding: 14px 16px;
         }
@@ -352,19 +428,19 @@
             .dt-card strong {
                 display: block;
                 margin-bottom: 4px;
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-size: 15px;
             }
 
             .dt-card p {
                 margin: 0;
                 font-size: 14px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 line-height: 1.55;
             }
 
         .dt-faq-item {
-            border-top: 1px solid var(--line);
+            border-top: 1px solid var(--hc-line);
             padding: 14px 0;
         }
 
@@ -376,13 +452,13 @@
             .dt-faq-item h3 {
                 margin: 0 0 6px;
                 font-size: 16px;
-                color: var(--ink);
+                color: var(--hc-ink);
             }
 
             .dt-faq-item p {
                 margin: 0;
                 font-size: 15px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 line-height: 1.6;
             }
 
@@ -447,7 +523,7 @@
             <strong>Recent calculations</strong>
             <button id="history-clear" type="button">Clear history</button>
         </div>
-        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div>
+        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--hc-muted)">No saved calculations yet.</div>
     </aside>
 
     <main id="main-content" class="container">
@@ -457,7 +533,7 @@
                 <a href="../categories/other">Other Calculators</a> <span aria-hidden="true">/</span>
                 <span aria-current="page">Days &amp; Business Days Calculator</span>
             </nav>
-            <h1>Days &amp; Business Days Calculator</h1>
+            <h1>Days &amp; Business Weekdays Calculator (Escrow, Notices &amp; Deadlines – USA)</h1>
             <p>Count the exact number of calendar days, weeks, and Monday–Friday business days between any two dates.</p>
         </section>
 
@@ -576,117 +652,115 @@
     <script src="../assets/js/calculators-data.js"></script>
     <script src="../assets/js/app.js"></script>
     <script>
-                        window.PAGE_TYPE = 'calculator';
-                        window.ACTIVE_CATEGORY = 'Other';
+                window.PAGE_TYPE = 'calculator';
+                window.ACTIVE_CATEGORY = 'Other';
 
-                        (function () {
-                          const MS_PER_DAY = 86400000;
+                (function () {
+                  const MS_PER_DAY = 86400000;
 
-                          function parseUTC(iso) {
-                            const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || '');
-                            if (!m) return null;
-                            return Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
-                          }
+                  function parseUTC(iso) {
+                    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || '');
+                    if (!m) return null;
+                    return Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+                  }
 
-                          function toISO(ms) {
-                            const d = new Date(ms);
-                            const y = d.getUTCFullYear();
-                            const m = String(d.getUTCMonth() + 1).padStart(2, '0');
-                            const day = String(d.getUTCDate()).padStart(2, '0');
-                            return `${y}-${m}-${day}`;
-                          }
+                  function toISO(ms) {
+                    const d = new Date(ms);
+                    const y = d.getUTCFullYear();
+                    const m = String(d.getUTCMonth() + 1).padStart(2, '0');
+                    const day = String(d.getUTCDate()).padStart(2, '0');
+                    return `${y}-${m}-${day}`;
+                  }
 
-                          function fmtInt(n) {
-                            if (!Number.isFinite(n)) return '0';
-                            if (Math.abs(n) >= 1e12) return n.toExponential(2);
-                            return Math.round(n).toLocaleString('en-US');
-                          }
+                  function fmtInt(n) {
+                    if (!Number.isFinite(n)) return '0';
+                    if (Math.abs(n) >= 1e12) return n.toExponential(2);
+                    return Math.round(n).toLocaleString('en-US');
+                  }
 
-                          function recalculate() {
-                            const sEl = document.getElementById('dt-start');
-                            const eEl = document.getElementById('dt-end');
-                            const inc = Boolean(document.getElementById('dt-inclusive')?.checked);
-                            let sMs = parseUTC(sEl?.value);
-                            let eMs = parseUTC(eEl?.value);
-                            if (sMs === null || eMs === null) return;
+                  function recalculate() {
+                    const sEl = document.getElementById('dt-start');
+                    const eEl = document.getElementById('dt-end');
+                    const inc = Boolean(document.getElementById('dt-inclusive')?.checked);
+                    let sMs = parseUTC(sEl?.value);
+                    let eMs = parseUTC(eEl?.value);
+                    if (sMs === null || eMs === null) return;
 
-                            const sign = eMs >= sMs ? 1 : -1;
-                            const start = Math.min(sMs, eMs);
-                            const end = Math.max(sMs, eMs);
-                            const spanDays = Math.round((end - start) / MS_PER_DAY) + (inc ? 1 : 0);
+                    const sign = eMs >= sMs ? 1 : -1;
+                    const start = Math.min(sMs, eMs);
+                    const end = Math.max(sMs, eMs);
+                    const spanDays = Math.round((end - start) / MS_PER_DAY) + (inc ? 1 : 0);
 
-                            let weekdays = 0;
-                            const stepCap = Math.min(spanDays, 200000);
-                            if (spanDays <= 200000) {
-                              for (let i = 0; i < spanDays; i++) {
-                                const dow = new Date(start + i * MS_PER_DAY).getUTCDay();
-                                if (dow >= 1 && dow <= 5) weekdays++;
-                              }
-                            } else {
-                              weekdays = Math.round(spanDays * (5 / 7));
-                            }
-                            const weekends = Math.max(0, spanDays - weekdays);
-                            const weeks = Math.floor(spanDays / 7);
-                            const remDays = spanDays % 7;
+                    let weekdays = 0;
+                    if (spanDays <= 200000) {
+                      for (let i = 0; i < spanDays; i++) {
+                        const dow = new Date(start + i * MS_PER_DAY).getUTCDay();
+                        if (dow >= 1 && dow <= 5) weekdays++;
+                      }
+                    } else {
+                      weekdays = Math.round(spanDays * (5 / 7));
+                    }
+                    const weekends = Math.max(0, spanDays - weekdays);
+                    const weeks = Math.floor(spanDays / 7);
+                    const remDays = spanDays % 7;
 
-                            const prefix = sign < 0 ? '-' : '';
-                            document.getElementById('dt-days').textContent = `${prefix}${fmtInt(spanDays)} days`;
-                            document.getElementById('dt-weekdays').textContent = `${prefix}${fmtInt(weekdays)} days`;
-                            document.getElementById('dt-weeks').textContent = `${prefix}${fmtInt(weeks)}w ${remDays}d`;
-                            document.getElementById('dt-weekends').textContent = `${prefix}${fmtInt(weekends)} days`;
-                            void stepCap;
-                          }
+                    const prefix = sign < 0 ? '-' : '';
+                    document.getElementById('dt-days').textContent = `${prefix}${fmtInt(spanDays)} days`;
+                    document.getElementById('dt-weekdays').textContent = `${prefix}${fmtInt(weekdays)} days`;
+                    document.getElementById('dt-weeks').textContent = `${prefix}${fmtInt(weeks)}w ${remDays}d`;
+                    document.getElementById('dt-weekends').textContent = `${prefix}${fmtInt(weekends)} days`;
+                  }
 
-                          window.addEventListener('DOMContentLoaded', () => {
-                            ['dt-start', 'dt-end', 'dt-inclusive'].forEach((id) => {
-                              document.getElementById(id)?.addEventListener('change', recalculate);
-                              document.getElementById(id)?.addEventListener('input', recalculate);
-                            });
+                  window.addEventListener('DOMContentLoaded', () => {
+                    ['dt-start', 'dt-end', 'dt-inclusive'].forEach((id) => {
+                      document.getElementById(id)?.addEventListener('change', recalculate);
+                      document.getElementById(id)?.addEventListener('input', recalculate);
+                    });
 
-                            document.querySelectorAll('[data-days]').forEach((chip) => {
-                              chip.addEventListener('click', () => {
-                                const sMs = parseUTC(document.getElementById('dt-start')?.value);
-                                if (sMs === null) return;
-                                const add = Number(chip.dataset.days) || 30;
-                                document.getElementById('dt-end').value = toISO(sMs + add * MS_PER_DAY);
-                                recalculate();
-                              });
-                            });
+                    document.querySelectorAll('[data-days]').forEach((chip) => {
+                      chip.addEventListener('click', () => {
+                        const sMs = parseUTC(document.getElementById('dt-start')?.value);
+                        if (sMs === null) return;
+                        const add = Number(chip.dataset.days) || 30;
+                        document.getElementById('dt-end').value = toISO(sMs + add * MS_PER_DAY);
+                        recalculate();
+                      });
+                    });
 
-                            document.getElementById('dt-swap')?.addEventListener('click', () => {
-                              const sEl = document.getElementById('dt-start');
-                              const eEl = document.getElementById('dt-end');
-                              [sEl.value, eEl.value] = [eEl.value, sEl.value];
-                              recalculate();
-                            });
+                    document.getElementById('dt-swap')?.addEventListener('click', () => {
+                      const sEl = document.getElementById('dt-start');
+                      const eEl = document.getElementById('dt-end');
+                      [sEl.value, eEl.value] = [eEl.value, sEl.value];
+                      recalculate();
+                    });
 
-                            document.getElementById('dt-save')?.addEventListener('click', () => {
-                              const entry = `Dates: ${document.getElementById('dt-days').textContent} (${document.getElementById('dt-weekdays').textContent} weekdays)`;
-                              try {
-                                const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
-                                list.unshift(entry);
-                                localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
-                              } catch (e) {}
-                              const btn = document.getElementById('dt-save');
-                              const prev = btn.textContent;
-                              btn.textContent = 'Saved!';
-                              setTimeout(() => { btn.textContent = prev; }, 1200);
-                            });
+                    document.getElementById('dt-save')?.addEventListener('click', () => {
+                      const entry = `Dates: ${document.getElementById('dt-days').textContent} (${document.getElementById('dt-weekdays').textContent} weekdays)`;
+                      try {
+                        const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
+                        list.unshift(entry);
+                        localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
+                      } catch (e) {}
+                      const btn = document.getElementById('dt-save');
+                      const prev = btn.textContent;
+                      btn.textContent = 'Saved!';
+                      setTimeout(() => { btn.textContent = prev; }, 1200);
+                    });
 
-                            document.getElementById('dt-copy')?.addEventListener('click', () => {
-                              const text = `Span: ${document.getElementById('dt-days').textContent} | Weekdays: ${document.getElementById('dt-weekdays').textContent} | Weeks: ${document.getElementById('dt-weeks').textContent}`;
-                              if (!navigator.clipboard) return;
-                              navigator.clipboard.writeText(text).then(() => {
-                                const btn = document.getElementById('dt-copy');
-                                const prev = btn.textContent;
-                                btn.textContent = 'Copied!';
-                                setTimeout(() => { btn.textContent = prev; }, 1200);
-                              }).catch(() => {});
-                            });
+                    document.getElementById('dt-copy')?.addEventListener('click', () => {
+                      const text = `Span: ${document.getElementById('dt-days').textContent} | Weekdays: ${document.getElementById('dt-weekdays').textContent} | Weeks: ${document.getElementById('dt-weeks').textContent}`;
+                      if (!navigator.clipboard) return;
+                      navigator.clipboard.writeText(text).then(() => {
+                        const btn = document.getElementById('dt-copy');
+                        const prev = btn.textContent;
+                        btn.textContent = 'Copied!';
+                        setTimeout(() => { btn.textContent = prev; }, 1200);
+                      }).catch(() => {});
+                    });
 
-                            recalculate();
-                          });
-                        })();
+                    recalculate();
+                  });
+                })();
     </script>
 
     <footer class="ilc-footer" aria-label="Site footer">

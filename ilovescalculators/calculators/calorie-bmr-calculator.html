@@ -3,11 +3,15 @@
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <meta content="light" name="color-scheme" />
     <title>Daily Calorie &amp; BMR (TDEE) Calculator – Free Online Calc | iLovesCalc</title>
     <meta content="Estimate Basal Metabolic Rate (Mifflin-St Jeor) and Total Daily Energy Expenditure (TDEE) for fat loss, maintenance, or muscle gain with macros and FAQs." name="description" />
-    <meta content="index,follow,max-image-preview:large" name="robots" />
+    <meta content="tdee calculator, bmr calculator, calorie calculator, mifflin st jeor, BMR TDEE calculator Mifflin-St Jeor US units USA, daily calorie deficit weight loss maintenance macros, resting metabolic rate activity multiplier, lean bulk calorie surplus calculator" name="keywords" />
+    <meta content="index,follow,max-image-preview:large,max-snippet:-1" name="robots" />
     <meta content="#2457d6" name="theme-color" />
     <link href="https://ilovescalc.com/calculators/calorie-bmr-calculator" rel="canonical" />
+    <link href="https://ilovescalc.com/calculators/calorie-bmr-calculator" hreflang="en-US" rel="alternate" />
+    <link href="https://ilovescalc.com/calculators/calorie-bmr-calculator" hreflang="x-default" rel="alternate" />
     <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
     <link href="../assets/css/style.css" rel="stylesheet" />
     <link href="../assets/css/common.css" rel="stylesheet" />
@@ -18,6 +22,7 @@
     <meta content="Daily Calorie &amp; BMR (TDEE) Calculator" property="og:title" />
     <meta content="Estimate BMR (Mifflin-St Jeor) and TDEE for fat loss, maintenance, or lean muscle gain." property="og:description" />
     <meta content="https://ilovescalc.com/calculators/calorie-bmr-calculator" property="og:url" />
+    <meta content="en_US" property="og:locale" />
     <meta content="summary_large_image" name="twitter:card" />
 
     <script type="application/ld+json">
@@ -27,6 +32,12 @@
             {
               "@type": "WebApplication",
               "name": "Daily Calorie & BMR (TDEE) Calculator",
+              "alternateName": [
+                "Mifflin-St Jeor BMR & TDEE Calc USA",
+                "Daily Calorie Deficit & Macro Estimator",
+                "Maintenance & Lean Bulk Calc",
+                "TDEE Calculator"
+              ],
               "applicationCategory": "HealthApplication",
               "operatingSystem": "Any",
               "inLanguage": "en-US",
@@ -84,6 +95,65 @@
     </script>
 
     <style>
+        /* High-Contrast Tokens & Mobile Light-Mode Hardening */
+        :root {
+            --hc-ink: #0f172a;
+            --hc-body: #1e293b;
+            --hc-muted: #334155;
+            --hc-blue: #1d4ed8;
+            --hc-blue-dark: #1e3a8a;
+            --hc-soft-bg: #dbeafe;
+            --hc-line: #cbd5e1;
+            --hc-surface: #ffffff;
+            --hc-paper: #f1f5f9;
+        }
+
+        html, body {
+            color-scheme: light !important;
+        }
+
+        body {
+            color: var(--hc-ink);
+        }
+
+        .site-header,
+        .category-nav {
+            color-scheme: light !important;
+            background: var(--hc-surface) !important;
+            border-color: var(--hc-line) !important;
+            backdrop-filter: none !important;
+        }
+
+            .site-header .header-actions a,
+            .site-header .header-actions button,
+            .site-header #history-toggle,
+            .site-header #theme-toggle,
+            .category-nav .category-pill {
+                color: var(--hc-blue-dark);
+            }
+
+            input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=button]):not([type=submit]):not([type=reset]),
+            select,
+            textarea,
+            .site-header #site-search,
+            .bmr-input-wrap input,
+            .bmr-select {
+                color-scheme: light !important;
+                background-color: var(--hc-surface) !important;
+                color: var(--hc-ink) !important;
+                -webkit-text-fill-color: var(--hc-ink) !important;
+                caret-color: var(--hc-ink) !important;
+                opacity: 1 !important;
+            }
+
+                input::placeholder,
+                textarea::placeholder,
+                .site-header #site-search::placeholder {
+                    color: var(--hc-muted) !important;
+                    -webkit-text-fill-color: var(--hc-muted) !important;
+                    opacity: 1 !important;
+                }
+
         .sc-layout {
             display: grid;
             grid-template-columns: minmax(0, 1fr) 336px;
@@ -96,11 +166,12 @@
             min-width: 0;
             font-size: 16px;
             line-height: 1.65;
+            color: var(--hc-body);
         }
 
         .bmr-shell {
-            background: var(--surface);
-            border: 1px solid var(--line);
+            background: var(--hc-surface);
+            border: 1px solid var(--hc-line);
             border-radius: 20px;
             padding: 22px;
             box-shadow: var(--shadow);
@@ -114,7 +185,7 @@
             align-items: flex-start;
             gap: 12px;
             padding-bottom: 14px;
-            border-bottom: 1px solid var(--line);
+            border-bottom: 1px solid var(--hc-line);
         }
 
         .bmr-badge {
@@ -123,8 +194,8 @@
             font-weight: 800;
             text-transform: uppercase;
             letter-spacing: 0.06em;
-            color: var(--blue);
-            background: var(--soft);
+            color: var(--hc-blue-dark);
+            background: var(--hc-soft-bg);
             padding: 4px 10px;
             border-radius: 999px;
             margin-bottom: 6px;
@@ -134,13 +205,13 @@
             margin: 0;
             font-size: clamp(20px, 2.4vw, 24px);
             font-weight: 800;
-            color: var(--ink);
+            color: var(--hc-ink);
         }
 
         .bmr-sub {
             margin: 4px 0 0;
             font-size: 13.5px;
-            color: var(--muted);
+            color: var(--hc-muted);
         }
 
         .bmr-toolbar {
@@ -157,19 +228,19 @@
             font-size: 12px;
             font-weight: 700;
             cursor: pointer;
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--ink);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-ink);
         }
 
             .bmr-btn:hover {
-                border-color: var(--blue);
-                color: var(--blue);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
             }
 
             .bmr-btn.primary {
-                background: var(--blue);
-                border-color: var(--blue);
+                background: var(--hc-blue);
+                border-color: var(--hc-blue);
                 color: #fff;
             }
 
@@ -184,8 +255,8 @@
 
         .bmr-seg {
             display: inline-flex;
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
             padding: 3px;
             gap: 3px;
@@ -194,7 +265,7 @@
             .bmr-seg button {
                 border: 0;
                 background: transparent;
-                color: var(--muted);
+                color: var(--hc-muted);
                 font-size: 12px;
                 font-weight: 700;
                 padding: 6px 12px;
@@ -203,7 +274,7 @@
             }
 
                 .bmr-seg button.is-active {
-                    background: var(--blue);
+                    background: var(--hc-blue);
                     color: #fff;
                 }
 
@@ -218,8 +289,8 @@
             display: grid;
             grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 12px;
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 16px;
             padding: 16px;
         }
@@ -228,7 +299,7 @@
             display: block;
             font-size: 11.5px;
             font-weight: 800;
-            color: var(--muted);
+            color: var(--hc-muted);
             margin-bottom: 5px;
         }
 
@@ -236,29 +307,32 @@
             display: flex;
             align-items: center;
             height: 42px;
-            border: 1px solid var(--line);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
-            background: var(--surface);
+            background: var(--hc-surface);
             padding: 0 11px;
             gap: 6px;
         }
 
-            .bmr-input-wrap:focus-within {
-                border-color: var(--blue);
+            .bmr-input-wrap:focus-within,
+            .bmr-select:focus {
+                border-color: var(--hc-blue);
+                box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.16);
+                outline: none;
             }
 
         .bmr-suffix {
             font-size: 12.5px;
             font-weight: 800;
-            color: var(--muted);
+            color: var(--hc-muted);
             user-select: none;
         }
 
         .bmr-input-wrap input {
             width: 100%;
             border: 0;
-            background: transparent;
-            color: var(--ink);
+            background: var(--hc-surface) !important;
+            color: var(--hc-ink);
             font-size: 14.5px;
             font-weight: 700;
             font-variant-numeric: tabular-nums;
@@ -267,7 +341,7 @@
 
         .bmr-select {
             width: 100%;
-            color: var(--ink);
+            color: var(--hc-ink);
             font-size: 13.5px;
             font-weight: 700;
             outline: none;
@@ -280,8 +354,8 @@
         }
 
         .bmr-hero {
-            background: linear-gradient(135deg, rgba(36, 87, 214, 0.08), rgba(22, 163, 74, 0.09));
-            border: 1px solid rgba(36, 87, 214, 0.24);
+            background: linear-gradient(135deg, rgba(29, 78, 216, 0.08), rgba(21, 128, 61, 0.09));
+            border: 1px solid rgba(29, 78, 216, 0.25);
             border-radius: 16px;
             padding: 16px;
         }
@@ -290,7 +364,7 @@
                 display: block;
                 font-size: 12px;
                 font-weight: 700;
-                color: var(--muted);
+                color: var(--hc-muted);
             }
 
             .bmr-hero strong {
@@ -298,7 +372,7 @@
                 margin-top: 4px;
                 font-size: clamp(26px, 3.2vw, 34px);
                 font-weight: 800;
-                color: var(--blue);
+                color: var(--hc-blue-dark);
                 font-variant-numeric: tabular-nums;
             }
 
@@ -309,8 +383,8 @@
         }
 
         .bmr-kpi {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 14px;
             padding: 12px 14px;
         }
@@ -319,7 +393,7 @@
                 display: block;
                 font-size: 11px;
                 font-weight: 700;
-                color: var(--muted);
+                color: var(--hc-muted);
             }
 
             .bmr-kpi strong {
@@ -327,17 +401,17 @@
                 margin-top: 3px;
                 font-size: 16px;
                 font-weight: 800;
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-variant-numeric: tabular-nums;
             }
 
         .bmr-macros {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 14px;
             padding: 12px 14px;
             font-size: 13px;
-            color: var(--ink);
+            color: var(--hc-ink);
             display: flex;
             justify-content: space-between;
             gap: 8px;
@@ -345,8 +419,8 @@
         }
 
         .bmr-chart-card {
-            background: var(--surface);
-            border: 1px solid var(--line);
+            background: var(--hc-surface);
+            border: 1px solid var(--hc-line);
             border-radius: 20px;
             padding: 20px;
             box-shadow: var(--shadow);
@@ -365,15 +439,21 @@
             .bmr-chart-head h2 {
                 margin: 0;
                 font-size: 18px;
-                color: var(--ink);
+                color: var(--hc-ink);
             }
+
+        .bmr-chart-hint {
+            font-size: 12.5px;
+            color: var(--hc-muted);
+            font-weight: 600;
+        }
 
         .bmr-canvas-wrap {
             position: relative;
             width: 100%;
             height: 210px;
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 14px;
             padding: 10px;
         }
@@ -403,7 +483,7 @@
 
         .bmr-formula-box {
             background: #0f172a;
-            color: #bfdbfe;
+            color: #e0f2fe;
             border-radius: 14px;
             padding: 14px 16px;
             font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -419,8 +499,8 @@
         }
 
         .bmr-card {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
             padding: 14px 16px;
         }
@@ -428,19 +508,19 @@
             .bmr-card strong {
                 display: block;
                 margin-bottom: 4px;
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-size: 15px;
             }
 
             .bmr-card p {
                 margin: 0;
                 font-size: 14px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 line-height: 1.55;
             }
 
         .bmr-faq-item {
-            border-top: 1px solid var(--line);
+            border-top: 1px solid var(--hc-line);
             padding: 14px 0;
         }
 
@@ -452,13 +532,13 @@
             .bmr-faq-item h3 {
                 margin: 0 0 6px;
                 font-size: 16px;
-                color: var(--ink);
+                color: var(--hc-ink);
             }
 
             .bmr-faq-item p {
                 margin: 0;
                 font-size: 15px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 line-height: 1.6;
             }
 
@@ -466,10 +546,10 @@
             margin-top: 14px;
             padding: 12px 14px;
             border-radius: 12px;
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             font-size: 13px;
-            color: var(--muted);
+            color: var(--hc-muted);
         }
 
         @media (max-width: 960px) {
@@ -533,7 +613,7 @@
             <strong>Recent calculations</strong>
             <button id="history-clear" type="button">Clear history</button>
         </div>
-        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div>
+        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--hc-muted)">No saved calculations yet.</div>
     </aside>
 
     <main id="main-content" class="container">
@@ -543,7 +623,7 @@
                 <a href="../categories/health">Health</a> <span aria-hidden="true">/</span>
                 <span aria-current="page">Calorie &amp; TDEE Calculator</span>
             </nav>
-            <h1>Daily Calorie &amp; TDEE Calculator</h1>
+            <h1>Daily Calorie &amp; TDEE Calculator – BMR &amp; Macros USA</h1>
             <p>Find out how many calories you burn a day. Calculate your BMR (Basal Metabolic Rate) and TDEE (Total Daily Energy Expenditure) to lose weight, maintain, or build lean muscle.</p>
         </section>
 
@@ -667,12 +747,12 @@
                     </div>
                     <div class="bmr-grid-2">
                         <div class="bmr-card">
-                            <h3>Example: 32-Year-Old Active Man (5′11″, 180 lb)</h3>
-                            <p>Estimated resting BMR is about <strong>1,788 calories/day</strong>. With hard workouts 6–7 days a week, maintenance TDEE is around <strong>3,084 calories/day</strong>.</p>
+                            <strong>Example: 32-Year-Old Active Man (5′11″, 180 lb)</strong>
+                            <p>Estimated resting BMR is about <code>1,788 calories/day</code>. With hard workouts 6–7 days a week, maintenance TDEE is around <code>3,084 calories/day</code>.</p>
                         </div>
                         <div class="bmr-card">
-                            <h3>Example: 28-Year-Old Lightly Active Woman (5′5″, 140 lb)</h3>
-                            <p>Estimated resting BMR is about <strong>1,383 calories/day</strong>. With light exercise 1–3 days a week, maintenance TDEE is around <strong>1,902 calories/day</strong>.</p>
+                            <strong>Example: 28-Year-Old Lightly Active Woman (5′5″, 140 lb)</strong>
+                            <p>Estimated resting BMR is about <code>1,383 calories/day</code>. With light exercise 1–3 days a week, maintenance TDEE is around <code>1,902 calories/day</code>.</p>
                         </div>
                     </div>
                 </section>
@@ -681,7 +761,7 @@
                     <h2 id="bmr-faq-heading">Frequently Asked Questions</h2>
                     <div class="bmr-faq-item">
                         <h3>How many calories are in a pound of fat?</h3>
-                        <p>One pound of body fat is roughly <strong>3,500 calories</strong>. Eating about <strong>500 fewer calories per day</strong> than your TDEE typically leads to around 1 pound of weight loss per week, though actual results vary by body and metabolism.</p>
+                        <p>One pound of body fat is roughly <code>3,500 calories</code>. Eating about <code>500 fewer calories per day</code> than your TDEE typically leads to around 1 pound of weight loss per week, though actual results vary by body and metabolism.</p>
                     </div>
                     <div class="bmr-faq-item">
                         <h3>What's the difference between BMR and TDEE?</h3>
@@ -693,7 +773,7 @@
                     </div>
                     <div class="bmr-faq-item">
                         <h3>How should I set my macros for weight loss or muscle gain?</h3>
-                        <p>A common starting point is <strong>0.7–1.0 g of protein per pound</strong> of goal body weight, enough healthy fats for hormones (around 20–30% of calories), and the rest from carbs to fuel workouts and daily energy.</p>
+                        <p>A common starting point is <code>0.7–1.0 g of protein per pound</code> of goal body weight, enough healthy fats for hormones (around 20–30% of calories), and the rest from carbs to fuel workouts and daily energy.</p>
                     </div>
                     <div class="bmr-note" role="note">
                         <strong>Note:</strong> These numbers are a starting estimate, not medical advice. Track your average weight and waist size for 2–3 weeks and adjust your daily calories as needed.
@@ -775,7 +855,7 @@
                       ctx.fillStyle = '#0f172a';
                       ctx.fillText(Math.round(item.value).toLocaleString('en-US'), x + barW / 2, Math.max(12, y - 6));
 
-                      ctx.fillStyle = '#64748b';
+                      ctx.fillStyle = '#334155';
                       ctx.fillText(item.label, x + barW / 2, padT + plotH + 10);
 
                       barsMeta.push({ x, y, w: barW, h: bh, item });
@@ -836,10 +916,10 @@
                     document.getElementById('bmr-macro-text').textContent = `P: ${proteinG}g · C: ${carbG}g · F: ${fatG}g`;
 
                     drawBars([
-                      { label: 'BMR', value: bmr, color: '#94a3b8' },
-                      { label: 'Cut -500', value: cut, color: '#f59e0b' },
-                      { label: 'TDEE', value: tdee, color: '#2457d6' },
-                      { label: 'Bulk +300', value: bulk, color: '#16a34a' }
+                      { label: 'BMR', value: bmr, color: '#64748b' },
+                      { label: 'Cut -500', value: cut, color: '#d97706' },
+                      { label: 'TDEE', value: tdee, color: '#1d4ed8' },
+                      { label: 'Bulk +300', value: bulk, color: '#15803d' }
                     ]);
                   }
 
@@ -856,10 +936,14 @@
                         btn.classList.add('is-active');
                         unit = btn.dataset.unit || 'imperial';
                         const isImp = unit === 'imperial';
-                        document.getElementById('bmr-imp-h').style.display = isImp ? 'block' : 'none';
-                        document.getElementById('bmr-imp-w').style.display = isImp ? 'block' : 'none';
-                        document.getElementById('bmr-met-h').style.display = isImp ? 'none' : 'block';
-                        document.getElementById('bmr-met-w').style.display = isImp ? 'none' : 'block';
+                        const impH = document.getElementById('bmr-imp-h');
+                        const impW = document.getElementById('bmr-imp-w');
+                        const metH = document.getElementById('bmr-met-h');
+                        const metW = document.getElementById('bmr-met-w');
+                        if (impH) { impH.hidden = !isImp; impH.style.display = isImp ? 'block' : 'none'; }
+                        if (impW) { impW.hidden = !isImp; impW.style.display = isImp ? 'block' : 'none'; }
+                        if (metH) { metH.hidden = isImp; metH.style.display = isImp ? 'none' : 'block'; }
+                        if (metW) { metW.hidden = isImp; metW.style.display = isImp ? 'none' : 'block'; }
                         recalculate();
                       });
                     });

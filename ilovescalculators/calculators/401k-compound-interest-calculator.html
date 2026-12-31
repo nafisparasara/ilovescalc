@@ -3,6 +3,7 @@
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <meta content="light" name="color-scheme" />
     <title>401(k) &amp; Compound Interest Calculator (Employer Match &amp; Step-Up) | iLovesCalc</title>
     <meta content="Free 401(k) and compound interest calculator for U.S. retirement planning. Model monthly contributions, employer match, annual step-up raises, and growth charts." name="description" />
     <meta content="401k calculator, compound interest calculator, retirement growth calc, employer match 401k, step-up contribution, Roth IRA growth, S&amp;P 500 compounding" name="keywords" />
@@ -95,7 +96,7 @@
                   "name": "Should I model nominal or inflation-adjusted returns?",
                   "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Use roughly 7%–8% for a rough today's-dollars buying-power estimate, or 9%–10% nominal to see unadjusted account balances."
+                    "text": "Use roughly 7%–8% for a rough today's-dollars buying-power estimate, or 9%–10% nominal for unadjusted account balances."
                   }
                 }
               ]
@@ -105,6 +106,65 @@
     </script>
 
     <style>
+        /* High-Contrast Tokens & Mobile Light-Mode Hardening */
+        :root {
+            --hc-ink: #0f172a;
+            --hc-body: #1e293b;
+            --hc-muted: #334155;
+            --hc-blue: #1d4ed8;
+            --hc-blue-dark: #1e3a8a;
+            --hc-soft-bg: #dbeafe;
+            --hc-soft-border: #93c5fd;
+            --hc-line: #cbd5e1;
+            --hc-surface: #ffffff;
+            --hc-paper: #f1f5f9;
+        }
+
+        html, body {
+            color-scheme: light !important;
+        }
+
+        body {
+            color: var(--hc-ink);
+        }
+
+        .site-header,
+        .category-nav {
+            color-scheme: light !important;
+            background: var(--hc-surface) !important;
+            border-color: var(--hc-line) !important;
+            backdrop-filter: none !important;
+        }
+
+            .site-header .header-actions a,
+            .site-header .header-actions button,
+            .site-header #history-toggle,
+            .site-header #theme-toggle,
+            .category-nav .category-pill {
+                color: var(--hc-blue-dark);
+            }
+
+            input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=button]):not([type=submit]):not([type=reset]),
+            select,
+            textarea,
+            .site-header #site-search,
+            .k4-field input {
+                color-scheme: light !important;
+                background-color: var(--hc-surface) !important;
+                color: var(--hc-ink) !important;
+                -webkit-text-fill-color: var(--hc-ink) !important;
+                caret-color: var(--hc-ink) !important;
+                opacity: 1 !important;
+            }
+
+                input::placeholder,
+                textarea::placeholder,
+                .site-header #site-search::placeholder {
+                    color: var(--hc-muted) !important;
+                    -webkit-text-fill-color: var(--hc-muted) !important;
+                    opacity: 1 !important;
+                }
+
         .sc-layout {
             display: grid;
             grid-template-columns: minmax(0, 1fr) 336px;
@@ -117,11 +177,12 @@
             min-width: 0;
             font-size: 16px;
             line-height: 1.65;
+            color: var(--hc-body);
         }
 
         .k4-shell {
-            background: var(--surface);
-            border: 1px solid var(--line);
+            background: var(--hc-surface);
+            border: 1px solid var(--hc-line);
             border-radius: 20px;
             padding: 20px;
             box-shadow: var(--shadow);
@@ -135,9 +196,9 @@
         }
 
         .k4-preset-btn {
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--ink);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-ink);
             border-radius: 999px;
             padding: 6px 12px;
             font-size: 12px;
@@ -147,9 +208,9 @@
 
             .k4-preset-btn:hover,
             .k4-preset-btn.is-active {
-                background: var(--soft);
-                border-color: var(--blue);
-                color: var(--blue);
+                background: var(--hc-soft-bg);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
             }
 
         /* Clean calculator-only styling aligned with app.js compound engine */
@@ -178,17 +239,17 @@
             font-weight: 800;
             text-transform: uppercase;
             letter-spacing: 0.04em;
-            color: var(--muted);
+            color: var(--hc-muted);
             margin-bottom: 5px;
         }
 
         .k4-field input {
             width: 100%;
             height: 42px;
-            border: 1px solid var(--line);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
-            background: var(--paper);
-            color: var(--ink);
+            background: var(--hc-surface);
+            color: var(--hc-ink);
             padding: 0 12px;
             font-size: 14px;
             font-weight: 700;
@@ -196,14 +257,14 @@
         }
 
             .k4-field input:focus {
-                border-color: var(--blue);
-                background: var(--surface);
+                border-color: var(--hc-blue);
+                background: var(--hc-surface);
                 outline: none;
             }
 
         .k4-summary-box {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 16px;
             padding: 18px;
             display: flex;
@@ -215,7 +276,7 @@
         .k4-fv-wrap {
             text-align: center;
             padding-bottom: 10px;
-            border-bottom: 1px solid var(--line);
+            border-bottom: 1px solid var(--hc-line);
         }
 
         .k4-fv-label {
@@ -223,13 +284,13 @@
             font-weight: 800;
             text-transform: uppercase;
             letter-spacing: 0.05em;
-            color: var(--muted);
+            color: var(--hc-muted);
         }
 
         .k4-fv-val {
             font-size: clamp(26px, 3.6vw, 34px);
             font-weight: 800;
-            color: var(--blue);
+            color: var(--hc-blue-dark);
             margin-top: 4px;
             font-variant-numeric: tabular-nums;
         }
@@ -239,11 +300,11 @@
             justify-content: space-between;
             align-items: center;
             font-size: 13px;
-            color: var(--muted);
+            color: var(--hc-muted);
         }
 
             .k4-metric-row strong {
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-variant-numeric: tabular-nums;
             }
 
@@ -258,16 +319,16 @@
             gap: 3px;
             padding: 10px 8px 0;
             border-radius: 12px;
-            background: var(--surface);
-            border: 1px solid var(--line);
+            background: var(--hc-surface);
+            border: 1px solid var(--hc-line);
         }
 
             .k4-bars > div {
                 flex: 1;
                 min-width: 3px;
-                background: var(--blue);
+                background: var(--hc-blue);
                 border-radius: 4px 4px 0 0;
-                opacity: 0.85;
+                opacity: 0.88;
                 transition: opacity 0.15s ease;
             }
 
@@ -278,7 +339,7 @@
 
         .k4-formula-box {
             background: #0f172a;
-            color: #bfdbfe;
+            color: #e0f2fe;
             border-radius: 14px;
             padding: 14px 16px;
             font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -302,8 +363,8 @@
         }
 
         .k4-card {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
             padding: 14px 16px;
         }
@@ -311,14 +372,14 @@
             .k4-card strong {
                 display: block;
                 margin-bottom: 4px;
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-size: 15px;
             }
 
             .k4-card p {
                 margin: 0;
                 font-size: 14px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 line-height: 1.55;
             }
 
@@ -336,18 +397,18 @@
             .k4-table th,
             .k4-table td {
                 padding: 9px 12px;
-                border-bottom: 1px solid var(--line);
+                border-bottom: 1px solid var(--hc-line);
                 text-align: left;
             }
 
             .k4-table th {
-                background: var(--paper);
-                color: var(--ink);
+                background: var(--hc-paper);
+                color: var(--hc-ink);
                 font-weight: 700;
             }
 
         .k4-faq-item {
-            border-top: 1px solid var(--line);
+            border-top: 1px solid var(--hc-line);
             padding: 14px 0;
         }
 
@@ -359,22 +420,22 @@
             .k4-faq-item h3 {
                 margin: 0 0 6px;
                 font-size: 16px;
-                color: var(--ink);
+                color: var(--hc-ink);
             }
 
             .k4-faq-item p {
                 margin: 0;
                 font-size: 15px;
                 line-height: 1.6;
-                color: var(--muted);
+                color: var(--hc-muted);
             }
 
         .k4-notice {
             margin-top: 14px;
             padding-top: 12px;
-            border-top: 1px solid var(--line);
+            border-top: 1px solid var(--hc-line);
             font-size: 13px;
-            color: var(--muted);
+            color: var(--hc-muted);
         }
 
         @media (max-width: 960px) {
@@ -439,7 +500,7 @@
             <strong>Recent calculations</strong>
             <button id="history-clear" type="button">Clear history</button>
         </div>
-        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div>
+        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--hc-muted)">No saved calculations yet.</div>
     </aside>
 
     <main id="main-content" class="container">
@@ -590,112 +651,112 @@
     <script src="../assets/js/app.js"></script>
     <script defer="" src="../assets/js/special-tools.js"></script>
     <script>
-                        window.PAGE_TYPE = 'calculator';
-                        window.ACTIVE_CATEGORY = 'Finance';
-                        const CURRENT_CALC = {
-                          slug: '401k-compound-interest-calculator',
-                          name: '401(k) & Compound Interest Calculator',
-                          shortName: '401(k) & Compound',
-                          category: 'Finance',
-                          badge: 'Retirement',
-                          icon: '📈',
-                          engine: 'compound',
-                          desc: 'Forecast US 401(k), Roth IRA, and index fund wealth with monthly contributions, annual step-up raises, and compound growth charts.'
-                        };
+                                window.PAGE_TYPE = 'calculator';
+                                window.ACTIVE_CATEGORY = 'Finance';
+                                const CURRENT_CALC = {
+                                  slug: '401k-compound-interest-calculator',
+                                  name: '401(k) & Compound Interest Calculator',
+                                  shortName: '401(k) & Compound',
+                                  category: 'Finance',
+                                  badge: 'Retirement',
+                                  icon: '📈',
+                                  engine: 'compound',
+                                  desc: 'Forecast US 401(k), Roth IRA, and index fund wealth with monthly contributions, annual step-up raises, and compound growth charts.'
+                                };
 
-                        (function () {
-                          const PRESETS = {
-                            balanced:     { init: 15000, mo: 650, rate: 8,   yrs: 25, step: 3 },
-                            early:        { init: 5000,  mo: 500, rate: 8,   yrs: 40, step: 3 },
-                            roth:         { init: 10000, mo: 583, rate: 8.5, yrs: 30, step: 2 },
-                            conservative: { init: 25000, mo: 700, rate: 6,   yrs: 25, step: 2 }
-                          };
+                                (function () {
+                                  const PRESETS = {
+                                    balanced:     { init: 15000, mo: 650, rate: 8,   yrs: 25, step: 3 },
+                                    early:        { init: 5000,  mo: 500, rate: 8,   yrs: 40, step: 3 },
+                                    roth:         { init: 10000, mo: 583, rate: 8.5, yrs: 30, step: 2 },
+                                    conservative: { init: 25000, mo: 700, rate: 6,   yrs: 25, step: 2 }
+                                  };
 
-                          function renderCleanCompoundCalculator() {
-                            const slot = document.getElementById('calculator-interactive-slot');
-                            if (!slot) return;
-                            const c = typeof cur === 'function' ? cur() : { symbol: '$', code: 'USD', rate: 1 };
-                            const initVal = Math.round(15000 * c.rate);
-                            const moVal = Math.round(650 * c.rate);
+                                  function renderCleanCompoundCalculator() {
+                                    const slot = document.getElementById('calculator-interactive-slot');
+                                    if (!slot) return;
+                                    const c = typeof cur === 'function' ? cur() : { symbol: '$', code: 'USD', rate: 1 };
+                                    const initVal = Math.round(15000 * c.rate);
+                                    const moVal = Math.round(650 * c.rate);
 
-                            slot.innerHTML = `
-                              <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px;flex-wrap:wrap;">
-                                <div>
-                                  <span style="font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:0.05em;color:var(--blue);">Retirement Engine</span>
-                                  <div style="font-size:13px;color:var(--muted);">Currency: <strong style="color:var(--ink);">${c.symbol} ${c.code}</strong> · Monthly compounding</div>
-                                </div>
-                                <button type="button" class="btn-primary" style="height:36px;padding:0 14px;font-size:12px;" onclick="saveGenericResult('401(k) & Compound Interest Calculator')">Save Result</button>
-                              </div>
-                              <div id="engine-error" role="alert" style="display:none;margin-bottom:12px;padding:10px 12px;border-radius:10px;background:#fef2f2;border:1px solid #fecaca;color:#b91c1c;font-size:12px;font-weight:700;"></div>
-                              <div class="k4-calc-grid">
-                                <div class="k4-inputs">
-                                  <div class="k4-field">
-                                    <label for="cmp-init">Starting Balance (${c.symbol} ${c.code})</label>
-                                    <input type="number" id="cmp-init" value="${initVal}" min="0" oninput="runCompound()" />
-                                  </div>
-                                  <div class="k4-field">
-                                    <label for="cmp-mo">Monthly Contribution (${c.symbol} ${c.code})</label>
-                                    <input type="number" id="cmp-mo" value="${moVal}" min="0" oninput="runCompound()" />
-                                  </div>
-                                  <div class="k4-input-row">
-                                    <div class="k4-field">
-                                      <label for="cmp-rate">Return %</label>
-                                      <input type="number" id="cmp-rate" value="8" step="0.5" min="0" max="50" oninput="runCompound()" />
-                                    </div>
-                                    <div class="k4-field">
-                                      <label for="cmp-yrs">Years</label>
-                                      <input type="number" id="cmp-yrs" value="25" min="1" max="50" oninput="runCompound()" />
-                                    </div>
-                                    <div class="k4-field">
-                                      <label for="cmp-step">Step-Up %</label>
-                                      <input type="number" id="cmp-step" value="3" min="0" max="20" oninput="runCompound()" />
-                                    </div>
-                                  </div>
-                                </div>
-                                <div class="k4-summary-box">
-                                  <div class="k4-fv-wrap">
-                                    <div class="k4-fv-label">Projected Future Value</div>
-                                    <div id="cmp-fv" data-primary-result class="k4-fv-val">$0</div>
-                                  </div>
-                                  <div class="k4-metric-row"><span>Total Principal Invested</span><strong id="cmp-inv">$0</strong></div>
-                                  <div class="k4-metric-row"><span>Compound Investment Gains</span><strong id="cmp-gain" class="k4-gain">$0</strong></div>
-                                  <div id="cmp-bars" class="k4-bars" aria-label="Yearly compound growth bars"></div>
-                                </div>
-                              </div>
-                            `;
-                            if (typeof runCompound === 'function') runCompound();
-                          }
+                                    slot.innerHTML = `
+                                      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px;flex-wrap:wrap;">
+                                        <div>
+                                          <span style="font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:0.05em;color:var(--hc-blue-dark);">Retirement Engine</span>
+                                          <div style="font-size:13px;color:var(--hc-muted);">Currency: <strong style="color:var(--hc-ink);">${c.symbol} ${c.code}</strong> · Monthly compounding</div>
+                                        </div>
+                                        <button type="button" class="btn-primary" style="height:36px;padding:0 14px;font-size:12px;" onclick="saveGenericResult('401(k) & Compound Interest Calculator')">Save Result</button>
+                                      </div>
+                                      <div id="engine-error" role="alert" style="display:none;margin-bottom:12px;padding:10px 12px;border-radius:10px;background:#fef2f2;border:1px solid #fecaca;color:#b91c1c;font-size:12px;font-weight:700;"></div>
+                                      <div class="k4-calc-grid">
+                                        <div class="k4-inputs">
+                                          <div class="k4-field">
+                                            <label for="cmp-init">Starting Balance (${c.symbol} ${c.code})</label>
+                                            <input type="number" id="cmp-init" value="${initVal}" min="0" oninput="runCompound()" />
+                                          </div>
+                                          <div class="k4-field">
+                                            <label for="cmp-mo">Monthly Contribution (${c.symbol} ${c.code})</label>
+                                            <input type="number" id="cmp-mo" value="${moVal}" min="0" oninput="runCompound()" />
+                                          </div>
+                                          <div class="k4-input-row">
+                                            <div class="k4-field">
+                                              <label for="cmp-rate">Return %</label>
+                                              <input type="number" id="cmp-rate" value="8" step="0.5" min="0" max="50" oninput="runCompound()" />
+                                            </div>
+                                            <div class="k4-field">
+                                              <label for="cmp-yrs">Years</label>
+                                              <input type="number" id="cmp-yrs" value="25" min="1" max="50" oninput="runCompound()" />
+                                            </div>
+                                            <div class="k4-field">
+                                              <label for="cmp-step">Step-Up %</label>
+                                              <input type="number" id="cmp-step" value="3" min="0" max="20" oninput="runCompound()" />
+                                            </div>
+                                          </div>
+                                        </div>
+                                        <div class="k4-summary-box">
+                                          <div class="k4-fv-wrap">
+                                            <div class="k4-fv-label">Projected Future Value</div>
+                                            <div id="cmp-fv" data-primary-result class="k4-fv-val">$0</div>
+                                          </div>
+                                          <div class="k4-metric-row"><span>Total Principal Invested</span><strong id="cmp-inv">$0</strong></div>
+                                          <div class="k4-metric-row"><span>Compound Investment Gains</span><strong id="cmp-gain" class="k4-gain">$0</strong></div>
+                                          <div id="cmp-bars" class="k4-bars" aria-label="Yearly compound growth bars"></div>
+                                        </div>
+                                      </div>
+                                    `;
+                                    if (typeof runCompound === 'function') runCompound();
+                                  }
 
-                          function applyPreset(key) {
-                            const p = PRESETS[key] || PRESETS.balanced;
-                            const c = typeof cur === 'function' ? cur() : { rate: 1 };
-                            const setField = (id, val) => {
-                              const el = document.getElementById(id);
-                              if (el) el.value = String(val);
-                            };
-                            setField('cmp-init', Math.round(p.init * c.rate));
-                            setField('cmp-mo', Math.round(p.mo * c.rate));
-                            setField('cmp-rate', p.rate);
-                            setField('cmp-yrs', p.yrs);
-                            setField('cmp-step', p.step);
-                            if (typeof runCompound === 'function') runCompound();
-                          }
+                                  function applyPreset(key) {
+                                    const p = PRESETS[key] || PRESETS.balanced;
+                                    const c = typeof cur === 'function' ? cur() : { rate: 1 };
+                                    const setField = (id, val) => {
+                                      const el = document.getElementById(id);
+                                      if (el) el.value = String(val);
+                                    };
+                                    setField('cmp-init', Math.round(p.init * c.rate));
+                                    setField('cmp-mo', Math.round(p.mo * c.rate));
+                                    setField('cmp-rate', p.rate);
+                                    setField('cmp-yrs', p.yrs);
+                                    setField('cmp-step', p.step);
+                                    if (typeof runCompound === 'function') runCompound();
+                                  }
 
-                          document.querySelectorAll('.k4-preset-btn').forEach((btn) => {
-                            btn.addEventListener('click', () => {
-                              document.querySelectorAll('.k4-preset-btn').forEach((b) => b.classList.remove('is-active'));
-                              btn.classList.add('is-active');
-                              applyPreset(btn.dataset.preset);
-                            });
-                          });
+                                  document.querySelectorAll('.k4-preset-btn').forEach((btn) => {
+                                    btn.addEventListener('click', () => {
+                                      document.querySelectorAll('.k4-preset-btn').forEach((b) => b.classList.remove('is-active'));
+                                      btn.classList.add('is-active');
+                                      applyPreset(btn.dataset.preset);
+                                    });
+                                  });
 
-                          window.onCurrencyUpdated = renderCleanCompoundCalculator;
-                          if (document.readyState === 'loading') {
-                            document.addEventListener('DOMContentLoaded', renderCleanCompoundCalculator);
-                          } else {
-                            renderCleanCompoundCalculator();
-                          }
-                        })();
+                                  window.onCurrencyUpdated = renderCleanCompoundCalculator;
+                                  if (document.readyState === 'loading') {
+                                    document.addEventListener('DOMContentLoaded', renderCleanCompoundCalculator);
+                                  } else {
+                                    renderCleanCompoundCalculator();
+                                  }
+                                })();
     </script>
 
     <footer class="ilc-footer" aria-label="Site footer">

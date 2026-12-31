@@ -3,11 +3,15 @@
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <meta content="light" name="color-scheme" />
     <title>Area, Perimeter &amp; Circle Geometry Calculator – Free Online Calc | iLovesCalc</title>
     <meta content="Free US geometry calculator for square footage area, perimeter, diagonal, circle area, circumference, flooring waste overage, worked examples, and FAQs." name="description" />
-    <meta content="index,follow,max-image-preview:large" name="robots" />
+    <meta content="area perimeter calculator, circle area calculator, square footage calculator, geometry calc, square footage flooring waste overage calculator USA, rectangle diagonal squaring deck frame formula, circle area circumference patio calculator, square feet to acres square yards conversion" name="keywords" />
+    <meta content="index,follow,max-image-preview:large,max-snippet:-1" name="robots" />
     <meta content="#2457d6" name="theme-color" />
     <link href="https://ilovescalc.com/calculators/area-volume-geometry-calculator" rel="canonical" />
+    <link href="https://ilovescalc.com/calculators/area-volume-geometry-calculator" hreflang="en-US" rel="alternate" />
+    <link href="https://ilovescalc.com/calculators/area-volume-geometry-calculator" hreflang="x-default" rel="alternate" />
     <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
     <link href="../assets/css/style.css" rel="stylesheet" />
     <link href="../assets/css/common.css" rel="stylesheet" />
@@ -18,6 +22,7 @@
     <meta content="Area, Perimeter &amp; Circle Geometry Calculator" property="og:title" />
     <meta content="Calculate rectangle square footage area, perimeter, and circle area for math and home projects." property="og:description" />
     <meta content="https://ilovescalc.com/calculators/area-volume-geometry-calculator" property="og:url" />
+    <meta content="en_US" property="og:locale" />
     <meta content="summary_large_image" name="twitter:card" />
 
     <script type="application/ld+json">
@@ -27,6 +32,12 @@
             {
               "@type": "WebApplication",
               "name": "Area, Perimeter & Circle Geometry Calculator",
+              "alternateName": [
+                "Square Footage & Flooring Waste Calc USA",
+                "Rectangle Diagonal & Circle Area Solver",
+                "Deck Squaring & Acres Conversion Calc",
+                "Geometry Calc"
+              ],
               "applicationCategory": "MathApplication",
               "operatingSystem": "Any",
               "inLanguage": "en-US",
@@ -84,6 +95,66 @@
     </script>
 
     <style>
+        /* High-Contrast Tokens & Mobile Light-Mode Hardening */
+        :root {
+            --hc-ink: #0f172a;
+            --hc-body: #1e293b;
+            --hc-muted: #334155;
+            --hc-blue: #1d4ed8;
+            --hc-blue-dark: #1e3a8a;
+            --hc-green: #15803d;
+            --hc-soft-bg: #dbeafe;
+            --hc-soft-border: #93c5fd;
+            --hc-line: #cbd5e1;
+            --hc-surface: #ffffff;
+            --hc-paper: #f1f5f9;
+        }
+
+        html, body {
+            color-scheme: light !important;
+        }
+
+        body {
+            color: var(--hc-ink);
+        }
+
+        .site-header,
+        .category-nav {
+            color-scheme: light !important;
+            background: var(--hc-surface) !important;
+            border-color: var(--hc-line) !important;
+            backdrop-filter: none !important;
+        }
+
+            .site-header .header-actions a,
+            .site-header .header-actions button,
+            .site-header #history-toggle,
+            .site-header #theme-toggle,
+            .category-nav .category-pill {
+                color: var(--hc-blue-dark);
+            }
+
+            input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=button]):not([type=submit]):not([type=reset]),
+            select,
+            textarea,
+            .site-header #site-search,
+            .gm-field input {
+                color-scheme: light !important;
+                background-color: var(--hc-surface) !important;
+                color: var(--hc-ink) !important;
+                -webkit-text-fill-color: var(--hc-ink) !important;
+                caret-color: var(--hc-ink) !important;
+                opacity: 1 !important;
+            }
+
+                input::placeholder,
+                textarea::placeholder,
+                .site-header #site-search::placeholder {
+                    color: var(--hc-muted) !important;
+                    -webkit-text-fill-color: var(--hc-muted) !important;
+                    opacity: 1 !important;
+                }
+
         .sc-layout {
             display: grid;
             grid-template-columns: minmax(0, 1fr) 336px;
@@ -96,11 +167,12 @@
             min-width: 0;
             font-size: 16px;
             line-height: 1.65;
+            color: var(--hc-body);
         }
 
         .gm-shell {
-            background: var(--surface);
-            border: 1px solid var(--line);
+            background: var(--hc-surface);
+            border: 1px solid var(--hc-line);
             border-radius: 20px;
             padding: 20px;
             box-shadow: var(--shadow);
@@ -122,9 +194,9 @@
         }
 
         .gm-preset-btn {
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--ink);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-ink);
             border-radius: 999px;
             padding: 6px 12px;
             font-size: 12px;
@@ -134,9 +206,9 @@
 
             .gm-preset-btn:hover,
             .gm-preset-btn.is-active {
-                background: var(--soft);
-                border-color: var(--blue);
-                color: var(--blue);
+                background: var(--hc-soft-bg);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
             }
 
         .gm-actions {
@@ -146,9 +218,9 @@
         }
 
         .gm-sec-btn {
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--ink);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-ink);
             border-radius: 10px;
             padding: 8px 12px;
             font-size: 12px;
@@ -157,8 +229,8 @@
         }
 
             .gm-sec-btn:hover {
-                border-color: var(--blue);
-                color: var(--blue);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
             }
 
         .gm-grid-2 {
@@ -168,8 +240,8 @@
         }
 
         .gm-box {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 16px;
             padding: 16px;
             display: flex;
@@ -182,11 +254,11 @@
             font-weight: 800;
             text-transform: uppercase;
             letter-spacing: 0.05em;
-            color: var(--blue);
+            color: var(--hc-blue-dark);
         }
 
             .gm-caption.green {
-                color: var(--green);
+                color: var(--hc-green);
             }
 
         .gm-inputs-2 {
@@ -200,17 +272,17 @@
             font-size: 11px;
             font-weight: 800;
             text-transform: uppercase;
-            color: var(--muted);
+            color: var(--hc-muted);
             margin-bottom: 4px;
         }
 
         .gm-field input {
             width: 100%;
             height: 42px;
-            border: 1px solid var(--line);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
-            background: var(--surface);
-            color: var(--ink);
+            background: var(--hc-surface);
+            color: var(--hc-ink);
             padding: 0 12px;
             font-size: 14px;
             font-weight: 700;
@@ -218,21 +290,22 @@
         }
 
             .gm-field input:focus {
-                border-color: var(--blue);
+                border-color: var(--hc-blue);
+                box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.16);
                 outline: none;
             }
 
         .gm-res-blue {
             font-size: 16px;
             font-weight: 800;
-            color: var(--blue);
+            color: var(--hc-blue-dark);
             font-variant-numeric: tabular-nums;
         }
 
         .gm-res-green {
             font-size: 16px;
             font-weight: 800;
-            color: var(--green);
+            color: var(--hc-green);
             font-variant-numeric: tabular-nums;
         }
 
@@ -244,25 +317,25 @@
         }
 
         .gm-meta-card {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
             padding: 10px 12px;
             font-size: 12px;
-            color: var(--muted);
+            color: var(--hc-muted);
         }
 
             .gm-meta-card strong {
                 display: block;
                 font-size: 14px;
-                color: var(--ink);
+                color: var(--hc-ink);
                 margin-top: 2px;
                 font-variant-numeric: tabular-nums;
             }
 
         .gm-formula-box {
             background: #0f172a;
-            color: #bfdbfe;
+            color: #e0f2fe;
             border-radius: 14px;
             padding: 14px 16px;
             font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -272,8 +345,8 @@
         }
 
         .gm-card {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
             padding: 14px 16px;
         }
@@ -281,14 +354,14 @@
             .gm-card strong {
                 display: block;
                 margin-bottom: 4px;
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-size: 15px;
             }
 
             .gm-card p {
                 margin: 0;
                 font-size: 14px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 line-height: 1.55;
             }
 
@@ -306,18 +379,18 @@
             .gm-table th,
             .gm-table td {
                 padding: 9px 12px;
-                border-bottom: 1px solid var(--line);
+                border-bottom: 1px solid var(--hc-line);
                 text-align: left;
             }
 
             .gm-table th {
-                background: var(--paper);
-                color: var(--ink);
+                background: var(--hc-paper);
+                color: var(--hc-ink);
                 font-weight: 700;
             }
 
         .gm-faq-item {
-            border-top: 1px solid var(--line);
+            border-top: 1px solid var(--hc-line);
             padding: 14px 0;
         }
 
@@ -329,14 +402,14 @@
             .gm-faq-item h3 {
                 margin: 0 0 6px;
                 font-size: 16px;
-                color: var(--ink);
+                color: var(--hc-ink);
             }
 
             .gm-faq-item p {
                 margin: 0;
                 font-size: 15px;
                 line-height: 1.6;
-                color: var(--muted);
+                color: var(--hc-muted);
             }
 
         @media (max-width: 960px) {
@@ -396,7 +469,7 @@
             <strong>Recent calculations</strong>
             <button id="history-clear" type="button">Clear history</button>
         </div>
-        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div>
+        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--hc-muted)">No saved calculations yet.</div>
     </aside>
 
     <main id="main-content" class="container">
@@ -406,7 +479,7 @@
                 <a href="../categories/math">Math</a> <span aria-hidden="true">/</span>
                 <span aria-current="page">Area, Perimeter &amp; Circle Calculator</span>
             </nav>
-            <h1>Area, Perimeter &amp; Circle Geometry Calculator</h1>
+            <h1>Area, Perimeter &amp; Circle Geometry Calculator – Sq Ft &amp; Waste</h1>
             <p>Find rectangle square footage, perimeter, diagonal, 10% flooring waste, circle area, and circumference for U.S. math and home improvement projects.</p>
         </section>
 
@@ -426,7 +499,7 @@
                         </div>
                     </div>
 
-                    <div id="engine-error" role="alert" style="display:none;margin-bottom:12px;padding:10px 12px;border-radius:10px;background:#fef2f2;border:1px solid #fecaca;color:#b91c1c;font-size:12px;font-weight:700;"></div>
+                    <div id="engine-error" role="alert" style="display:none;margin-bottom:12px;padding:10px 12px;border-radius:10px;background:#fef2f2;border:1px solid #fecaca;color:#991b1b;font-size:12px;font-weight:700;"></div>
 
                     <div id="calculator-interactive-slot"></div>
                 </section>
@@ -457,20 +530,20 @@
                     <h2>Real-World Examples</h2>
                     <div class="gm-grid-2">
                         <div class="gm-card">
-                            <h3>12 ft × 15 ft Room Flooring</h3>
-                            <p>Area = <strong>180 sq ft</strong>, Perimeter = <strong>54 linear ft</strong>, with 10% extra = <strong>198 sq ft</strong> to order.</p>
+                            <strong>12 ft × 15 ft Room Flooring</strong>
+                            <p>Area = <code>180 sq ft</code>, Perimeter = <code>54 linear ft</code>, with 10% extra = <code>198 sq ft</code> to order.</p>
                         </div>
                         <div class="gm-card">
-                            <h3>Circular Patio (r = 10 ft)</h3>
-                            <p>Area = π × 10² = <strong>314.16 sq ft</strong>; Circumference = <strong>62.83 ft</strong> around the edge.</p>
+                            <strong>Circular Patio (r = 10 ft)</strong>
+                            <p>Area = π × 10² = <code>314.16 sq ft</code>; Circumference = <code>62.83 ft</code> around the edge.</p>
                         </div>
                         <div class="gm-card">
-                            <h3>Squaring a Deck Frame</h3>
-                            <p>Measuring the diagonal <strong>√(L² + W²)</strong> confirms your corners are true 90° angles before fastening joists.</p>
+                            <strong>Squaring a Deck Frame</strong>
+                            <p>Measuring the diagonal <code>√(L² + W²)</code> confirms your corners are true 90° angles before fastening joists.</p>
                         </div>
                         <div class="gm-card">
-                            <h3>Converting to Square Yards</h3>
-                            <p>Divide <strong>180 sq ft</strong> by <strong>9</strong> to get <strong>20 sq yd</strong> when ordering carpet or bulk materials.</p>
+                            <strong>Converting to Square Yards</strong>
+                            <p>Divide <code>180 sq ft</code> by <code>9</code> to get <code>20 sq yd</code> when ordering carpet or bulk materials.</p>
                         </div>
                     </div>
                 </section>
@@ -479,19 +552,19 @@
                     <h2 id="gm-faq-heading">Frequently Asked Questions</h2>
                     <div class="gm-faq-item">
                         <h3>How much extra flooring should I order for waste?</h3>
-                        <p>Add <strong>10% extra</strong> to your room's net square footage for standard layouts, or <strong>15%</strong> for diagonal patterns and rooms with lots of corners.</p>
+                        <p>Add <code>10% extra</code> to your room's net square footage for standard layouts, or <code>15%</code> for diagonal patterns and rooms with lots of corners.</p>
                     </div>
                     <div class="gm-faq-item">
                         <h3>What is the difference between perimeter and circumference?</h3>
-                        <p>Perimeter is the distance around straight-sided shapes like rectangles, while circumference (<strong>2πr</strong>) is the distance around a circle.</p>
+                        <p>Perimeter is the distance around straight-sided shapes like rectangles, while circumference (<code>2πr</code>) is the distance around a circle.</p>
                     </div>
                     <div class="gm-faq-item">
                         <h3>How do you convert square feet to square yards or acres?</h3>
-                        <p>Divide square feet by <strong>9</strong> for square yards (carpet or mulch) and by <strong>43,560</strong> for acres (land parcels).</p>
+                        <p>Divide square feet by <code>9</code> for square yards (carpet or mulch) and by <code>43,560</code> for acres (land parcels).</p>
                     </div>
                     <div class="gm-faq-item">
                         <h3>Why is the rectangle diagonal useful in construction?</h3>
-                        <p>Checking both diagonals with <strong>d = √(L² + W²)</strong> is the fastest way to make sure a deck, shed, or foundation is perfectly square.</p>
+                        <p>Checking both diagonals with <code>d = √(L² + W²)</code> is the fastest way to make sure a deck, shed, or foundation is perfectly square.</p>
                     </div>
                 </section>
             </div>
@@ -614,7 +687,9 @@
 
                     function syncErrorVisibility() {
                       if (!errEl) return;
-                      errEl.style.display = errEl.textContent.trim() ? 'block' : 'none';
+                      const hasErr = Boolean(errEl.textContent.trim());
+                      errEl.hidden = !hasErr;
+                      errEl.style.display = hasErr ? 'block' : 'none';
                     }
 
                     function computeAndRecord(record) {

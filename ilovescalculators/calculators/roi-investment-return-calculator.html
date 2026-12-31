@@ -3,9 +3,10 @@
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <meta content="light" name="color-scheme" />
     <title>ROI &amp; CAGR Calculator (Return on Investment, MOIC &amp; Taxes) | iLovesCalc</title>
     <meta content="Free ROI and CAGR calculator for U.S. investments. Calculate total return on investment, annualized CAGR, net profit or loss, MOIC multiple, and after-tax gains." name="description" />
-    <meta content="ROI calculator, CAGR calculator, return on investment calc, MOIC multiple, annualized return, capital gains tax ROI, investment profit calculator" name="keywords" />
+    <meta content="ROI calculator, CAGR calculator, return on investment calc, MOIC multiple, annualized return, capital gains tax ROI, investment profit calculator, ROI and CAGR calculator after capital gains tax USA, return on investment calculator with trading fees MOIC, annualized compound annual growth rate calculator index fund, how to calculate after tax ROI on brokerage investments, negative ROI loss percentage calculator USD" name="keywords" />
     <meta content="index,follow,max-image-preview:large,max-snippet:-1" name="robots" />
     <meta content="#2457d6" name="theme-color" />
     <link href="https://ilovescalc.com/calculators/roi-investment-return-calculator" rel="canonical" />
@@ -33,7 +34,13 @@
             {
               "@type": "WebApplication",
               "name": "ROI (Return on Investment) & CAGR Calculator",
-              "alternateName": ["ROI Calc", "CAGR Calculator", "MOIC Return Calculator"],
+              "alternateName": [
+                "ROI Calc",
+                "CAGR Calculator",
+                "MOIC Return Calculator",
+                "After-Tax Capital Gains ROI Calculator USA",
+                "Fee-Adjusted Investment Return Calculator"
+              ],
               "applicationCategory": "FinanceApplication",
               "operatingSystem": "Any",
               "inLanguage": "en-US",
@@ -105,6 +112,70 @@
     </script>
 
     <style>
+        /* High-Contrast Tokens & Mobile Light-Mode Hardening */
+        :root {
+            --hc-ink: #0f172a;
+            --hc-body: #1e293b;
+            --hc-muted: #334155;
+            --hc-blue: #1d4ed8;
+            --hc-blue-dark: #1e3a8a;
+            --hc-soft-bg: #dbeafe;
+            --hc-soft-border: #93c5fd;
+            --hc-line: #cbd5e1;
+            --hc-surface: #ffffff;
+            --hc-paper: #f1f5f9;
+        }
+
+        html, body {
+            color-scheme: light !important;
+        }
+
+        body {
+            color: var(--hc-ink);
+        }
+
+        .site-header,
+        .category-nav {
+            color-scheme: light !important;
+            background: var(--hc-surface) !important;
+            border-color: var(--hc-line) !important;
+            backdrop-filter: none !important;
+        }
+
+            .site-header .header-actions a,
+            .site-header .header-actions button,
+            .site-header #history-toggle,
+            .site-header #theme-toggle,
+            .category-nav .category-pill {
+                color: var(--hc-blue-dark);
+            }
+
+        .roi-input-wrap {
+            background-color: var(--hc-surface) !important;
+            border-color: var(--hc-line) !important;
+        }
+
+            input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=button]):not([type=submit]):not([type=reset]),
+            select,
+            textarea,
+            .site-header #site-search,
+            .roi-input-wrap input {
+                color-scheme: light !important;
+                background-color: var(--hc-surface) !important;
+                color: var(--hc-ink) !important;
+                -webkit-text-fill-color: var(--hc-ink) !important;
+                caret-color: var(--hc-ink) !important;
+                opacity: 1 !important;
+            }
+
+                input::placeholder,
+                textarea::placeholder,
+                .site-header #site-search::placeholder {
+                    color: var(--hc-muted) !important;
+                    -webkit-text-fill-color: var(--hc-muted) !important;
+                    opacity: 1 !important;
+                }
+
         .sc-layout {
             display: grid;
             grid-template-columns: minmax(0, 1fr) 336px;
@@ -117,11 +188,12 @@
             min-width: 0;
             font-size: 16px;
             line-height: 1.65;
+            color: var(--hc-body);
         }
 
         .roi-shell {
-            background: var(--surface);
-            border: 1px solid var(--line);
+            background: var(--hc-surface);
+            border: 1px solid var(--hc-line);
             border-radius: 20px;
             padding: 22px;
             box-shadow: var(--shadow);
@@ -135,7 +207,7 @@
             align-items: flex-start;
             gap: 12px;
             padding-bottom: 14px;
-            border-bottom: 1px solid var(--line);
+            border-bottom: 1px solid var(--hc-line);
         }
 
         .roi-badge {
@@ -144,8 +216,9 @@
             font-weight: 800;
             text-transform: uppercase;
             letter-spacing: 0.06em;
-            color: var(--blue);
-            background: var(--soft);
+            color: var(--hc-blue-dark);
+            background: var(--hc-soft-bg);
+            border: 1px solid var(--hc-soft-border);
             padding: 4px 10px;
             border-radius: 999px;
             margin-bottom: 6px;
@@ -155,13 +228,13 @@
             margin: 0;
             font-size: clamp(20px, 2.4vw, 24px);
             font-weight: 800;
-            color: var(--ink);
+            color: var(--hc-ink);
         }
 
         .roi-sub {
             margin: 4px 0 0;
             font-size: 13.5px;
-            color: var(--muted);
+            color: var(--hc-muted);
         }
 
         .roi-toolbar {
@@ -178,20 +251,20 @@
             font-size: 12px;
             font-weight: 700;
             cursor: pointer;
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--ink);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-ink);
         }
 
             .roi-btn:hover {
-                border-color: var(--blue);
-                color: var(--blue);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
             }
 
             .roi-btn.primary {
-                background: var(--blue);
-                border-color: var(--blue);
-                color: #fff;
+                background: var(--hc-blue);
+                border-color: var(--hc-blue-dark);
+                color: #ffffff;
             }
 
         .roi-presets {
@@ -202,9 +275,9 @@
         }
 
         .roi-preset-btn {
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--ink);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-ink);
             border-radius: 999px;
             padding: 6px 12px;
             font-size: 12px;
@@ -213,9 +286,9 @@
         }
 
             .roi-preset-btn:hover, .roi-preset-btn.is-active {
-                background: var(--soft);
-                border-color: var(--blue);
-                color: var(--blue);
+                background: var(--hc-soft-bg);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
             }
 
         .roi-body {
@@ -229,17 +302,21 @@
             display: grid;
             grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 12px;
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 16px;
             padding: 16px;
+        }
+
+        .roi-field-full {
+            grid-column: 1 / -1;
         }
 
         .roi-field label {
             display: block;
             font-size: 11.5px;
             font-weight: 800;
-            color: var(--muted);
+            color: var(--hc-muted);
             margin-bottom: 5px;
         }
 
@@ -247,21 +324,22 @@
             display: flex;
             align-items: center;
             height: 42px;
-            border: 1px solid var(--line);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
-            background: var(--surface);
+            background: var(--hc-surface);
             padding: 0 11px;
             gap: 6px;
         }
 
             .roi-input-wrap:focus-within {
-                border-color: var(--blue);
+                border-color: var(--hc-blue);
+                box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.16);
             }
 
         .roi-prefix, .roi-suffix {
             font-size: 13px;
             font-weight: 800;
-            color: var(--muted);
+            color: var(--hc-muted);
             user-select: none;
         }
 
@@ -269,11 +347,22 @@
             width: 100%;
             border: 0;
             background: transparent;
-            color: var(--ink);
+            color: var(--hc-ink);
             font-size: 14.5px;
             font-weight: 700;
             font-variant-numeric: tabular-nums;
             outline: none;
+        }
+
+        .roi-alert {
+            margin-top: 12px;
+            padding: 10px 14px;
+            border-radius: 12px;
+            background: #fef2f2;
+            border: 1px solid #fecaca;
+            color: #991b1b;
+            font-size: 13px;
+            font-weight: 700;
         }
 
         .roi-results {
@@ -283,8 +372,8 @@
         }
 
         .roi-hero {
-            background: linear-gradient(135deg, rgba(36, 87, 214, 0.08), rgba(22, 163, 74, 0.09));
-            border: 1px solid rgba(36, 87, 214, 0.24);
+            background: linear-gradient(135deg, rgba(219, 234, 254, 0.7), rgba(241, 245, 249, 0.9));
+            border: 1px solid var(--hc-soft-border);
             border-radius: 16px;
             padding: 16px;
         }
@@ -300,18 +389,18 @@
         .roi-hero span {
             font-size: 12px;
             font-weight: 700;
-            color: var(--muted);
+            color: var(--hc-muted);
         }
 
         .roi-hero strong {
             font-size: clamp(26px, 3.2vw, 34px);
             font-weight: 800;
-            color: var(--blue);
+            color: var(--hc-blue-dark);
             font-variant-numeric: tabular-nums;
         }
 
             .roi-hero strong.is-neg {
-                color: #dc2626;
+                color: #b91c1c;
             }
 
         .roi-sub-pill {
@@ -320,14 +409,14 @@
             font-size: 12px;
             font-weight: 800;
             color: #15803d;
-            background: rgba(22, 163, 74, 0.12);
+            background: rgba(22, 163, 74, 0.14);
             padding: 4px 10px;
             border-radius: 999px;
         }
 
             .roi-sub-pill.is-neg {
                 color: #b91c1c;
-                background: rgba(220, 38, 38, 0.12);
+                background: rgba(185, 28, 28, 0.14);
             }
 
         .roi-kpis {
@@ -337,8 +426,8 @@
         }
 
         .roi-kpi {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 14px;
             padding: 12px 14px;
         }
@@ -347,7 +436,7 @@
                 display: block;
                 font-size: 11px;
                 font-weight: 700;
-                color: var(--muted);
+                color: var(--hc-muted);
             }
 
             .roi-kpi strong {
@@ -355,13 +444,13 @@
                 margin-top: 3px;
                 font-size: 17px;
                 font-weight: 800;
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-variant-numeric: tabular-nums;
             }
 
         .roi-chart-card {
-            background: var(--surface);
-            border: 1px solid var(--line);
+            background: var(--hc-surface);
+            border: 1px solid var(--hc-line);
             border-radius: 20px;
             padding: 20px;
             box-shadow: var(--shadow);
@@ -380,15 +469,20 @@
             .roi-chart-head h2 {
                 margin: 0;
                 font-size: 18px;
-                color: var(--ink);
+                color: var(--hc-ink);
             }
+
+        .roi-chart-sub {
+            font-size: 12.5px;
+            color: var(--hc-muted);
+        }
 
         .roi-canvas-wrap {
             position: relative;
             width: 100%;
             height: 270px;
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 14px;
             padding: 10px;
         }
@@ -422,7 +516,7 @@
             gap: 14px;
             margin-top: 10px;
             font-size: 12px;
-            color: var(--muted);
+            color: var(--hc-muted);
         }
 
             .roi-legend span {
@@ -439,9 +533,17 @@
             display: inline-block;
         }
 
+        .roi-dot--cagr {
+            background: #1d4ed8;
+        }
+
+        .roi-dot--basis {
+            background: #64748b;
+        }
+
         .roi-formula-box {
             background: #0f172a;
-            color: #bfdbfe;
+            color: #e0f2fe;
             border-radius: 14px;
             padding: 14px 16px;
             font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -457,8 +559,8 @@
         }
 
         .roi-card {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
             padding: 14px 16px;
         }
@@ -466,14 +568,14 @@
             .roi-card strong {
                 display: block;
                 margin-bottom: 4px;
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-size: 15px;
             }
 
             .roi-card p {
                 margin: 0;
                 font-size: 14px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 line-height: 1.55;
             }
 
@@ -490,19 +592,19 @@
 
             .roi-table th, .roi-table td {
                 padding: 9px 12px;
-                border-bottom: 1px solid var(--line);
+                border-bottom: 1px solid var(--hc-line);
                 text-align: left;
                 font-variant-numeric: tabular-nums;
             }
 
             .roi-table th {
-                background: var(--paper);
-                color: var(--ink);
+                background: var(--hc-paper);
+                color: var(--hc-ink);
                 font-weight: 700;
             }
 
         .roi-faq-item {
-            border-top: 1px solid var(--line);
+            border-top: 1px solid var(--hc-line);
             padding: 14px 0;
         }
 
@@ -514,13 +616,13 @@
             .roi-faq-item h3 {
                 margin: 0 0 6px;
                 font-size: 16px;
-                color: var(--ink);
+                color: var(--hc-ink);
             }
 
             .roi-faq-item p {
                 margin: 0;
                 font-size: 15px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 line-height: 1.6;
             }
 
@@ -585,7 +687,7 @@
             <strong>Recent calculations</strong>
             <button id="history-clear" type="button">Clear history</button>
         </div>
-        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div>
+        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--hc-muted)">No saved calculations yet.</div>
     </aside>
 
     <main id="main-content" class="container">
@@ -595,8 +697,8 @@
                 <a href="../categories/finance">Finance</a> <span aria-hidden="true">/</span>
                 <span aria-current="page">ROI &amp; CAGR Calculator</span>
             </nav>
-            <h1>ROI &amp; CAGR Calculator (Return on Investment)</h1>
-            <p>Calculate total return on investment (ROI), annualized growth (CAGR), net profit, return multiple, and estimated after-tax US gains.</p>
+            <h1>ROI &amp; CAGR Calculator (Return on Investment &amp; U.S. Taxes)</h1>
+            <p>Calculate total return on investment (ROI), annualized CAGR, MOIC multiple, trading fee adjustments, and estimated after-tax U.S. capital gains.</p>
         </section>
 
         <div class="sc-layout">
@@ -785,248 +887,250 @@
     <script src="../assets/js/calculators-data.js"></script>
     <script src="../assets/js/app.js"></script>
     <script>
-                                window.PAGE_TYPE = 'calculator';
-                                window.ACTIVE_CATEGORY = 'Finance';
+                window.PAGE_TYPE = 'calculator';
+                window.ACTIVE_CATEGORY = 'Finance';
 
-                                (function () {
-                                  const DEFAULTS = { init: 10000, final: 16500, fees: 100, yrs: 5, tax: 15 };
-                                  let chartMeta = null;
-                                  let hoverIdx = null;
+                (function () {
+                  const DEFAULTS = { init: 10000, final: 16500, fees: 100, yrs: 5, tax: 15 };
+                  let chartMeta = null;
+                  let hoverIdx = null;
 
-                                  const fmtUSD = (n) => new Intl.NumberFormat('en-US', {
-                                    style: 'currency', currency: 'USD', maximumFractionDigits: 0
-                                  }).format(Math.abs(Number.isFinite(n) ? n : 0));
+                  const fmtUSD = (n) => new Intl.NumberFormat('en-US', {
+                    style: 'currency', currency: 'USD', maximumFractionDigits: 0
+                  }).format(Math.abs(Number.isFinite(n) ? n : 0));
 
-                                  const fmtSignedUSD = (n) => `${n < 0 ? '-' : n > 0 ? '+' : ''}${fmtUSD(n)}`;
+                  const fmtSignedUSD = (n) => `${n < 0 ? '-' : n > 0 ? '+' : ''}${fmtUSD(n)}`;
 
-                                  const fmtCompact = (n) => {
-                                    const v = Math.max(0, Number(n) || 0);
-                                    if (v >= 1000000) return `$${(v / 1000000).toFixed(1)}M`;
-                                    if (v >= 1000) return `$${Math.round(v / 1000)}k`;
-                                    return `$${Math.round(v)}`;
-                                  };
+                  const fmtCompact = (n) => {
+                    const v = Math.max(0, Number(n) || 0);
+                    if (v >= 1000000) return `$${(v / 1000000).toFixed(1)}M`;
+                    if (v >= 1000) return `$${Math.round(v / 1000)}k`;
+                    return `$${Math.round(v)}`;
+                  };
 
-                                  function drawChart(labels, pathVals, costVals) {
-                                    const canvas = document.getElementById('roi-chart');
-                                    if (!canvas) return;
-                                    const ctx = canvas.getContext('2d');
-                                    const rect = canvas.getBoundingClientRect();
-                                    const dpr = window.devicePixelRatio || 1;
-                                    canvas.width = Math.max(1, Math.floor(rect.width * dpr));
-                                    canvas.height = Math.max(1, Math.floor(rect.height * dpr));
-                                    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+                  function drawChart(labels, pathVals, costVals) {
+                    const canvas = document.getElementById('roi-chart');
+                    if (!canvas) return;
+                    const ctx = canvas.getContext('2d');
+                    const rect = canvas.getBoundingClientRect();
+                    const dpr = window.devicePixelRatio || 1;
+                    canvas.width = Math.max(1, Math.floor(rect.width * dpr));
+                    canvas.height = Math.max(1, Math.floor(rect.height * dpr));
+                    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-                                    const w = rect.width, h = rect.height;
-                                    ctx.clearRect(0, 0, w, h);
+                    const w = rect.width, h = rect.height;
+                    ctx.clearRect(0, 0, w, h);
 
-                                    const maxLen = Math.max(labels.length, 2);
-                                    const rawMax = Math.max(...pathVals, ...costVals, 100);
-                                    const niceMax = Math.ceil(rawMax / 1000) * 1000 || rawMax;
-                                    const padL = 62, padR = 18, padT = 16, padB = 32;
-                                    const plotW = Math.max(40, w - padL - padR);
-                                    const plotH = Math.max(40, h - padT - padB);
+                    const maxLen = Math.max(labels.length, 2);
+                    const rawMax = Math.max(...pathVals, ...costVals, 100);
+                    const niceMax = Math.ceil(rawMax / 1000) * 1000 || rawMax;
+                    const padL = 62, padR = 18, padT = 16, padB = 32;
+                    const plotW = Math.max(40, w - padL - padR);
+                    const plotH = Math.max(40, h - padT - padB);
 
-                                    ctx.font = '600 11px Inter, system-ui, sans-serif';
-                                    ctx.textAlign = 'right';
-                                    ctx.textBaseline = 'middle';
-                                    for (let i = 0; i <= 4; i += 1) {
-                                      const y = padT + (plotH * i) / 4;
-                                      ctx.strokeStyle = 'rgba(148,163,184,0.22)';
-                                      ctx.beginPath(); ctx.moveTo(padL, y); ctx.lineTo(w - padR, y); ctx.stroke();
-                                      ctx.fillStyle = '#64748b';
-                                      ctx.fillText(fmtCompact(niceMax * (1 - i / 4)), padL - 10, y);
-                                    }
+                    ctx.font = '600 11px Inter, system-ui, sans-serif';
+                    ctx.textAlign = 'right';
+                    ctx.textBaseline = 'middle';
+                    for (let i = 0; i <= 4; i += 1) {
+                      const y = padT + (plotH * i) / 4;
+                      ctx.strokeStyle = 'rgba(148,163,184,0.28)';
+                      ctx.beginPath(); ctx.moveTo(padL, y); ctx.lineTo(w - padR, y); ctx.stroke();
+                      ctx.fillStyle = '#334155';
+                      ctx.fillText(fmtCompact(niceMax * (1 - i / 4)), padL - 10, y);
+                    }
 
-                                    ctx.textAlign = 'center';
-                                    ctx.textBaseline = 'top';
-                                    for (let i = 0; i < maxLen; i += 1) {
-                                      const x = padL + (i / (maxLen - 1)) * plotW;
-                                      ctx.fillStyle = '#64748b';
-                                      ctx.fillText(labels[i] || '', x, padT + plotH + 8);
-                                    }
+                    ctx.textAlign = 'center';
+                    ctx.textBaseline = 'top';
+                    for (let i = 0; i < maxLen; i += 1) {
+                      const x = padL + (i / (maxLen - 1)) * plotW;
+                      ctx.fillStyle = '#334155';
+                      ctx.fillText(labels[i] || '', x, padT + plotH + 8);
+                    }
 
-                                    const toX = (i) => padL + (i / (maxLen - 1)) * plotW;
-                                    const toY = (v) => padT + (1 - Math.min(Math.max(0, v), niceMax) / niceMax) * plotH;
+                    const toX = (i) => padL + (i / (maxLen - 1)) * plotW;
+                    const toY = (v) => padT + (1 - Math.min(Math.max(0, v), niceMax) / niceMax) * plotH;
 
-                                    ctx.save();
-                                    ctx.strokeStyle = '#94a3b8';
-                                    ctx.lineWidth = 2;
-                                    ctx.setLineDash([5, 4]);
-                                    ctx.beginPath();
-                                    costVals.forEach((v, i) => {
-                                      const x = toX(i), y = toY(v);
-                                      if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
-                                    });
-                                    ctx.stroke();
-                                    ctx.restore();
+                    ctx.save();
+                    ctx.strokeStyle = '#64748b';
+                    ctx.lineWidth = 2;
+                    ctx.setLineDash([5, 4]);
+                    ctx.beginPath();
+                    costVals.forEach((v, i) => {
+                      const x = toX(i), y = toY(v);
+                      if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+                    });
+                    ctx.stroke();
+                    ctx.restore();
 
-                                    const isNeg = pathVals[pathVals.length - 1] < costVals[costVals.length - 1];
-                                    ctx.strokeStyle = isNeg ? '#dc2626' : '#2457d6';
-                                    ctx.lineWidth = 2.6;
-                                    ctx.beginPath();
-                                    pathVals.forEach((v, i) => {
-                                      const x = toX(i), y = toY(v);
-                                      if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
-                                    });
-                                    ctx.stroke();
+                    const isNeg = pathVals[pathVals.length - 1] < costVals[costVals.length - 1];
+                    ctx.strokeStyle = isNeg ? '#b91c1c' : '#1d4ed8';
+                    ctx.lineWidth = 2.6;
+                    ctx.beginPath();
+                    pathVals.forEach((v, i) => {
+                      const x = toX(i), y = toY(v);
+                      if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+                    });
+                    ctx.stroke();
 
-                                    if (hoverIdx !== null) {
-                                      const hx = toX(hoverIdx);
-                                      ctx.strokeStyle = 'rgba(15,23,42,0.35)';
-                                      ctx.beginPath(); ctx.moveTo(hx, padT); ctx.lineTo(hx, padT + plotH); ctx.stroke();
-                                    }
+                    if (hoverIdx !== null) {
+                      const hx = toX(hoverIdx);
+                      ctx.strokeStyle = 'rgba(15,23,42,0.35)';
+                      ctx.beginPath(); ctx.moveTo(hx, padT); ctx.lineTo(hx, padT + plotH); ctx.stroke();
+                    }
 
-                                    chartMeta = { labels, pathVals, costVals, padL, plotW, maxLen };
-                                  }
+                    chartMeta = { labels, pathVals, costVals, padL, plotW, maxLen };
+                  }
 
-                                  function bindHover() {
-                                    const canvas = document.getElementById('roi-chart');
-                                    const tip = document.getElementById('roi-tooltip');
-                                    if (!canvas || !tip) return;
-                                    canvas.addEventListener('mousemove', (e) => {
-                                      if (!chartMeta) return;
-                                      const rect = canvas.getBoundingClientRect();
-                                      const mx = e.clientX - rect.left;
-                                      const { labels, pathVals, costVals, padL, plotW, maxLen } = chartMeta;
-                                      if (mx < padL || mx > padL + plotW) {
-                                        hoverIdx = null; tip.style.display = 'none';
-                                        drawChart(labels, pathVals, costVals);
-                                        return;
-                                      }
-                                      const idx = Math.max(0, Math.min(maxLen - 1, Math.round(((mx - padL) / plotW) * (maxLen - 1))));
-                                      hoverIdx = idx;
-                                      tip.innerHTML = `<strong>${labels[idx]}</strong><br><span style="color:#93c5fd">Value:</span> ${fmtUSD(pathVals[idx])}<br><span style="color:#cbd5e1">Cost Basis:</span> ${fmtUSD(costVals[idx])}`;
-                                      tip.style.display = 'block';
-                                      tip.style.left = `${Math.min(rect.width - 144, Math.max(8, mx + 12))}px`;
-                                      tip.style.top = '12px';
-                                      drawChart(labels, pathVals, costVals);
-                                    });
-                                    canvas.addEventListener('mouseleave', () => {
-                                      hoverIdx = null; tip.style.display = 'none';
-                                      if (chartMeta) drawChart(chartMeta.labels, chartMeta.pathVals, chartMeta.costVals);
-                                    });
-                                  }
+                  function bindHover() {
+                    const canvas = document.getElementById('roi-chart');
+                    const tip = document.getElementById('roi-tooltip');
+                    if (!canvas || !tip) return;
+                    canvas.addEventListener('mousemove', (e) => {
+                      if (!chartMeta) return;
+                      const rect = canvas.getBoundingClientRect();
+                      const mx = e.clientX - rect.left;
+                      const { labels, pathVals, costVals, padL, plotW, maxLen } = chartMeta;
+                      if (mx < padL || mx > padL + plotW) {
+                        hoverIdx = null; tip.style.display = 'none';
+                        drawChart(labels, pathVals, costVals);
+                        return;
+                      }
+                      const idx = Math.max(0, Math.min(maxLen - 1, Math.round(((mx - padL) / plotW) * (maxLen - 1))));
+                      hoverIdx = idx;
+                      tip.innerHTML = `<strong>${labels[idx]}</strong><br><span style="color:#93c5fd">Value:</span> ${fmtUSD(pathVals[idx])}<br><span style="color:#cbd5e1">Cost Basis:</span> ${fmtUSD(costVals[idx])}`;
+                      tip.style.display = 'block';
+                      tip.style.left = `${Math.min(rect.width - 144, Math.max(8, mx + 12))}px`;
+                      tip.style.top = '12px';
+                      drawChart(labels, pathVals, costVals);
+                    });
+                    canvas.addEventListener('mouseleave', () => {
+                      hoverIdx = null; tip.style.display = 'none';
+                      if (chartMeta) drawChart(chartMeta.labels, chartMeta.pathVals, chartMeta.costVals);
+                    });
+                  }
 
-                                  function recalculate() {
-                                    const init = Math.max(0, parseFloat(document.getElementById('roi-init')?.value) || 0);
-                                    const finalVal = Math.max(0, parseFloat(document.getElementById('roi-final')?.value) || 0);
-                                    const fees = Math.max(0, parseFloat(document.getElementById('roi-fees')?.value) || 0);
-                                    const yrs = Math.max(0.1, parseFloat(document.getElementById('roi-yrs')?.value) || 1);
-                                    const taxPct = Math.max(0, parseFloat(document.getElementById('roi-tax')?.value) || 0);
+                  function recalculate() {
+                    const init = Math.max(0, parseFloat(document.getElementById('roi-init')?.value) || 0);
+                    const finalVal = Math.max(0, parseFloat(document.getElementById('roi-final')?.value) || 0);
+                    const fees = Math.max(0, parseFloat(document.getElementById('roi-fees')?.value) || 0);
+                    const yrs = Math.max(0.1, parseFloat(document.getElementById('roi-yrs')?.value) || 1);
+                    const taxPct = Math.max(0, parseFloat(document.getElementById('roi-tax')?.value) || 0);
 
-                                    const costBasis = init + fees;
-                                    const alertEl = document.getElementById('roi-alert');
-                                    const pctEl = document.getElementById('roi-pct');
-                                    const pillEl = document.getElementById('roi-cagr-pill');
+                    const costBasis = init + fees;
+                    const alertEl = document.getElementById('roi-alert');
+                    const pctEl = document.getElementById('roi-pct');
+                    const pillEl = document.getElementById('roi-cagr-pill');
 
-                                    if (costBasis <= 0) {
-                                      alertEl.textContent = 'Initial cost plus fees must be greater than $0 to compute ROI and CAGR.';
-                                      alertEl.style.display = 'block';
-                                      return;
-                                    }
-                                    alertEl.style.display = 'none';
+                    if (costBasis <= 0) {
+                      alertEl.textContent = 'Initial cost plus fees must be greater than $0 to compute ROI and CAGR.';
+                      alertEl.hidden = false;
+                      alertEl.style.display = 'block';
+                      return;
+                    }
+                    alertEl.hidden = true;
+                    alertEl.style.display = 'none';
 
-                                    const netGain = finalVal - costBasis;
-                                    const roiPct = (netGain / costBasis) * 100;
-                                    const moic = finalVal / costBasis;
-                                    const cagr = (Math.pow(finalVal / costBasis, 1 / yrs) - 1) * 100;
-                                    const taxAmt = netGain > 0 ? netGain * (taxPct / 100) : 0;
-                                    const afterTax = netGain - taxAmt;
-                                    const isNeg = netGain < 0;
+                    const netGain = finalVal - costBasis;
+                    const roiPct = (netGain / costBasis) * 100;
+                    const moic = finalVal / costBasis;
+                    const cagr = (Math.pow(finalVal / costBasis, 1 / yrs) - 1) * 100;
+                    const taxAmt = netGain > 0 ? netGain * (taxPct / 100) : 0;
+                    const afterTax = netGain - taxAmt;
+                    const isNeg = netGain < 0;
 
-                                    pctEl.textContent = `${roiPct >= 0 ? '+' : ''}${roiPct.toFixed(2)}%`;
-                                    pctEl.classList.toggle('is-neg', isNeg);
-                                    pillEl.textContent = `CAGR: ${cagr >= 0 ? '+' : ''}${cagr.toFixed(2)}% / yr`;
-                                    pillEl.classList.toggle('is-neg', isNeg);
+                    pctEl.textContent = `${roiPct >= 0 ? '+' : ''}${roiPct.toFixed(2)}%`;
+                    pctEl.classList.toggle('is-neg', isNeg);
+                    pillEl.textContent = `CAGR: ${cagr >= 0 ? '+' : ''}${cagr.toFixed(2)}% / yr`;
+                    pillEl.classList.toggle('is-neg', isNeg);
 
-                                    document.getElementById('roi-net').textContent = fmtSignedUSD(netGain);
-                                    document.getElementById('roi-moic').textContent = `${moic.toFixed(2)}x`;
-                                    document.getElementById('roi-tax-amt').textContent = fmtUSD(taxAmt);
-                                    document.getElementById('roi-after-tax').textContent = fmtSignedUSD(afterTax);
+                    document.getElementById('roi-net').textContent = fmtSignedUSD(netGain);
+                    document.getElementById('roi-moic').textContent = `${moic.toFixed(2)}x`;
+                    document.getElementById('roi-tax-amt').textContent = fmtUSD(taxAmt);
+                    document.getElementById('roi-after-tax').textContent = fmtSignedUSD(afterTax);
 
-                                    const steps = Math.min(10, Math.max(1, Math.ceil(yrs)));
-                                    const labels = [], pathVals = [], costVals = [];
-                                    const tbody = document.querySelector('#roi-schedule tbody');
-                                    if (tbody) tbody.innerHTML = '';
+                    const steps = Math.min(10, Math.max(1, Math.ceil(yrs)));
+                    const labels = [], pathVals = [], costVals = [];
+                    const tbody = document.querySelector('#roi-schedule tbody');
+                    if (tbody) tbody.innerHTML = '';
 
-                                    for (let i = 0; i <= steps; i += 1) {
-                                      const t = (yrs * i) / steps;
-                                      const val = costBasis * Math.pow(1 + cagr / 100, t);
-                                      const gain = val - costBasis;
-                                      const lbl = `Yr ${t.toFixed(t % 1 === 0 ? 0 : 1)}`;
-                                      labels.push(lbl);
-                                      pathVals.push(val);
-                                      costVals.push(costBasis);
-                                      if (tbody && i > 0) {
-                                        const tr = document.createElement('tr');
-                                        tr.innerHTML = `<td>${lbl}</td><td>${fmtUSD(val)}</td><td>${fmtSignedUSD(gain)}</td>`;
-                                        tbody.appendChild(tr);
-                                      }
-                                    }
-                                    drawChart(labels, pathVals, costVals);
-                                  }
+                    for (let i = 0; i <= steps; i += 1) {
+                      const t = (yrs * i) / steps;
+                      const val = costBasis * Math.pow(1 + cagr / 100, t);
+                      const gain = val - costBasis;
+                      const lbl = `Yr ${t.toFixed(t % 1 === 0 ? 0 : 1)}`;
+                      labels.push(lbl);
+                      pathVals.push(val);
+                      costVals.push(costBasis);
+                      if (tbody && i > 0) {
+                        const tr = document.createElement('tr');
+                        tr.innerHTML = `<td>${lbl}</td><td>${fmtUSD(val)}</td><td>${fmtSignedUSD(gain)}</td>`;
+                        tbody.appendChild(tr);
+                      }
+                    }
+                    drawChart(labels, pathVals, costVals);
+                  }
 
-                                  window.addEventListener('DOMContentLoaded', () => {
-                                    bindHover();
-                                    ['roi-init', 'roi-final', 'roi-fees', 'roi-yrs', 'roi-tax'].forEach((id) => {
-                                      document.getElementById(id)?.addEventListener('input', recalculate);
-                                    });
+                  window.addEventListener('DOMContentLoaded', () => {
+                    bindHover();
+                    ['roi-init', 'roi-final', 'roi-fees', 'roi-yrs', 'roi-tax'].forEach((id) => {
+                      document.getElementById(id)?.addEventListener('input', recalculate);
+                    });
 
-                                    document.querySelectorAll('.roi-preset-btn').forEach((btn) => {
-                                      btn.addEventListener('click', () => {
-                                        document.querySelectorAll('.roi-preset-btn').forEach((b) => b.classList.remove('is-active'));
-                                        btn.classList.add('is-active');
-                                        document.getElementById('roi-init').value = btn.dataset.init;
-                                        document.getElementById('roi-final').value = btn.dataset.final;
-                                        document.getElementById('roi-fees').value = btn.dataset.fees;
-                                        document.getElementById('roi-yrs').value = btn.dataset.yrs;
-                                        document.getElementById('roi-tax').value = btn.dataset.tax;
-                                        recalculate();
-                                      });
-                                    });
+                    document.querySelectorAll('.roi-preset-btn').forEach((btn) => {
+                      btn.addEventListener('click', () => {
+                        document.querySelectorAll('.roi-preset-btn').forEach((b) => b.classList.remove('is-active'));
+                        btn.classList.add('is-active');
+                        document.getElementById('roi-init').value = btn.dataset.init;
+                        document.getElementById('roi-final').value = btn.dataset.final;
+                        document.getElementById('roi-fees').value = btn.dataset.fees;
+                        document.getElementById('roi-yrs').value = btn.dataset.yrs;
+                        document.getElementById('roi-tax').value = btn.dataset.tax;
+                        recalculate();
+                      });
+                    });
 
-                                    document.getElementById('roi-reset')?.addEventListener('click', () => {
-                                      document.getElementById('roi-init').value = DEFAULTS.init;
-                                      document.getElementById('roi-final').value = DEFAULTS.final;
-                                      document.getElementById('roi-fees').value = DEFAULTS.fees;
-                                      document.getElementById('roi-yrs').value = DEFAULTS.yrs;
-                                      document.getElementById('roi-tax').value = DEFAULTS.tax;
-                                      recalculate();
-                                    });
+                    document.getElementById('roi-reset')?.addEventListener('click', () => {
+                      document.getElementById('roi-init').value = DEFAULTS.init;
+                      document.getElementById('roi-final').value = DEFAULTS.final;
+                      document.getElementById('roi-fees').value = DEFAULTS.fees;
+                      document.getElementById('roi-yrs').value = DEFAULTS.yrs;
+                      document.getElementById('roi-tax').value = DEFAULTS.tax;
+                      recalculate();
+                    });
 
-                                    document.getElementById('roi-save')?.addEventListener('click', () => {
-                                      const entry = `ROI: ${document.getElementById('roi-pct').textContent} (${document.getElementById('roi-net').textContent}, ${document.getElementById('roi-moic').textContent})`;
-                                      try {
-                                        const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
-                                        list.unshift(entry);
-                                        localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
-                                      } catch (e) {}
-                                      const btn = document.getElementById('roi-save');
-                                      const prev = btn.textContent;
-                                      btn.textContent = 'Saved!';
-                                      setTimeout(() => { btn.textContent = prev; }, 1200);
-                                    });
+                    document.getElementById('roi-save')?.addEventListener('click', () => {
+                      const entry = `ROI: ${document.getElementById('roi-pct').textContent} (${document.getElementById('roi-net').textContent}, ${document.getElementById('roi-moic').textContent})`;
+                      try {
+                        const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
+                        list.unshift(entry);
+                        localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
+                      } catch (e) {}
+                      const btn = document.getElementById('roi-save');
+                      const prev = btn.textContent;
+                      btn.textContent = 'Saved!';
+                      setTimeout(() => { btn.textContent = prev; }, 1200);
+                    });
 
-                                    document.getElementById('roi-copy')?.addEventListener('click', () => {
-                                      const text = [
-                                        `ROI: ${document.getElementById('roi-pct').textContent}`,
-                                        document.getElementById('roi-cagr-pill').textContent,
-                                        `Net: ${document.getElementById('roi-net').textContent}`,
-                                        `MOIC: ${document.getElementById('roi-moic').textContent}`
-                                      ].join(' | ');
-                                      if (!navigator.clipboard) return;
-                                      navigator.clipboard.writeText(text).then(() => {
-                                        const btn = document.getElementById('roi-copy');
-                                        const prev = btn.textContent;
-                                        btn.textContent = 'Copied!';
-                                        setTimeout(() => { btn.textContent = prev; }, 1200);
-                                      }).catch(() => {});
-                                    });
+                    document.getElementById('roi-copy')?.addEventListener('click', () => {
+                      const text = [
+                        `ROI: ${document.getElementById('roi-pct').textContent}`,
+                        document.getElementById('roi-cagr-pill').textContent,
+                        `Net: ${document.getElementById('roi-net').textContent}`,
+                        `MOIC: ${document.getElementById('roi-moic').textContent}`
+                      ].join(' | ');
+                      if (!navigator.clipboard) return;
+                      navigator.clipboard.writeText(text).then(() => {
+                        const btn = document.getElementById('roi-copy');
+                        const prev = btn.textContent;
+                        btn.textContent = 'Copied!';
+                        setTimeout(() => { btn.textContent = prev; }, 1200);
+                      }).catch(() => {});
+                    });
 
-                                    window.addEventListener('resize', recalculate);
-                                    recalculate();
-                                  });
-                                })();
+                    window.addEventListener('resize', recalculate);
+                    recalculate();
+                  });
+                })();
     </script>
 
     <footer class="ilc-footer" aria-label="Site footer">

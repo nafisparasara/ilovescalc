@@ -3,11 +3,15 @@
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <meta content="light" name="color-scheme" />
     <title>High-Yield Savings &amp; Emergency Fund Calculator – Free Online Calc | iLovesCalc</title>
     <meta content="Calculate HYSA compound growth, emergency fund timelines, required monthly deposits, and FDIC-insured savings goals with charts and U.S. FAQs." name="description" />
-    <meta content="index,follow,max-image-preview:large" name="robots" />
+    <meta content="high yield savings calculator, HYSA calculator, emergency fund calculator, savings goal calculator, FDIC savings calculator, high yield savings account HYSA calculator monthly deposits USA, emergency fund calculator 3 to 6 months expenses FDIC, how much to save per month for house down payment calculator, FDIC 250000 insurance limit savings goal calculator, compound interest savings timeline USD" name="keywords" />
+    <meta content="index,follow,max-image-preview:large,max-snippet:-1" name="robots" />
     <meta content="#2457d6" name="theme-color" />
     <link href="https://ilovescalc.com/calculators/savings-goal-calculator" rel="canonical" />
+    <link href="https://ilovescalc.com/calculators/savings-goal-calculator" hreflang="en-US" rel="alternate" />
+    <link href="https://ilovescalc.com/calculators/savings-goal-calculator" hreflang="x-default" rel="alternate" />
     <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
     <link href="../assets/css/style.css" rel="stylesheet" />
     <link href="../assets/css/common.css" rel="stylesheet" />
@@ -18,6 +22,7 @@
     <meta content="High-Yield Savings &amp; Emergency Fund Calculator" property="og:title" />
     <meta content="Calculate how quickly monthly deposits grow in an FDIC-insured High-Yield Savings Account (HYSA)." property="og:description" />
     <meta content="https://ilovescalc.com/calculators/savings-goal-calculator" property="og:url" />
+    <meta content="en_US" property="og:locale" />
     <meta content="summary_large_image" name="twitter:card" />
 
     <script type="application/ld+json">
@@ -27,6 +32,12 @@
             {
               "@type": "WebApplication",
               "name": "High-Yield Savings & Emergency Fund Calculator",
+              "alternateName": [
+                "HYSA Calculator",
+                "Emergency Fund Calculator",
+                "Savings Goal Timeline Calc",
+                "FDIC High-Yield Savings Growth Calculator"
+              ],
               "applicationCategory": "FinanceApplication",
               "operatingSystem": "Any",
               "inLanguage": "en-US",
@@ -84,6 +95,70 @@
     </script>
 
     <style>
+        /* High-Contrast Tokens & Mobile Light-Mode Hardening */
+        :root {
+            --hc-ink: #0f172a;
+            --hc-body: #1e293b;
+            --hc-muted: #334155;
+            --hc-blue: #1d4ed8;
+            --hc-blue-dark: #1e3a8a;
+            --hc-soft-bg: #dbeafe;
+            --hc-soft-border: #93c5fd;
+            --hc-line: #cbd5e1;
+            --hc-surface: #ffffff;
+            --hc-paper: #f1f5f9;
+        }
+
+        html, body {
+            color-scheme: light !important;
+        }
+
+        body {
+            color: var(--hc-ink);
+        }
+
+        .site-header,
+        .category-nav {
+            color-scheme: light !important;
+            background: var(--hc-surface) !important;
+            border-color: var(--hc-line) !important;
+            backdrop-filter: none !important;
+        }
+
+            .site-header .header-actions a,
+            .site-header .header-actions button,
+            .site-header #history-toggle,
+            .site-header #theme-toggle,
+            .category-nav .category-pill {
+                color: var(--hc-blue-dark);
+            }
+
+        .sg-input-wrap {
+            background-color: var(--hc-surface) !important;
+            border-color: var(--hc-line) !important;
+        }
+
+            input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=button]):not([type=submit]):not([type=reset]),
+            select,
+            textarea,
+            .site-header #site-search,
+            .sg-input-wrap input {
+                color-scheme: light !important;
+                background-color: var(--hc-surface) !important;
+                color: var(--hc-ink) !important;
+                -webkit-text-fill-color: var(--hc-ink) !important;
+                caret-color: var(--hc-ink) !important;
+                opacity: 1 !important;
+            }
+
+                input::placeholder,
+                textarea::placeholder,
+                .site-header #site-search::placeholder {
+                    color: var(--hc-muted) !important;
+                    -webkit-text-fill-color: var(--hc-muted) !important;
+                    opacity: 1 !important;
+                }
+
         .sc-layout {
             display: grid;
             grid-template-columns: minmax(0, 1fr) 336px;
@@ -96,11 +171,12 @@
             min-width: 0;
             font-size: 16px;
             line-height: 1.65;
+            color: var(--hc-body);
         }
 
         .sg-shell {
-            background: var(--surface);
-            border: 1px solid var(--line);
+            background: var(--hc-surface);
+            border: 1px solid var(--hc-line);
             border-radius: 20px;
             padding: 22px;
             box-shadow: var(--shadow);
@@ -114,7 +190,7 @@
             align-items: flex-start;
             gap: 12px;
             padding-bottom: 14px;
-            border-bottom: 1px solid var(--line);
+            border-bottom: 1px solid var(--hc-line);
         }
 
         .sg-badge {
@@ -123,8 +199,9 @@
             font-weight: 800;
             text-transform: uppercase;
             letter-spacing: 0.06em;
-            color: var(--blue);
-            background: var(--soft);
+            color: var(--hc-blue-dark);
+            background: var(--hc-soft-bg);
+            border: 1px solid var(--hc-soft-border);
             padding: 4px 10px;
             border-radius: 999px;
             margin-bottom: 6px;
@@ -134,13 +211,13 @@
             margin: 0;
             font-size: clamp(20px, 2.4vw, 24px);
             font-weight: 800;
-            color: var(--ink);
+            color: var(--hc-ink);
         }
 
         .sg-sub {
             margin: 4px 0 0;
             font-size: 13.5px;
-            color: var(--muted);
+            color: var(--hc-muted);
         }
 
         .sg-toolbar {
@@ -157,20 +234,20 @@
             font-size: 12px;
             font-weight: 700;
             cursor: pointer;
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--ink);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-ink);
         }
 
             .sg-btn:hover {
-                border-color: var(--blue);
-                color: var(--blue);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
             }
 
             .sg-btn.primary {
-                background: var(--blue);
-                border-color: var(--blue);
-                color: #fff;
+                background: var(--hc-blue);
+                border-color: var(--hc-blue-dark);
+                color: #ffffff;
             }
 
         .sg-presets {
@@ -181,9 +258,9 @@
         }
 
         .sg-preset-btn {
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--ink);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-ink);
             border-radius: 999px;
             padding: 6px 12px;
             font-size: 12px;
@@ -192,9 +269,9 @@
         }
 
             .sg-preset-btn:hover, .sg-preset-btn.is-active {
-                background: var(--soft);
-                border-color: var(--blue);
-                color: var(--blue);
+                background: var(--hc-soft-bg);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
             }
 
         .sg-body {
@@ -208,17 +285,21 @@
             display: grid;
             grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 12px;
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 16px;
             padding: 16px;
+        }
+
+        .sg-field-full {
+            grid-column: 1 / -1;
         }
 
         .sg-field label {
             display: block;
             font-size: 11.5px;
             font-weight: 800;
-            color: var(--muted);
+            color: var(--hc-muted);
             margin-bottom: 5px;
         }
 
@@ -226,21 +307,22 @@
             display: flex;
             align-items: center;
             height: 42px;
-            border: 1px solid var(--line);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
-            background: var(--surface);
+            background: var(--hc-surface);
             padding: 0 11px;
             gap: 6px;
         }
 
             .sg-input-wrap:focus-within {
-                border-color: var(--blue);
+                border-color: var(--hc-blue);
+                box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.16);
             }
 
         .sg-prefix, .sg-suffix {
             font-size: 13px;
             font-weight: 800;
-            color: var(--muted);
+            color: var(--hc-muted);
             user-select: none;
         }
 
@@ -248,7 +330,7 @@
             width: 100%;
             border: 0;
             background: transparent;
-            color: var(--ink);
+            color: var(--hc-ink);
             font-size: 14.5px;
             font-weight: 700;
             font-variant-numeric: tabular-nums;
@@ -262,8 +344,8 @@
         }
 
         .sg-hero {
-            background: linear-gradient(135deg, rgba(36, 87, 214, 0.08), rgba(22, 163, 74, 0.09));
-            border: 1px solid rgba(36, 87, 214, 0.24);
+            background: linear-gradient(135deg, rgba(219, 234, 254, 0.7), rgba(241, 245, 249, 0.9));
+            border: 1px solid var(--hc-soft-border);
             border-radius: 16px;
             padding: 16px;
         }
@@ -279,13 +361,13 @@
         .sg-hero span {
             font-size: 12px;
             font-weight: 700;
-            color: var(--muted);
+            color: var(--hc-muted);
         }
 
         .sg-hero strong {
             font-size: clamp(26px, 3.2vw, 34px);
             font-weight: 800;
-            color: var(--blue);
+            color: var(--hc-blue-dark);
             font-variant-numeric: tabular-nums;
         }
 
@@ -295,14 +377,14 @@
             font-size: 12px;
             font-weight: 800;
             color: #15803d;
-            background: rgba(22, 163, 74, 0.12);
+            background: rgba(22, 163, 74, 0.14);
             padding: 4px 10px;
             border-radius: 999px;
         }
 
             .sg-status-pill.warn {
                 color: #b45309;
-                background: rgba(245, 158, 11, 0.15);
+                background: rgba(245, 158, 11, 0.18);
             }
 
         .sg-kpis {
@@ -312,8 +394,8 @@
         }
 
         .sg-kpi {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 14px;
             padding: 12px 14px;
         }
@@ -322,7 +404,7 @@
                 display: block;
                 font-size: 11px;
                 font-weight: 700;
-                color: var(--muted);
+                color: var(--hc-muted);
             }
 
             .sg-kpi strong {
@@ -330,7 +412,7 @@
                 margin-top: 3px;
                 font-size: 17px;
                 font-weight: 800;
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-variant-numeric: tabular-nums;
             }
 
@@ -339,8 +421,8 @@
             }
 
         .sg-chart-card {
-            background: var(--surface);
-            border: 1px solid var(--line);
+            background: var(--hc-surface);
+            border: 1px solid var(--hc-line);
             border-radius: 20px;
             padding: 20px;
             box-shadow: var(--shadow);
@@ -359,15 +441,20 @@
             .sg-chart-head h2 {
                 margin: 0;
                 font-size: 18px;
-                color: var(--ink);
+                color: var(--hc-ink);
             }
+
+        .sg-chart-sub {
+            font-size: 12.5px;
+            color: var(--hc-muted);
+        }
 
         .sg-canvas-wrap {
             position: relative;
             width: 100%;
             height: 270px;
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 14px;
             padding: 10px;
         }
@@ -401,7 +488,7 @@
             gap: 14px;
             margin-top: 10px;
             font-size: 12px;
-            color: var(--muted);
+            color: var(--hc-muted);
         }
 
             .sg-legend span {
@@ -418,9 +505,21 @@
             display: inline-block;
         }
 
+        .sg-dot--bal {
+            background: #1d4ed8;
+        }
+
+        .sg-dot--dep {
+            background: #16a34a;
+        }
+
+        .sg-dot--goal {
+            background: #d97706;
+        }
+
         .sg-formula-box {
             background: #0f172a;
-            color: #bfdbfe;
+            color: #e0f2fe;
             border-radius: 14px;
             padding: 14px 16px;
             font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -436,8 +535,8 @@
         }
 
         .sg-card {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
             padding: 14px 16px;
         }
@@ -445,14 +544,14 @@
             .sg-card strong {
                 display: block;
                 margin-bottom: 4px;
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-size: 15px;
             }
 
             .sg-card p {
                 margin: 0;
                 font-size: 14px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 line-height: 1.55;
             }
 
@@ -469,19 +568,19 @@
 
             .sg-table th, .sg-table td {
                 padding: 9px 12px;
-                border-bottom: 1px solid var(--line);
+                border-bottom: 1px solid var(--hc-line);
                 text-align: left;
                 font-variant-numeric: tabular-nums;
             }
 
             .sg-table th {
-                background: var(--paper);
-                color: var(--ink);
+                background: var(--hc-paper);
+                color: var(--hc-ink);
                 font-weight: 700;
             }
 
         .sg-faq-item {
-            border-top: 1px solid var(--line);
+            border-top: 1px solid var(--hc-line);
             padding: 14px 0;
         }
 
@@ -493,13 +592,13 @@
             .sg-faq-item h3 {
                 margin: 0 0 6px;
                 font-size: 16px;
-                color: var(--ink);
+                color: var(--hc-ink);
             }
 
             .sg-faq-item p {
                 margin: 0;
                 font-size: 15px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 line-height: 1.6;
             }
 
@@ -564,7 +663,7 @@
             <strong>Recent calculations</strong>
             <button id="history-clear" type="button">Clear history</button>
         </div>
-        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div>
+        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--hc-muted)">No saved calculations yet.</div>
     </aside>
 
     <main id="main-content" class="container">
@@ -574,8 +673,8 @@
                 <a href="../categories/finance">Finance</a> <span aria-hidden="true">/</span>
                 <span aria-current="page">High-Yield Savings Calculator</span>
             </nav>
-            <h1>High-Yield Savings &amp; Emergency Fund Calculator</h1>
-            <p>Estimate HYSA compound growth, see how fast you'll hit your emergency fund goal, find the monthly deposit you need, and check FDIC coverage limits.</p>
+            <h1>High-Yield Savings Account (HYSA) &amp; Emergency Fund Calculator</h1>
+            <p>Estimate U.S. HYSA compound growth, see how fast you'll reach your emergency fund goal, calculate required monthly deposits, and check FDIC $250k coverage.</p>
         </section>
 
         <div class="sc-layout">
@@ -761,254 +860,254 @@
     <script src="../assets/js/calculators-data.js"></script>
     <script src="../assets/js/app.js"></script>
     <script>
-                        window.PAGE_TYPE = 'calculator';
-                        window.ACTIVE_CATEGORY = 'Finance';
+                window.PAGE_TYPE = 'calculator';
+                window.ACTIVE_CATEGORY = 'Finance';
 
-                        (function () {
-                          const DEFAULTS = { p: 5000, pmt: 750, apy: 4.5, yrs: 3, goal: 25000 };
-                          let chartMeta = null;
-                          let hoverIdx = null;
+                (function () {
+                  const DEFAULTS = { p: 5000, pmt: 750, apy: 4.5, yrs: 3, goal: 25000 };
+                  let chartMeta = null;
+                  let hoverIdx = null;
 
-                          const fmtUSD = (n) => new Intl.NumberFormat('en-US', {
-                            style: 'currency', currency: 'USD', maximumFractionDigits: 0
-                          }).format(Math.max(0, Number.isFinite(n) ? n : 0));
+                  const fmtUSD = (n) => new Intl.NumberFormat('en-US', {
+                    style: 'currency', currency: 'USD', maximumFractionDigits: 0
+                  }).format(Math.max(0, Number.isFinite(n) ? n : 0));
 
-                          const fmtCompact = (n) => {
-                            const v = Math.max(0, Number(n) || 0);
-                            if (v >= 1000000) return `$${(v / 1000000).toFixed(1)}M`;
-                            if (v >= 1000) return `$${Math.round(v / 1000)}k`;
-                            return `$${Math.round(v)}`;
-                          };
+                  const fmtCompact = (n) => {
+                    const v = Math.max(0, Number(n) || 0);
+                    if (v >= 1000000) return `$${(v / 1000000).toFixed(1)}M`;
+                    if (v >= 1000) return `$${Math.round(v / 1000)}k`;
+                    return `$${Math.round(v)}`;
+                  };
 
-                          function drawChart(labels, balArr, depArr, goalVal) {
-                            const canvas = document.getElementById('sg-chart');
-                            if (!canvas) return;
-                            const ctx = canvas.getContext('2d');
-                            const rect = canvas.getBoundingClientRect();
-                            const dpr = window.devicePixelRatio || 1;
-                            canvas.width = Math.max(1, Math.floor(rect.width * dpr));
-                            canvas.height = Math.max(1, Math.floor(rect.height * dpr));
-                            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+                  function drawChart(labels, balArr, depArr, goalVal) {
+                    const canvas = document.getElementById('sg-chart');
+                    if (!canvas) return;
+                    const ctx = canvas.getContext('2d');
+                    const rect = canvas.getBoundingClientRect();
+                    const dpr = window.devicePixelRatio || 1;
+                    canvas.width = Math.max(1, Math.floor(rect.width * dpr));
+                    canvas.height = Math.max(1, Math.floor(rect.height * dpr));
+                    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-                            const w = rect.width, h = rect.height;
-                            ctx.clearRect(0, 0, w, h);
+                    const w = rect.width, h = rect.height;
+                    ctx.clearRect(0, 0, w, h);
 
-                            const maxLen = Math.max(labels.length, 2);
-                            const rawMax = Math.max(...balArr, ...depArr, goalVal || 0, 1000);
-                            const niceMax = Math.ceil(rawMax / 5000) * 5000 || rawMax;
-                            const padL = 62, padR = 18, padT = 16, padB = 32;
-                            const plotW = Math.max(40, w - padL - padR);
-                            const plotH = Math.max(40, h - padT - padB);
+                    const maxLen = Math.max(labels.length, 2);
+                    const rawMax = Math.max(...balArr, ...depArr, goalVal || 0, 1000);
+                    const niceMax = Math.ceil(rawMax / 5000) * 5000 || rawMax;
+                    const padL = 62, padR = 18, padT = 16, padB = 32;
+                    const plotW = Math.max(40, w - padL - padR);
+                    const plotH = Math.max(40, h - padT - padB);
 
-                            ctx.font = '600 11px Inter, system-ui, sans-serif';
-                            ctx.textAlign = 'right';
-                            ctx.textBaseline = 'middle';
-                            for (let i = 0; i <= 4; i += 1) {
-                              const y = padT + (plotH * i) / 4;
-                              ctx.strokeStyle = 'rgba(148,163,184,0.22)';
-                              ctx.beginPath(); ctx.moveTo(padL, y); ctx.lineTo(w - padR, y); ctx.stroke();
-                              ctx.fillStyle = '#64748b';
-                              ctx.fillText(fmtCompact(niceMax * (1 - i / 4)), padL - 10, y);
-                            }
+                    ctx.font = '600 11px Inter, system-ui, sans-serif';
+                    ctx.textAlign = 'right';
+                    ctx.textBaseline = 'middle';
+                    for (let i = 0; i <= 4; i += 1) {
+                      const y = padT + (plotH * i) / 4;
+                      ctx.strokeStyle = 'rgba(148,163,184,0.28)';
+                      ctx.beginPath(); ctx.moveTo(padL, y); ctx.lineTo(w - padR, y); ctx.stroke();
+                      ctx.fillStyle = '#334155';
+                      ctx.fillText(fmtCompact(niceMax * (1 - i / 4)), padL - 10, y);
+                    }
 
-                            ctx.textAlign = 'center';
-                            ctx.textBaseline = 'top';
-                            for (let i = 0; i < maxLen; i += 1) {
-                              const x = padL + (i / (maxLen - 1)) * plotW;
-                              ctx.fillStyle = '#64748b';
-                              ctx.fillText(labels[i] || '', x, padT + plotH + 8);
-                            }
+                    ctx.textAlign = 'center';
+                    ctx.textBaseline = 'top';
+                    for (let i = 0; i < maxLen; i += 1) {
+                      const x = padL + (i / (maxLen - 1)) * plotW;
+                      ctx.fillStyle = '#334155';
+                      ctx.fillText(labels[i] || '', x, padT + plotH + 8);
+                    }
 
-                            const toX = (i) => padL + (i / (maxLen - 1)) * plotW;
-                            const toY = (v) => padT + (1 - Math.min(Math.max(0, v), niceMax) / niceMax) * plotH;
+                    const toX = (i) => padL + (i / (maxLen - 1)) * plotW;
+                    const toY = (v) => padT + (1 - Math.min(Math.max(0, v), niceMax) / niceMax) * plotH;
 
-                            if (goalVal > 0) {
-                              const gy = toY(goalVal);
-                              ctx.save();
-                              ctx.strokeStyle = '#f59e0b';
-                              ctx.lineWidth = 1.8;
-                              ctx.setLineDash([6, 4]);
-                              ctx.beginPath(); ctx.moveTo(padL, gy); ctx.lineTo(w - padR, gy); ctx.stroke();
-                              ctx.restore();
-                            }
+                    if (goalVal > 0) {
+                      const gy = toY(goalVal);
+                      ctx.save();
+                      ctx.strokeStyle = '#d97706';
+                      ctx.lineWidth = 1.8;
+                      ctx.setLineDash([6, 4]);
+                      ctx.beginPath(); ctx.moveTo(padL, gy); ctx.lineTo(w - padR, gy); ctx.stroke();
+                      ctx.restore();
+                    }
 
-                            const stroke = (arr, color) => {
-                              ctx.strokeStyle = color;
-                              ctx.lineWidth = 2.5;
-                              ctx.beginPath();
-                              arr.forEach((v, i) => {
-                                const x = toX(i), y = toY(v);
-                                if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
-                              });
-                              ctx.stroke();
-                            };
+                    const stroke = (arr, color) => {
+                      ctx.strokeStyle = color;
+                      ctx.lineWidth = 2.5;
+                      ctx.beginPath();
+                      arr.forEach((v, i) => {
+                        const x = toX(i), y = toY(v);
+                        if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+                      });
+                      ctx.stroke();
+                    };
 
-                            stroke(depArr, '#16a34a');
-                            stroke(balArr, '#2457d6');
+                    stroke(depArr, '#16a34a');
+                    stroke(balArr, '#1d4ed8');
 
-                            if (hoverIdx !== null) {
-                              const hx = toX(hoverIdx);
-                              ctx.strokeStyle = 'rgba(15,23,42,0.35)';
-                              ctx.beginPath(); ctx.moveTo(hx, padT); ctx.lineTo(hx, padT + plotH); ctx.stroke();
-                            }
+                    if (hoverIdx !== null) {
+                      const hx = toX(hoverIdx);
+                      ctx.strokeStyle = 'rgba(15,23,42,0.35)';
+                      ctx.beginPath(); ctx.moveTo(hx, padT); ctx.lineTo(hx, padT + plotH); ctx.stroke();
+                    }
 
-                            chartMeta = { labels, balArr, depArr, goalVal, padL, plotW, maxLen };
-                          }
+                    chartMeta = { labels, balArr, depArr, goalVal, padL, plotW, maxLen };
+                  }
 
-                          function bindHover() {
-                            const canvas = document.getElementById('sg-chart');
-                            const tip = document.getElementById('sg-tooltip');
-                            if (!canvas || !tip) return;
-                            canvas.addEventListener('mousemove', (e) => {
-                              if (!chartMeta) return;
-                              const rect = canvas.getBoundingClientRect();
-                              const mx = e.clientX - rect.left;
-                              const { labels, balArr, depArr, goalVal, padL, plotW, maxLen } = chartMeta;
-                              if (mx < padL || mx > padL + plotW) {
-                                hoverIdx = null; tip.style.display = 'none';
-                                drawChart(labels, balArr, depArr, goalVal);
-                                return;
-                              }
-                              const idx = Math.max(0, Math.min(maxLen - 1, Math.round(((mx - padL) / plotW) * (maxLen - 1))));
-                              hoverIdx = idx;
-                              tip.innerHTML = `<strong>${labels[idx]}</strong><br><span style="color:#93c5fd">Balance:</span> ${fmtUSD(balArr[idx])}<br><span style="color:#86efac">Deposits:</span> ${fmtUSD(depArr[idx])}`;
-                              tip.style.display = 'block';
-                              tip.style.left = `${Math.min(rect.width - 144, Math.max(8, mx + 12))}px`;
-                              tip.style.top = '12px';
-                              drawChart(labels, balArr, depArr, goalVal);
-                            });
-                            canvas.addEventListener('mouseleave', () => {
-                              hoverIdx = null; tip.style.display = 'none';
-                              if (chartMeta) drawChart(chartMeta.labels, chartMeta.balArr, chartMeta.depArr, chartMeta.goalVal);
-                            });
-                          }
+                  function bindHover() {
+                    const canvas = document.getElementById('sg-chart');
+                    const tip = document.getElementById('sg-tooltip');
+                    if (!canvas || !tip) return;
+                    canvas.addEventListener('mousemove', (e) => {
+                      if (!chartMeta) return;
+                      const rect = canvas.getBoundingClientRect();
+                      const mx = e.clientX - rect.left;
+                      const { labels, balArr, depArr, goalVal, padL, plotW, maxLen } = chartMeta;
+                      if (mx < padL || mx > padL + plotW) {
+                        hoverIdx = null; tip.style.display = 'none';
+                        drawChart(labels, balArr, depArr, goalVal);
+                        return;
+                      }
+                      const idx = Math.max(0, Math.min(maxLen - 1, Math.round(((mx - padL) / plotW) * (maxLen - 1))));
+                      hoverIdx = idx;
+                      tip.innerHTML = `<strong>${labels[idx]}</strong><br><span style="color:#93c5fd">Balance:</span> ${fmtUSD(balArr[idx])}<br><span style="color:#86efac">Deposits:</span> ${fmtUSD(depArr[idx])}`;
+                      tip.style.display = 'block';
+                      tip.style.left = `${Math.min(rect.width - 144, Math.max(8, mx + 12))}px`;
+                      tip.style.top = '12px';
+                      drawChart(labels, balArr, depArr, goalVal);
+                    });
+                    canvas.addEventListener('mouseleave', () => {
+                      hoverIdx = null; tip.style.display = 'none';
+                      if (chartMeta) drawChart(chartMeta.labels, chartMeta.balArr, chartMeta.depArr, chartMeta.goalVal);
+                    });
+                  }
 
-                          function recalculate() {
-                            const p = Math.max(0, parseFloat(document.getElementById('sg-p')?.value) || 0);
-                            const pmt = Math.max(0, parseFloat(document.getElementById('sg-pmt')?.value) || 0);
-                            const apy = Math.max(0, parseFloat(document.getElementById('sg-apy')?.value) || 0);
-                            const yrs = Math.max(0.5, parseFloat(document.getElementById('sg-yrs')?.value) || 1);
-                            const goal = Math.max(0, parseFloat(document.getElementById('sg-goal')?.value) || 0);
+                  function recalculate() {
+                    const p = Math.max(0, parseFloat(document.getElementById('sg-p')?.value) || 0);
+                    const pmt = Math.max(0, parseFloat(document.getElementById('sg-pmt')?.value) || 0);
+                    const apy = Math.max(0, parseFloat(document.getElementById('sg-apy')?.value) || 0);
+                    const yrs = Math.max(0.5, parseFloat(document.getElementById('sg-yrs')?.value) || 1);
+                    const goal = Math.max(0, parseFloat(document.getElementById('sg-goal')?.value) || 0);
 
-                            const r = apy / 100;
-                            const mRate = Math.pow(1 + r, 1 / 12) - 1;
-                            const totalMonths = Math.round(yrs * 12);
+                    const r = apy / 100;
+                    const mRate = Math.pow(1 + r, 1 / 12) - 1;
+                    const totalMonths = Math.round(yrs * 12);
 
-                            let bal = p;
-                            let dep = p;
-                            let reachedMonth = p >= goal && goal > 0 ? 0 : null;
+                    let bal = p;
+                    let dep = p;
+                    let reachedMonth = p >= goal && goal > 0 ? 0 : null;
 
-                            const labels = ['Yr 0'], balArr = [p], depArr = [p];
-                            const tbody = document.querySelector('#sg-schedule tbody');
-                            if (tbody) tbody.innerHTML = '';
+                    const labels = ['Yr 0'], balArr = [p], depArr = [p];
+                    const tbody = document.querySelector('#sg-schedule tbody');
+                    if (tbody) tbody.innerHTML = '';
 
-                            for (let m = 1; m <= totalMonths; m += 1) {
-                              bal = bal * (1 + mRate) + pmt;
-                              dep += pmt;
-                              if (reachedMonth === null && goal > 0 && bal >= goal) reachedMonth = m;
+                    for (let m = 1; m <= totalMonths; m += 1) {
+                      bal = bal * (1 + mRate) + pmt;
+                      dep += pmt;
+                      if (reachedMonth === null && goal > 0 && bal >= goal) reachedMonth = m;
 
-                              if (m % 12 === 0 || m === totalMonths) {
-                                const yr = (m / 12).toFixed(m % 12 === 0 ? 0 : 1);
-                                const lbl = `Yr ${yr}`;
-                                labels.push(lbl);
-                                balArr.push(bal);
-                                depArr.push(dep);
-                                if (tbody && m % 12 === 0) {
-                                  const tr = document.createElement('tr');
-                                  tr.innerHTML = `<td>${lbl}</td><td>${fmtUSD(dep)}</td><td>${fmtUSD(bal - dep)}</td><td>${fmtUSD(bal)}</td>`;
-                                  tbody.appendChild(tr);
-                                }
-                              }
-                            }
+                      if (m % 12 === 0 || m === totalMonths) {
+                        const yr = (m / 12).toFixed(m % 12 === 0 ? 0 : 1);
+                        const lbl = `Yr ${yr}`;
+                        labels.push(lbl);
+                        balArr.push(bal);
+                        depArr.push(dep);
+                        if (tbody && m % 12 === 0) {
+                          const tr = document.createElement('tr');
+                          tr.innerHTML = `<td>${lbl}</td><td>${fmtUSD(dep)}</td><td>${fmtUSD(bal - dep)}</td><td>${fmtUSD(bal)}</td>`;
+                          tbody.appendChild(tr);
+                        }
+                      }
+                    }
 
-                            const interest = bal - dep;
-                            const fvP = p * Math.pow(1 + mRate, totalMonths);
-                            const factor = mRate > 0 ? (Math.pow(1 + mRate, totalMonths) - 1) / mRate : totalMonths;
-                            const reqPmt = goal > fvP && factor > 0 ? (goal - fvP) / factor : 0;
+                    const interest = bal - dep;
+                    const fvP = p * Math.pow(1 + mRate, totalMonths);
+                    const factor = mRate > 0 ? (Math.pow(1 + mRate, totalMonths) - 1) / mRate : totalMonths;
+                    const reqPmt = goal > fvP && factor > 0 ? (goal - fvP) / factor : 0;
 
-                            document.getElementById('sg-fv').textContent = fmtUSD(bal);
-                            document.getElementById('sg-int').textContent = fmtUSD(interest);
-                            document.getElementById('sg-dep').textContent = fmtUSD(dep);
-                            document.getElementById('sg-req-pmt').textContent = `${fmtUSD(reqPmt)}/mo`;
+                    document.getElementById('sg-fv').textContent = fmtUSD(bal);
+                    document.getElementById('sg-int').textContent = fmtUSD(interest);
+                    document.getElementById('sg-dep').textContent = fmtUSD(dep);
+                    document.getElementById('sg-req-pmt').textContent = `${fmtUSD(reqPmt)}/mo`;
 
-                            const fdicEl = document.getElementById('sg-fdic');
-                            fdicEl.textContent = bal <= 250000 ? 'Covered' : 'Over $250k';
+                    const fdicEl = document.getElementById('sg-fdic');
+                    fdicEl.textContent = bal <= 250000 ? 'Covered' : 'Over $250k';
 
-                            const pill = document.getElementById('sg-goal-pill');
-                            if (goal <= 0) {
-                              pill.textContent = 'Set a target goal to track timeline';
-                              pill.className = 'sg-status-pill';
-                            } else if (reachedMonth !== null) {
-                              pill.textContent = `Goal reached in ~${reachedMonth} months`;
-                              pill.className = 'sg-status-pill';
-                            } else {
-                              pill.textContent = `${fmtUSD(goal - bal)} short at ${yrs} yrs`;
-                              pill.className = 'sg-status-pill warn';
-                            }
+                    const pill = document.getElementById('sg-goal-pill');
+                    if (goal <= 0) {
+                      pill.textContent = 'Set a target goal to track timeline';
+                      pill.className = 'sg-status-pill';
+                    } else if (reachedMonth !== null) {
+                      pill.textContent = `Goal reached in ~${reachedMonth} months`;
+                      pill.className = 'sg-status-pill';
+                    } else {
+                      pill.textContent = `${fmtUSD(goal - bal)} short at ${yrs} yrs`;
+                      pill.className = 'sg-status-pill warn';
+                    }
 
-                            drawChart(labels, balArr, depArr, goal);
-                          }
+                    drawChart(labels, balArr, depArr, goal);
+                  }
 
-                          window.addEventListener('DOMContentLoaded', () => {
-                            bindHover();
-                            ['sg-p', 'sg-pmt', 'sg-apy', 'sg-yrs', 'sg-goal'].forEach((id) => {
-                              document.getElementById(id)?.addEventListener('input', recalculate);
-                            });
+                  window.addEventListener('DOMContentLoaded', () => {
+                    bindHover();
+                    ['sg-p', 'sg-pmt', 'sg-apy', 'sg-yrs', 'sg-goal'].forEach((id) => {
+                      document.getElementById(id)?.addEventListener('input', recalculate);
+                    });
 
-                            document.querySelectorAll('.sg-preset-btn').forEach((btn) => {
-                              btn.addEventListener('click', () => {
-                                document.querySelectorAll('.sg-preset-btn').forEach((b) => b.classList.remove('is-active'));
-                                btn.classList.add('is-active');
-                                document.getElementById('sg-p').value = btn.dataset.p;
-                                document.getElementById('sg-pmt').value = btn.dataset.pmt;
-                                document.getElementById('sg-apy').value = btn.dataset.apy;
-                                document.getElementById('sg-yrs').value = btn.dataset.yrs;
-                                document.getElementById('sg-goal').value = btn.dataset.goal;
-                                recalculate();
-                              });
-                            });
+                    document.querySelectorAll('.sg-preset-btn').forEach((btn) => {
+                      btn.addEventListener('click', () => {
+                        document.querySelectorAll('.sg-preset-btn').forEach((b) => b.classList.remove('is-active'));
+                        btn.classList.add('is-active');
+                        document.getElementById('sg-p').value = btn.dataset.p;
+                        document.getElementById('sg-pmt').value = btn.dataset.pmt;
+                        document.getElementById('sg-apy').value = btn.dataset.apy;
+                        document.getElementById('sg-yrs').value = btn.dataset.yrs;
+                        document.getElementById('sg-goal').value = btn.dataset.goal;
+                        recalculate();
+                      });
+                    });
 
-                            document.getElementById('sg-reset')?.addEventListener('click', () => {
-                              document.getElementById('sg-p').value = DEFAULTS.p;
-                              document.getElementById('sg-pmt').value = DEFAULTS.pmt;
-                              document.getElementById('sg-apy').value = DEFAULTS.apy;
-                              document.getElementById('sg-yrs').value = DEFAULTS.yrs;
-                              document.getElementById('sg-goal').value = DEFAULTS.goal;
-                              recalculate();
-                            });
+                    document.getElementById('sg-reset')?.addEventListener('click', () => {
+                      document.getElementById('sg-p').value = DEFAULTS.p;
+                      document.getElementById('sg-pmt').value = DEFAULTS.pmt;
+                      document.getElementById('sg-apy').value = DEFAULTS.apy;
+                      document.getElementById('sg-yrs').value = DEFAULTS.yrs;
+                      document.getElementById('sg-goal').value = DEFAULTS.goal;
+                      recalculate();
+                    });
 
-                            document.getElementById('sg-save')?.addEventListener('click', () => {
-                              const entry = `HYSA Goal: ${document.getElementById('sg-fv').textContent} (Int: ${document.getElementById('sg-int').textContent})`;
-                              try {
-                                const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
-                                list.unshift(entry);
-                                localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
-                              } catch (e) {}
-                              const btn = document.getElementById('sg-save');
-                              const prev = btn.textContent;
-                              btn.textContent = 'Saved!';
-                              setTimeout(() => { btn.textContent = prev; }, 1200);
-                            });
+                    document.getElementById('sg-save')?.addEventListener('click', () => {
+                      const entry = `HYSA Goal: ${document.getElementById('sg-fv').textContent} (Int: ${document.getElementById('sg-int').textContent})`;
+                      try {
+                        const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
+                        list.unshift(entry);
+                        localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
+                      } catch (e) {}
+                      const btn = document.getElementById('sg-save');
+                      const prev = btn.textContent;
+                      btn.textContent = 'Saved!';
+                      setTimeout(() => { btn.textContent = prev; }, 1200);
+                    });
 
-                            document.getElementById('sg-copy')?.addEventListener('click', () => {
-                              const text = [
-                                `Balance: ${document.getElementById('sg-fv').textContent}`,
-                                `Interest: ${document.getElementById('sg-int').textContent}`,
-                                `Req Monthly: ${document.getElementById('sg-req-pmt').textContent}`
-                              ].join(' | ');
-                              if (!navigator.clipboard) return;
-                              navigator.clipboard.writeText(text).then(() => {
-                                const btn = document.getElementById('sg-copy');
-                                const prev = btn.textContent;
-                                btn.textContent = 'Copied!';
-                                setTimeout(() => { btn.textContent = prev; }, 1200);
-                              }).catch(() => {});
-                            });
+                    document.getElementById('sg-copy')?.addEventListener('click', () => {
+                      const text = [
+                        `Balance: ${document.getElementById('sg-fv').textContent}`,
+                        `Interest: ${document.getElementById('sg-int').textContent}`,
+                        `Req Monthly: ${document.getElementById('sg-req-pmt').textContent}`
+                      ].join(' | ');
+                      if (!navigator.clipboard) return;
+                      navigator.clipboard.writeText(text).then(() => {
+                        const btn = document.getElementById('sg-copy');
+                        const prev = btn.textContent;
+                        btn.textContent = 'Copied!';
+                        setTimeout(() => { btn.textContent = prev; }, 1200);
+                      }).catch(() => {});
+                    });
 
-                            window.addEventListener('resize', recalculate);
-                            recalculate();
-                          });
-                        })();
+                    window.addEventListener('resize', recalculate);
+                    recalculate();
+                  });
+                })();
     </script>
 
     <footer class="ilc-footer" aria-label="Site footer">

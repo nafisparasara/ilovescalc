@@ -3,9 +3,10 @@
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <meta content="light" name="color-scheme" />
     <title>Quadratic Equation Solver &amp; Formula Calc (ax² + bx + c = 0) | iLovesCalc</title>
     <meta content="Free online quadratic equation solver and formula calc for real and complex roots, discriminant (Δ), vertex coordinates, axis of symmetry, Vieta formulas, and FAQs." name="description" />
-    <meta content="quadratic equation solver, quadratic formula calculator, quadratic calc, solve quadratic equation, ax2 + bx + c = 0 solver, discriminant calculator, parabola vertex calculator, complex roots quadratic solver, vieta formula calculator" name="keywords" />
+    <meta content="quadratic equation solver, quadratic formula calculator, quadratic calc, solve quadratic equation, ax2 + bx + c = 0 solver, discriminant calculator, parabola vertex calculator, complex roots quadratic solver, vieta formula calculator, quadratic equation solver ax2 bx c 0 real complex roots USA, discriminant calculator parabola vertex axis of symmetry, vieta formula sum and product of roots calculator, projectile peak parabola vertex solver" name="keywords" />
     <meta content="index,follow,max-image-preview:large,max-snippet:-1" name="robots" />
     <meta content="#2457d6" name="theme-color" />
     <link href="https://ilovescalc.com/calculators/quadratic-equation-solver" rel="canonical" />
@@ -33,7 +34,13 @@
             {
               "@type": "WebApplication",
               "name": "Quadratic Equation Solver & Formula Calc (ax² + bx + c = 0)",
-              "alternateName": ["Quadratic Calc", "Quadratic Formula Calculator", "Quadratic Roots Solver"],
+              "alternateName": [
+                "Quadratic Calc",
+                "Quadratic Formula Calculator",
+                "Quadratic Roots Solver",
+                "Parabola Vertex & Discriminant Calc USA",
+                "Vieta Formulas Quadratic Solver"
+              ],
               "applicationCategory": "MathApplication",
               "operatingSystem": "Any",
               "inLanguage": "en-US",
@@ -106,6 +113,65 @@
     </script>
 
     <style>
+        /* High-Contrast Tokens & Mobile Light-Mode Hardening */
+        :root {
+            --hc-ink: #0f172a;
+            --hc-body: #1e293b;
+            --hc-muted: #334155;
+            --hc-blue: #1d4ed8;
+            --hc-blue-dark: #1e3a8a;
+            --hc-soft-bg: #dbeafe;
+            --hc-soft-border: #93c5fd;
+            --hc-line: #cbd5e1;
+            --hc-surface: #ffffff;
+            --hc-paper: #f1f5f9;
+        }
+
+        html, body {
+            color-scheme: light !important;
+        }
+
+        body {
+            color: var(--hc-ink);
+        }
+
+        .site-header,
+        .category-nav {
+            color-scheme: light !important;
+            background: var(--hc-surface) !important;
+            border-color: var(--hc-line) !important;
+            backdrop-filter: none !important;
+        }
+
+            .site-header .header-actions a,
+            .site-header .header-actions button,
+            .site-header #history-toggle,
+            .site-header #theme-toggle,
+            .category-nav .category-pill {
+                color: var(--hc-blue-dark);
+            }
+
+            input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=button]):not([type=submit]):not([type=reset]),
+            select,
+            textarea,
+            .site-header #site-search,
+            .qd-field input {
+                color-scheme: light !important;
+                background-color: var(--hc-surface) !important;
+                color: var(--hc-ink) !important;
+                -webkit-text-fill-color: var(--hc-ink) !important;
+                caret-color: var(--hc-ink) !important;
+                opacity: 1 !important;
+            }
+
+                input::placeholder,
+                textarea::placeholder,
+                .site-header #site-search::placeholder {
+                    color: var(--hc-muted) !important;
+                    -webkit-text-fill-color: var(--hc-muted) !important;
+                    opacity: 1 !important;
+                }
+
         .sc-layout {
             display: grid;
             grid-template-columns: minmax(0, 1fr) 336px;
@@ -118,11 +184,12 @@
             min-width: 0;
             font-size: 16px;
             line-height: 1.65;
+            color: var(--hc-body);
         }
 
         .qd-shell {
-            background: var(--surface);
-            border: 1px solid var(--line);
+            background: var(--hc-surface);
+            border: 1px solid var(--hc-line);
             border-radius: 20px;
             padding: 20px;
             box-shadow: var(--shadow);
@@ -144,9 +211,9 @@
         }
 
         .qd-preset-btn {
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--ink);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-ink);
             border-radius: 999px;
             padding: 6px 12px;
             font-size: 12px;
@@ -156,10 +223,21 @@
 
             .qd-preset-btn:hover,
             .qd-preset-btn.is-active {
-                background: var(--soft);
-                border-color: var(--blue);
-                color: var(--blue);
+                background: var(--hc-soft-bg);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
             }
+
+        .qd-error {
+            margin-bottom: 12px;
+            padding: 10px 14px;
+            border-radius: 12px;
+            background: #fef2f2;
+            border: 1px solid #fecaca;
+            color: #991b1b;
+            font-size: 13px;
+            font-weight: 700;
+        }
 
         .qd-grid {
             display: grid;
@@ -179,7 +257,7 @@
             font-weight: 800;
             text-transform: uppercase;
             letter-spacing: 0.05em;
-            color: var(--blue);
+            color: var(--hc-blue-dark);
         }
 
         .qd-coeffs {
@@ -193,17 +271,17 @@
             font-size: 11px;
             font-weight: 800;
             text-transform: uppercase;
-            color: var(--muted);
+            color: var(--hc-muted);
             margin-bottom: 5px;
         }
 
         .qd-field input {
             width: 100%;
             height: 44px;
-            border: 1px solid var(--line);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
-            background: var(--paper);
-            color: var(--ink);
+            background: var(--hc-surface);
+            color: var(--hc-ink);
             padding: 0 12px;
             font-size: 15px;
             font-weight: 700;
@@ -211,8 +289,8 @@
         }
 
             .qd-field input:focus {
-                border-color: var(--blue);
-                background: var(--surface);
+                border-color: var(--hc-blue);
+                box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.16);
                 outline: none;
             }
 
@@ -223,23 +301,23 @@
         }
 
         .qd-meta-pill {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 10px;
             padding: 8px 10px;
             font-size: 12px;
-            color: var(--muted);
+            color: var(--hc-muted);
         }
 
             .qd-meta-pill strong {
-                color: var(--ink);
+                color: var(--hc-ink);
                 display: block;
                 font-size: 13px;
             }
 
         .qd-result-box {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 16px;
             padding: 18px;
             display: flex;
@@ -255,24 +333,24 @@
             font-weight: 800;
             text-transform: uppercase;
             letter-spacing: 0.05em;
-            color: var(--muted);
+            color: var(--hc-muted);
         }
 
         .qd-roots {
             font-size: clamp(20px, 2.8vw, 26px);
             font-weight: 800;
-            color: var(--blue);
+            color: var(--hc-blue-dark);
             font-variant-numeric: tabular-nums;
         }
 
         .qd-disc {
             font-size: 12px;
-            color: var(--muted);
+            color: var(--hc-muted);
         }
 
         .qd-formula-box {
             background: #0f172a;
-            color: #bfdbfe;
+            color: #e0f2fe;
             border-radius: 14px;
             padding: 14px 16px;
             font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -289,8 +367,8 @@
         }
 
         .qd-card {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
             padding: 14px 16px;
         }
@@ -298,14 +376,14 @@
             .qd-card strong {
                 display: block;
                 margin-bottom: 4px;
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-size: 15px;
             }
 
             .qd-card p {
                 margin: 0;
                 font-size: 14px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 line-height: 1.55;
             }
 
@@ -323,18 +401,18 @@
             .qd-table th,
             .qd-table td {
                 padding: 9px 12px;
-                border-bottom: 1px solid var(--line);
+                border-bottom: 1px solid var(--hc-line);
                 text-align: left;
             }
 
             .qd-table th {
-                background: var(--paper);
-                color: var(--ink);
+                background: var(--hc-paper);
+                color: var(--hc-ink);
                 font-weight: 700;
             }
 
         .qd-faq-item {
-            border-top: 1px solid var(--line);
+            border-top: 1px solid var(--hc-line);
             padding: 14px 0;
         }
 
@@ -346,14 +424,14 @@
             .qd-faq-item h3 {
                 margin: 0 0 6px;
                 font-size: 16px;
-                color: var(--ink);
+                color: var(--hc-ink);
             }
 
             .qd-faq-item p {
                 margin: 0;
                 font-size: 15px;
                 line-height: 1.6;
-                color: var(--muted);
+                color: var(--hc-muted);
             }
 
         @media (max-width: 960px) {
@@ -414,7 +492,7 @@
             <strong>Recent calculations</strong>
             <button id="history-clear" type="button">Clear history</button>
         </div>
-        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div>
+        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--hc-muted)">No saved calculations yet.</div>
     </aside>
 
     <main id="main-content" class="container">
@@ -424,7 +502,7 @@
                 <a href="../categories/math">Math</a> <span aria-hidden="true">/</span>
                 <span aria-current="page">Quadratic Equation Solver</span>
             </nav>
-            <h1>Quadratic Equation Solver &amp; Formula Calc</h1>
+            <h1>Quadratic Equation Solver, Discriminant &amp; Vertex Calc</h1>
             <p>Instant quadratic solver for ax² + bx + c = 0: compute real or complex roots, discriminant (Δ), axis of symmetry, and parabola vertex coordinates.</p>
         </section>
 
@@ -559,129 +637,131 @@
     <script src="../assets/js/app.js"></script>
     <script defer="" src="../assets/js/special-tools.js"></script>
     <script>
-                        window.PAGE_TYPE = 'calculator';
-                        window.ACTIVE_CATEGORY = 'Math';
+                window.PAGE_TYPE = 'calculator';
+                window.ACTIVE_CATEGORY = 'Math';
 
-                        (function () {
-                          const HISTORY_KEY_V1 = 'ilovescalc_history_v1';
-                          const HISTORY_KEY_V2 = 'ilovescalc_history_v2';
+                (function () {
+                  const HISTORY_KEY_V1 = 'ilovescalc_history_v1';
+                  const HISTORY_KEY_V2 = 'ilovescalc_history_v2';
 
-                          function saveHistory(summaryText) {
-                            try {
-                              const v1 = JSON.parse(localStorage.getItem(HISTORY_KEY_V1) || '[]');
-                              if (v1[0] !== summaryText) {
-                                v1.unshift(summaryText);
-                                localStorage.setItem(HISTORY_KEY_V1, JSON.stringify(v1.slice(0, 10)));
-                              }
-                              const v2 = JSON.parse(localStorage.getItem(HISTORY_KEY_V2) || '[]');
-                              v2.unshift({
-                                tool: 'Quadratic Equation Solver',
-                                summary: summaryText,
-                                time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
-                              });
-                              localStorage.setItem(HISTORY_KEY_V2, JSON.stringify(v2.slice(0, 10)));
-                            } catch (e) {}
-                          }
+                  function saveHistory(summaryText) {
+                    try {
+                      const v1 = JSON.parse(localStorage.getItem(HISTORY_KEY_V1) || '[]');
+                      if (v1[0] !== summaryText) {
+                        v1.unshift(summaryText);
+                        localStorage.setItem(HISTORY_KEY_V1, JSON.stringify(v1.slice(0, 10)));
+                      }
+                      const v2 = JSON.parse(localStorage.getItem(HISTORY_KEY_V2) || '[]');
+                      v2.unshift({
+                        tool: 'Quadratic Equation Solver',
+                        summary: summaryText,
+                        time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
+                      });
+                      localStorage.setItem(HISTORY_KEY_V2, JSON.stringify(v2.slice(0, 10)));
+                    } catch (e) {}
+                  }
 
-                          function renderQuadraticShell() {
-                            const slot = document.getElementById('calculator-interactive-slot');
-                            if (!slot) return;
-                            slot.innerHTML = `
-                              <div class="qd-grid">
-                                <div class="qd-inputs-wrap">
-                                  <div class="qd-caption">Coefficients for ax² + bx + c = 0</div>
-                                  <div class="qd-coeffs">
-                                    <div class="qd-field"><label for="qd-a">a</label><input type="number" id="qd-a" value="2" step="any" /></div>
-                                    <div class="qd-field"><label for="qd-b">b</label><input type="number" id="qd-b" value="-7" step="any" /></div>
-                                    <div class="qd-field"><label for="qd-c">c</label><input type="number" id="qd-c" value="3" step="any" /></div>
-                                  </div>
-                                  <div class="qd-meta-strip">
-                                    <div class="qd-meta-pill"><span>Axis of Symmetry</span><strong id="qd-axis">x = 1.75</strong></div>
-                                    <div class="qd-meta-pill"><span>Opening &amp; Vieta</span><strong id="qd-vieta">Up · Sum 3.5, Prod 1.5</strong></div>
-                                  </div>
-                                </div>
-                                <div class="qd-result-box" aria-live="polite">
-                                  <span class="qd-label">Solved Roots</span>
-                                  <div id="qd-roots" data-primary-result class="qd-roots">x₁ = 3, x₂ = 0.5</div>
-                                  <div id="qd-disc" class="qd-disc">Discriminant Δ = 25 • Vertex: (1.75, -3.125)</div>
-                                </div>
-                              </div>
-                            `;
+                  function renderQuadraticShell() {
+                    const slot = document.getElementById('calculator-interactive-slot');
+                    if (!slot) return;
+                    slot.innerHTML = `
+                      <div class="qd-grid">
+                        <div class="qd-inputs-wrap">
+                          <div class="qd-caption">Coefficients for ax² + bx + c = 0</div>
+                          <div class="qd-coeffs">
+                            <div class="qd-field"><label for="qd-a">a</label><input type="number" id="qd-a" value="2" step="any" /></div>
+                            <div class="qd-field"><label for="qd-b">b</label><input type="number" id="qd-b" value="-7" step="any" /></div>
+                            <div class="qd-field"><label for="qd-c">c</label><input type="number" id="qd-c" value="3" step="any" /></div>
+                          </div>
+                          <div class="qd-meta-strip">
+                            <div class="qd-meta-pill"><span>Axis of Symmetry</span><strong id="qd-axis">x = 1.75</strong></div>
+                            <div class="qd-meta-pill"><span>Opening &amp; Vieta</span><strong id="qd-vieta">Up · Sum 3.5, Prod 1.5</strong></div>
+                          </div>
+                        </div>
+                        <div class="qd-result-box" aria-live="polite">
+                          <span class="qd-label">Solved Roots</span>
+                          <div id="qd-roots" data-primary-result class="qd-roots">x₁ = 3, x₂ = 0.5</div>
+                          <div id="qd-disc" class="qd-disc">Discriminant Δ = 25 • Vertex: (1.75, -3.125)</div>
+                        </div>
+                      </div>
+                    `;
 
-                            const aEl = document.getElementById('qd-a');
-                            const bEl = document.getElementById('qd-b');
-                            const cEl = document.getElementById('qd-c');
-                            const errEl = document.getElementById('engine-error');
+                    const aEl = document.getElementById('qd-a');
+                    const bEl = document.getElementById('qd-b');
+                    const cEl = document.getElementById('qd-c');
+                    const errEl = document.getElementById('engine-error');
 
-                            function updateMeta() {
-                              const a = parseFloat(aEl.value);
-                              const b = parseFloat(bEl.value);
-                              const c = parseFloat(cEl.value);
-                              const axisEl = document.getElementById('qd-axis');
-                              const vietaEl = document.getElementById('qd-vieta');
-                              if (!axisEl || !vietaEl) return;
-                              if (!Number.isFinite(a) || a === 0 || !Number.isFinite(b) || !Number.isFinite(c)) {
-                                axisEl.textContent = 'Linear / N/A';
-                                vietaEl.textContent = '—';
-                                return;
-                              }
-                              const h = -b / (2 * a);
-                              axisEl.textContent = `x = ${Number(h.toFixed(4))}`;
-                              const dir = a > 0 ? 'Up' : 'Down';
-                              const sum = -b / a;
-                              const prod = c / a;
-                              vietaEl.textContent = `${dir} · Σ ${Number(sum.toFixed(3))}, Π ${Number(prod.toFixed(3))}`;
-                            }
+                    function updateMeta() {
+                      const a = parseFloat(aEl.value);
+                      const b = parseFloat(bEl.value);
+                      const c = parseFloat(cEl.value);
+                      const axisEl = document.getElementById('qd-axis');
+                      const vietaEl = document.getElementById('qd-vieta');
+                      if (!axisEl || !vietaEl) return;
+                      if (!Number.isFinite(a) || a === 0 || !Number.isFinite(b) || !Number.isFinite(c)) {
+                        axisEl.textContent = 'Linear / N/A';
+                        vietaEl.textContent = '—';
+                        return;
+                      }
+                      const h = -b / (2 * a);
+                      axisEl.textContent = `x = ${Number(h.toFixed(4))}`;
+                      const dir = a > 0 ? 'Up' : 'Down';
+                      const sum = -b / a;
+                      const prod = c / a;
+                      vietaEl.textContent = `${dir} · Σ ${Number(sum.toFixed(3))}, Π ${Number(prod.toFixed(3))}`;
+                    }
 
-                            function syncErrorVisibility() {
-                              if (!errEl) return;
-                              errEl.style.display = errEl.textContent.trim() ? 'block' : 'none';
-                            }
+                    function syncErrorVisibility() {
+                      if (!errEl) return;
+                      const hasErr = Boolean(errEl.textContent.trim());
+                      errEl.hidden = !hasErr;
+                      errEl.style.display = hasErr ? 'block' : 'none';
+                    }
 
-                            function computeAndRecord(record) {
-                              if (typeof runQuadratic === 'function') runQuadratic();
-                              updateMeta();
-                              syncErrorVisibility();
-                              if (record && errEl && !errEl.textContent.trim()) {
-                                const roots = document.getElementById('qd-roots')?.textContent || '';
-                                const disc = document.getElementById('qd-disc')?.textContent || '';
-                                if (roots) saveHistory(`${roots} (${disc})`);
-                              }
-                            }
+                    function computeAndRecord(record) {
+                      if (typeof runQuadratic === 'function') runQuadratic();
+                      updateMeta();
+                      syncErrorVisibility();
+                      if (record && errEl && !errEl.textContent.trim()) {
+                        const roots = document.getElementById('qd-roots')?.textContent || '';
+                        const disc = document.getElementById('qd-disc')?.textContent || '';
+                        if (roots) saveHistory(`${roots} (${disc})`);
+                      }
+                    }
 
-                            [aEl, bEl, cEl].forEach((el) => el.addEventListener('input', () => computeAndRecord(true)));
-                            computeAndRecord(false);
+                    [aEl, bEl, cEl].forEach((el) => el.addEventListener('input', () => computeAndRecord(true)));
+                    computeAndRecord(false);
 
-                            document.querySelectorAll('.qd-preset-btn').forEach((btn) => {
-                              btn.addEventListener('click', () => {
-                                document.querySelectorAll('.qd-preset-btn').forEach((b) => b.classList.remove('is-active'));
-                                btn.classList.add('is-active');
-                                aEl.value = btn.dataset.a;
-                                bEl.value = btn.dataset.b;
-                                cEl.value = btn.dataset.c;
-                                computeAndRecord(true);
-                              });
-                            });
+                    document.querySelectorAll('.qd-preset-btn').forEach((btn) => {
+                      btn.addEventListener('click', () => {
+                        document.querySelectorAll('.qd-preset-btn').forEach((b) => b.classList.remove('is-active'));
+                        btn.classList.add('is-active');
+                        aEl.value = btn.dataset.a;
+                        bEl.value = btn.dataset.b;
+                        cEl.value = btn.dataset.c;
+                        computeAndRecord(true);
+                      });
+                    });
 
-                            document.getElementById('qd-copy')?.addEventListener('click', () => {
-                              const rootsText = document.getElementById('qd-roots')?.textContent || '';
-                              if (!rootsText || !navigator.clipboard) return;
-                              navigator.clipboard.writeText(rootsText).then(() => {
-                                const copyBtn = document.getElementById('qd-copy');
-                                if (!copyBtn) return;
-                                const prev = copyBtn.textContent;
-                                copyBtn.textContent = 'Copied!';
-                                setTimeout(() => { copyBtn.textContent = prev; }, 1200);
-                              }).catch(() => {});
-                            });
-                          }
+                    document.getElementById('qd-copy')?.addEventListener('click', () => {
+                      const rootsText = document.getElementById('qd-roots')?.textContent || '';
+                      if (!rootsText || !navigator.clipboard) return;
+                      navigator.clipboard.writeText(rootsText).then(() => {
+                        const copyBtn = document.getElementById('qd-copy');
+                        if (!copyBtn) return;
+                        const prev = copyBtn.textContent;
+                        copyBtn.textContent = 'Copied!';
+                        setTimeout(() => { copyBtn.textContent = prev; }, 1200);
+                      }).catch(() => {});
+                    });
+                  }
 
-                          if (document.readyState === 'loading') {
-                            document.addEventListener('DOMContentLoaded', renderQuadraticShell);
-                          } else {
-                            renderQuadraticShell();
-                          }
-                        })();
+                  if (document.readyState === 'loading') {
+                    document.addEventListener('DOMContentLoaded', renderQuadraticShell);
+                  } else {
+                    renderQuadraticShell();
+                  }
+                })();
     </script>
 
     <footer class="ilc-footer" aria-label="Site footer">

@@ -3,11 +3,15 @@
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <meta content="light" name="color-scheme" />
     <title>Discount &amp; Retail Markdown Calculator – Free Online Calc | iLovesCalc</title>
     <meta content="Calculate final sale price, stacked promo codes, exact dollar savings, and U.S. sales tax out-the-door totals with charts, worked examples, and FAQs." name="description" />
-    <meta content="index,follow,max-image-preview:large" name="robots" />
+    <meta content="discount calculator, sale price calculator, retail markdown calc, stacked promo codes, coupon sales tax calculator, stacked discount calculator promo code sales tax USA, how much is 35 percent off 240 with sales tax, retail markdown calculator dollar coupon out the door total, sequential percentage off sale price calculator USD, final clearance price after tax calculator" name="keywords" />
+    <meta content="index,follow,max-image-preview:large,max-snippet:-1" name="robots" />
     <meta content="#2457d6" name="theme-color" />
     <link href="https://ilovescalc.com/calculators/discount-sale-price-calculator" rel="canonical" />
+    <link href="https://ilovescalc.com/calculators/discount-sale-price-calculator" hreflang="en-US" rel="alternate" />
+    <link href="https://ilovescalc.com/calculators/discount-sale-price-calculator" hreflang="x-default" rel="alternate" />
     <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
     <link href="../assets/css/style.css" rel="stylesheet" />
     <link href="../assets/css/common.css" rel="stylesheet" />
@@ -18,6 +22,7 @@
     <meta content="Discount &amp; Retail Markdown Calculator" property="og:title" />
     <meta content="Calculate final sale price and exact dollar savings on retail markdowns, stacked coupons, and promo codes." property="og:description" />
     <meta content="https://ilovescalc.com/calculators/discount-sale-price-calculator" property="og:url" />
+    <meta content="en_US" property="og:locale" />
     <meta content="summary_large_image" name="twitter:card" />
 
     <script type="application/ld+json">
@@ -27,6 +32,12 @@
             {
               "@type": "WebApplication",
               "name": "Discount & Retail Markdown Calculator",
+              "alternateName": [
+                "Discount Calc",
+                "Sale Price Calculator",
+                "Stacked Promo Code Calculator USA",
+                "Out-the-Door Retail Markdown Calculator"
+              ],
               "applicationCategory": "FinanceApplication",
               "operatingSystem": "Any",
               "inLanguage": "en-US",
@@ -84,6 +95,70 @@
     </script>
 
     <style>
+        /* High-Contrast Tokens & Mobile Light-Mode Hardening */
+        :root {
+            --hc-ink: #0f172a;
+            --hc-body: #1e293b;
+            --hc-muted: #334155;
+            --hc-blue: #1d4ed8;
+            --hc-blue-dark: #1e3a8a;
+            --hc-soft-bg: #dbeafe;
+            --hc-soft-border: #93c5fd;
+            --hc-line: #cbd5e1;
+            --hc-surface: #ffffff;
+            --hc-paper: #f1f5f9;
+        }
+
+        html, body {
+            color-scheme: light !important;
+        }
+
+        body {
+            color: var(--hc-ink);
+        }
+
+        .site-header,
+        .category-nav {
+            color-scheme: light !important;
+            background: var(--hc-surface) !important;
+            border-color: var(--hc-line) !important;
+            backdrop-filter: none !important;
+        }
+
+            .site-header .header-actions a,
+            .site-header .header-actions button,
+            .site-header #history-toggle,
+            .site-header #theme-toggle,
+            .category-nav .category-pill {
+                color: var(--hc-blue-dark);
+            }
+
+        .dc-input-wrap {
+            background-color: var(--hc-surface) !important;
+            border-color: var(--hc-line) !important;
+        }
+
+            input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=button]):not([type=submit]):not([type=reset]),
+            select,
+            textarea,
+            .site-header #site-search,
+            .dc-input-wrap input {
+                color-scheme: light !important;
+                background-color: var(--hc-surface) !important;
+                color: var(--hc-ink) !important;
+                -webkit-text-fill-color: var(--hc-ink) !important;
+                caret-color: var(--hc-ink) !important;
+                opacity: 1 !important;
+            }
+
+                input::placeholder,
+                textarea::placeholder,
+                .site-header #site-search::placeholder {
+                    color: var(--hc-muted) !important;
+                    -webkit-text-fill-color: var(--hc-muted) !important;
+                    opacity: 1 !important;
+                }
+
         .sc-layout {
             display: grid;
             grid-template-columns: minmax(0, 1fr) 336px;
@@ -96,11 +171,12 @@
             min-width: 0;
             font-size: 16px;
             line-height: 1.65;
+            color: var(--hc-body);
         }
 
         .dc-shell {
-            background: var(--surface);
-            border: 1px solid var(--line);
+            background: var(--hc-surface);
+            border: 1px solid var(--hc-line);
             border-radius: 20px;
             padding: 22px;
             box-shadow: var(--shadow);
@@ -114,7 +190,7 @@
             align-items: flex-start;
             gap: 12px;
             padding-bottom: 14px;
-            border-bottom: 1px solid var(--line);
+            border-bottom: 1px solid var(--hc-line);
         }
 
         .dc-badge {
@@ -123,8 +199,9 @@
             font-weight: 800;
             text-transform: uppercase;
             letter-spacing: 0.06em;
-            color: var(--blue);
-            background: var(--soft);
+            color: var(--hc-blue-dark);
+            background: var(--hc-soft-bg);
+            border: 1px solid var(--hc-soft-border);
             padding: 4px 10px;
             border-radius: 999px;
             margin-bottom: 6px;
@@ -134,13 +211,13 @@
             margin: 0;
             font-size: clamp(20px, 2.4vw, 24px);
             font-weight: 800;
-            color: var(--ink);
+            color: var(--hc-ink);
         }
 
         .dc-sub {
             margin: 4px 0 0;
             font-size: 13.5px;
-            color: var(--muted);
+            color: var(--hc-muted);
         }
 
         .dc-toolbar {
@@ -157,20 +234,20 @@
             font-size: 12px;
             font-weight: 700;
             cursor: pointer;
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--ink);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-ink);
         }
 
             .dc-btn:hover {
-                border-color: var(--blue);
-                color: var(--blue);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
             }
 
             .dc-btn.primary {
-                background: var(--blue);
-                border-color: var(--blue);
-                color: #fff;
+                background: var(--hc-blue);
+                border-color: var(--hc-blue-dark);
+                color: #ffffff;
             }
 
         .dc-presets {
@@ -181,9 +258,9 @@
         }
 
         .dc-preset-btn {
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--ink);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-ink);
             border-radius: 999px;
             padding: 6px 12px;
             font-size: 12px;
@@ -192,9 +269,9 @@
         }
 
             .dc-preset-btn:hover, .dc-preset-btn.is-active {
-                background: var(--soft);
-                border-color: var(--blue);
-                color: var(--blue);
+                background: var(--hc-soft-bg);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
             }
 
         .dc-body {
@@ -208,17 +285,21 @@
             display: grid;
             grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 12px;
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 16px;
             padding: 16px;
+        }
+
+        .dc-field-full {
+            grid-column: 1 / -1;
         }
 
         .dc-field label {
             display: block;
             font-size: 11.5px;
             font-weight: 800;
-            color: var(--muted);
+            color: var(--hc-muted);
             margin-bottom: 5px;
         }
 
@@ -226,21 +307,22 @@
             display: flex;
             align-items: center;
             height: 42px;
-            border: 1px solid var(--line);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
-            background: var(--surface);
+            background: var(--hc-surface);
             padding: 0 11px;
             gap: 6px;
         }
 
             .dc-input-wrap:focus-within {
-                border-color: var(--blue);
+                border-color: var(--hc-blue);
+                box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.16);
             }
 
         .dc-prefix, .dc-suffix {
             font-size: 13px;
             font-weight: 800;
-            color: var(--muted);
+            color: var(--hc-muted);
             user-select: none;
         }
 
@@ -248,7 +330,7 @@
             width: 100%;
             border: 0;
             background: transparent;
-            color: var(--ink);
+            color: var(--hc-ink);
             font-size: 14.5px;
             font-weight: 700;
             font-variant-numeric: tabular-nums;
@@ -262,8 +344,8 @@
         }
 
         .dc-hero {
-            background: linear-gradient(135deg, rgba(36, 87, 214, 0.08), rgba(22, 163, 74, 0.09));
-            border: 1px solid rgba(36, 87, 214, 0.24);
+            background: linear-gradient(135deg, rgba(219, 234, 254, 0.7), rgba(241, 245, 249, 0.9));
+            border: 1px solid var(--hc-soft-border);
             border-radius: 16px;
             padding: 16px;
         }
@@ -279,13 +361,13 @@
         .dc-hero span {
             font-size: 12px;
             font-weight: 700;
-            color: var(--muted);
+            color: var(--hc-muted);
         }
 
         .dc-hero strong {
             font-size: clamp(26px, 3.2vw, 34px);
             font-weight: 800;
-            color: var(--blue);
+            color: var(--hc-blue-dark);
             font-variant-numeric: tabular-nums;
         }
 
@@ -295,7 +377,7 @@
             font-size: 12px;
             font-weight: 800;
             color: #15803d;
-            background: rgba(22, 163, 74, 0.12);
+            background: rgba(22, 163, 74, 0.14);
             padding: 4px 10px;
             border-radius: 999px;
         }
@@ -307,8 +389,8 @@
         }
 
         .dc-kpi {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 14px;
             padding: 12px 14px;
         }
@@ -317,7 +399,7 @@
                 display: block;
                 font-size: 11px;
                 font-weight: 700;
-                color: var(--muted);
+                color: var(--hc-muted);
             }
 
             .dc-kpi strong {
@@ -325,7 +407,7 @@
                 margin-top: 3px;
                 font-size: 17px;
                 font-weight: 800;
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-variant-numeric: tabular-nums;
             }
 
@@ -334,8 +416,8 @@
             }
 
         .dc-chart-card {
-            background: var(--surface);
-            border: 1px solid var(--line);
+            background: var(--hc-surface);
+            border: 1px solid var(--hc-line);
             border-radius: 20px;
             padding: 20px;
             box-shadow: var(--shadow);
@@ -354,15 +436,20 @@
             .dc-chart-head h2 {
                 margin: 0;
                 font-size: 18px;
-                color: var(--ink);
+                color: var(--hc-ink);
             }
+
+        .dc-chart-sub {
+            font-size: 12.5px;
+            color: var(--hc-muted);
+        }
 
         .dc-canvas-wrap {
             position: relative;
             width: 100%;
             height: 240px;
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 14px;
             padding: 10px;
         }
@@ -392,7 +479,7 @@
 
         .dc-formula-box {
             background: #0f172a;
-            color: #bfdbfe;
+            color: #e0f2fe;
             border-radius: 14px;
             padding: 14px 16px;
             font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -408,8 +495,8 @@
         }
 
         .dc-card {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
             padding: 14px 16px;
         }
@@ -417,14 +504,14 @@
             .dc-card strong {
                 display: block;
                 margin-bottom: 4px;
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-size: 15px;
             }
 
             .dc-card p {
                 margin: 0;
                 font-size: 14px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 line-height: 1.55;
             }
 
@@ -441,19 +528,19 @@
 
             .dc-table th, .dc-table td {
                 padding: 9px 12px;
-                border-bottom: 1px solid var(--line);
+                border-bottom: 1px solid var(--hc-line);
                 text-align: left;
                 font-variant-numeric: tabular-nums;
             }
 
             .dc-table th {
-                background: var(--paper);
-                color: var(--ink);
+                background: var(--hc-paper);
+                color: var(--hc-ink);
                 font-weight: 700;
             }
 
         .dc-faq-item {
-            border-top: 1px solid var(--line);
+            border-top: 1px solid var(--hc-line);
             padding: 14px 0;
         }
 
@@ -465,13 +552,13 @@
             .dc-faq-item h3 {
                 margin: 0 0 6px;
                 font-size: 16px;
-                color: var(--ink);
+                color: var(--hc-ink);
             }
 
             .dc-faq-item p {
                 margin: 0;
                 font-size: 15px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 line-height: 1.6;
             }
 
@@ -536,7 +623,7 @@
             <strong>Recent calculations</strong>
             <button id="history-clear" type="button">Clear history</button>
         </div>
-        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div>
+        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--hc-muted)">No saved calculations yet.</div>
     </aside>
 
     <main id="main-content" class="container">
@@ -546,7 +633,7 @@
                 <a href="../categories/finance">Finance</a> <span aria-hidden="true">/</span>
                 <span aria-current="page">Discount Calculator</span>
             </nav>
-            <h1>Discount &amp; Sale Price Calculator</h1>
+            <h1>Discount, Stacked Promo &amp; Sale Price Calculator (USD)</h1>
             <p>Calculate your final sale price, stacked promo codes, total dollar savings, and out-the-door total with US sales tax.</p>
         </section>
 
@@ -727,178 +814,178 @@
     <script src="../assets/js/calculators-data.js"></script>
     <script src="../assets/js/app.js"></script>
     <script>
-                        window.PAGE_TYPE = 'calculator';
-                        window.ACTIVE_CATEGORY = 'Finance';
+                window.PAGE_TYPE = 'calculator';
+                window.ACTIVE_CATEGORY = 'Finance';
 
-                        (function () {
-                          const DEFAULTS = { price: 240, d1: 35, d2: 0, coupon: 0, tax: 7.25 };
-                          let barsMeta = [];
+                (function () {
+                  const DEFAULTS = { price: 240, d1: 35, d2: 0, coupon: 0, tax: 7.25 };
+                  let barsMeta = [];
 
-                          const fmtUSD = (n) => new Intl.NumberFormat('en-US', {
-                            style: 'currency', currency: 'USD', minimumFractionDigits: 2, maximumFractionDigits: 2
-                          }).format(Math.max(0, Number.isFinite(n) ? n : 0));
+                  const fmtUSD = (n) => new Intl.NumberFormat('en-US', {
+                    style: 'currency', currency: 'USD', minimumFractionDigits: 2, maximumFractionDigits: 2
+                  }).format(Math.max(0, Number.isFinite(n) ? n : 0));
 
-                          function drawBars(items) {
-                            const canvas = document.getElementById('dc-chart');
-                            if (!canvas) return;
-                            const ctx = canvas.getContext('2d');
-                            const rect = canvas.getBoundingClientRect();
-                            const dpr = window.devicePixelRatio || 1;
-                            canvas.width = Math.max(1, Math.floor(rect.width * dpr));
-                            canvas.height = Math.max(1, Math.floor(rect.height * dpr));
-                            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+                  function drawBars(items) {
+                    const canvas = document.getElementById('dc-chart');
+                    if (!canvas) return;
+                    const ctx = canvas.getContext('2d');
+                    const rect = canvas.getBoundingClientRect();
+                    const dpr = window.devicePixelRatio || 1;
+                    canvas.width = Math.max(1, Math.floor(rect.width * dpr));
+                    canvas.height = Math.max(1, Math.floor(rect.height * dpr));
+                    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-                            const w = rect.width, h = rect.height;
-                            ctx.clearRect(0, 0, w, h);
+                    const w = rect.width, h = rect.height;
+                    ctx.clearRect(0, 0, w, h);
 
-                            const maxVal = Math.max(...items.map((x) => x.value), 10);
-                            const padL = 18, padR = 18, padT = 20, padB = 34;
-                            const plotW = Math.max(40, w - padL - padR);
-                            const plotH = Math.max(40, h - padT - padB);
-                            const slotW = plotW / items.length;
-                            const barW = Math.min(84, slotW * 0.56);
+                    const maxVal = Math.max(...items.map((x) => x.value), 10);
+                    const padL = 18, padR = 18, padT = 20, padB = 34;
+                    const plotW = Math.max(40, w - padL - padR);
+                    const plotH = Math.max(40, h - padT - padB);
+                    const slotW = plotW / items.length;
+                    const barW = Math.min(84, slotW * 0.56);
 
-                            barsMeta = [];
-                            ctx.font = '700 12px Inter, system-ui, sans-serif';
-                            ctx.textAlign = 'center';
+                    barsMeta = [];
+                    ctx.font = '700 12px Inter, system-ui, sans-serif';
+                    ctx.textAlign = 'center';
 
-                            items.forEach((item, i) => {
-                              const bh = (Math.max(0, item.value) / maxVal) * plotH;
-                              const x = padL + i * slotW + (slotW - barW) / 2;
-                              const y = padT + (plotH - bh);
+                    items.forEach((item, i) => {
+                      const bh = (Math.max(0, item.value) / maxVal) * plotH;
+                      const x = padL + i * slotW + (slotW - barW) / 2;
+                      const y = padT + (plotH - bh);
 
-                              ctx.fillStyle = item.color;
-                              ctx.beginPath();
-                              ctx.roundRect(x, y, barW, bh, [8, 8, 0, 0]);
-                              ctx.fill();
+                      ctx.fillStyle = item.color;
+                      ctx.beginPath();
+                      ctx.roundRect(x, y, barW, bh, [8, 8, 0, 0]);
+                      ctx.fill();
 
-                              ctx.fillStyle = '#0f172a';
-                              ctx.fillText(fmtUSD(item.value), x + barW / 2, Math.max(12, y - 6));
+                      ctx.fillStyle = '#0f172a';
+                      ctx.fillText(fmtUSD(item.value), x + barW / 2, Math.max(12, y - 6));
 
-                              ctx.fillStyle = '#64748b';
-                              ctx.fillText(item.label, x + barW / 2, padT + plotH + 10);
+                      ctx.fillStyle = '#334155';
+                      ctx.fillText(item.label, x + barW / 2, padT + plotH + 10);
 
-                              barsMeta.push({ x, y, w: barW, h: bh, item });
-                            });
-                          }
+                      barsMeta.push({ x, y, w: barW, h: bh, item });
+                    });
+                  }
 
-                          function bindHover() {
-                            const canvas = document.getElementById('dc-chart');
-                            const tip = document.getElementById('dc-tooltip');
-                            if (!canvas || !tip) return;
-                            canvas.addEventListener('mousemove', (e) => {
-                              const rect = canvas.getBoundingClientRect();
-                              const mx = e.clientX - rect.left;
-                              const my = e.clientY - rect.top;
-                              const hit = barsMeta.find((b) => mx >= b.x && mx <= b.x + b.w && my >= 0 && my <= rect.height);
-                              if (!hit) { tip.style.display = 'none'; return; }
-                              tip.innerHTML = `<strong>${hit.item.label}</strong><br>${fmtUSD(hit.item.value)}`;
-                              tip.style.display = 'block';
-                              tip.style.left = `${Math.min(rect.width - 130, Math.max(8, mx + 10))}px`;
-                              tip.style.top = '10px';
-                            });
-                            canvas.addEventListener('mouseleave', () => { tip.style.display = 'none'; });
-                          }
+                  function bindHover() {
+                    const canvas = document.getElementById('dc-chart');
+                    const tip = document.getElementById('dc-tooltip');
+                    if (!canvas || !tip) return;
+                    canvas.addEventListener('mousemove', (e) => {
+                      const rect = canvas.getBoundingClientRect();
+                      const mx = e.clientX - rect.left;
+                      const my = e.clientY - rect.top;
+                      const hit = barsMeta.find((b) => mx >= b.x && mx <= b.x + b.w && my >= 0 && my <= rect.height);
+                      if (!hit) { tip.style.display = 'none'; return; }
+                      tip.innerHTML = `<strong>${hit.item.label}</strong><br>${fmtUSD(hit.item.value)}`;
+                      tip.style.display = 'block';
+                      tip.style.left = `${Math.min(rect.width - 130, Math.max(8, mx + 10))}px`;
+                      tip.style.top = '10px';
+                    });
+                    canvas.addEventListener('mouseleave', () => { tip.style.display = 'none'; });
+                  }
 
-                          function recalculate() {
-                            const price = Math.max(0, parseFloat(document.getElementById('dc-price')?.value) || 0);
-                            const d1 = Math.min(100, Math.max(0, parseFloat(document.getElementById('dc-d1')?.value) || 0));
-                            const d2 = Math.min(100, Math.max(0, parseFloat(document.getElementById('dc-d2')?.value) || 0));
-                            const coupon = Math.max(0, parseFloat(document.getElementById('dc-coupon')?.value) || 0);
-                            const taxRate = Math.max(0, parseFloat(document.getElementById('dc-tax')?.value) || 0);
+                  function recalculate() {
+                    const price = Math.max(0, parseFloat(document.getElementById('dc-price')?.value) || 0);
+                    const d1 = Math.min(100, Math.max(0, parseFloat(document.getElementById('dc-d1')?.value) || 0));
+                    const d2 = Math.min(100, Math.max(0, parseFloat(document.getElementById('dc-d2')?.value) || 0));
+                    const coupon = Math.max(0, parseFloat(document.getElementById('dc-coupon')?.value) || 0);
+                    const taxRate = Math.max(0, parseFloat(document.getElementById('dc-tax')?.value) || 0);
 
-                            const afterD1 = price * (1 - d1 / 100);
-                            const afterD2 = afterD1 * (1 - d2 / 100);
-                            const salePrice = Math.max(0, afterD2 - coupon);
-                            const saved = Math.max(0, price - salePrice);
-                            const effPct = price > 0 ? (saved / price) * 100 : 0;
-                            const taxAmt = salePrice * (taxRate / 100);
-                            const otd = salePrice + taxAmt;
+                    const afterD1 = price * (1 - d1 / 100);
+                    const afterD2 = afterD1 * (1 - d2 / 100);
+                    const salePrice = Math.max(0, afterD2 - coupon);
+                    const saved = Math.max(0, price - salePrice);
+                    const effPct = price > 0 ? (saved / price) * 100 : 0;
+                    const taxAmt = salePrice * (taxRate / 100);
+                    const otd = salePrice + taxAmt;
 
-                            document.getElementById('dc-sale').textContent = fmtUSD(salePrice);
-                            document.getElementById('dc-saved').textContent = fmtUSD(saved);
-                            document.getElementById('dc-eff').textContent = `${effPct.toFixed(1)}%`;
-                            document.getElementById('dc-tax-amt').textContent = fmtUSD(taxAmt);
-                            document.getElementById('dc-otd').textContent = fmtUSD(otd);
-                            document.getElementById('dc-save-pill').textContent = `You save ${fmtUSD(saved)} (${effPct.toFixed(1)}% effective off)`;
+                    document.getElementById('dc-sale').textContent = fmtUSD(salePrice);
+                    document.getElementById('dc-saved').textContent = fmtUSD(saved);
+                    document.getElementById('dc-eff').textContent = `${effPct.toFixed(1)}%`;
+                    document.getElementById('dc-tax-amt').textContent = fmtUSD(taxAmt);
+                    document.getElementById('dc-otd').textContent = fmtUSD(otd);
+                    document.getElementById('dc-save-pill').textContent = `You save ${fmtUSD(saved)} (${effPct.toFixed(1)}% effective off)`;
 
-                            drawBars([
-                              { label: 'MSRP', value: price, color: '#94a3b8' },
-                              { label: 'Sale Price', value: salePrice, color: '#2457d6' },
-                              { label: 'Savings', value: saved, color: '#16a34a' },
-                              { label: 'With Tax', value: otd, color: '#0f172a' }
-                            ]);
+                    drawBars([
+                      { label: 'MSRP', value: price, color: '#64748b' },
+                      { label: 'Sale Price', value: salePrice, color: '#1d4ed8' },
+                      { label: 'Savings', value: saved, color: '#15803d' },
+                      { label: 'With Tax', value: otd, color: '#0f172a' }
+                    ]);
 
-                            const tbody = document.querySelector('#dc-matrix tbody');
-                            if (tbody) {
-                              const tiers = [10, 20, 30, 40, 50, 70];
-                              tbody.innerHTML = tiers.map((pct) => {
-                                const sp = Math.max(0, price * (1 - pct / 100) - coupon);
-                                return `<tr><td>${pct}% Off${coupon > 0 ? ` + $${coupon}` : ''}</td><td>${fmtUSD(sp)}</td><td>${fmtUSD(Math.max(0, price - sp))}</td></tr>`;
-                              }).join('');
-                            }
-                          }
+                    const tbody = document.querySelector('#dc-matrix tbody');
+                    if (tbody) {
+                      const tiers = [10, 20, 30, 40, 50, 70];
+                      tbody.innerHTML = tiers.map((pct) => {
+                        const sp = Math.max(0, price * (1 - pct / 100) - coupon);
+                        return `<tr><td>${pct}% Off${coupon > 0 ? ` + $${coupon}` : ''}</td><td>${fmtUSD(sp)}</td><td>${fmtUSD(Math.max(0, price - sp))}</td></tr>`;
+                      }).join('');
+                    }
+                  }
 
-                          window.addEventListener('DOMContentLoaded', () => {
-                            bindHover();
-                            ['dc-price', 'dc-d1', 'dc-d2', 'dc-coupon', 'dc-tax'].forEach((id) => {
-                              document.getElementById(id)?.addEventListener('input', recalculate);
-                            });
+                  window.addEventListener('DOMContentLoaded', () => {
+                    bindHover();
+                    ['dc-price', 'dc-d1', 'dc-d2', 'dc-coupon', 'dc-tax'].forEach((id) => {
+                      document.getElementById(id)?.addEventListener('input', recalculate);
+                    });
 
-                            document.querySelectorAll('.dc-preset-btn').forEach((btn) => {
-                              btn.addEventListener('click', () => {
-                                document.querySelectorAll('.dc-preset-btn').forEach((b) => b.classList.remove('is-active'));
-                                btn.classList.add('is-active');
-                                document.getElementById('dc-price').value = btn.dataset.price;
-                                document.getElementById('dc-d1').value = btn.dataset.d1;
-                                document.getElementById('dc-d2').value = btn.dataset.d2;
-                                document.getElementById('dc-coupon').value = btn.dataset.coupon;
-                                document.getElementById('dc-tax').value = btn.dataset.tax;
-                                recalculate();
-                              });
-                            });
+                    document.querySelectorAll('.dc-preset-btn').forEach((btn) => {
+                      btn.addEventListener('click', () => {
+                        document.querySelectorAll('.dc-preset-btn').forEach((b) => b.classList.remove('is-active'));
+                        btn.classList.add('is-active');
+                        document.getElementById('dc-price').value = btn.dataset.price;
+                        document.getElementById('dc-d1').value = btn.dataset.d1;
+                        document.getElementById('dc-d2').value = btn.dataset.d2;
+                        document.getElementById('dc-coupon').value = btn.dataset.coupon;
+                        document.getElementById('dc-tax').value = btn.dataset.tax;
+                        recalculate();
+                      });
+                    });
 
-                            document.getElementById('dc-reset')?.addEventListener('click', () => {
-                              document.getElementById('dc-price').value = DEFAULTS.price;
-                              document.getElementById('dc-d1').value = DEFAULTS.d1;
-                              document.getElementById('dc-d2').value = DEFAULTS.d2;
-                              document.getElementById('dc-coupon').value = DEFAULTS.coupon;
-                              document.getElementById('dc-tax').value = DEFAULTS.tax;
-                              recalculate();
-                            });
+                    document.getElementById('dc-reset')?.addEventListener('click', () => {
+                      document.getElementById('dc-price').value = DEFAULTS.price;
+                      document.getElementById('dc-d1').value = DEFAULTS.d1;
+                      document.getElementById('dc-d2').value = DEFAULTS.d2;
+                      document.getElementById('dc-coupon').value = DEFAULTS.coupon;
+                      document.getElementById('dc-tax').value = DEFAULTS.tax;
+                      recalculate();
+                    });
 
-                            document.getElementById('dc-save')?.addEventListener('click', () => {
-                              const entry = `Discount: ${document.getElementById('dc-sale').textContent} (Saved ${document.getElementById('dc-saved').textContent})`;
-                              try {
-                                const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
-                                list.unshift(entry);
-                                localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
-                              } catch (e) {}
-                              const btn = document.getElementById('dc-save');
-                              const prev = btn.textContent;
-                              btn.textContent = 'Saved!';
-                              setTimeout(() => { btn.textContent = prev; }, 1200);
-                            });
+                    document.getElementById('dc-save')?.addEventListener('click', () => {
+                      const entry = `Discount: ${document.getElementById('dc-sale').textContent} (Saved ${document.getElementById('dc-saved').textContent})`;
+                      try {
+                        const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
+                        list.unshift(entry);
+                        localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
+                      } catch (e) {}
+                      const btn = document.getElementById('dc-save');
+                      const prev = btn.textContent;
+                      btn.textContent = 'Saved!';
+                      setTimeout(() => { btn.textContent = prev; }, 1200);
+                    });
 
-                            document.getElementById('dc-copy')?.addEventListener('click', () => {
-                              const text = [
-                                `Sale: ${document.getElementById('dc-sale').textContent}`,
-                                `Saved: ${document.getElementById('dc-saved').textContent}`,
-                                `OTD: ${document.getElementById('dc-otd').textContent}`
-                              ].join(' | ');
-                              if (!navigator.clipboard) return;
-                              navigator.clipboard.writeText(text).then(() => {
-                                const btn = document.getElementById('dc-copy');
-                                const prev = btn.textContent;
-                                btn.textContent = 'Copied!';
-                                setTimeout(() => { btn.textContent = prev; }, 1200);
-                              }).catch(() => {});
-                            });
+                    document.getElementById('dc-copy')?.addEventListener('click', () => {
+                      const text = [
+                        `Sale: ${document.getElementById('dc-sale').textContent}`,
+                        `Saved: ${document.getElementById('dc-saved').textContent}`,
+                        `OTD: ${document.getElementById('dc-otd').textContent}`
+                      ].join(' | ');
+                      if (!navigator.clipboard) return;
+                      navigator.clipboard.writeText(text).then(() => {
+                        const btn = document.getElementById('dc-copy');
+                        const prev = btn.textContent;
+                        btn.textContent = 'Copied!';
+                        setTimeout(() => { btn.textContent = prev; }, 1200);
+                      }).catch(() => {});
+                    });
 
-                            window.addEventListener('resize', recalculate);
-                            recalculate();
-                          });
-                        })();
+                    window.addEventListener('resize', recalculate);
+                    recalculate();
+                  });
+                })();
     </script>
 
     <footer class="ilc-footer" aria-label="Site footer">

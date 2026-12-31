@@ -3,9 +3,10 @@
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <meta content="light" name="color-scheme" />
     <title>Ratio Calculator &amp; Proportion Solver (Ratio Calc A:B = C:D) | iLovesCalc</title>
     <meta content="Free online ratio calc and proportion solver to solve A:B = C:D, simplify ratios with GCD, scale 16:9 video, photo prints, and recipes, with examples and FAQs." name="description" />
-    <meta content="ratio calc, ratio calculator, ratio solve, ratio solver, proportion calculator, ratio and proportion calculator, A:B = C:D solver, simplify ratio calculator, aspect ratio calculator, 16:9 ratio calculator, GCD ratio simplifier" name="keywords" />
+    <meta content="ratio calc, ratio calculator, ratio solve, ratio solver, proportion calculator, ratio and proportion calculator, A:B = C:D solver, simplify ratio calculator, aspect ratio calculator, 16:9 ratio calculator, GCD ratio simplifier, ratio calculator cross multiplication A B C D USA, aspect ratio calculator 16 9 1920x1080 4k video, simplify ratio with GCF GCD lowest terms, 50 30 20 budget ratio scaling calculator" name="keywords" />
     <meta content="index,follow,max-image-preview:large,max-snippet:-1" name="robots" />
     <meta content="#2457d6" name="theme-color" />
     <link href="https://ilovescalc.com/calculators/ratio-proportion-calculator" rel="canonical" />
@@ -33,7 +34,14 @@
             {
               "@type": "WebApplication",
               "name": "Ratio Calculator & Proportion Solver (A:B = C:D)",
-              "alternateName": ["Ratio Calc", "Ratio Solve", "Ratio Solver", "Proportion Calculator"],
+              "alternateName": [
+                "Ratio Calc",
+                "Ratio Solve",
+                "Ratio Solver",
+                "Proportion Calculator",
+                "Aspect Ratio & GCF Simplifier USA",
+                "Cross Multiplication Proportion Solver"
+              ],
               "applicationCategory": "MathApplication",
               "operatingSystem": "Any",
               "inLanguage": "en-US",
@@ -106,6 +114,72 @@
     </script>
 
     <style>
+        /* High-Contrast Tokens & Mobile Light-Mode Hardening */
+        :root {
+            --hc-ink: #0f172a;
+            --hc-body: #1e293b;
+            --hc-muted: #334155;
+            --hc-blue: #1d4ed8;
+            --hc-blue-dark: #1e3a8a;
+            --hc-soft-bg: #dbeafe;
+            --hc-soft-border: #93c5fd;
+            --hc-line: #cbd5e1;
+            --hc-surface: #ffffff;
+            --hc-paper: #f1f5f9;
+        }
+
+        html, body {
+            color-scheme: light !important;
+        }
+
+        body {
+            color: var(--hc-ink);
+        }
+
+        .site-header,
+        .category-nav {
+            color-scheme: light !important;
+            background: var(--hc-surface) !important;
+            border-color: var(--hc-line) !important;
+            backdrop-filter: none !important;
+        }
+
+            .site-header .header-actions a,
+            .site-header .header-actions button,
+            .site-header #history-toggle,
+            .site-header #theme-toggle,
+            .category-nav .category-pill {
+                color: var(--hc-blue-dark);
+            }
+
+            input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=button]):not([type=submit]):not([type=reset]),
+            select,
+            textarea,
+            .site-header #site-search,
+            .rp-field input {
+                color-scheme: light !important;
+                background-color: var(--hc-surface) !important;
+                color: var(--hc-ink) !important;
+                -webkit-text-fill-color: var(--hc-ink) !important;
+                caret-color: var(--hc-ink) !important;
+                opacity: 1 !important;
+            }
+
+                .rp-field input[readonly] {
+                    border-color: #86efac !important;
+                    background-color: #f0fdf4 !important;
+                    color: #15803d !important;
+                    -webkit-text-fill-color: #15803d !important;
+                }
+
+                input::placeholder,
+                textarea::placeholder,
+                .site-header #site-search::placeholder {
+                    color: var(--hc-muted) !important;
+                    -webkit-text-fill-color: var(--hc-muted) !important;
+                    opacity: 1 !important;
+                }
+
         .sc-layout {
             display: grid;
             grid-template-columns: minmax(0, 1fr) 336px;
@@ -118,11 +192,12 @@
             min-width: 0;
             font-size: 16px;
             line-height: 1.65;
+            color: var(--hc-body);
         }
 
         .rp-shell {
-            background: var(--surface);
-            border: 1px solid var(--line);
+            background: var(--hc-surface);
+            border: 1px solid var(--hc-line);
             border-radius: 20px;
             padding: 20px;
             box-shadow: var(--shadow);
@@ -144,9 +219,9 @@
         }
 
         .rp-preset-btn {
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--ink);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-ink);
             border-radius: 999px;
             padding: 6px 12px;
             font-size: 12px;
@@ -156,9 +231,9 @@
 
             .rp-preset-btn:hover,
             .rp-preset-btn.is-active {
-                background: var(--soft);
-                border-color: var(--blue);
-                color: var(--blue);
+                background: var(--hc-soft-bg);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
             }
 
         .rp-actions {
@@ -168,9 +243,9 @@
         }
 
         .rp-sec-btn {
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--ink);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-ink);
             border-radius: 10px;
             padding: 8px 12px;
             font-size: 12px;
@@ -179,9 +254,20 @@
         }
 
             .rp-sec-btn:hover {
-                border-color: var(--blue);
-                color: var(--blue);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
             }
+
+        .rp-error {
+            margin-bottom: 12px;
+            padding: 10px 14px;
+            border-radius: 12px;
+            background: #fef2f2;
+            border: 1px solid #fecaca;
+            color: #991b1b;
+            font-size: 13px;
+            font-weight: 700;
+        }
 
         .rp-grid {
             display: grid;
@@ -201,7 +287,7 @@
             font-weight: 800;
             text-transform: uppercase;
             letter-spacing: 0.05em;
-            color: var(--blue);
+            color: var(--hc-blue-dark);
         }
 
         .rp-quad {
@@ -215,38 +301,32 @@
             font-size: 11px;
             font-weight: 800;
             text-transform: uppercase;
-            color: var(--muted);
+            color: var(--hc-muted);
             margin-bottom: 5px;
         }
 
         .rp-field input {
             width: 100%;
             height: 44px;
-            border: 1px solid var(--line);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
-            background: var(--paper);
-            color: var(--ink);
+            background: var(--hc-surface);
+            color: var(--hc-ink);
             padding: 0 10px;
             font-size: 14px;
             font-weight: 700;
             font-variant-numeric: tabular-nums;
         }
 
-            .rp-field input[readonly] {
-                border-color: #86efac;
-                background: #f0fdf4;
-                color: #15803d;
-            }
-
             .rp-field input:focus {
-                border-color: var(--blue);
-                background: var(--surface);
+                border-color: var(--hc-blue);
+                box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.16);
                 outline: none;
             }
 
         .rp-summary-box {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 16px;
             padding: 18px;
             display: flex;
@@ -260,24 +340,24 @@
         .rp-main {
             font-size: clamp(20px, 2.8vw, 26px);
             font-weight: 800;
-            color: var(--blue);
+            color: var(--hc-blue-dark);
             font-variant-numeric: tabular-nums;
         }
 
         .rp-simp {
             font-size: 13px;
             font-weight: 700;
-            color: var(--green);
+            color: #15803d;
         }
 
         .rp-pct {
             font-size: 12px;
-            color: var(--muted);
+            color: var(--hc-muted);
         }
 
         .rp-formula-box {
             background: #0f172a;
-            color: #bfdbfe;
+            color: #e0f2fe;
             border-radius: 14px;
             padding: 14px 16px;
             font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -294,8 +374,8 @@
         }
 
         .rp-card {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
             padding: 14px 16px;
         }
@@ -303,14 +383,14 @@
             .rp-card strong {
                 display: block;
                 margin-bottom: 4px;
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-size: 15px;
             }
 
             .rp-card p {
                 margin: 0;
                 font-size: 14px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 line-height: 1.55;
             }
 
@@ -328,18 +408,18 @@
             .rp-table th,
             .rp-table td {
                 padding: 9px 12px;
-                border-bottom: 1px solid var(--line);
+                border-bottom: 1px solid var(--hc-line);
                 text-align: left;
             }
 
             .rp-table th {
-                background: var(--paper);
-                color: var(--ink);
+                background: var(--hc-paper);
+                color: var(--hc-ink);
                 font-weight: 700;
             }
 
         .rp-faq-item {
-            border-top: 1px solid var(--line);
+            border-top: 1px solid var(--hc-line);
             padding: 14px 0;
         }
 
@@ -351,14 +431,14 @@
             .rp-faq-item h3 {
                 margin: 0 0 6px;
                 font-size: 16px;
-                color: var(--ink);
+                color: var(--hc-ink);
             }
 
             .rp-faq-item p {
                 margin: 0;
                 font-size: 15px;
                 line-height: 1.6;
-                color: var(--muted);
+                color: var(--hc-muted);
             }
 
         @media (max-width: 960px) {
@@ -421,7 +501,7 @@
             <strong>Recent calculations</strong>
             <button id="history-clear" type="button">Clear history</button>
         </div>
-        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div>
+        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--hc-muted)">No saved calculations yet.</div>
     </aside>
 
     <main id="main-content" class="container">
@@ -431,7 +511,7 @@
                 <a href="../categories/math">Math</a> <span aria-hidden="true">/</span>
                 <span aria-current="page">Ratio &amp; Proportion Calculator</span>
             </nav>
-            <h1>Ratio Calc &amp; Proportion Solver (A:B = C:D)</h1>
+            <h1>Ratio Calc, Aspect Ratio &amp; Proportion Solver (A:B = C:D)</h1>
             <p>Instant ratio calc and proportion solver to solve A:B = C:D, simplify ratios with GCF/GCD, and scale screen resolutions, photo prints, recipes, or budgets.</p>
         </section>
 
@@ -575,112 +655,114 @@
     <script src="../assets/js/app.js"></script>
     <script defer="" src="../assets/js/special-tools.js"></script>
     <script>
-                                window.PAGE_TYPE = 'calculator';
-                                window.ACTIVE_CATEGORY = 'Math';
+                window.PAGE_TYPE = 'calculator';
+                window.ACTIVE_CATEGORY = 'Math';
 
-                                (function () {
-                                  const HISTORY_KEY_V1 = 'ilovescalc_history_v1';
-                                  const HISTORY_KEY_V2 = 'ilovescalc_history_v2';
+                (function () {
+                  const HISTORY_KEY_V1 = 'ilovescalc_history_v1';
+                  const HISTORY_KEY_V2 = 'ilovescalc_history_v2';
 
-                                  function saveHistory(summaryText) {
-                                    try {
-                                      const v1 = JSON.parse(localStorage.getItem(HISTORY_KEY_V1) || '[]');
-                                      if (v1[0] !== summaryText) {
-                                        v1.unshift(summaryText);
-                                        localStorage.setItem(HISTORY_KEY_V1, JSON.stringify(v1.slice(0, 10)));
-                                      }
-                                      const v2 = JSON.parse(localStorage.getItem(HISTORY_KEY_V2) || '[]');
-                                      v2.unshift({
-                                        tool: 'Ratio & Proportion Calculator',
-                                        summary: summaryText,
-                                        time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
-                                      });
-                                      localStorage.setItem(HISTORY_KEY_V2, JSON.stringify(v2.slice(0, 10)));
-                                    } catch (e) {}
-                                  }
+                  function saveHistory(summaryText) {
+                    try {
+                      const v1 = JSON.parse(localStorage.getItem(HISTORY_KEY_V1) || '[]');
+                      if (v1[0] !== summaryText) {
+                        v1.unshift(summaryText);
+                        localStorage.setItem(HISTORY_KEY_V1, JSON.stringify(v1.slice(0, 10)));
+                      }
+                      const v2 = JSON.parse(localStorage.getItem(HISTORY_KEY_V2) || '[]');
+                      v2.unshift({
+                        tool: 'Ratio & Proportion Calculator',
+                        summary: summaryText,
+                        time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
+                      });
+                      localStorage.setItem(HISTORY_KEY_V2, JSON.stringify(v2.slice(0, 10)));
+                    } catch (e) {}
+                  }
 
-                                  function renderRatioShell() {
-                                    const slot = document.getElementById('calculator-interactive-slot');
-                                    if (!slot) return;
-                                    slot.innerHTML = `
-                                      <div class="rp-grid">
-                                        <div class="rp-inputs-wrap">
-                                          <div class="rp-caption">Proportion Solver: A : B = C : D</div>
-                                          <div class="rp-quad">
-                                            <div class="rp-field"><label for="rat-a">A</label><input type="number" id="rat-a" value="16" step="any" /></div>
-                                            <div class="rp-field"><label for="rat-b">B</label><input type="number" id="rat-b" value="9" step="any" /></div>
-                                            <div class="rp-field"><label for="rat-c">C (Target)</label><input type="number" id="rat-c" value="1920" step="any" /></div>
-                                            <div class="rp-field"><label for="rat-d">D (Solved)</label><input type="text" id="rat-d" readonly value="1080" /></div>
-                                          </div>
-                                        </div>
-                                        <div class="rp-summary-box" aria-live="polite">
-                                          <div id="rat-main" data-primary-result class="rp-main">16 : 9 = 1920 : 1080</div>
-                                          <div id="rat-simp" class="rp-simp">Simplified A:B = 16 : 9</div>
-                                          <div id="rat-pct" class="rp-pct">A is 64.0% &amp; B is 36.0% of total</div>
-                                        </div>
-                                      </div>
-                                    `;
+                  function renderRatioShell() {
+                    const slot = document.getElementById('calculator-interactive-slot');
+                    if (!slot) return;
+                    slot.innerHTML = `
+                      <div class="rp-grid">
+                        <div class="rp-inputs-wrap">
+                          <div class="rp-caption">Proportion Solver: A : B = C : D</div>
+                          <div class="rp-quad">
+                            <div class="rp-field"><label for="rat-a">A</label><input type="number" id="rat-a" value="16" step="any" /></div>
+                            <div class="rp-field"><label for="rat-b">B</label><input type="number" id="rat-b" value="9" step="any" /></div>
+                            <div class="rp-field"><label for="rat-c">C (Target)</label><input type="number" id="rat-c" value="1920" step="any" /></div>
+                            <div class="rp-field"><label for="rat-d">D (Solved)</label><input type="text" id="rat-d" readonly value="1080" /></div>
+                          </div>
+                        </div>
+                        <div class="rp-summary-box" aria-live="polite">
+                          <div id="rat-main" data-primary-result class="rp-main">16 : 9 = 1920 : 1080</div>
+                          <div id="rat-simp" class="rp-simp">Simplified A:B = 16 : 9</div>
+                          <div id="rat-pct" class="rp-pct">A is 64.0% &amp; B is 36.0% of total</div>
+                        </div>
+                      </div>
+                    `;
 
-                                    const aEl = document.getElementById('rat-a');
-                                    const bEl = document.getElementById('rat-b');
-                                    const cEl = document.getElementById('rat-c');
-                                    const errEl = document.getElementById('engine-error');
+                    const aEl = document.getElementById('rat-a');
+                    const bEl = document.getElementById('rat-b');
+                    const cEl = document.getElementById('rat-c');
+                    const errEl = document.getElementById('engine-error');
 
-                                    function syncErrorVisibility() {
-                                      if (!errEl) return;
-                                      errEl.style.display = errEl.textContent.trim() ? 'block' : 'none';
-                                    }
+                    function syncErrorVisibility() {
+                      if (!errEl) return;
+                      const hasErr = Boolean(errEl.textContent.trim());
+                      errEl.hidden = !hasErr;
+                      errEl.style.display = hasErr ? 'block' : 'none';
+                    }
 
-                                    function computeAndRecord(record) {
-                                      if (typeof runRatio === 'function') runRatio();
-                                      syncErrorVisibility();
-                                      if (record && errEl && !errEl.textContent.trim()) {
-                                        const main = document.getElementById('rat-main')?.textContent || '';
-                                        const simp = document.getElementById('rat-simp')?.textContent || '';
-                                        if (main) saveHistory(`${main} (${simp})`);
-                                      }
-                                    }
+                    function computeAndRecord(record) {
+                      if (typeof runRatio === 'function') runRatio();
+                      syncErrorVisibility();
+                      if (record && errEl && !errEl.textContent.trim()) {
+                        const main = document.getElementById('rat-main')?.textContent || '';
+                        const simp = document.getElementById('rat-simp')?.textContent || '';
+                        if (main) saveHistory(`${main} (${simp})`);
+                      }
+                    }
 
-                                    [aEl, bEl, cEl].forEach((el) => el.addEventListener('input', () => computeAndRecord(true)));
-                                    computeAndRecord(false);
+                    [aEl, bEl, cEl].forEach((el) => el.addEventListener('input', () => computeAndRecord(true)));
+                    computeAndRecord(false);
 
-                                    document.querySelectorAll('.rp-preset-btn').forEach((btn) => {
-                                      btn.addEventListener('click', () => {
-                                        document.querySelectorAll('.rp-preset-btn').forEach((b) => b.classList.remove('is-active'));
-                                        btn.classList.add('is-active');
-                                        aEl.value = btn.dataset.a;
-                                        bEl.value = btn.dataset.b;
-                                        cEl.value = btn.dataset.c;
-                                        computeAndRecord(true);
-                                      });
-                                    });
+                    document.querySelectorAll('.rp-preset-btn').forEach((btn) => {
+                      btn.addEventListener('click', () => {
+                        document.querySelectorAll('.rp-preset-btn').forEach((b) => b.classList.remove('is-active'));
+                        btn.classList.add('is-active');
+                        aEl.value = btn.dataset.a;
+                        bEl.value = btn.dataset.b;
+                        cEl.value = btn.dataset.c;
+                        computeAndRecord(true);
+                      });
+                    });
 
-                                    document.getElementById('rp-swap')?.addEventListener('click', () => {
-                                      const tmp = aEl.value;
-                                      aEl.value = bEl.value;
-                                      bEl.value = tmp;
-                                      computeAndRecord(true);
-                                    });
+                    document.getElementById('rp-swap')?.addEventListener('click', () => {
+                      const tmp = aEl.value;
+                      aEl.value = bEl.value;
+                      bEl.value = tmp;
+                      computeAndRecord(true);
+                    });
 
-                                    document.getElementById('rp-copy')?.addEventListener('click', () => {
-                                      const mainText = document.getElementById('rat-main')?.textContent || '';
-                                      if (!mainText || !navigator.clipboard) return;
-                                      navigator.clipboard.writeText(mainText).then(() => {
-                                        const copyBtn = document.getElementById('rp-copy');
-                                        if (!copyBtn) return;
-                                        const prev = copyBtn.textContent;
-                                        copyBtn.textContent = 'Copied!';
-                                        setTimeout(() => { copyBtn.textContent = prev; }, 1200);
-                                      }).catch(() => {});
-                                    });
-                                  }
+                    document.getElementById('rp-copy')?.addEventListener('click', () => {
+                      const mainText = document.getElementById('rat-main')?.textContent || '';
+                      if (!mainText || !navigator.clipboard) return;
+                      navigator.clipboard.writeText(mainText).then(() => {
+                        const copyBtn = document.getElementById('rp-copy');
+                        if (!copyBtn) return;
+                        const prev = copyBtn.textContent;
+                        copyBtn.textContent = 'Copied!';
+                        setTimeout(() => { copyBtn.textContent = prev; }, 1200);
+                      }).catch(() => {});
+                    });
+                  }
 
-                                  if (document.readyState === 'loading') {
-                                    document.addEventListener('DOMContentLoaded', renderRatioShell);
-                                  } else {
-                                    renderRatioShell();
-                                  }
-                                })();
+                  if (document.readyState === 'loading') {
+                    document.addEventListener('DOMContentLoaded', renderRatioShell);
+                  } else {
+                    renderRatioShell();
+                  }
+                })();
     </script>
 
     <footer class="ilc-footer" aria-label="Site footer">

@@ -3,11 +3,15 @@
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <meta content="light" name="color-scheme" />
     <title>US Restaurant Tip &amp; Bill Splitter Calculator – Free Online Calc | iLovesCalc</title>
     <meta content="Calculate standard U.S. restaurant tips (15%, 18%, 20%, 25%), pre-tax vs. post-tax gratuity, and split checks per person with worked examples and FAQs." name="description" />
-    <meta content="index,follow,max-image-preview:large" name="robots" />
+    <meta content="tip calculator, bill splitter, restaurant tip calculator 15 18 20 25 percent bill splitter USA, pre tax vs post tax gratuity calculator, split check with sales tax" name="keywords" />
+    <meta content="index,follow,max-image-preview:large,max-snippet:-1" name="robots" />
     <meta content="#2457d6" name="theme-color" />
     <link href="https://ilovescalc.com/calculators/tip-bill-splitter-calculator" rel="canonical" />
+    <link href="https://ilovescalc.com/calculators/tip-bill-splitter-calculator" hreflang="en-US" rel="alternate" />
+    <link href="https://ilovescalc.com/calculators/tip-bill-splitter-calculator" hreflang="x-default" rel="alternate" />
     <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
     <link href="../assets/css/style.css" rel="stylesheet" />
     <link href="../assets/css/common.css" rel="stylesheet" />
@@ -18,6 +22,7 @@
     <meta content="US Restaurant Tip &amp; Bill Splitter Calculator" property="og:title" />
     <meta content="Calculate U.S. restaurant gratuity, sales tax handling, and per-person bill splits." property="og:description" />
     <meta content="https://ilovescalc.com/calculators/tip-bill-splitter-calculator" property="og:url" />
+    <meta content="en_US" property="og:locale" />
     <meta content="summary_large_image" name="twitter:card" />
 
     <script type="application/ld+json">
@@ -27,6 +32,12 @@
             {
               "@type": "WebApplication",
               "name": "US Restaurant Tip & Bill Splitter Calculator",
+              "alternateName": [
+                "Tip Calculator",
+                "Bill Splitter",
+                "U.S. Gratuity & Sales Tax Split Calculator",
+                "Pre-Tax vs Post-Tax Tip Calc"
+              ],
               "applicationCategory": "UtilitiesApplication",
               "operatingSystem": "Any",
               "inLanguage": "en-US",
@@ -84,6 +95,74 @@
     </script>
 
     <style>
+        /* High-Contrast Tokens & Mobile Light-Mode Hardening */
+        :root {
+            --hc-ink: #0f172a;
+            --hc-body: #1e293b;
+            --hc-muted: #334155;
+            --hc-blue: #1d4ed8;
+            --hc-blue-dark: #1e3a8a;
+            --hc-soft-bg: #dbeafe;
+            --hc-line: #cbd5e1;
+            --hc-surface: #ffffff;
+            --hc-paper: #f1f5f9;
+        }
+
+        html, body {
+            color-scheme: light !important;
+        }
+
+        body {
+            color: var(--hc-ink);
+        }
+
+        .site-header,
+        .category-nav {
+            color-scheme: light !important;
+            background: var(--hc-surface) !important;
+            border-color: var(--hc-line) !important;
+            backdrop-filter: none !important;
+        }
+
+            .site-header .header-actions a,
+            .site-header .header-actions button,
+            .site-header #history-toggle,
+            .site-header #theme-toggle,
+            .category-nav .category-pill {
+                color: var(--hc-blue-dark);
+            }
+
+            input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=button]):not([type=submit]):not([type=reset]),
+            select,
+            textarea,
+            .site-header #site-search,
+            .tp-input-wrap input,
+            .tp-input-wrap select {
+                color-scheme: light !important;
+                background-color: var(--hc-surface) !important;
+                color: var(--hc-ink) !important;
+                -webkit-text-fill-color: var(--hc-ink) !important;
+                caret-color: var(--hc-ink) !important;
+                opacity: 1 !important;
+            }
+
+                input::placeholder,
+                textarea::placeholder,
+                .site-header #site-search::placeholder {
+                    color: var(--hc-muted) !important;
+                    -webkit-text-fill-color: var(--hc-muted) !important;
+                    opacity: 1 !important;
+                }
+
+        .tp-prefix,
+        .tp-suffix {
+            font-size: 13px;
+            font-weight: 800;
+            color: var(--hc-muted);
+            user-select: none;
+            white-space: nowrap;
+        }
+
         .sc-layout {
             display: grid;
             grid-template-columns: minmax(0, 1fr) 336px;
@@ -96,15 +175,16 @@
             min-width: 0;
             font-size: 16px;
             line-height: 1.65;
+            color: var(--hc-body);
         }
 
         .tp-shell {
             position: relative;
-            background: var(--surface);
-            border: 1px solid var(--line);
+            background: var(--hc-surface);
+            border: 1px solid var(--hc-line);
             border-radius: 22px;
             padding: 24px;
-            box-shadow: var(--shadow), 0 18px 40px -28px rgba(36, 87, 214, 0.35);
+            box-shadow: var(--shadow), 0 18px 40px -28px rgba(29, 78, 216, 0.35);
             margin-bottom: 20px;
             overflow: hidden;
         }
@@ -114,7 +194,7 @@
                 position: absolute;
                 inset: 0 0 auto 0;
                 height: 3px;
-                background: linear-gradient(90deg, var(--blue), #0ea5e9, #10b981);
+                background: linear-gradient(90deg, var(--hc-blue), #0284c7, #15803d);
             }
 
         .tp-head {
@@ -124,7 +204,7 @@
             align-items: flex-start;
             gap: 12px;
             padding-bottom: 14px;
-            border-bottom: 1px solid var(--line);
+            border-bottom: 1px solid var(--hc-line);
         }
 
         .tp-badge {
@@ -133,8 +213,8 @@
             font-weight: 800;
             text-transform: uppercase;
             letter-spacing: 0.06em;
-            color: var(--blue);
-            background: var(--soft);
+            color: var(--hc-blue-dark);
+            background: var(--hc-soft-bg);
             padding: 4px 10px;
             border-radius: 999px;
             margin-bottom: 6px;
@@ -144,13 +224,13 @@
             margin: 0;
             font-size: clamp(20px, 2.4vw, 24px);
             font-weight: 800;
-            color: var(--ink);
+            color: var(--hc-ink);
         }
 
         .tp-sub {
             margin: 4px 0 0;
             font-size: 13px;
-            color: var(--muted);
+            color: var(--hc-muted);
         }
 
         .tp-toolbar {
@@ -167,21 +247,21 @@
             font-size: 12px;
             font-weight: 700;
             cursor: pointer;
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--ink);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-ink);
             transition: all 0.15s ease;
         }
 
             .tp-btn:hover {
-                border-color: var(--blue);
-                color: var(--blue);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
                 transform: translateY(-1px);
             }
 
             .tp-btn.primary {
-                background: linear-gradient(135deg, var(--blue), #1d4ed8);
-                border-color: var(--blue);
+                background: linear-gradient(135deg, var(--hc-blue), var(--hc-blue-dark));
+                border-color: var(--hc-blue);
                 color: #fff;
             }
 
@@ -193,9 +273,9 @@
         }
 
         .tp-chip {
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--muted);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-muted);
             font-size: 12px;
             font-weight: 700;
             padding: 5px 12px;
@@ -204,9 +284,9 @@
         }
 
             .tp-chip:hover, .tp-chip.is-active {
-                border-color: var(--blue);
-                color: var(--blue);
-                background: var(--soft);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
+                background: var(--hc-soft-bg);
             }
 
         .tp-body {
@@ -220,8 +300,8 @@
             display: grid;
             grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 12px;
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 16px;
             padding: 16px;
         }
@@ -234,7 +314,7 @@
             display: block;
             font-size: 11.5px;
             font-weight: 800;
-            color: var(--muted);
+            color: var(--hc-muted);
             margin-bottom: 5px;
         }
 
@@ -242,34 +322,28 @@
             display: flex;
             align-items: center;
             height: 42px;
-            border: 1px solid var(--line);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
-            background: var(--surface);
+            background: var(--hc-surface);
             padding: 0 11px;
             gap: 6px;
         }
 
             .tp-input-wrap:focus-within {
-                border-color: var(--blue);
-                box-shadow: 0 0 0 3px rgba(36, 87, 214, 0.12);
+                border-color: var(--hc-blue);
+                box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.16);
             }
 
-        .tp-prefix {
-            font-size: 13px;
-            font-weight: 800;
-            color: var(--muted);
-        }
-
-        .tp-input-wrap input, .tp-input-wrap select {
-            width: 100%;
-            border: 0;
-            background: transparent;
-            color: var(--ink);
-            font-size: 14.5px;
-            font-weight: 700;
-            font-variant-numeric: tabular-nums;
-            outline: none;
-        }
+            .tp-input-wrap input, .tp-input-wrap select {
+                width: 100%;
+                border: 0;
+                background: var(--hc-surface) !important;
+                color: var(--hc-ink);
+                font-size: 14.5px;
+                font-weight: 700;
+                font-variant-numeric: tabular-nums;
+                outline: none;
+            }
 
         .tp-toggles {
             grid-column: 1 / -1;
@@ -284,9 +358,9 @@
             gap: 6px;
             font-size: 12px;
             font-weight: 700;
-            color: var(--ink);
-            background: var(--surface);
-            border: 1px solid var(--line);
+            color: var(--hc-ink);
+            background: var(--hc-surface);
+            border: 1px solid var(--hc-line);
             border-radius: 999px;
             padding: 5px 11px;
             cursor: pointer;
@@ -299,8 +373,8 @@
         }
 
         .tp-hero {
-            background: linear-gradient(135deg, rgba(36, 87, 214, 0.1), rgba(14, 165, 233, 0.08));
-            border: 1px solid rgba(36, 87, 214, 0.25);
+            background: linear-gradient(135deg, rgba(29, 78, 216, 0.1), rgba(2, 132, 199, 0.08));
+            border: 1px solid rgba(29, 78, 216, 0.25);
             border-radius: 16px;
             padding: 16px 18px;
         }
@@ -309,7 +383,7 @@
                 display: block;
                 font-size: 12px;
                 font-weight: 700;
-                color: var(--muted);
+                color: var(--hc-muted);
             }
 
             .tp-hero strong {
@@ -317,7 +391,7 @@
                 margin-top: 4px;
                 font-size: clamp(24px, 3vw, 32px);
                 font-weight: 800;
-                color: var(--blue);
+                color: var(--hc-blue-dark);
                 font-variant-numeric: tabular-nums;
             }
 
@@ -328,8 +402,8 @@
         }
 
         .tp-kpi {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 14px;
             padding: 11px 12px;
         }
@@ -338,7 +412,7 @@
                 display: block;
                 font-size: 11px;
                 font-weight: 700;
-                color: var(--muted);
+                color: var(--hc-muted);
             }
 
             .tp-kpi strong {
@@ -346,35 +420,37 @@
                 margin-top: 3px;
                 font-size: 14px;
                 font-weight: 800;
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-variant-numeric: tabular-nums;
             }
 
         .tp-matrix-wrap {
             overflow-x: auto;
-            border: 1px solid var(--line);
+            border: 1px solid var(--hc-line);
             border-radius: 14px;
             margin-top: 14px;
+            background: var(--hc-surface);
         }
 
         .tp-matrix {
             width: 100%;
             border-collapse: collapse;
             font-size: 13px;
+            color: var(--hc-ink);
         }
 
             .tp-matrix th, .tp-matrix td {
                 padding: 9px 12px;
-                border-bottom: 1px solid var(--line);
+                border-bottom: 1px solid var(--hc-line);
                 text-align: left;
                 font-variant-numeric: tabular-nums;
             }
 
             .tp-matrix th {
-                background: var(--paper);
+                background: var(--hc-paper);
                 font-size: 11.5px;
                 text-transform: uppercase;
-                color: var(--muted);
+                color: var(--hc-muted);
                 font-weight: 800;
             }
 
@@ -384,7 +460,7 @@
 
         .tp-formula-box {
             background: #0f172a;
-            color: #bfdbfe;
+            color: #e0f2fe;
             border-radius: 14px;
             padding: 14px 16px;
             font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -400,8 +476,8 @@
         }
 
         .tp-card {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
             padding: 14px 16px;
         }
@@ -409,19 +485,19 @@
             .tp-card strong {
                 display: block;
                 margin-bottom: 4px;
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-size: 15px;
             }
 
             .tp-card p {
                 margin: 0;
                 font-size: 14px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 line-height: 1.55;
             }
 
         .tp-faq-item {
-            border-top: 1px solid var(--line);
+            border-top: 1px solid var(--hc-line);
             padding: 14px 0;
         }
 
@@ -433,13 +509,13 @@
             .tp-faq-item h3 {
                 margin: 0 0 6px;
                 font-size: 16px;
-                color: var(--ink);
+                color: var(--hc-ink);
             }
 
             .tp-faq-item p {
                 margin: 0;
                 font-size: 15px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 line-height: 1.6;
             }
 
@@ -504,7 +580,7 @@
             <strong>Recent calculations</strong>
             <button id="history-clear" type="button">Clear history</button>
         </div>
-        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div>
+        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--hc-muted)">No saved calculations yet.</div>
     </aside>
 
     <main id="main-content" class="container">
@@ -514,7 +590,7 @@
                 <a href="../categories/other">Other Calculators</a> <span aria-hidden="true">/</span>
                 <span aria-current="page">Tip &amp; Bill Splitter</span>
             </nav>
-            <h1>US Restaurant Tip &amp; Bill Splitter Calculator</h1>
+            <h1>US Restaurant Tip &amp; Bill Splitter Calculator (15%, 18%, 20%, 25%)</h1>
             <p>Calculate US restaurant tips (15%, 18%, 20%, 25%), handle sales tax, and split the check evenly across your group.</p>
         </section>
 
@@ -668,106 +744,106 @@
     <script src="../assets/js/calculators-data.js"></script>
     <script src="../assets/js/app.js"></script>
     <script>
-                        window.PAGE_TYPE = 'calculator';
-                        window.ACTIVE_CATEGORY = 'Other';
+                window.PAGE_TYPE = 'calculator';
+                window.ACTIVE_CATEGORY = 'Other';
 
-                        (function () {
-                          function fmtUSD(n) {
-                            if (!Number.isFinite(n)) return '$0.00';
-                            if (Math.abs(n) >= 1e12) return `$${n.toExponential(2)}`;
-                            return n.toLocaleString('en-US', { style: 'currency', currency: 'USD' });
-                          }
+                (function () {
+                  function fmtUSD(n) {
+                    if (!Number.isFinite(n)) return '$0.00';
+                    if (Math.abs(n) >= 1e12) return `$${n.toExponential(2)}`;
+                    return n.toLocaleString('en-US', { style: 'currency', currency: 'USD' });
+                  }
 
-                          function computeForRate(bill, taxPct, tipPct, people, onTax, roundUp) {
-                            const taxAmt = bill * (taxPct / 100);
-                            const basis = onTax ? bill + taxAmt : bill;
-                            const tipAmt = basis * (tipPct / 100);
-                            const grand = bill + taxAmt + tipAmt;
-                            let perPerson = grand / Math.max(1, people);
-                            if (roundUp) perPerson = Math.ceil(perPerson);
-                            return { taxAmt, tipAmt, grand, perPerson };
-                          }
+                  function computeForRate(bill, taxPct, tipPct, people, onTax, roundUp) {
+                    const taxAmt = bill * (taxPct / 100);
+                    const basis = onTax ? bill + taxAmt : bill;
+                    const tipAmt = basis * (tipPct / 100);
+                    const grand = bill + taxAmt + tipAmt;
+                    let perPerson = grand / Math.max(1, people);
+                    if (roundUp) perPerson = Math.ceil(perPerson);
+                    return { taxAmt, tipAmt, grand, perPerson };
+                  }
 
-                          function recalculate() {
-                            const bill = Math.max(0, Number(document.getElementById('tp-bill')?.value) || 0);
-                            const tipPct = Math.max(0, Number(document.getElementById('tp-tip')?.value) || 0);
-                            const taxPct = Math.max(0, Number(document.getElementById('tp-tax')?.value) || 0);
-                            const people = Math.max(1, Math.floor(Number(document.getElementById('tp-people')?.value) || 1));
-                            const onTax = Boolean(document.getElementById('tp-on-tax')?.checked);
-                            const roundUp = Boolean(document.getElementById('tp-round')?.checked);
+                  function recalculate() {
+                    const bill = Math.max(0, Number(document.getElementById('tp-bill')?.value) || 0);
+                    const tipPct = Math.max(0, Number(document.getElementById('tp-tip')?.value) || 0);
+                    const taxPct = Math.max(0, Number(document.getElementById('tp-tax')?.value) || 0);
+                    const people = Math.max(1, Math.floor(Number(document.getElementById('tp-people')?.value) || 1));
+                    const onTax = Boolean(document.getElementById('tp-on-tax')?.checked);
+                    const roundUp = Boolean(document.getElementById('tp-round')?.checked);
 
-                            const res = computeForRate(bill, taxPct, tipPct, people, onTax, roundUp);
-                            document.getElementById('tp-per-person').textContent = fmtUSD(res.perPerson);
-                            document.getElementById('tp-tip-amt').textContent = fmtUSD(res.tipAmt);
-                            document.getElementById('tp-tax-amt').textContent = fmtUSD(res.taxAmt);
-                            document.getElementById('tp-grand').textContent = fmtUSD(res.grand);
+                    const res = computeForRate(bill, taxPct, tipPct, people, onTax, roundUp);
+                    document.getElementById('tp-per-person').textContent = fmtUSD(res.perPerson);
+                    document.getElementById('tp-tip-amt').textContent = fmtUSD(res.tipAmt);
+                    document.getElementById('tp-tax-amt').textContent = fmtUSD(res.taxAmt);
+                    document.getElementById('tp-grand').textContent = fmtUSD(res.grand);
 
-                            const tbody = document.getElementById('tp-matrix-body');
-                            if (tbody) {
-                              tbody.innerHTML = [15, 18, 20, 25].map((pct) => {
-                                const r = computeForRate(bill, taxPct, pct, people, onTax, roundUp);
-                                return `<tr>
-                                  <td><strong>${pct}%</strong></td>
-                                  <td>${fmtUSD(r.tipAmt)}</td>
-                                  <td>${fmtUSD(r.grand)}</td>
-                                  <td>${fmtUSD(r.perPerson)}</td>
-                                </tr>`;
-                              }).join('');
-                            }
-                          }
+                    const tbody = document.getElementById('tp-matrix-body');
+                    if (tbody) {
+                      tbody.innerHTML = [15, 18, 20, 25].map((pct) => {
+                        const r = computeForRate(bill, taxPct, pct, people, onTax, roundUp);
+                        return `<tr>
+                          <td><strong>${pct}%</strong></td>
+                          <td>${fmtUSD(r.tipAmt)}</td>
+                          <td>${fmtUSD(r.grand)}</td>
+                          <td>${fmtUSD(r.perPerson)}</td>
+                        </tr>`;
+                      }).join('');
+                    }
+                  }
 
-                          window.addEventListener('DOMContentLoaded', () => {
-                            ['tp-bill', 'tp-tip', 'tp-tax', 'tp-people', 'tp-on-tax', 'tp-round'].forEach((id) => {
-                              document.getElementById(id)?.addEventListener('input', recalculate);
-                              document.getElementById(id)?.addEventListener('change', recalculate);
-                            });
+                  window.addEventListener('DOMContentLoaded', () => {
+                    ['tp-bill', 'tp-tip', 'tp-tax', 'tp-people', 'tp-on-tax', 'tp-round'].forEach((id) => {
+                      document.getElementById(id)?.addEventListener('input', recalculate);
+                      document.getElementById(id)?.addEventListener('change', recalculate);
+                    });
 
-                            document.querySelectorAll('[data-tip]').forEach((chip) => {
-                              chip.addEventListener('click', () => {
-                                document.querySelectorAll('[data-tip]').forEach((c) => c.classList.remove('is-active'));
-                                chip.classList.add('is-active');
-                                document.getElementById('tp-tip').value = chip.dataset.tip || '20';
-                                recalculate();
-                              });
-                            });
+                    document.querySelectorAll('[data-tip]').forEach((chip) => {
+                      chip.addEventListener('click', () => {
+                        document.querySelectorAll('[data-tip]').forEach((c) => c.classList.remove('is-active'));
+                        chip.classList.add('is-active');
+                        document.getElementById('tp-tip').value = chip.dataset.tip || '20';
+                        recalculate();
+                      });
+                    });
 
-                            document.getElementById('tp-reset')?.addEventListener('click', () => {
-                              document.getElementById('tp-bill').value = '148.00';
-                              document.getElementById('tp-tip').value = '20';
-                              document.getElementById('tp-tax').value = '8.25';
-                              document.getElementById('tp-people').value = '2';
-                              document.getElementById('tp-on-tax').checked = false;
-                              document.getElementById('tp-round').checked = false;
-                              recalculate();
-                            });
+                    document.getElementById('tp-reset')?.addEventListener('click', () => {
+                      document.getElementById('tp-bill').value = '148.00';
+                      document.getElementById('tp-tip').value = '20';
+                      document.getElementById('tp-tax').value = '8.25';
+                      document.getElementById('tp-people').value = '2';
+                      document.getElementById('tp-on-tax').checked = false;
+                      document.getElementById('tp-round').checked = false;
+                      recalculate();
+                    });
 
-                            document.getElementById('tp-save')?.addEventListener('click', () => {
-                              const entry = `Tip: ${document.getElementById('tp-tip-amt').textContent} | Split: ${document.getElementById('tp-per-person').textContent}`;
-                              try {
-                                const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
-                                list.unshift(entry);
-                                localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
-                              } catch (e) {}
-                              const btn = document.getElementById('tp-save');
-                              const prev = btn.textContent;
-                              btn.textContent = 'Saved!';
-                              setTimeout(() => { btn.textContent = prev; }, 1200);
-                            });
+                    document.getElementById('tp-save')?.addEventListener('click', () => {
+                      const entry = `Tip: ${document.getElementById('tp-tip-amt').textContent} | Split: ${document.getElementById('tp-per-person').textContent}`;
+                      try {
+                        const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
+                        list.unshift(entry);
+                        localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
+                      } catch (e) {}
+                      const btn = document.getElementById('tp-save');
+                      const prev = btn.textContent;
+                      btn.textContent = 'Saved!';
+                      setTimeout(() => { btn.textContent = prev; }, 1200);
+                    });
 
-                            document.getElementById('tp-copy')?.addEventListener('click', () => {
-                              const text = `Total: ${document.getElementById('tp-grand').textContent} | Tip: ${document.getElementById('tp-tip-amt').textContent} | Per Person: ${document.getElementById('tp-per-person').textContent}`;
-                              if (!navigator.clipboard) return;
-                              navigator.clipboard.writeText(text).then(() => {
-                                const btn = document.getElementById('tp-copy');
-                                const prev = btn.textContent;
-                                btn.textContent = 'Copied!';
-                                setTimeout(() => { btn.textContent = prev; }, 1200);
-                              }).catch(() => {});
-                            });
+                    document.getElementById('tp-copy')?.addEventListener('click', () => {
+                      const text = `Total: ${document.getElementById('tp-grand').textContent} | Tip: ${document.getElementById('tp-tip-amt').textContent} | Per Person: ${document.getElementById('tp-per-person').textContent}`;
+                      if (!navigator.clipboard) return;
+                      navigator.clipboard.writeText(text).then(() => {
+                        const btn = document.getElementById('tp-copy');
+                        const prev = btn.textContent;
+                        btn.textContent = 'Copied!';
+                        setTimeout(() => { btn.textContent = prev; }, 1200);
+                      }).catch(() => {});
+                    });
 
-                            recalculate();
-                          });
-                        })();
+                    recalculate();
+                  });
+                })();
     </script>
 
     <footer class="ilc-footer" aria-label="Site footer">

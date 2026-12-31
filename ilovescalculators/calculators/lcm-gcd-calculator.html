@@ -3,11 +3,15 @@
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <meta content="light" name="color-scheme" />
     <title>LCM &amp; GCD (GCF) Calculator – Free Online Calc | iLovesCalc</title>
     <meta content="Free US LCM and GCD/GCF calculator using Euclid’s algorithm, with simplified fractions, coprime checks, worked examples, and FAQs." name="description" />
-    <meta content="index,follow,max-image-preview:large" name="robots" />
+    <meta content="lcm calculator, gcd calculator, gcf calculator, least common multiple, greatest common factor, LCM and GCD GCF calculator Euclid algorithm USA, least common multiple greatest common factor fractions, coprime relatively prime numbers calculator, common denominator fraction solver" name="keywords" />
+    <meta content="index,follow,max-image-preview:large,max-snippet:-1" name="robots" />
     <meta content="#2457d6" name="theme-color" />
     <link href="https://ilovescalc.com/calculators/lcm-gcd-calculator" rel="canonical" />
+    <link href="https://ilovescalc.com/calculators/lcm-gcd-calculator" hreflang="en-US" rel="alternate" />
+    <link href="https://ilovescalc.com/calculators/lcm-gcd-calculator" hreflang="x-default" rel="alternate" />
     <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
     <link href="../assets/css/style.css" rel="stylesheet" />
     <link href="../assets/css/common.css" rel="stylesheet" />
@@ -18,6 +22,7 @@
     <meta content="LCM &amp; GCD (GCF) Calculator" property="og:title" />
     <meta content="Find the Least Common Multiple (LCM) and Greatest Common Factor/Divisor (GCF/GCD) using Euclid’s algorithm." property="og:description" />
     <meta content="https://ilovescalc.com/calculators/lcm-gcd-calculator" property="og:url" />
+    <meta content="en_US" property="og:locale" />
     <meta content="summary_large_image" name="twitter:card" />
 
     <script type="application/ld+json">
@@ -27,6 +32,12 @@
             {
               "@type": "WebApplication",
               "name": "LCM & GCD (GCF) Calculator",
+              "alternateName": [
+                "GCF Calculator",
+                "Euclid Algorithm LCM GCD Solver USA",
+                "Fraction Simplifier & Coprime Checker",
+                "Least Common Multiple Calc"
+              ],
               "applicationCategory": "MathApplication",
               "operatingSystem": "Any",
               "inLanguage": "en-US",
@@ -84,6 +95,66 @@
     </script>
 
     <style>
+        /* High-Contrast Tokens & Mobile Light-Mode Hardening */
+        :root {
+            --hc-ink: #0f172a;
+            --hc-body: #1e293b;
+            --hc-muted: #334155;
+            --hc-blue: #1d4ed8;
+            --hc-blue-dark: #1e3a8a;
+            --hc-green: #15803d;
+            --hc-soft-bg: #dbeafe;
+            --hc-soft-border: #93c5fd;
+            --hc-line: #cbd5e1;
+            --hc-surface: #ffffff;
+            --hc-paper: #f1f5f9;
+        }
+
+        html, body {
+            color-scheme: light !important;
+        }
+
+        body {
+            color: var(--hc-ink);
+        }
+
+        .site-header,
+        .category-nav {
+            color-scheme: light !important;
+            background: var(--hc-surface) !important;
+            border-color: var(--hc-line) !important;
+            backdrop-filter: none !important;
+        }
+
+            .site-header .header-actions a,
+            .site-header .header-actions button,
+            .site-header #history-toggle,
+            .site-header #theme-toggle,
+            .category-nav .category-pill {
+                color: var(--hc-blue-dark);
+            }
+
+            input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=button]):not([type=submit]):not([type=reset]),
+            select,
+            textarea,
+            .site-header #site-search,
+            .lg-field input {
+                color-scheme: light !important;
+                background-color: var(--hc-surface) !important;
+                color: var(--hc-ink) !important;
+                -webkit-text-fill-color: var(--hc-ink) !important;
+                caret-color: var(--hc-ink) !important;
+                opacity: 1 !important;
+            }
+
+                input::placeholder,
+                textarea::placeholder,
+                .site-header #site-search::placeholder {
+                    color: var(--hc-muted) !important;
+                    -webkit-text-fill-color: var(--hc-muted) !important;
+                    opacity: 1 !important;
+                }
+
         .sc-layout {
             display: grid;
             grid-template-columns: minmax(0, 1fr) 336px;
@@ -96,11 +167,12 @@
             min-width: 0;
             font-size: 16px;
             line-height: 1.65;
+            color: var(--hc-body);
         }
 
         .lg-shell {
-            background: var(--surface);
-            border: 1px solid var(--line);
+            background: var(--hc-surface);
+            border: 1px solid var(--hc-line);
             border-radius: 20px;
             padding: 20px;
             box-shadow: var(--shadow);
@@ -122,9 +194,9 @@
         }
 
         .lg-preset-btn {
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--ink);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-ink);
             border-radius: 999px;
             padding: 6px 12px;
             font-size: 12px;
@@ -134,9 +206,9 @@
 
             .lg-preset-btn:hover,
             .lg-preset-btn.is-active {
-                background: var(--soft);
-                border-color: var(--blue);
-                color: var(--blue);
+                background: var(--hc-soft-bg);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
             }
 
         .lg-actions {
@@ -146,9 +218,9 @@
         }
 
         .lg-sec-btn {
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--ink);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-ink);
             border-radius: 10px;
             padding: 8px 12px;
             font-size: 12px;
@@ -157,9 +229,20 @@
         }
 
             .lg-sec-btn:hover {
-                border-color: var(--blue);
-                color: var(--blue);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
             }
+
+        .lg-error {
+            margin-bottom: 12px;
+            padding: 10px 14px;
+            border-radius: 12px;
+            background: #fef2f2;
+            border: 1px solid #fecaca;
+            color: #991b1b;
+            font-size: 13px;
+            font-weight: 700;
+        }
 
         .lg-grid-2 {
             display: grid;
@@ -172,17 +255,17 @@
             font-size: 11px;
             font-weight: 800;
             text-transform: uppercase;
-            color: var(--muted);
+            color: var(--hc-muted);
             margin-bottom: 5px;
         }
 
         .lg-field input {
             width: 100%;
             height: 44px;
-            border: 1px solid var(--line);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
-            background: var(--paper);
-            color: var(--ink);
+            background: var(--hc-surface);
+            color: var(--hc-ink);
             padding: 0 12px;
             font-size: 15px;
             font-weight: 700;
@@ -190,8 +273,8 @@
         }
 
             .lg-field input:focus {
-                border-color: var(--blue);
-                background: var(--surface);
+                border-color: var(--hc-blue);
+                box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.16);
                 outline: none;
             }
 
@@ -203,8 +286,8 @@
         }
 
         .lg-kpi {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 14px;
             padding: 14px;
             text-align: center;
@@ -213,7 +296,7 @@
             .lg-kpi span {
                 display: block;
                 font-size: 11px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 font-weight: 700;
             }
 
@@ -226,11 +309,11 @@
             }
 
             .lg-kpi.blue strong {
-                color: var(--blue);
+                color: var(--hc-blue-dark);
             }
 
             .lg-kpi.green strong {
-                color: var(--green);
+                color: var(--hc-green);
             }
 
         .lg-extra-strip {
@@ -241,25 +324,25 @@
         }
 
         .lg-meta-card {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
             padding: 10px 12px;
             font-size: 12px;
-            color: var(--muted);
+            color: var(--hc-muted);
         }
 
             .lg-meta-card strong {
                 display: block;
                 font-size: 14px;
-                color: var(--ink);
+                color: var(--hc-ink);
                 margin-top: 2px;
                 font-variant-numeric: tabular-nums;
             }
 
         .lg-formula-box {
             background: #0f172a;
-            color: #bfdbfe;
+            color: #e0f2fe;
             border-radius: 14px;
             padding: 14px 16px;
             font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -269,8 +352,8 @@
         }
 
         .lg-card {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
             padding: 14px 16px;
         }
@@ -278,14 +361,14 @@
             .lg-card strong {
                 display: block;
                 margin-bottom: 4px;
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-size: 15px;
             }
 
             .lg-card p {
                 margin: 0;
                 font-size: 14px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 line-height: 1.55;
             }
 
@@ -303,18 +386,18 @@
             .lg-table th,
             .lg-table td {
                 padding: 9px 12px;
-                border-bottom: 1px solid var(--line);
+                border-bottom: 1px solid var(--hc-line);
                 text-align: left;
             }
 
             .lg-table th {
-                background: var(--paper);
-                color: var(--ink);
+                background: var(--hc-paper);
+                color: var(--hc-ink);
                 font-weight: 700;
             }
 
         .lg-faq-item {
-            border-top: 1px solid var(--line);
+            border-top: 1px solid var(--hc-line);
             padding: 14px 0;
         }
 
@@ -326,14 +409,14 @@
             .lg-faq-item h3 {
                 margin: 0 0 6px;
                 font-size: 16px;
-                color: var(--ink);
+                color: var(--hc-ink);
             }
 
             .lg-faq-item p {
                 margin: 0;
                 font-size: 15px;
                 line-height: 1.6;
-                color: var(--muted);
+                color: var(--hc-muted);
             }
 
         @media (max-width: 960px) {
@@ -393,7 +476,7 @@
             <strong>Recent calculations</strong>
             <button id="history-clear" type="button">Clear history</button>
         </div>
-        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div>
+        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--hc-muted)">No saved calculations yet.</div>
     </aside>
 
     <main id="main-content" class="container">
@@ -403,7 +486,7 @@
                 <a href="../categories/math">Math</a> <span aria-hidden="true">/</span>
                 <span aria-current="page">LCM &amp; GCF Calculator</span>
             </nav>
-            <h1>LCM &amp; GCF (GCD) Calculator</h1>
+            <h1>LCM &amp; GCF (GCD) Calculator – Euclid’s Algorithm Solver</h1>
             <p>Find the least common multiple (LCM) and greatest common factor (GCF/GCD) for any two integers—plus simplified fractions and coprime checks.</p>
         </section>
 
@@ -547,142 +630,144 @@
     <script src="../assets/js/app.js"></script>
     <script defer="" src="../assets/js/special-tools.js"></script>
     <script>
-                        window.PAGE_TYPE = 'calculator';
-                        window.ACTIVE_CATEGORY = 'Math';
+                window.PAGE_TYPE = 'calculator';
+                window.ACTIVE_CATEGORY = 'Math';
 
-                        (function () {
-                          const HISTORY_KEY_V1 = 'ilovescalc_history_v1';
-                          const HISTORY_KEY_V2 = 'ilovescalc_history_v2';
+                (function () {
+                  const HISTORY_KEY_V1 = 'ilovescalc_history_v1';
+                  const HISTORY_KEY_V2 = 'ilovescalc_history_v2';
 
-                          function saveHistory(summaryText) {
-                            try {
-                              const v1 = JSON.parse(localStorage.getItem(HISTORY_KEY_V1) || '[]');
-                              if (v1[0] !== summaryText) {
-                                v1.unshift(summaryText);
-                                localStorage.setItem(HISTORY_KEY_V1, JSON.stringify(v1.slice(0, 10)));
-                              }
-                              const v2 = JSON.parse(localStorage.getItem(HISTORY_KEY_V2) || '[]');
-                              v2.unshift({
-                                tool: 'LCM & GCD (GCF) Calculator',
-                                summary: summaryText,
-                                time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
-                              });
-                              localStorage.setItem(HISTORY_KEY_V2, JSON.stringify(v2.slice(0, 10)));
-                            } catch (e) {}
-                          }
+                  function saveHistory(summaryText) {
+                    try {
+                      const v1 = JSON.parse(localStorage.getItem(HISTORY_KEY_V1) || '[]');
+                      if (v1[0] !== summaryText) {
+                        v1.unshift(summaryText);
+                        localStorage.setItem(HISTORY_KEY_V1, JSON.stringify(v1.slice(0, 10)));
+                      }
+                      const v2 = JSON.parse(localStorage.getItem(HISTORY_KEY_V2) || '[]');
+                      v2.unshift({
+                        tool: 'LCM & GCD (GCF) Calculator',
+                        summary: summaryText,
+                        time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
+                      });
+                      localStorage.setItem(HISTORY_KEY_V2, JSON.stringify(v2.slice(0, 10)));
+                    } catch (e) {}
+                  }
 
-                          function gcdInt(a, b) {
-                            let x = Math.abs(Math.trunc(a));
-                            let y = Math.abs(Math.trunc(b));
-                            while (y !== 0) {
-                              const t = y;
-                              y = x % y;
-                              x = t;
-                            }
-                            return x;
-                          }
+                  function gcdInt(a, b) {
+                    let x = Math.abs(Math.trunc(a));
+                    let y = Math.abs(Math.trunc(b));
+                    while (y !== 0) {
+                      const t = y;
+                      y = x % y;
+                      x = t;
+                    }
+                    return x;
+                  }
 
-                          function renderLcmGcdShell() {
-                            const slot = document.getElementById('calculator-interactive-slot');
-                            if (!slot) return;
-                            slot.innerHTML = `
-                              <div class="lg-grid-2">
-                                <div class="lg-field"><label for="lg-a">Integer A</label><input type="number" id="lg-a" value="24" step="1" /></div>
-                                <div class="lg-field"><label for="lg-b">Integer B</label><input type="number" id="lg-b" value="36" step="1" /></div>
-                              </div>
-                              <div class="lg-kpis" aria-live="polite">
-                                <div class="lg-kpi blue"><span>LCM (Least Common Multiple)</span><strong id="lg-lcm" data-primary-result>72</strong></div>
-                                <div class="lg-kpi green"><span>GCD / GCF</span><strong id="lg-gcd">12</strong></div>
-                              </div>
-                              <div class="lg-extra-strip">
-                                <div class="lg-meta-card"><span>Reduced Fraction A/B</span><strong id="lg-frac">2 / 3</strong></div>
-                                <div class="lg-meta-card"><span>Coprime Status</span><strong id="lg-coprime">No (Shares factor 12)</strong></div>
-                              </div>
-                            `;
+                  function renderLcmGcdShell() {
+                    const slot = document.getElementById('calculator-interactive-slot');
+                    if (!slot) return;
+                    slot.innerHTML = `
+                      <div class="lg-grid-2">
+                        <div class="lg-field"><label for="lg-a">Integer A</label><input type="number" id="lg-a" value="24" step="1" /></div>
+                        <div class="lg-field"><label for="lg-b">Integer B</label><input type="number" id="lg-b" value="36" step="1" /></div>
+                      </div>
+                      <div class="lg-kpis" aria-live="polite">
+                        <div class="lg-kpi blue"><span>LCM (Least Common Multiple)</span><strong id="lg-lcm" data-primary-result>72</strong></div>
+                        <div class="lg-kpi green"><span>GCD / GCF</span><strong id="lg-gcd">12</strong></div>
+                      </div>
+                      <div class="lg-extra-strip">
+                        <div class="lg-meta-card"><span>Reduced Fraction A/B</span><strong id="lg-frac">2 / 3</strong></div>
+                        <div class="lg-meta-card"><span>Coprime Status</span><strong id="lg-coprime">No (Shares factor 12)</strong></div>
+                      </div>
+                    `;
 
-                            const aEl = document.getElementById('lg-a');
-                            const bEl = document.getElementById('lg-b');
-                            const errEl = document.getElementById('engine-error');
+                    const aEl = document.getElementById('lg-a');
+                    const bEl = document.getElementById('lg-b');
+                    const errEl = document.getElementById('engine-error');
 
-                            function updateExtras() {
-                              const a = parseInt(aEl.value, 10);
-                              const b = parseInt(bEl.value, 10);
-                              const fracEl = document.getElementById('lg-frac');
-                              const coprimeEl = document.getElementById('lg-coprime');
-                              if (!fracEl || !coprimeEl) return;
-                              if (!Number.isFinite(a) || !Number.isFinite(b)) {
-                                fracEl.textContent = '—';
-                                coprimeEl.textContent = '—';
-                                return;
-                              }
-                              const g = gcdInt(a, b);
-                              if (g === 0) {
-                                fracEl.textContent = 'Undefined';
-                                coprimeEl.textContent = 'N/A';
-                                return;
-                              }
-                              fracEl.textContent = b === 0 ? 'Undefined' : `${a / g} / ${b / g}`;
-                              coprimeEl.textContent = g === 1 ? 'Yes (GCD = 1)' : `No (GCD = ${g})`;
-                            }
+                    function updateExtras() {
+                      const a = parseInt(aEl.value, 10);
+                      const b = parseInt(bEl.value, 10);
+                      const fracEl = document.getElementById('lg-frac');
+                      const coprimeEl = document.getElementById('lg-coprime');
+                      if (!fracEl || !coprimeEl) return;
+                      if (!Number.isFinite(a) || !Number.isFinite(b)) {
+                        fracEl.textContent = '—';
+                        coprimeEl.textContent = '—';
+                        return;
+                      }
+                      const g = gcdInt(a, b);
+                      if (g === 0) {
+                        fracEl.textContent = 'Undefined';
+                        coprimeEl.textContent = 'N/A';
+                        return;
+                      }
+                      fracEl.textContent = b === 0 ? 'Undefined' : `${a / g} / ${b / g}`;
+                      coprimeEl.textContent = g === 1 ? 'Yes (GCD = 1)' : `No (GCD = ${g})`;
+                    }
 
-                            function syncErrorVisibility() {
-                              if (!errEl) return;
-                              errEl.style.display = errEl.textContent.trim() ? 'block' : 'none';
-                            }
+                    function syncErrorVisibility() {
+                      if (!errEl) return;
+                      const hasErr = Boolean(errEl.textContent.trim());
+                      errEl.hidden = !hasErr;
+                      errEl.style.display = hasErr ? 'block' : 'none';
+                    }
 
-                            function computeAndRecord(record) {
-                              if (typeof runLcmGcd === 'function') runLcmGcd();
-                              updateExtras();
-                              syncErrorVisibility();
-                              if (record && errEl && !errEl.textContent.trim()) {
-                                const lcm = document.getElementById('lg-lcm')?.textContent || '';
-                                const gcd = document.getElementById('lg-gcd')?.textContent || '';
-                                if (lcm) saveHistory(`LCM(${aEl.value}, ${bEl.value}) = ${lcm}, GCD = ${gcd}`);
-                              }
-                            }
+                    function computeAndRecord(record) {
+                      if (typeof runLcmGcd === 'function') runLcmGcd();
+                      updateExtras();
+                      syncErrorVisibility();
+                      if (record && errEl && !errEl.textContent.trim()) {
+                        const lcm = document.getElementById('lg-lcm')?.textContent || '';
+                        const gcd = document.getElementById('lg-gcd')?.textContent || '';
+                        if (lcm) saveHistory(`LCM(${aEl.value}, ${bEl.value}) = ${lcm}, GCD = ${gcd}`);
+                      }
+                    }
 
-                            [aEl, bEl].forEach((el) => el.addEventListener('input', () => computeAndRecord(true)));
-                            computeAndRecord(false);
+                    [aEl, bEl].forEach((el) => el.addEventListener('input', () => computeAndRecord(true)));
+                    computeAndRecord(false);
 
-                            document.querySelectorAll('.lg-preset-btn').forEach((btn) => {
-                              btn.addEventListener('click', () => {
-                                document.querySelectorAll('.lg-preset-btn').forEach((b) => b.classList.remove('is-active'));
-                                btn.classList.add('is-active');
-                                aEl.value = btn.dataset.a;
-                                bEl.value = btn.dataset.b;
-                                computeAndRecord(true);
-                              });
-                            });
+                    document.querySelectorAll('.lg-preset-btn').forEach((btn) => {
+                      btn.addEventListener('click', () => {
+                        document.querySelectorAll('.lg-preset-btn').forEach((b) => b.classList.remove('is-active'));
+                        btn.classList.add('is-active');
+                        aEl.value = btn.dataset.a;
+                        bEl.value = btn.dataset.b;
+                        computeAndRecord(true);
+                      });
+                    });
 
-                            document.getElementById('lg-swap')?.addEventListener('click', () => {
-                              const tmp = aEl.value;
-                              aEl.value = bEl.value;
-                              bEl.value = tmp;
-                              computeAndRecord(true);
-                            });
+                    document.getElementById('lg-swap')?.addEventListener('click', () => {
+                      const tmp = aEl.value;
+                      aEl.value = bEl.value;
+                      bEl.value = tmp;
+                      computeAndRecord(true);
+                    });
 
-                            document.getElementById('lg-copy')?.addEventListener('click', () => {
-                              const lcm = document.getElementById('lg-lcm')?.textContent || '';
-                              const gcd = document.getElementById('lg-gcd')?.textContent || '';
-                              const frac = document.getElementById('lg-frac')?.textContent || '';
-                              const text = `LCM(${aEl.value}, ${bEl.value}) = ${lcm} | GCD = ${gcd} | Reduced = ${frac}`;
-                              if (!navigator.clipboard) return;
-                              navigator.clipboard.writeText(text).then(() => {
-                                const copyBtn = document.getElementById('lg-copy');
-                                if (!copyBtn) return;
-                                const prev = copyBtn.textContent;
-                                copyBtn.textContent = 'Copied!';
-                                setTimeout(() => { copyBtn.textContent = prev; }, 1200);
-                              }).catch(() => {});
-                            });
-                          }
+                    document.getElementById('lg-copy')?.addEventListener('click', () => {
+                      const lcm = document.getElementById('lg-lcm')?.textContent || '';
+                      const gcd = document.getElementById('lg-gcd')?.textContent || '';
+                      const frac = document.getElementById('lg-frac')?.textContent || '';
+                      const text = `LCM(${aEl.value}, ${bEl.value}) = ${lcm} | GCD = ${gcd} | Reduced = ${frac}`;
+                      if (!navigator.clipboard) return;
+                      navigator.clipboard.writeText(text).then(() => {
+                        const copyBtn = document.getElementById('lg-copy');
+                        if (!copyBtn) return;
+                        const prev = copyBtn.textContent;
+                        copyBtn.textContent = 'Copied!';
+                        setTimeout(() => { copyBtn.textContent = prev; }, 1200);
+                      }).catch(() => {});
+                    });
+                  }
 
-                          if (document.readyState === 'loading') {
-                            document.addEventListener('DOMContentLoaded', renderLcmGcdShell);
-                          } else {
-                            renderLcmGcdShell();
-                          }
-                        })();
+                  if (document.readyState === 'loading') {
+                    document.addEventListener('DOMContentLoaded', renderLcmGcdShell);
+                  } else {
+                    renderLcmGcdShell();
+                  }
+                })();
     </script>
 
     <footer class="ilc-footer" aria-label="Site footer">

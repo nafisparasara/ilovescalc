@@ -3,11 +3,15 @@
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <meta content="light" name="color-scheme" />
     <title>Word, Character &amp; Reading Time Counter – Free Online Calc | iLovesCalc</title>
     <meta content="Count words, characters, sentences, paragraphs, and reading/speaking time in real time. Includes U.S. SEO meta-description checker, keyword density, and FAQs." name="description" />
-    <meta content="index,follow,max-image-preview:large" name="robots" />
+    <meta content="word counter, character counter, reading time calculator, meta description checker, keyword density tool, word character counter reading time meta description checker USA, 650 word college essay word count calculator" name="keywords" />
+    <meta content="index,follow,max-image-preview:large,max-snippet:-1" name="robots" />
     <meta content="#2457d6" name="theme-color" />
     <link href="https://ilovescalc.com/calculators/word-character-counter" rel="canonical" />
+    <link href="https://ilovescalc.com/calculators/word-character-counter" hreflang="en-US" rel="alternate" />
+    <link href="https://ilovescalc.com/calculators/word-character-counter" hreflang="x-default" rel="alternate" />
     <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
     <link href="../assets/css/style.css" rel="stylesheet" />
     <link href="../assets/css/common.css" rel="stylesheet" />
@@ -18,6 +22,7 @@
     <meta content="Word, Character &amp; Reading Time Counter" property="og:title" />
     <meta content="Real-time word, character, sentence, and reading time counter with SEO snippet checks." property="og:description" />
     <meta content="https://ilovescalc.com/calculators/word-character-counter" property="og:url" />
+    <meta content="en_US" property="og:locale" />
     <meta content="summary_large_image" name="twitter:card" />
 
     <script type="application/ld+json">
@@ -27,6 +32,12 @@
             {
               "@type": "WebApplication",
               "name": "Word, Character & Reading Time Counter",
+              "alternateName": [
+                "Word Counter",
+                "Character Counter",
+                "SEO Meta Description & Keyword Density Checker",
+                "Reading Time Calculator USA"
+              ],
               "applicationCategory": "UtilitiesApplication",
               "operatingSystem": "Any",
               "inLanguage": "en-US",
@@ -84,6 +95,64 @@
     </script>
 
     <style>
+        /* High-Contrast Tokens & Mobile Light-Mode Hardening */
+        :root {
+            --hc-ink: #0f172a;
+            --hc-body: #1e293b;
+            --hc-muted: #334155;
+            --hc-blue: #1d4ed8;
+            --hc-blue-dark: #1e3a8a;
+            --hc-soft-bg: #dbeafe;
+            --hc-line: #cbd5e1;
+            --hc-surface: #ffffff;
+            --hc-paper: #f1f5f9;
+        }
+
+        html, body {
+            color-scheme: light !important;
+        }
+
+        body {
+            color: var(--hc-ink);
+        }
+
+        .site-header,
+        .category-nav {
+            color-scheme: light !important;
+            background: var(--hc-surface) !important;
+            border-color: var(--hc-line) !important;
+            backdrop-filter: none !important;
+        }
+
+            .site-header .header-actions a,
+            .site-header .header-actions button,
+            .site-header #history-toggle,
+            .site-header #theme-toggle,
+            .category-nav .category-pill {
+                color: var(--hc-blue-dark);
+            }
+
+            input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=button]):not([type=submit]):not([type=reset]),
+            select,
+            textarea,
+            .site-header #site-search,
+            .wc-textarea {
+                color-scheme: light !important;
+                background-color: var(--hc-surface) !important;
+                color: var(--hc-ink) !important;
+                -webkit-text-fill-color: var(--hc-ink) !important;
+                caret-color: var(--hc-ink) !important;
+                opacity: 1 !important;
+            }
+
+                input::placeholder,
+                textarea::placeholder,
+                .site-header #site-search::placeholder {
+                    color: var(--hc-muted) !important;
+                    -webkit-text-fill-color: var(--hc-muted) !important;
+                    opacity: 1 !important;
+                }
+
         .sc-layout {
             display: grid;
             grid-template-columns: minmax(0, 1fr) 336px;
@@ -96,15 +165,16 @@
             min-width: 0;
             font-size: 16px;
             line-height: 1.65;
+            color: var(--hc-body);
         }
 
         .wc-shell {
             position: relative;
-            background: var(--surface);
-            border: 1px solid var(--line);
+            background: var(--hc-surface);
+            border: 1px solid var(--hc-line);
             border-radius: 22px;
             padding: 24px;
-            box-shadow: var(--shadow), 0 18px 40px -28px rgba(36, 87, 214, 0.35);
+            box-shadow: var(--shadow), 0 18px 40px -28px rgba(29, 78, 216, 0.35);
             margin-bottom: 20px;
             overflow: hidden;
         }
@@ -114,7 +184,7 @@
                 position: absolute;
                 inset: 0 0 auto 0;
                 height: 3px;
-                background: linear-gradient(90deg, var(--blue), #0ea5e9, #38bdf8);
+                background: linear-gradient(90deg, var(--hc-blue), #0284c7, #0ea5e9);
             }
 
         .wc-head {
@@ -124,7 +194,7 @@
             align-items: flex-start;
             gap: 12px;
             padding-bottom: 14px;
-            border-bottom: 1px solid var(--line);
+            border-bottom: 1px solid var(--hc-line);
         }
 
         .wc-badge {
@@ -133,8 +203,8 @@
             font-weight: 800;
             text-transform: uppercase;
             letter-spacing: 0.06em;
-            color: var(--blue);
-            background: var(--soft);
+            color: var(--hc-blue-dark);
+            background: var(--hc-soft-bg);
             padding: 4px 10px;
             border-radius: 999px;
             margin-bottom: 6px;
@@ -144,13 +214,13 @@
             margin: 0;
             font-size: clamp(20px, 2.4vw, 24px);
             font-weight: 800;
-            color: var(--ink);
+            color: var(--hc-ink);
         }
 
         .wc-sub {
             margin: 4px 0 0;
             font-size: 13px;
-            color: var(--muted);
+            color: var(--hc-muted);
         }
 
         .wc-toolbar {
@@ -167,21 +237,21 @@
             font-size: 12px;
             font-weight: 700;
             cursor: pointer;
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--ink);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-ink);
             transition: all 0.15s ease;
         }
 
             .wc-btn:hover {
-                border-color: var(--blue);
-                color: var(--blue);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
                 transform: translateY(-1px);
             }
 
             .wc-btn.primary {
-                background: linear-gradient(135deg, var(--blue), #1d4ed8);
-                border-color: var(--blue);
+                background: linear-gradient(135deg, var(--hc-blue), var(--hc-blue-dark));
+                border-color: var(--hc-blue);
                 color: #fff;
             }
 
@@ -193,9 +263,9 @@
         }
 
         .wc-chip {
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--muted);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-muted);
             font-size: 11.5px;
             font-weight: 700;
             padding: 5px 11px;
@@ -204,9 +274,9 @@
         }
 
             .wc-chip:hover {
-                border-color: var(--blue);
-                color: var(--blue);
-                background: var(--soft);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
+                background: var(--hc-soft-bg);
             }
 
         .wc-kpis {
@@ -217,8 +287,8 @@
         }
 
         .wc-kpi {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 14px;
             padding: 11px 12px;
         }
@@ -227,7 +297,7 @@
                 display: block;
                 font-size: 11px;
                 font-weight: 700;
-                color: var(--muted);
+                color: var(--hc-muted);
             }
 
             .wc-kpi strong {
@@ -235,26 +305,26 @@
                 margin-top: 3px;
                 font-size: 16px;
                 font-weight: 800;
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-variant-numeric: tabular-nums;
             }
 
             .wc-kpi.hero {
-                background: linear-gradient(135deg, rgba(36, 87, 214, 0.1), rgba(14, 165, 233, 0.08));
-                border-color: rgba(36, 87, 214, 0.25);
+                background: linear-gradient(135deg, rgba(29, 78, 216, 0.1), rgba(2, 132, 199, 0.08));
+                border-color: rgba(29, 78, 216, 0.25);
             }
 
                 .wc-kpi.hero strong {
-                    color: var(--blue);
+                    color: var(--hc-blue-dark);
                 }
 
         .wc-textarea {
             width: 100%;
             min-height: 220px;
-            border: 1px solid var(--line);
+            border: 1px solid var(--hc-line);
             border-radius: 16px;
-            background: var(--paper);
-            color: var(--ink);
+            background: var(--hc-surface) !important;
+            color: var(--hc-ink);
             padding: 14px 16px;
             font-size: 15px;
             line-height: 1.65;
@@ -263,8 +333,8 @@
         }
 
             .wc-textarea:focus {
-                border-color: var(--blue);
-                box-shadow: 0 0 0 3px rgba(36, 87, 214, 0.12);
+                border-color: var(--hc-blue);
+                box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.16);
             }
 
         .wc-insights {
@@ -275,8 +345,8 @@
         }
 
         .wc-panel {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 16px;
             padding: 14px 16px;
         }
@@ -285,14 +355,20 @@
                 margin: 0 0 8px;
                 font-size: 13.5px;
                 font-weight: 800;
-                color: var(--ink);
+                color: var(--hc-ink);
             }
 
         .wc-meta-status {
             font-size: 12.5px;
             font-weight: 700;
-            color: var(--blue);
+            color: var(--hc-blue-dark);
             margin-bottom: 6px;
+        }
+
+        .wc-meta-hint {
+            margin: 0;
+            font-size: 12.5px;
+            color: var(--hc-muted);
         }
 
         .wc-kw-list {
@@ -306,14 +382,14 @@
             font-weight: 700;
             padding: 3px 9px;
             border-radius: 999px;
-            background: var(--surface);
-            border: 1px solid var(--line);
-            color: var(--ink);
+            background: var(--hc-surface);
+            border: 1px solid var(--hc-line);
+            color: var(--hc-ink);
         }
 
         .wc-formula-box {
             background: #0f172a;
-            color: #bfdbfe;
+            color: #e0f2fe;
             border-radius: 14px;
             padding: 14px 16px;
             font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -329,8 +405,8 @@
         }
 
         .wc-card {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
             padding: 14px 16px;
         }
@@ -338,19 +414,19 @@
             .wc-card strong {
                 display: block;
                 margin-bottom: 4px;
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-size: 15px;
             }
 
             .wc-card p {
                 margin: 0;
                 font-size: 14px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 line-height: 1.55;
             }
 
         .wc-faq-item {
-            border-top: 1px solid var(--line);
+            border-top: 1px solid var(--hc-line);
             padding: 14px 0;
         }
 
@@ -362,13 +438,13 @@
             .wc-faq-item h3 {
                 margin: 0 0 6px;
                 font-size: 16px;
-                color: var(--ink);
+                color: var(--hc-ink);
             }
 
             .wc-faq-item p {
                 margin: 0;
                 font-size: 15px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 line-height: 1.6;
             }
 
@@ -437,7 +513,7 @@
             <strong>Recent calculations</strong>
             <button id="history-clear" type="button">Clear history</button>
         </div>
-        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div>
+        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--hc-muted)">No saved calculations yet.</div>
     </aside>
 
     <main id="main-content" class="container">
@@ -447,7 +523,7 @@
                 <a href="../categories/other">Other Calculators</a> <span aria-hidden="true">/</span>
                 <span aria-current="page">Word &amp; Character Counter</span>
             </nav>
-            <h1>Word, Character &amp; Reading Time Counter</h1>
+            <h1>Word, Character &amp; Reading Time Counter – USA SEO &amp; Essay Tool</h1>
             <p>Count words, characters, sentences, and reading time in real time—plus check Google meta descriptions and top keywords.</p>
         </section>
 
@@ -564,121 +640,121 @@
     <script src="../assets/js/calculators-data.js"></script>
     <script src="../assets/js/app.js"></script>
     <script>
-                        window.PAGE_TYPE = 'calculator';
-                        window.ACTIVE_CATEGORY = 'Other';
+                window.PAGE_TYPE = 'calculator';
+                window.ACTIVE_CATEGORY = 'Other';
 
-                        (function () {
-                          const STOP = new Set(['the','and','for','are','but','not','with','you','your','from','that','this','have','has','was','were','into','can','will','all','any','our','out','use','used','using']);
-                          const SAMPLES = {
-                            meta: 'Calculate U.S. mortgage payments, APR, taxes, and amortization schedules in seconds with interactive charts and clear formulas on iLovesCalc.',
-                            essay: 'Choosing a college major requires balancing long-term career flexibility with genuine intellectual curiosity. In the United States, students increasingly combine quantitative literacy with clear communication so they can adapt across shifting industries.',
-                            speech: 'Good morning everyone. Today we are walking through three practical habits that save time, reduce rework, and keep distributed teams aligned across every sprint.'
-                          };
+                (function () {
+                  const STOP = new Set(['the','and','for','are','but','not','with','you','your','from','that','this','have','has','was','were','into','can','will','all','any','our','out','use','used','using']);
+                  const SAMPLES = {
+                    meta: 'Calculate U.S. mortgage payments, APR, taxes, and amortization schedules in seconds with interactive charts and clear formulas on iLovesCalc.',
+                    essay: 'Choosing a college major requires balancing long-term career flexibility with genuine intellectual curiosity. In the United States, students increasingly combine quantitative literacy with clear communication so they can adapt across shifting industries.',
+                    speech: 'Good morning everyone. Today we are walking through three practical habits that save time, reduce rework, and keep distributed teams aligned across every sprint.'
+                  };
 
-                          function fmtTime(mins) {
-                            if (!mins) return '0 min';
-                            if (mins < 1) return `${Math.max(1, Math.round(mins * 60))} sec`;
-                            return `${mins.toFixed(1)} min`;
-                          }
+                  function fmtTime(mins) {
+                    if (!mins) return '0 min';
+                    if (mins < 1) return `${Math.max(1, Math.round(mins * 60))} sec`;
+                    return `${mins.toFixed(1)} min`;
+                  }
 
-                          function analyze() {
-                            const raw = document.getElementById('wc-text')?.value || '';
-                            const trimmed = raw.trim();
-                            const words = trimmed ? trimmed.split(/\s+/).filter(Boolean) : [];
-                            const wordCount = words.length;
-                            const charCount = raw.length;
-                            const noSpaceCount = raw.replace(/\s+/g, '').length;
-                            const sentences = trimmed ? (trimmed.match(/[^.!?]+[.!?]+(?=\s|$)|[^.!?]+$/g) || []).length : 0;
-                            const paras = trimmed ? trimmed.split(/\n\s*\n/).filter((p) => p.trim()).length : 0;
-                            const avgLen = wordCount ? (words.reduce((s, w) => s + w.replace(/[^a-zA-Z0-9]/g, '').length, 0) / wordCount) : 0;
+                  function analyze() {
+                    const raw = document.getElementById('wc-text')?.value || '';
+                    const trimmed = raw.trim();
+                    const words = trimmed ? trimmed.split(/\s+/).filter(Boolean) : [];
+                    const wordCount = words.length;
+                    const charCount = raw.length;
+                    const noSpaceCount = raw.replace(/\s+/g, '').length;
+                    const sentences = trimmed ? (trimmed.match(/[^.!?]+[.!?]+(?=\s|$)|[^.!?]+$/g) || []).length : 0;
+                    const paras = trimmed ? trimmed.split(/\n\s*\n/).filter((p) => p.trim()).length : 0;
+                    const avgLen = wordCount ? (words.reduce((s, w) => s + w.replace(/[^a-zA-Z0-9]/g, '').length, 0) / wordCount) : 0;
 
-                            document.getElementById('wc-words').textContent = wordCount.toLocaleString('en-US');
-                            document.getElementById('wc-chars').textContent = charCount.toLocaleString('en-US');
-                            document.getElementById('wc-nospace').textContent = noSpaceCount.toLocaleString('en-US');
-                            document.getElementById('wc-read').textContent = fmtTime(wordCount / 225);
-                            document.getElementById('wc-speak').textContent = fmtTime(wordCount / 130);
-                            document.getElementById('wc-sentences').textContent = sentences.toLocaleString('en-US');
-                            document.getElementById('wc-paras').textContent = paras.toLocaleString('en-US');
-                            document.getElementById('wc-avg').textContent = avgLen.toFixed(1);
+                    document.getElementById('wc-words').textContent = wordCount.toLocaleString('en-US');
+                    document.getElementById('wc-chars').textContent = charCount.toLocaleString('en-US');
+                    document.getElementById('wc-nospace').textContent = noSpaceCount.toLocaleString('en-US');
+                    document.getElementById('wc-read').textContent = fmtTime(wordCount / 225);
+                    document.getElementById('wc-speak').textContent = fmtTime(wordCount / 130);
+                    document.getElementById('wc-sentences').textContent = sentences.toLocaleString('en-US');
+                    document.getElementById('wc-paras').textContent = paras.toLocaleString('en-US');
+                    document.getElementById('wc-avg').textContent = avgLen.toFixed(1);
 
-                            const metaEl = document.getElementById('wc-meta-status');
-                            if (metaEl) {
-                              if (!charCount) {
-                                metaEl.textContent = '0 / 155 chars — Add copy to check snippet';
-                              } else if (charCount < 145) {
-                                metaEl.textContent = `${charCount} / 155 chars — Slightly short for full SERP value`;
-                              } else if (charCount <= 160) {
-                                metaEl.textContent = `${charCount} / 155 chars — Optimal Google snippet length`;
-                              } else {
-                                metaEl.textContent = `${charCount} / 155 chars — May truncate on SERPs`;
-                              }
-                            }
+                    const metaEl = document.getElementById('wc-meta-status');
+                    if (metaEl) {
+                      if (!charCount) {
+                        metaEl.textContent = '0 / 155 chars — Add copy to check snippet';
+                      } else if (charCount < 145) {
+                        metaEl.textContent = `${charCount} / 155 chars — Slightly short for full SERP value`;
+                      } else if (charCount <= 160) {
+                        metaEl.textContent = `${charCount} / 155 chars — Optimal Google snippet length`;
+                      } else {
+                        metaEl.textContent = `${charCount} / 155 chars — May truncate on SERPs`;
+                      }
+                    }
 
-                            const freq = new Map();
-                            words.forEach((w) => {
-                              const clean = w.toLowerCase().replace(/[^a-z0-9'-]/g, '');
-                              if (clean.length >= 3 && !STOP.has(clean)) freq.set(clean, (freq.get(clean) || 0) + 1);
-                            });
-                            const top = [...freq.entries()].sort((a, b) => b[1] - a[1]).slice(0, 6);
-                            const kwBox = document.getElementById('wc-keywords');
-                            if (kwBox) {
-                              kwBox.innerHTML = top.length
-                                ? top.map(([k, v]) => `<span class="wc-kw">${k} (${v})</span>`).join('')
-                                : '<span class="wc-kw">No keywords yet</span>';
-                            }
-                          }
+                    const freq = new Map();
+                    words.forEach((w) => {
+                      const clean = w.toLowerCase().replace(/[^a-z0-9'-]/g, '');
+                      if (clean.length >= 3 && !STOP.has(clean)) freq.set(clean, (freq.get(clean) || 0) + 1);
+                    });
+                    const top = [...freq.entries()].sort((a, b) => b[1] - a[1]).slice(0, 6);
+                    const kwBox = document.getElementById('wc-keywords');
+                    if (kwBox) {
+                      kwBox.innerHTML = top.length
+                        ? top.map(([k, v]) => `<span class="wc-kw">${k} (${v})</span>`).join('')
+                        : '<span class="wc-kw">No keywords yet</span>';
+                    }
+                  }
 
-                          window.addEventListener('DOMContentLoaded', () => {
-                            const ta = document.getElementById('wc-text');
-                            ta?.addEventListener('input', analyze);
+                  window.addEventListener('DOMContentLoaded', () => {
+                    const ta = document.getElementById('wc-text');
+                    ta?.addEventListener('input', analyze);
 
-                            document.querySelectorAll('[data-sample]').forEach((btn) => {
-                              btn.addEventListener('click', () => {
-                                if (!ta) return;
-                                ta.value = SAMPLES[btn.dataset.sample] || '';
-                                analyze();
-                              });
-                            });
+                    document.querySelectorAll('[data-sample]').forEach((btn) => {
+                      btn.addEventListener('click', () => {
+                        if (!ta) return;
+                        ta.value = SAMPLES[btn.dataset.sample] || '';
+                        analyze();
+                      });
+                    });
 
-                            document.getElementById('wc-trim')?.addEventListener('click', () => {
-                              if (!ta) return;
-                              ta.value = ta.value.replace(/[ \t]+/g, ' ').replace(/\n{3,}/g, '\n\n').trim();
-                              analyze();
-                            });
+                    document.getElementById('wc-trim')?.addEventListener('click', () => {
+                      if (!ta) return;
+                      ta.value = ta.value.replace(/[ \t]+/g, ' ').replace(/\n{3,}/g, '\n\n').trim();
+                      analyze();
+                    });
 
-                            document.getElementById('wc-clear')?.addEventListener('click', () => {
-                              if (!ta) return;
-                              ta.value = '';
-                              analyze();
-                            });
+                    document.getElementById('wc-clear')?.addEventListener('click', () => {
+                      if (!ta) return;
+                      ta.value = '';
+                      analyze();
+                    });
 
-                            document.getElementById('wc-save')?.addEventListener('click', () => {
-                              const entry = `Text: ${document.getElementById('wc-words').textContent} words | ${document.getElementById('wc-chars').textContent} chars`;
-                              try {
-                                const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
-                                list.unshift(entry);
-                                localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
-                              } catch (e) {}
-                              const btn = document.getElementById('wc-save');
-                              const prev = btn.textContent;
-                              btn.textContent = 'Saved!';
-                              setTimeout(() => { btn.textContent = prev; }, 1200);
-                            });
+                    document.getElementById('wc-save')?.addEventListener('click', () => {
+                      const entry = `Text: ${document.getElementById('wc-words').textContent} words | ${document.getElementById('wc-chars').textContent} chars`;
+                      try {
+                        const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
+                        list.unshift(entry);
+                        localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
+                      } catch (e) {}
+                      const btn = document.getElementById('wc-save');
+                      const prev = btn.textContent;
+                      btn.textContent = 'Saved!';
+                      setTimeout(() => { btn.textContent = prev; }, 1200);
+                    });
 
-                            document.getElementById('wc-copy')?.addEventListener('click', () => {
-                              const text = `Words: ${document.getElementById('wc-words').textContent} | Chars: ${document.getElementById('wc-chars').textContent} | Read: ${document.getElementById('wc-read').textContent}`;
-                              if (!navigator.clipboard) return;
-                              navigator.clipboard.writeText(text).then(() => {
-                                const btn = document.getElementById('wc-copy');
-                                const prev = btn.textContent;
-                                btn.textContent = 'Copied!';
-                                setTimeout(() => { btn.textContent = prev; }, 1200);
-                              }).catch(() => {});
-                            });
+                    document.getElementById('wc-copy')?.addEventListener('click', () => {
+                      const text = `Words: ${document.getElementById('wc-words').textContent} | Chars: ${document.getElementById('wc-chars').textContent} | Read: ${document.getElementById('wc-read').textContent}`;
+                      if (!navigator.clipboard) return;
+                      navigator.clipboard.writeText(text).then(() => {
+                        const btn = document.getElementById('wc-copy');
+                        const prev = btn.textContent;
+                        btn.textContent = 'Copied!';
+                        setTimeout(() => { btn.textContent = prev; }, 1200);
+                      }).catch(() => {});
+                    });
 
-                            analyze();
-                          });
-                        })();
+                    analyze();
+                  });
+                })();
     </script>
 
     <footer class="ilc-footer" aria-label="Site footer">

@@ -3,11 +3,15 @@
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <meta content="light" name="color-scheme" />
     <title>Basic Calculator – Free Online Math, Percentage &amp; Tip Calculator | iLovesCalc</title>
     <meta content="Free online visual basic calculator for addition, subtraction, multiplication, division, memory keys, percentages, squares, and square roots for US everyday math." name="description" />
-    <meta content="index,follow,max-image-preview:large" name="robots" />
+    <meta content="basic calculator, online calculator, math calculator, percentage calculator, tip calculator, basic calculator online sales tax tip percentage USA, four function calculator with memory MC MR M+ M-, simple math calculator for rent split and discounts, online arithmetic calculator with keyboard shortcuts, square root and square calculator USD" name="keywords" />
+    <meta content="index,follow,max-image-preview:large,max-snippet:-1" name="robots" />
     <meta content="#2457d6" name="theme-color" />
     <link href="https://ilovescalc.com/calculators/basic-calculator" rel="canonical" />
+    <link href="https://ilovescalc.com/calculators/basic-calculator" hreflang="en-US" rel="alternate" />
+    <link href="https://ilovescalc.com/calculators/basic-calculator" hreflang="x-default" rel="alternate" />
     <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
     <link href="../assets/css/style.css" rel="stylesheet" />
     <link href="../assets/css/common.css" rel="stylesheet" />
@@ -18,6 +22,7 @@
     <meta content="Basic Calculator – Free Online Math &amp; Percentage Calculator" property="og:title" />
     <meta content="Click or type to add, subtract, multiply, divide, and calculate percentages, sales tax, and restaurant tips." property="og:description" />
     <meta content="https://ilovescalc.com/calculators/basic-calculator" property="og:url" />
+    <meta content="en_US" property="og:locale" />
     <meta content="summary_large_image" name="twitter:card" />
 
     <script type="application/ld+json">
@@ -27,6 +32,12 @@
             {
               "@type": "WebApplication",
               "name": "Basic Calculator",
+              "alternateName": [
+                "Simple Math Calculator",
+                "Four-Function Calculator",
+                "US Tip & Sales Tax Calculator USA",
+                "Memory Tape Arithmetic Calc"
+              ],
               "applicationCategory": "UtilitiesApplication",
               "operatingSystem": "Any",
               "inLanguage": "en-US",
@@ -92,6 +103,64 @@
     </script>
 
     <style>
+        /* High-Contrast Tokens & Mobile Light-Mode Hardening */
+        :root {
+            --hc-ink: #0f172a;
+            --hc-body: #1e293b;
+            --hc-muted: #334155;
+            --hc-blue: #1d4ed8;
+            --hc-blue-dark: #1e3a8a;
+            --hc-soft-bg: #dbeafe;
+            --hc-soft-border: #93c5fd;
+            --hc-line: #cbd5e1;
+            --hc-surface: #ffffff;
+            --hc-paper: #f1f5f9;
+        }
+
+        html, body {
+            color-scheme: light !important;
+        }
+
+        body {
+            color: var(--hc-ink);
+        }
+
+        .site-header,
+        .category-nav {
+            color-scheme: light !important;
+            background: var(--hc-surface) !important;
+            border-color: var(--hc-line) !important;
+            backdrop-filter: none !important;
+        }
+
+            .site-header .header-actions a,
+            .site-header .header-actions button,
+            .site-header #history-toggle,
+            .site-header #theme-toggle,
+            .category-nav .category-pill {
+                color: var(--hc-blue-dark);
+            }
+
+            input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=button]):not([type=submit]):not([type=reset]),
+            select,
+            textarea,
+            .site-header #site-search {
+                color-scheme: light !important;
+                background-color: var(--hc-surface) !important;
+                color: var(--hc-ink) !important;
+                -webkit-text-fill-color: var(--hc-ink) !important;
+                caret-color: var(--hc-ink) !important;
+                opacity: 1 !important;
+            }
+
+                input::placeholder,
+                textarea::placeholder,
+                .site-header #site-search::placeholder {
+                    color: var(--hc-muted) !important;
+                    -webkit-text-fill-color: var(--hc-muted) !important;
+                    opacity: 1 !important;
+                }
+
         .sc-layout {
             display: grid;
             grid-template-columns: minmax(0, 1fr) 336px;
@@ -104,11 +173,12 @@
             min-width: 0;
             font-size: 16px;
             line-height: 1.65;
+            color: var(--hc-body);
         }
 
         .bc-calc-shell {
-            background: var(--surface);
-            border: 1px solid var(--line);
+            background: var(--hc-surface);
+            border: 1px solid var(--hc-line);
             border-radius: 20px;
             padding: 20px;
             box-shadow: var(--shadow);
@@ -124,9 +194,9 @@
         }
 
         .bc-preset-btn {
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--ink);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-ink);
             border-radius: 999px;
             padding: 5px 10px;
             font-size: 11.5px;
@@ -135,13 +205,13 @@
         }
 
             .bc-preset-btn:hover {
-                border-color: var(--blue);
-                background: var(--soft);
-                color: var(--blue);
+                border-color: var(--hc-blue);
+                background: var(--hc-soft-bg);
+                color: var(--hc-blue-dark);
             }
 
         .bc-display {
-            border: 2px solid var(--blue);
+            border: 2px solid var(--hc-blue);
             border-radius: 14px;
             padding: 14px 16px;
             text-align: right;
@@ -151,12 +221,12 @@
             flex-direction: column;
             justify-content: space-between;
             word-break: break-all;
-            background: var(--paper);
+            background: var(--hc-paper);
         }
 
         .bc-expression {
             font-size: 13px;
-            color: var(--muted);
+            color: var(--hc-muted);
             min-height: 20px;
             font-variant-numeric: tabular-nums;
         }
@@ -164,7 +234,7 @@
         .bc-value {
             font-size: clamp(30px, 5vw, 42px);
             font-weight: 800;
-            color: var(--blue);
+            color: var(--hc-blue-dark);
             line-height: 1.15;
             font-variant-numeric: tabular-nums;
         }
@@ -187,9 +257,9 @@
 
         .bc-mem-btn {
             height: 36px;
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--ink);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-ink);
             border-radius: 10px;
             font-size: 12px;
             font-weight: 800;
@@ -197,14 +267,14 @@
         }
 
             .bc-mem-btn:hover {
-                border-color: var(--blue);
-                color: var(--blue);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
             }
 
         .bc-copy-btn {
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--blue);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-blue-dark);
             border-radius: 8px;
             padding: 6px 12px;
             font-size: 12.5px;
@@ -213,7 +283,7 @@
         }
 
             .bc-copy-btn:hover {
-                border-color: var(--blue);
+                border-color: var(--hc-blue);
             }
 
         .bc-keypad {
@@ -225,9 +295,9 @@
         .bc-btn {
             height: 56px;
             border-radius: 12px;
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--ink);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-ink);
             font-size: 20px;
             font-weight: 700;
             cursor: pointer;
@@ -238,8 +308,8 @@
         }
 
             .bc-btn:hover {
-                border-color: var(--blue);
-                color: var(--blue);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
             }
 
             .bc-btn:active {
@@ -247,48 +317,48 @@
             }
 
         .bc-btn-fn {
-            background: var(--surface);
+            background: var(--hc-surface);
             font-size: 15px;
             font-weight: 800;
         }
 
         .bc-btn-op {
-            background: rgba(36, 87, 214, 0.1);
-            color: var(--blue);
-            border-color: rgba(36, 87, 214, 0.25);
+            background: var(--hc-soft-bg);
+            color: var(--hc-blue-dark);
+            border-color: var(--hc-soft-border);
             font-size: 22px;
         }
 
         .bc-btn-clear {
-            color: #b91c1c;
-            background: rgba(185, 28, 28, 0.08);
-            border-color: rgba(185, 28, 28, 0.2);
+            color: #991b1b;
+            background: #fef2f2;
+            border-color: #fecaca;
             font-size: 15px;
             font-weight: 800;
         }
 
         .bc-btn-equals {
-            background: var(--blue);
-            color: #fff;
-            border-color: var(--blue);
+            background: var(--hc-blue);
+            color: #ffffff;
+            border-color: var(--hc-blue-dark);
             font-size: 24px;
         }
 
         .bc-tape {
             margin-top: 12px;
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
             padding: 10px 12px;
             font-size: 12px;
-            color: var(--muted);
+            color: var(--hc-muted);
             max-height: 92px;
             overflow-y: auto;
         }
 
         .bc-tape-item {
             padding: 2px 0;
-            border-bottom: 1px dashed var(--line);
+            border-bottom: 1px dashed var(--hc-line);
             font-variant-numeric: tabular-nums;
         }
 
@@ -299,7 +369,7 @@
         .bc-kb-hint {
             text-align: center;
             font-size: 12.5px;
-            color: var(--muted);
+            color: var(--hc-muted);
             margin-top: 10px;
         }
 
@@ -311,8 +381,8 @@
         }
 
         .bc-example-card {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
             padding: 14px 16px;
         }
@@ -320,14 +390,14 @@
             .bc-example-card strong {
                 display: block;
                 margin-bottom: 4px;
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-size: 15px;
             }
 
             .bc-example-card p {
                 margin: 0;
                 font-size: 14px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 line-height: 1.55;
             }
 
@@ -340,19 +410,19 @@
 
             .bc-shortcut-table th,
             .bc-shortcut-table td {
-                border-bottom: 1px solid var(--line);
+                border-bottom: 1px solid var(--hc-line);
                 padding: 9px 10px;
                 text-align: left;
             }
 
             .bc-shortcut-table th {
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-weight: 700;
-                background: var(--paper);
+                background: var(--hc-paper);
             }
 
         .bc-faq-item {
-            border-top: 1px solid var(--line);
+            border-top: 1px solid var(--hc-line);
             padding: 14px 0;
         }
 
@@ -364,13 +434,13 @@
             .bc-faq-item h3 {
                 margin: 0 0 6px;
                 font-size: 16px;
-                color: var(--ink);
+                color: var(--hc-ink);
             }
 
             .bc-faq-item p {
                 margin: 0;
                 font-size: 15px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 line-height: 1.6;
             }
 
@@ -437,7 +507,7 @@
             <strong>Recent calculations</strong>
             <button id="history-clear" type="button">Clear history</button>
         </div>
-        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div>
+        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--hc-muted)">No saved calculations yet.</div>
     </aside>
 
     <main id="main-content" class="container">
@@ -447,7 +517,7 @@
                 <a href="../categories/math">Math</a> <span aria-hidden="true">/</span>
                 <span aria-current="page">Basic Calculator</span>
             </nav>
-            <h1>Basic Calculator</h1>
+            <h1>Basic Calculator – Online Math, Percentage, Tax &amp; Tip Calc</h1>
             <p>Fast online calculator for addition, subtraction, multiplication, division, memory keys, percentages, squares, and square roots—built for everyday U.S. math.</p>
         </section>
 
@@ -468,7 +538,7 @@
                         </div>
 
                         <div class="bc-toolbar">
-                            <span id="bc-mem-status" style="color:var(--muted);font-weight:700;">Memory: 0</span>
+                            <span id="bc-mem-status" style="color:var(--hc-muted);font-weight:700;">Memory: 0</span>
                             <div style="display:flex;gap:6px;">
                                 <button class="bc-copy-btn" id="bc-tape-clear" type="button">Clear Tape</button>
                                 <button class="bc-copy-btn" id="bc-copy" type="button">Copy Result</button>
@@ -620,304 +690,304 @@
     <script src="../assets/js/app.js"></script>
     <script defer="" src="../assets/js/special-tools.js"></script>
     <script>
-                window.PAGE_TYPE = 'calculator';
-                window.ACTIVE_CATEGORY = 'Math';
+                        window.PAGE_TYPE = 'calculator';
+                        window.ACTIVE_CATEGORY = 'Math';
 
-                (function () {
-                  const displayEl = document.getElementById('bc-display');
-                  const exprEl = document.getElementById('bc-expression');
-                  const copyBtn = document.getElementById('bc-copy');
-                  const tapeEl = document.getElementById('bc-tape');
-                  const tapeClearBtn = document.getElementById('bc-tape-clear');
-                  const memStatusEl = document.getElementById('bc-mem-status');
-                  const shell = document.getElementById('bc-shell');
-                  const HISTORY_KEY_V1 = 'ilovescalc_history_v1';
-                  const HISTORY_KEY_V2 = 'ilovescalc_history_v2';
+                        (function () {
+                          const displayEl = document.getElementById('bc-display');
+                          const exprEl = document.getElementById('bc-expression');
+                          const copyBtn = document.getElementById('bc-copy');
+                          const tapeEl = document.getElementById('bc-tape');
+                          const tapeClearBtn = document.getElementById('bc-tape-clear');
+                          const memStatusEl = document.getElementById('bc-mem-status');
+                          const shell = document.getElementById('bc-shell');
+                          const HISTORY_KEY_V1 = 'ilovescalc_history_v1';
+                          const HISTORY_KEY_V2 = 'ilovescalc_history_v2';
 
-                  let currentInput = '0';
-                  let previousValue = null;
-                  let operator = null;
-                  let shouldResetInput = false;
-                  let memoryValue = 0;
-                  const tape = [];
-                  const opSymbol = { '+': '+', '-': '−', '*': '×', '/': '÷' };
+                          let currentInput = '0';
+                          let previousValue = null;
+                          let operator = null;
+                          let shouldResetInput = false;
+                          let memoryValue = 0;
+                          const tape = [];
+                          const opSymbol = { '+': '+', '-': '−', '*': '×', '/': '÷' };
 
-                  function formatNumber(val) {
-                    if (typeof val === 'string') return val;
-                    if (!Number.isFinite(val)) return 'Cannot divide by 0';
-                    const rounded = Math.round((val + Number.EPSILON) * 1e10) / 1e10;
-                    const str = rounded.toString();
-                    return str.length > 14 ? rounded.toPrecision(10).replace(/\.?0+$/, '') : str;
-                  }
+                          function formatNumber(val) {
+                            if (typeof val === 'string') return val;
+                            if (!Number.isFinite(val)) return 'Cannot divide by 0';
+                            const rounded = Math.round((val + Number.EPSILON) * 1e10) / 1e10;
+                            const str = rounded.toString();
+                            return str.length > 14 ? rounded.toPrecision(10).replace(/\.?0+$/, '') : str;
+                          }
 
-                  function renderTape() {
-                    if (!tapeEl) return;
-                    if (!tape.length) {
-                      tapeEl.textContent = 'No tape entries yet.';
-                      return;
-                    }
-                    tapeEl.innerHTML = tape
-                      .slice(0, 8)
-                      .map((line) => `<div class="bc-tape-item">${line}</div>`)
-                      .join('');
-                  }
+                          function renderTape() {
+                            if (!tapeEl) return;
+                            if (!tape.length) {
+                              tapeEl.textContent = 'No tape entries yet.';
+                              return;
+                            }
+                            tapeEl.innerHTML = tape
+                              .slice(0, 8)
+                              .map((line) => `<div class="bc-tape-item">${line}</div>`)
+                              .join('');
+                          }
 
-                  function updateMemStatus() {
-                    if (memStatusEl) memStatusEl.textContent = `Memory: ${formatNumber(memoryValue)}`;
-                  }
+                          function updateMemStatus() {
+                            if (memStatusEl) memStatusEl.textContent = `Memory: ${formatNumber(memoryValue)}`;
+                          }
 
-                  function updateDisplay() {
-                    displayEl.textContent = currentInput;
-                    if (previousValue !== null && operator) {
-                      exprEl.textContent = `${formatNumber(previousValue)} ${opSymbol[operator]}`;
-                    } else if (!exprEl.textContent.trim()) {
-                      exprEl.innerHTML = '&nbsp;';
-                    }
-                  }
+                          function updateDisplay() {
+                            displayEl.textContent = currentInput;
+                            if (previousValue !== null && operator) {
+                              exprEl.textContent = `${formatNumber(previousValue)} ${opSymbol[operator]}`;
+                            } else if (!exprEl.textContent.trim()) {
+                              exprEl.innerHTML = '&nbsp;';
+                            }
+                          }
 
-                  function saveHistory(summaryText) {
-                    tape.unshift(summaryText);
-                    if (tape.length > 20) tape.pop();
-                    renderTape();
-                    try {
-                      const v1 = JSON.parse(localStorage.getItem(HISTORY_KEY_V1) || '[]');
-                      if (v1[0] !== summaryText) {
-                        v1.unshift(summaryText);
-                        localStorage.setItem(HISTORY_KEY_V1, JSON.stringify(v1.slice(0, 10)));
-                      }
-                      const v2 = JSON.parse(localStorage.getItem(HISTORY_KEY_V2) || '[]');
-                      v2.unshift({
-                        tool: 'Basic Calculator',
-                        summary: summaryText,
-                        time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
-                      });
-                      localStorage.setItem(HISTORY_KEY_V2, JSON.stringify(v2.slice(0, 10)));
-                    } catch (e) {}
-                  }
+                          function saveHistory(summaryText) {
+                            tape.unshift(summaryText);
+                            if (tape.length > 20) tape.pop();
+                            renderTape();
+                            try {
+                              const v1 = JSON.parse(localStorage.getItem(HISTORY_KEY_V1) || '[]');
+                              if (v1[0] !== summaryText) {
+                                v1.unshift(summaryText);
+                                localStorage.setItem(HISTORY_KEY_V1, JSON.stringify(v1.slice(0, 10)));
+                              }
+                              const v2 = JSON.parse(localStorage.getItem(HISTORY_KEY_V2) || '[]');
+                              v2.unshift({
+                                tool: 'Basic Calculator',
+                                summary: summaryText,
+                                time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
+                              });
+                              localStorage.setItem(HISTORY_KEY_V2, JSON.stringify(v2.slice(0, 10)));
+                            } catch (e) {}
+                          }
 
-                  function compute(a, b, op) {
-                    switch (op) {
-                      case '+': return a + b;
-                      case '-': return a - b;
-                      case '*': return a * b;
-                      case '/': return b === 0 ? Infinity : a / b;
-                      default: return b;
-                    }
-                  }
+                          function compute(a, b, op) {
+                            switch (op) {
+                              case '+': return a + b;
+                              case '-': return a - b;
+                              case '*': return a * b;
+                              case '/': return b === 0 ? Infinity : a / b;
+                              default: return b;
+                            }
+                          }
 
-                  function inputNumber(num) {
-                    if (currentInput === 'Cannot divide by 0' || currentInput === 'Invalid input' || shouldResetInput || currentInput === '0') {
-                      currentInput = num;
-                      shouldResetInput = false;
-                    } else if (currentInput.replace('-', '').length < 14) {
-                      currentInput += num;
-                    }
-                    updateDisplay();
-                  }
+                          function inputNumber(num) {
+                            if (currentInput === 'Cannot divide by 0' || currentInput === 'Invalid input' || shouldResetInput || currentInput === '0') {
+                              currentInput = num;
+                              shouldResetInput = false;
+                            } else if (currentInput.replace('-', '').length < 14) {
+                              currentInput += num;
+                            }
+                            updateDisplay();
+                          }
 
-                  function inputDecimal() {
-                    if (shouldResetInput || currentInput === 'Cannot divide by 0' || currentInput === 'Invalid input') {
-                      currentInput = '0.';
-                      shouldResetInput = false;
-                    } else if (!currentInput.includes('.')) {
-                      currentInput += '.';
-                    }
-                    updateDisplay();
-                  }
+                          function inputDecimal() {
+                            if (shouldResetInput || currentInput === 'Cannot divide by 0' || currentInput === 'Invalid input') {
+                              currentInput = '0.';
+                              shouldResetInput = false;
+                            } else if (!currentInput.includes('.')) {
+                              currentInput += '.';
+                            }
+                            updateDisplay();
+                          }
 
-                  function clearAll() {
-                    currentInput = '0';
-                    previousValue = null;
-                    operator = null;
-                    shouldResetInput = false;
-                    exprEl.innerHTML = '&nbsp;';
-                    updateDisplay();
-                  }
+                          function clearAll() {
+                            currentInput = '0';
+                            previousValue = null;
+                            operator = null;
+                            shouldResetInput = false;
+                            exprEl.innerHTML = '&nbsp;';
+                            updateDisplay();
+                          }
 
-                  function backspace() {
-                    if (shouldResetInput || currentInput === 'Cannot divide by 0' || currentInput === 'Invalid input') return;
-                    currentInput = currentInput.length > 1 ? currentInput.slice(0, -1) : '0';
-                    if (currentInput === '-') currentInput = '0';
-                    updateDisplay();
-                  }
+                          function backspace() {
+                            if (shouldResetInput || currentInput === 'Cannot divide by 0' || currentInput === 'Invalid input') return;
+                            currentInput = currentInput.length > 1 ? currentInput.slice(0, -1) : '0';
+                            if (currentInput === '-') currentInput = '0';
+                            updateDisplay();
+                          }
 
-                  function toggleSign() {
-                    if (currentInput === '0' || currentInput === 'Cannot divide by 0' || currentInput === 'Invalid input') return;
-                    currentInput = currentInput.startsWith('-') ? currentInput.slice(1) : '-' + currentInput;
-                    updateDisplay();
-                  }
+                          function toggleSign() {
+                            if (currentInput === '0' || currentInput === 'Cannot divide by 0' || currentInput === 'Invalid input') return;
+                            currentInput = currentInput.startsWith('-') ? currentInput.slice(1) : '-' + currentInput;
+                            updateDisplay();
+                          }
 
-                  function handlePercent() {
-                    const val = parseFloat(currentInput);
-                    if (Number.isNaN(val)) return;
-                    currentInput = formatNumber(previousValue !== null && (operator === '+' || operator === '-')
-                      ? (previousValue * val) / 100
-                      : val / 100);
-                    updateDisplay();
-                  }
+                          function handlePercent() {
+                            const val = parseFloat(currentInput);
+                            if (Number.isNaN(val)) return;
+                            currentInput = formatNumber(previousValue !== null && (operator === '+' || operator === '-')
+                              ? (previousValue * val) / 100
+                              : val / 100);
+                            updateDisplay();
+                          }
 
-                  function handleSqrt() {
-                    const val = parseFloat(currentInput);
-                    if (Number.isNaN(val)) return;
-                    if (val < 0) {
-                      exprEl.textContent = `√(${val})`;
-                      currentInput = 'Invalid input';
-                    } else {
-                      const res = formatNumber(Math.sqrt(val));
-                      exprEl.textContent = `√(${val}) =`;
-                      currentInput = res;
-                      saveHistory(`√(${val}) = ${res}`);
-                    }
-                    shouldResetInput = true;
-                    updateDisplay();
-                  }
+                          function handleSqrt() {
+                            const val = parseFloat(currentInput);
+                            if (Number.isNaN(val)) return;
+                            if (val < 0) {
+                              exprEl.textContent = `√(${val})`;
+                              currentInput = 'Invalid input';
+                            } else {
+                              const res = formatNumber(Math.sqrt(val));
+                              exprEl.textContent = `√(${val}) =`;
+                              currentInput = res;
+                              saveHistory(`√(${val}) = ${res}`);
+                            }
+                            shouldResetInput = true;
+                            updateDisplay();
+                          }
 
-                  function handleSquare() {
-                    const val = parseFloat(currentInput);
-                    if (Number.isNaN(val)) return;
-                    const res = formatNumber(val * val);
-                    exprEl.textContent = `${val}² =`;
-                    currentInput = res;
-                    saveHistory(`${val}² = ${res}`);
-                    shouldResetInput = true;
-                    updateDisplay();
-                  }
+                          function handleSquare() {
+                            const val = parseFloat(currentInput);
+                            if (Number.isNaN(val)) return;
+                            const res = formatNumber(val * val);
+                            exprEl.textContent = `${val}² =`;
+                            currentInput = res;
+                            saveHistory(`${val}² = ${res}`);
+                            shouldResetInput = true;
+                            updateDisplay();
+                          }
 
-                  function setOperator(nextOp) {
-                    const inputVal = parseFloat(currentInput);
-                    if (Number.isNaN(inputVal)) return;
-                    if (previousValue !== null && operator && !shouldResetInput) {
-                      const result = compute(previousValue, inputVal, operator);
-                      if (!Number.isFinite(result)) {
-                        currentInput = 'Cannot divide by 0';
-                        previousValue = null;
-                        operator = null;
-                        shouldResetInput = true;
-                        updateDisplay();
-                        return;
-                      }
-                      previousValue = result;
-                      currentInput = formatNumber(result);
-                    } else {
-                      previousValue = inputVal;
-                    }
-                    operator = nextOp;
-                    shouldResetInput = true;
-                    updateDisplay();
-                  }
+                          function setOperator(nextOp) {
+                            const inputVal = parseFloat(currentInput);
+                            if (Number.isNaN(inputVal)) return;
+                            if (previousValue !== null && operator && !shouldResetInput) {
+                              const result = compute(previousValue, inputVal, operator);
+                              if (!Number.isFinite(result)) {
+                                currentInput = 'Cannot divide by 0';
+                                previousValue = null;
+                                operator = null;
+                                shouldResetInput = true;
+                                updateDisplay();
+                                return;
+                              }
+                              previousValue = result;
+                              currentInput = formatNumber(result);
+                            } else {
+                              previousValue = inputVal;
+                            }
+                            operator = nextOp;
+                            shouldResetInput = true;
+                            updateDisplay();
+                          }
 
-                  function evaluate() {
-                    if (previousValue === null || !operator) return;
-                    const rightVal = parseFloat(currentInput);
-                    if (Number.isNaN(rightVal)) return;
-                    const formatted = formatNumber(compute(previousValue, rightVal, operator));
-                    const fullExpr = `${formatNumber(previousValue)} ${opSymbol[operator]} ${formatNumber(rightVal)}`;
-                    exprEl.textContent = `${fullExpr} =`;
-                    currentInput = formatted;
-                    if (formatted !== 'Cannot divide by 0') saveHistory(`${fullExpr} = ${formatted}`);
-                    previousValue = null;
-                    operator = null;
-                    shouldResetInput = true;
-                    updateDisplay();
-                  }
+                          function evaluate() {
+                            if (previousValue === null || !operator) return;
+                            const rightVal = parseFloat(currentInput);
+                            if (Number.isNaN(rightVal)) return;
+                            const formatted = formatNumber(compute(previousValue, rightVal, operator));
+                            const fullExpr = `${formatNumber(previousValue)} ${opSymbol[operator]} ${formatNumber(rightVal)}`;
+                            exprEl.textContent = `${fullExpr} =`;
+                            currentInput = formatted;
+                            if (formatted !== 'Cannot divide by 0') saveHistory(`${fullExpr} = ${formatted}`);
+                            previousValue = null;
+                            operator = null;
+                            shouldResetInput = true;
+                            updateDisplay();
+                          }
 
-                  function handleMemory(action) {
-                    const val = parseFloat(currentInput);
-                    if (action === 'mc') {
-                      memoryValue = 0;
-                    } else if (action === 'mr') {
-                      currentInput = formatNumber(memoryValue);
-                      shouldResetInput = false;
-                      updateDisplay();
-                    } else if (action === 'mplus' && Number.isFinite(val)) {
-                      memoryValue += val;
-                    } else if (action === 'mminus' && Number.isFinite(val)) {
-                      memoryValue -= val;
-                    }
-                    updateMemStatus();
-                  }
+                          function handleMemory(action) {
+                            const val = parseFloat(currentInput);
+                            if (action === 'mc') {
+                              memoryValue = 0;
+                            } else if (action === 'mr') {
+                              currentInput = formatNumber(memoryValue);
+                              shouldResetInput = false;
+                              updateDisplay();
+                            } else if (action === 'mplus' && Number.isFinite(val)) {
+                              memoryValue += val;
+                            } else if (action === 'mminus' && Number.isFinite(val)) {
+                              memoryValue -= val;
+                            }
+                            updateMemStatus();
+                          }
 
-                  function applyPreset(key) {
-                    clearAll();
-                    if (key === 'tax') {
-                      previousValue = 120;
-                      operator = '+';
-                      currentInput = formatNumber((120 * 8.25) / 100);
-                      evaluate();
-                    } else if (key === 'tip') {
-                      previousValue = 64.5;
-                      operator = '*';
-                      currentInput = '0.2';
-                      evaluate();
-                    } else if (key === 'disc') {
-                      previousValue = 85;
-                      operator = '-';
-                      currentInput = formatNumber((85 * 25) / 100);
-                      evaluate();
-                    } else if (key === 'split') {
-                      previousValue = 2150;
-                      operator = '/';
-                      currentInput = '3';
-                      evaluate();
-                    }
-                  }
+                          function applyPreset(key) {
+                            clearAll();
+                            if (key === 'tax') {
+                              previousValue = 120;
+                              operator = '+';
+                              currentInput = formatNumber((120 * 8.25) / 100);
+                              evaluate();
+                            } else if (key === 'tip') {
+                              previousValue = 64.5;
+                              operator = '*';
+                              currentInput = '0.2';
+                              evaluate();
+                            } else if (key === 'disc') {
+                              previousValue = 85;
+                              operator = '-';
+                              currentInput = formatNumber((85 * 25) / 100);
+                              evaluate();
+                            } else if (key === 'split') {
+                              previousValue = 2150;
+                              operator = '/';
+                              currentInput = '3';
+                              evaluate();
+                            }
+                          }
 
-                  shell.addEventListener('click', function (e) {
-                    const presetBtn = e.target.closest('button[data-preset]');
-                    if (presetBtn) return applyPreset(presetBtn.dataset.preset);
+                          shell.addEventListener('click', function (e) {
+                            const presetBtn = e.target.closest('button[data-preset]');
+                            if (presetBtn) return applyPreset(presetBtn.dataset.preset);
 
-                    const memBtn = e.target.closest('button[data-mem]');
-                    if (memBtn) return handleMemory(memBtn.dataset.mem);
+                            const memBtn = e.target.closest('button[data-mem]');
+                            if (memBtn) return handleMemory(memBtn.dataset.mem);
 
-                    const btn = e.target.closest('button[data-num], button[data-op], button[data-action]');
-                    if (!btn) return;
-                    if (btn.dataset.num !== undefined) return inputNumber(btn.dataset.num);
-                    if (btn.dataset.op) return setOperator(btn.dataset.op);
-                    switch (btn.dataset.action) {
-                      case 'decimal': inputDecimal(); break;
-                      case 'clear': clearAll(); break;
-                      case 'backspace': backspace(); break;
-                      case 'negate': toggleSign(); break;
-                      case 'percent': handlePercent(); break;
-                      case 'sqrt': handleSqrt(); break;
-                      case 'square': handleSquare(); break;
-                      case 'equals': evaluate(); break;
-                    }
-                  });
+                            const btn = e.target.closest('button[data-num], button[data-op], button[data-action]');
+                            if (!btn) return;
+                            if (btn.dataset.num !== undefined) return inputNumber(btn.dataset.num);
+                            if (btn.dataset.op) return setOperator(btn.dataset.op);
+                            switch (btn.dataset.action) {
+                              case 'decimal': inputDecimal(); break;
+                              case 'clear': clearAll(); break;
+                              case 'backspace': backspace(); break;
+                              case 'negate': toggleSign(); break;
+                              case 'percent': handlePercent(); break;
+                              case 'sqrt': handleSqrt(); break;
+                              case 'square': handleSquare(); break;
+                              case 'equals': evaluate(); break;
+                            }
+                          });
 
-                  tapeClearBtn?.addEventListener('click', function () {
-                    tape.length = 0;
-                    renderTape();
-                  });
+                          tapeClearBtn?.addEventListener('click', function () {
+                            tape.length = 0;
+                            renderTape();
+                          });
 
-                  copyBtn?.addEventListener('click', function () {
-                    if (!navigator.clipboard) return;
-                    navigator.clipboard.writeText(currentInput).then(() => {
-                      const prev = copyBtn.textContent;
-                      copyBtn.textContent = 'Copied!';
-                      setTimeout(() => { copyBtn.textContent = prev; }, 1200);
-                    }).catch(() => {});
-                  });
+                          copyBtn?.addEventListener('click', function () {
+                            if (!navigator.clipboard) return;
+                            navigator.clipboard.writeText(currentInput).then(() => {
+                              const prev = copyBtn.textContent;
+                              copyBtn.textContent = 'Copied!';
+                              setTimeout(() => { copyBtn.textContent = prev; }, 1200);
+                            }).catch(() => {});
+                          });
 
-                  document.addEventListener('keydown', function (e) {
-                    if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
-                    if (/^[0-9]$/.test(e.key)) inputNumber(e.key);
-                    else if (e.key === '.') inputDecimal();
-                    else if (e.key === '+' || e.key === '-' || e.key === '*' || e.key === '/') {
-                      e.preventDefault();
-                      setOperator(e.key);
-                    } else if (e.key === '%') handlePercent();
-                    else if (e.key === 'Enter' || e.key === '=') {
-                      e.preventDefault();
-                      evaluate();
-                    } else if (e.key === 'Backspace') backspace();
-                    else if (e.key === 'Escape') clearAll();
-                  });
+                          document.addEventListener('keydown', function (e) {
+                            if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+                            if (/^[0-9]$/.test(e.key)) inputNumber(e.key);
+                            else if (e.key === '.') inputDecimal();
+                            else if (e.key === '+' || e.key === '-' || e.key === '*' || e.key === '/') {
+                              e.preventDefault();
+                              setOperator(e.key);
+                            } else if (e.key === '%') handlePercent();
+                            else if (e.key === 'Enter' || e.key === '=') {
+                              e.preventDefault();
+                              evaluate();
+                            } else if (e.key === 'Backspace') backspace();
+                            else if (e.key === 'Escape') clearAll();
+                          });
 
-                  updateMemStatus();
-                  renderTape();
-                  updateDisplay();
-                })();
+                          updateMemStatus();
+                          renderTape();
+                          updateDisplay();
+                        })();
     </script>
 
     <footer class="ilc-footer" aria-label="Site footer">

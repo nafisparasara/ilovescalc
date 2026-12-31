@@ -3,11 +3,15 @@
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <meta content="light" name="color-scheme" />
     <title>Percentage Calculator (3-in-1 Math Solver) – Free Online Calc | iLovesCalc</title>
     <meta content="Free US percentage calculator for X% of Y, percentage increase/decrease, what % X is of Y, loss recovery, worked examples, and FAQs." name="description" />
-    <meta content="index,follow,max-image-preview:large" name="robots" />
+    <meta content="percentage calculator, percent change calc, X percent of Y, percentage increase decrease, loss recovery calculator, percentage calculator X percent of Y increase decrease USA, how to calculate percentage change and loss recovery, sales tax pre-tax price percentage calculator USD, drawdown recovery calculator investing math, percentage points vs percentage change" name="keywords" />
+    <meta content="index,follow,max-image-preview:large,max-snippet:-1" name="robots" />
     <meta content="#2457d6" name="theme-color" />
     <link href="https://ilovescalc.com/calculators/percentage-calculator" rel="canonical" />
+    <link href="https://ilovescalc.com/calculators/percentage-calculator" hreflang="en-US" rel="alternate" />
+    <link href="https://ilovescalc.com/calculators/percentage-calculator" hreflang="x-default" rel="alternate" />
     <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
     <link href="../assets/css/style.css" rel="stylesheet" />
     <link href="../assets/css/common.css" rel="stylesheet" />
@@ -18,6 +22,7 @@
     <meta content="Percentage Calculator (3-in-1 Math Solver)" property="og:title" />
     <meta content="Calculate X% of Y and measure percentage increase or decrease between any two values." property="og:description" />
     <meta content="https://ilovescalc.com/calculators/percentage-calculator" property="og:url" />
+    <meta content="en_US" property="og:locale" />
     <meta content="summary_large_image" name="twitter:card" />
 
     <script type="application/ld+json">
@@ -27,6 +32,12 @@
             {
               "@type": "WebApplication",
               "name": "Percentage Calculator (3-in-1 Math Solver)",
+              "alternateName": [
+                "Percentage Calc",
+                "Percent Change Calculator",
+                "Loss Recovery & Drawdown Calculator USA",
+                "Part of Whole Percentage Solver"
+              ],
               "applicationCategory": "MathApplication",
               "operatingSystem": "Any",
               "inLanguage": "en-US",
@@ -84,6 +95,66 @@
     </script>
 
     <style>
+        /* High-Contrast Tokens & Mobile Light-Mode Hardening */
+        :root {
+            --hc-ink: #0f172a;
+            --hc-body: #1e293b;
+            --hc-muted: #334155;
+            --hc-blue: #1d4ed8;
+            --hc-blue-dark: #1e3a8a;
+            --hc-green: #15803d;
+            --hc-soft-bg: #dbeafe;
+            --hc-soft-border: #93c5fd;
+            --hc-line: #cbd5e1;
+            --hc-surface: #ffffff;
+            --hc-paper: #f1f5f9;
+        }
+
+        html, body {
+            color-scheme: light !important;
+        }
+
+        body {
+            color: var(--hc-ink);
+        }
+
+        .site-header,
+        .category-nav {
+            color-scheme: light !important;
+            background: var(--hc-surface) !important;
+            border-color: var(--hc-line) !important;
+            backdrop-filter: none !important;
+        }
+
+            .site-header .header-actions a,
+            .site-header .header-actions button,
+            .site-header #history-toggle,
+            .site-header #theme-toggle,
+            .category-nav .category-pill {
+                color: var(--hc-blue-dark);
+            }
+
+            input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=button]):not([type=submit]):not([type=reset]),
+            select,
+            textarea,
+            .site-header #site-search,
+            .pc-row input {
+                color-scheme: light !important;
+                background-color: var(--hc-surface) !important;
+                color: var(--hc-ink) !important;
+                -webkit-text-fill-color: var(--hc-ink) !important;
+                caret-color: var(--hc-ink) !important;
+                opacity: 1 !important;
+            }
+
+                input::placeholder,
+                textarea::placeholder,
+                .site-header #site-search::placeholder {
+                    color: var(--hc-muted) !important;
+                    -webkit-text-fill-color: var(--hc-muted) !important;
+                    opacity: 1 !important;
+                }
+
         .sc-layout {
             display: grid;
             grid-template-columns: minmax(0, 1fr) 336px;
@@ -96,11 +167,12 @@
             min-width: 0;
             font-size: 16px;
             line-height: 1.65;
+            color: var(--hc-body);
         }
 
         .pc-shell {
-            background: var(--surface);
-            border: 1px solid var(--line);
+            background: var(--hc-surface);
+            border: 1px solid var(--hc-line);
             border-radius: 20px;
             padding: 20px;
             box-shadow: var(--shadow);
@@ -122,9 +194,9 @@
         }
 
         .pc-preset-btn {
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--ink);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-ink);
             border-radius: 999px;
             padding: 6px 12px;
             font-size: 12px;
@@ -134,9 +206,9 @@
 
             .pc-preset-btn:hover,
             .pc-preset-btn.is-active {
-                background: var(--soft);
-                border-color: var(--blue);
-                color: var(--blue);
+                background: var(--hc-soft-bg);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
             }
 
         .pc-actions {
@@ -146,9 +218,9 @@
         }
 
         .pc-sec-btn {
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--ink);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-ink);
             border-radius: 10px;
             padding: 8px 12px;
             font-size: 12px;
@@ -157,9 +229,20 @@
         }
 
             .pc-sec-btn:hover {
-                border-color: var(--blue);
-                color: var(--blue);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
             }
+
+        .pc-error {
+            margin-bottom: 12px;
+            padding: 10px 14px;
+            border-radius: 12px;
+            background: #fef2f2;
+            border: 1px solid #fecaca;
+            color: #991b1b;
+            font-size: 13px;
+            font-weight: 700;
+        }
 
         .pc-grid-2 {
             display: grid;
@@ -168,8 +251,8 @@
         }
 
         .pc-box {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 16px;
             padding: 16px;
             display: flex;
@@ -182,11 +265,11 @@
             font-weight: 800;
             text-transform: uppercase;
             letter-spacing: 0.05em;
-            color: var(--blue);
+            color: var(--hc-blue-dark);
         }
 
             .pc-caption.green {
-                color: var(--green);
+                color: var(--hc-green);
             }
 
         .pc-row {
@@ -199,10 +282,10 @@
                 flex: 1;
                 min-width: 0;
                 height: 42px;
-                border: 1px solid var(--line);
+                border: 1px solid var(--hc-line);
                 border-radius: 12px;
-                background: var(--surface);
-                color: var(--ink);
+                background: var(--hc-surface);
+                color: var(--hc-ink);
                 padding: 0 12px;
                 font-size: 14px;
                 font-weight: 700;
@@ -210,28 +293,29 @@
             }
 
                 .pc-row input:focus {
-                    border-color: var(--blue);
+                    border-color: var(--hc-blue);
+                    box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.16);
                     outline: none;
                 }
 
         .pc-tag {
             font-size: 12px;
             font-weight: 800;
-            color: var(--muted);
+            color: var(--hc-muted);
             white-space: nowrap;
         }
 
         .pc-res-blue {
             font-size: 24px;
             font-weight: 800;
-            color: var(--blue);
+            color: var(--hc-blue-dark);
             font-variant-numeric: tabular-nums;
         }
 
         .pc-res-green {
             font-size: 24px;
             font-weight: 800;
-            color: var(--green);
+            color: var(--hc-green);
             font-variant-numeric: tabular-nums;
         }
 
@@ -244,13 +328,13 @@
 
         .pc-sub-note {
             font-size: 12px;
-            color: var(--muted);
+            color: var(--hc-muted);
             margin-top: 4px;
         }
 
         .pc-formula-box {
             background: #0f172a;
-            color: #bfdbfe;
+            color: #e0f2fe;
             border-radius: 14px;
             padding: 14px 16px;
             font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -260,8 +344,8 @@
         }
 
         .pc-card {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
             padding: 14px 16px;
         }
@@ -269,14 +353,14 @@
             .pc-card strong {
                 display: block;
                 margin-bottom: 4px;
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-size: 15px;
             }
 
             .pc-card p {
                 margin: 0;
                 font-size: 14px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 line-height: 1.55;
             }
 
@@ -294,18 +378,18 @@
             .pc-table th,
             .pc-table td {
                 padding: 9px 12px;
-                border-bottom: 1px solid var(--line);
+                border-bottom: 1px solid var(--hc-line);
                 text-align: left;
             }
 
             .pc-table th {
-                background: var(--paper);
-                color: var(--ink);
+                background: var(--hc-paper);
+                color: var(--hc-ink);
                 font-weight: 700;
             }
 
         .pc-faq-item {
-            border-top: 1px solid var(--line);
+            border-top: 1px solid var(--hc-line);
             padding: 14px 0;
         }
 
@@ -317,14 +401,14 @@
             .pc-faq-item h3 {
                 margin: 0 0 6px;
                 font-size: 16px;
-                color: var(--ink);
+                color: var(--hc-ink);
             }
 
             .pc-faq-item p {
                 margin: 0;
                 font-size: 15px;
                 line-height: 1.6;
-                color: var(--muted);
+                color: var(--hc-muted);
             }
 
         @media (max-width: 960px) {
@@ -383,7 +467,7 @@
             <strong>Recent calculations</strong>
             <button id="history-clear" type="button">Clear history</button>
         </div>
-        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div>
+        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--hc-muted)">No saved calculations yet.</div>
     </aside>
 
     <main id="main-content" class="container">
@@ -393,7 +477,7 @@
                 <a href="../categories/math">Math</a> <span aria-hidden="true">/</span>
                 <span aria-current="page">Percentage Calculator</span>
             </nav>
-            <h1>Percentage Calculator</h1>
+            <h1>Percentage Calculator – Percent Change, Share &amp; Loss Recovery</h1>
             <p>Find X% of a number, calculate percent increase or decrease, see what percent one number is of another, and check how much it takes to recover a loss.</p>
         </section>
 
@@ -532,168 +616,170 @@
     <script src="../assets/js/app.js"></script>
     <script defer="" src="../assets/js/special-tools.js"></script>
     <script>
-                        window.PAGE_TYPE = 'calculator';
-                        window.ACTIVE_CATEGORY = 'Math';
+                window.PAGE_TYPE = 'calculator';
+                window.ACTIVE_CATEGORY = 'Math';
 
-                        (function () {
-                          const HISTORY_KEY_V1 = 'ilovescalc_history_v1';
-                          const HISTORY_KEY_V2 = 'ilovescalc_history_v2';
+                (function () {
+                  const HISTORY_KEY_V1 = 'ilovescalc_history_v1';
+                  const HISTORY_KEY_V2 = 'ilovescalc_history_v2';
 
-                          function saveHistory(summaryText) {
-                            try {
-                              const v1 = JSON.parse(localStorage.getItem(HISTORY_KEY_V1) || '[]');
-                              if (v1[0] !== summaryText) {
-                                v1.unshift(summaryText);
-                                localStorage.setItem(HISTORY_KEY_V1, JSON.stringify(v1.slice(0, 10)));
-                              }
-                              const v2 = JSON.parse(localStorage.getItem(HISTORY_KEY_V2) || '[]');
-                              v2.unshift({
-                                tool: 'Percentage Calculator',
-                                summary: summaryText,
-                                time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
-                              });
-                              localStorage.setItem(HISTORY_KEY_V2, JSON.stringify(v2.slice(0, 10)));
-                            } catch (e) {}
-                          }
+                  function saveHistory(summaryText) {
+                    try {
+                      const v1 = JSON.parse(localStorage.getItem(HISTORY_KEY_V1) || '[]');
+                      if (v1[0] !== summaryText) {
+                        v1.unshift(summaryText);
+                        localStorage.setItem(HISTORY_KEY_V1, JSON.stringify(v1.slice(0, 10)));
+                      }
+                      const v2 = JSON.parse(localStorage.getItem(HISTORY_KEY_V2) || '[]');
+                      v2.unshift({
+                        tool: 'Percentage Calculator',
+                        summary: summaryText,
+                        time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
+                      });
+                      localStorage.setItem(HISTORY_KEY_V2, JSON.stringify(v2.slice(0, 10)));
+                    } catch (e) {}
+                  }
 
-                          function renderPercentageShell() {
-                            const slot = document.getElementById('calculator-interactive-slot');
-                            if (!slot) return;
-                            slot.innerHTML = `
-                              <div class="pc-grid-2">
-                                <div class="pc-box">
-                                  <span class="pc-caption">1. What is X% of Y?</span>
-                                  <div class="pc-row">
-                                    <input type="number" id="pct-a" aria-label="Percentage X" value="20" step="any" />
-                                    <span class="pc-tag">% of</span>
-                                    <input type="number" id="pct-b" aria-label="Base value Y" value="450" step="any" />
-                                  </div>
-                                  <div id="pct-res1" data-primary-result class="pc-res-blue">= 90</div>
-                                </div>
-                                <div class="pc-box">
-                                  <span class="pc-caption green">2. % Change from Old to New</span>
-                                  <div class="pc-row">
-                                    <input type="number" id="pct-old" aria-label="Old value" value="42000" step="any" />
-                                    <span class="pc-tag">→</span>
-                                    <input type="number" id="pct-new" aria-label="New value" value="51240" step="any" />
-                                  </div>
-                                  <div id="pct-res2" class="pc-res-green">+22.00%</div>
-                                </div>
-                              </div>
+                  function renderPercentageShell() {
+                    const slot = document.getElementById('calculator-interactive-slot');
+                    if (!slot) return;
+                    slot.innerHTML = `
+                      <div class="pc-grid-2">
+                        <div class="pc-box">
+                          <span class="pc-caption">1. What is X% of Y?</span>
+                          <div class="pc-row">
+                            <input type="number" id="pct-a" aria-label="Percentage X" value="20" step="any" />
+                            <span class="pc-tag">% of</span>
+                            <input type="number" id="pct-b" aria-label="Base value Y" value="450" step="any" />
+                          </div>
+                          <div id="pct-res1" data-primary-result class="pc-res-blue">= 90</div>
+                        </div>
+                        <div class="pc-box">
+                          <span class="pc-caption green">2. % Change from Old to New</span>
+                          <div class="pc-row">
+                            <input type="number" id="pct-old" aria-label="Old value" value="42000" step="any" />
+                            <span class="pc-tag">→</span>
+                            <input type="number" id="pct-new" aria-label="New value" value="51240" step="any" />
+                          </div>
+                          <div id="pct-res2" class="pc-res-green">+22.00%</div>
+                        </div>
+                      </div>
 
-                              <div class="pc-extra-grid">
-                                <div class="pc-box">
-                                  <span class="pc-caption">3. Ratio as Percentage (Part ÷ Whole)</span>
-                                  <div id="pct-share" class="pc-res-blue" style="font-size:20px;">20.00%</div>
-                                  <div id="pct-share-note" class="pc-sub-note">90 is 20.00% of 450</div>
-                                </div>
-                                <div class="pc-box">
-                                  <span class="pc-caption green">4. Drawdown / Recovery Check</span>
-                                  <div id="pct-recovery" class="pc-res-green" style="font-size:20px;">—</div>
-                                  <div id="pct-recovery-note" class="pc-sub-note">Shows gain needed if New &lt; Old</div>
-                                </div>
-                              </div>
-                            `;
+                      <div class="pc-extra-grid">
+                        <div class="pc-box">
+                          <span class="pc-caption">3. Ratio as Percentage (Part ÷ Whole)</span>
+                          <div id="pct-share" class="pc-res-blue" style="font-size:20px;">20.00%</div>
+                          <div id="pct-share-note" class="pc-sub-note">90 is 20.00% of 450</div>
+                        </div>
+                        <div class="pc-box">
+                          <span class="pc-caption green">4. Drawdown / Recovery Check</span>
+                          <div id="pct-recovery" class="pc-res-green" style="font-size:20px;">—</div>
+                          <div id="pct-recovery-note" class="pc-sub-note">Shows gain needed if New &lt; Old</div>
+                        </div>
+                      </div>
+                    `;
 
-                            const aEl = document.getElementById('pct-a');
-                            const bEl = document.getElementById('pct-b');
-                            const oldEl = document.getElementById('pct-old');
-                            const newEl = document.getElementById('pct-new');
-                            const errEl = document.getElementById('engine-error');
+                    const aEl = document.getElementById('pct-a');
+                    const bEl = document.getElementById('pct-b');
+                    const oldEl = document.getElementById('pct-old');
+                    const newEl = document.getElementById('pct-new');
+                    const errEl = document.getElementById('engine-error');
 
-                            function updateExtras() {
-                              const a = parseFloat(aEl.value) || 0;
-                              const b = parseFloat(bEl.value) || 0;
-                              const part = (a / 100) * b;
-                              const shareEl = document.getElementById('pct-share');
-                              const shareNote = document.getElementById('pct-share-note');
-                              if (shareEl && shareNote) {
-                                if (b !== 0) {
-                                  const pctOf = (part / b) * 100;
-                                  shareEl.textContent = `${pctOf.toFixed(2)}%`;
-                                  shareNote.textContent = `${Number(part.toFixed(4)).toLocaleString()} is ${pctOf.toFixed(2)}% of ${b.toLocaleString()}`;
-                                } else {
-                                  shareEl.textContent = '—';
-                                  shareNote.textContent = 'Enter a non-zero base Y';
-                                }
-                              }
+                    function updateExtras() {
+                      const a = parseFloat(aEl.value) || 0;
+                      const b = parseFloat(bEl.value) || 0;
+                      const part = (a / 100) * b;
+                      const shareEl = document.getElementById('pct-share');
+                      const shareNote = document.getElementById('pct-share-note');
+                      if (shareEl && shareNote) {
+                        if (b !== 0) {
+                          const pctOf = (part / b) * 100;
+                          shareEl.textContent = `${pctOf.toFixed(2)}%`;
+                          shareNote.textContent = `${Number(part.toFixed(4)).toLocaleString()} is ${pctOf.toFixed(2)}% of ${b.toLocaleString()}`;
+                        } else {
+                          shareEl.textContent = '—';
+                          shareNote.textContent = 'Enter a non-zero base Y';
+                        }
+                      }
 
-                              const oldV = parseFloat(oldEl.value);
-                              const newV = parseFloat(newEl.value);
-                              const recEl = document.getElementById('pct-recovery');
-                              const recNote = document.getElementById('pct-recovery-note');
-                              if (recEl && recNote) {
-                                if (Number.isFinite(oldV) && oldV > 0 && Number.isFinite(newV) && newV < oldV) {
-                                  const dropPct = ((oldV - newV) / oldV) * 100;
-                                  const needPct = ((oldV - newV) / Math.max(1e-9, newV)) * 100;
-                                  recEl.textContent = `+${needPct.toFixed(2)}% to recover`;
-                                  recNote.textContent = `Dropped ${dropPct.toFixed(2)}% from ${oldV.toLocaleString()} to ${newV.toLocaleString()}`;
-                                } else {
-                                  recEl.textContent = 'No drawdown';
-                                  recNote.textContent = 'Set New < Old to calculate recovery gain';
-                                }
-                              }
-                            }
+                      const oldV = parseFloat(oldEl.value);
+                      const newV = parseFloat(newEl.value);
+                      const recEl = document.getElementById('pct-recovery');
+                      const recNote = document.getElementById('pct-recovery-note');
+                      if (recEl && recNote) {
+                        if (Number.isFinite(oldV) && oldV > 0 && Number.isFinite(newV) && newV < oldV) {
+                          const dropPct = ((oldV - newV) / oldV) * 100;
+                          const needPct = ((oldV - newV) / Math.max(1e-9, newV)) * 100;
+                          recEl.textContent = `+${needPct.toFixed(2)}% to recover`;
+                          recNote.textContent = `Dropped ${dropPct.toFixed(2)}% from ${oldV.toLocaleString()} to ${newV.toLocaleString()}`;
+                        } else {
+                          recEl.textContent = 'No drawdown';
+                          recNote.textContent = 'Set New < Old to calculate recovery gain';
+                        }
+                      }
+                    }
 
-                            function syncErrorVisibility() {
-                              if (!errEl) return;
-                              errEl.style.display = errEl.textContent.trim() ? 'block' : 'none';
-                            }
+                    function syncErrorVisibility() {
+                      if (!errEl) return;
+                      const hasErr = Boolean(errEl.textContent.trim());
+                      errEl.hidden = !hasErr;
+                      errEl.style.display = hasErr ? 'block' : 'none';
+                    }
 
-                            function computeAndRecord(record) {
-                              if (typeof runPct === 'function') runPct();
-                              updateExtras();
-                              syncErrorVisibility();
-                              if (record) {
-                                const r1 = document.getElementById('pct-res1')?.textContent || '';
-                                const r2 = document.getElementById('pct-res2')?.textContent || '';
-                                saveHistory(`${aEl.value}% of ${bEl.value} ${r1} · Change ${r2}`);
-                              }
-                            }
+                    function computeAndRecord(record) {
+                      if (typeof runPct === 'function') runPct();
+                      updateExtras();
+                      syncErrorVisibility();
+                      if (record) {
+                        const r1 = document.getElementById('pct-res1')?.textContent || '';
+                        const r2 = document.getElementById('pct-res2')?.textContent || '';
+                        saveHistory(`${aEl.value}% of ${bEl.value} ${r1} · Change ${r2}`);
+                      }
+                    }
 
-                            [aEl, bEl, oldEl, newEl].forEach((el) => el.addEventListener('input', () => computeAndRecord(true)));
-                            computeAndRecord(false);
+                    [aEl, bEl, oldEl, newEl].forEach((el) => el.addEventListener('input', () => computeAndRecord(true)));
+                    computeAndRecord(false);
 
-                            document.querySelectorAll('.pc-preset-btn').forEach((btn) => {
-                              btn.addEventListener('click', () => {
-                                document.querySelectorAll('.pc-preset-btn').forEach((b) => b.classList.remove('is-active'));
-                                btn.classList.add('is-active');
-                                aEl.value = btn.dataset.a;
-                                bEl.value = btn.dataset.b;
-                                oldEl.value = btn.dataset.old;
-                                newEl.value = btn.dataset.new;
-                                computeAndRecord(true);
-                              });
-                            });
+                    document.querySelectorAll('.pc-preset-btn').forEach((btn) => {
+                      btn.addEventListener('click', () => {
+                        document.querySelectorAll('.pc-preset-btn').forEach((b) => b.classList.remove('is-active'));
+                        btn.classList.add('is-active');
+                        aEl.value = btn.dataset.a;
+                        bEl.value = btn.dataset.b;
+                        oldEl.value = btn.dataset.old;
+                        newEl.value = btn.dataset.new;
+                        computeAndRecord(true);
+                      });
+                    });
 
-                            document.getElementById('pc-swap')?.addEventListener('click', () => {
-                              const tmp = oldEl.value;
-                              oldEl.value = newEl.value;
-                              newEl.value = tmp;
-                              computeAndRecord(true);
-                            });
+                    document.getElementById('pc-swap')?.addEventListener('click', () => {
+                      const tmp = oldEl.value;
+                      oldEl.value = newEl.value;
+                      newEl.value = tmp;
+                      computeAndRecord(true);
+                    });
 
-                            document.getElementById('pc-copy')?.addEventListener('click', () => {
-                              const r1 = document.getElementById('pct-res1')?.textContent || '';
-                              const r2 = document.getElementById('pct-res2')?.textContent || '';
-                              const text = `Part: ${aEl.value}% of ${bEl.value} ${r1}\nChange: ${oldEl.value} -> ${newEl.value} (${r2})`;
-                              if (!navigator.clipboard) return;
-                              navigator.clipboard.writeText(text).then(() => {
-                                const copyBtn = document.getElementById('pc-copy');
-                                if (!copyBtn) return;
-                                const prev = copyBtn.textContent;
-                                copyBtn.textContent = 'Copied!';
-                                setTimeout(() => { copyBtn.textContent = prev; }, 1200);
-                              }).catch(() => {});
-                            });
-                          }
+                    document.getElementById('pc-copy')?.addEventListener('click', () => {
+                      const r1 = document.getElementById('pct-res1')?.textContent || '';
+                      const r2 = document.getElementById('pct-res2')?.textContent || '';
+                      const text = `Part: ${aEl.value}% of ${bEl.value} ${r1}\nChange: ${oldEl.value} -> ${newEl.value} (${r2})`;
+                      if (!navigator.clipboard) return;
+                      navigator.clipboard.writeText(text).then(() => {
+                        const copyBtn = document.getElementById('pc-copy');
+                        if (!copyBtn) return;
+                        const prev = copyBtn.textContent;
+                        copyBtn.textContent = 'Copied!';
+                        setTimeout(() => { copyBtn.textContent = prev; }, 1200);
+                      }).catch(() => {});
+                    });
+                  }
 
-                          if (document.readyState === 'loading') {
-                            document.addEventListener('DOMContentLoaded', renderPercentageShell);
-                          } else {
-                            renderPercentageShell();
-                          }
-                        })();
+                  if (document.readyState === 'loading') {
+                    document.addEventListener('DOMContentLoaded', renderPercentageShell);
+                  } else {
+                    renderPercentageShell();
+                  }
+                })();
     </script>
 
     <footer class="ilc-footer" aria-label="Site footer">

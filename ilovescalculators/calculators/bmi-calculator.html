@@ -3,11 +3,15 @@
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <meta content="light" name="color-scheme" />
     <title>BMI (Body Mass Index) Calculator – Free Online Calc | iLovesCalc</title>
     <meta content="Calculate adult Body Mass Index (BMI) in US Imperial (lbs, ft/in) or Metric (kg, cm) units with CDC weight categories, healthy weight range, and FAQs." name="description" />
-    <meta content="index,follow,max-image-preview:large" name="robots" />
+    <meta content="bmi calculator, body mass index, cdc bmi chart, healthy weight range, adult BMI calculator imperial lbs ft in CDC categories USA, healthy weight range ponderal index estimator, BMI 703 formula imperial units, overweight obesity screening range" name="keywords" />
+    <meta content="index,follow,max-image-preview:large,max-snippet:-1" name="robots" />
     <meta content="#2457d6" name="theme-color" />
     <link href="https://ilovescalc.com/calculators/bmi-calculator" rel="canonical" />
+    <link href="https://ilovescalc.com/calculators/bmi-calculator" hreflang="en-US" rel="alternate" />
+    <link href="https://ilovescalc.com/calculators/bmi-calculator" hreflang="x-default" rel="alternate" />
     <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
     <link href="../assets/css/style.css" rel="stylesheet" />
     <link href="../assets/css/common.css" rel="stylesheet" />
@@ -18,6 +22,7 @@
     <meta content="BMI (Body Mass Index) Calculator" property="og:title" />
     <meta content="Calculate adult BMI using US Imperial (lbs, ft/in) or Metric units with CDC categories and healthy weight range." property="og:description" />
     <meta content="https://ilovescalc.com/calculators/bmi-calculator" property="og:url" />
+    <meta content="en_US" property="og:locale" />
     <meta content="summary_large_image" name="twitter:card" />
 
     <script type="application/ld+json">
@@ -27,6 +32,12 @@
             {
               "@type": "WebApplication",
               "name": "BMI (Body Mass Index) Calculator",
+              "alternateName": [
+                "CDC Adult BMI & Weight Range Calc USA",
+                "Imperial & Metric Body Mass Index Solver",
+                "Ponderal Index & Healthy Weight Calc",
+                "BMI Calculator"
+              ],
               "applicationCategory": "HealthApplication",
               "operatingSystem": "Any",
               "inLanguage": "en-US",
@@ -84,6 +95,64 @@
     </script>
 
     <style>
+        /* High-Contrast Tokens & Mobile Light-Mode Hardening */
+        :root {
+            --hc-ink: #0f172a;
+            --hc-body: #1e293b;
+            --hc-muted: #334155;
+            --hc-blue: #1d4ed8;
+            --hc-blue-dark: #1e3a8a;
+            --hc-soft-bg: #dbeafe;
+            --hc-line: #cbd5e1;
+            --hc-surface: #ffffff;
+            --hc-paper: #f1f5f9;
+        }
+
+        html, body {
+            color-scheme: light !important;
+        }
+
+        body {
+            color: var(--hc-ink);
+        }
+
+        .site-header,
+        .category-nav {
+            color-scheme: light !important;
+            background: var(--hc-surface) !important;
+            border-color: var(--hc-line) !important;
+            backdrop-filter: none !important;
+        }
+
+            .site-header .header-actions a,
+            .site-header .header-actions button,
+            .site-header #history-toggle,
+            .site-header #theme-toggle,
+            .category-nav .category-pill {
+                color: var(--hc-blue-dark);
+            }
+
+            input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=button]):not([type=submit]):not([type=reset]),
+            select,
+            textarea,
+            .site-header #site-search,
+            .bmi-input-wrap input {
+                color-scheme: light !important;
+                background-color: var(--hc-surface) !important;
+                color: var(--hc-ink) !important;
+                -webkit-text-fill-color: var(--hc-ink) !important;
+                caret-color: var(--hc-ink) !important;
+                opacity: 1 !important;
+            }
+
+                input::placeholder,
+                textarea::placeholder,
+                .site-header #site-search::placeholder {
+                    color: var(--hc-muted) !important;
+                    -webkit-text-fill-color: var(--hc-muted) !important;
+                    opacity: 1 !important;
+                }
+
         .sc-layout {
             display: grid;
             grid-template-columns: minmax(0, 1fr) 336px;
@@ -96,11 +165,12 @@
             min-width: 0;
             font-size: 16px;
             line-height: 1.65;
+            color: var(--hc-body);
         }
 
         .bmi-shell {
-            background: var(--surface);
-            border: 1px solid var(--line);
+            background: var(--hc-surface);
+            border: 1px solid var(--hc-line);
             border-radius: 20px;
             padding: 22px;
             box-shadow: var(--shadow);
@@ -114,7 +184,7 @@
             align-items: flex-start;
             gap: 12px;
             padding-bottom: 14px;
-            border-bottom: 1px solid var(--line);
+            border-bottom: 1px solid var(--hc-line);
         }
 
         .bmi-badge {
@@ -123,8 +193,8 @@
             font-weight: 800;
             text-transform: uppercase;
             letter-spacing: 0.06em;
-            color: var(--blue);
-            background: var(--soft);
+            color: var(--hc-blue-dark);
+            background: var(--hc-soft-bg);
             padding: 4px 10px;
             border-radius: 999px;
             margin-bottom: 6px;
@@ -134,13 +204,13 @@
             margin: 0;
             font-size: clamp(20px, 2.4vw, 24px);
             font-weight: 800;
-            color: var(--ink);
+            color: var(--hc-ink);
         }
 
         .bmi-sub {
             margin: 4px 0 0;
             font-size: 13.5px;
-            color: var(--muted);
+            color: var(--hc-muted);
         }
 
         .bmi-toolbar {
@@ -157,19 +227,19 @@
             font-size: 12px;
             font-weight: 700;
             cursor: pointer;
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--ink);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-ink);
         }
 
             .bmi-btn:hover {
-                border-color: var(--blue);
-                color: var(--blue);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
             }
 
             .bmi-btn.primary {
-                background: var(--blue);
-                border-color: var(--blue);
+                background: var(--hc-blue);
+                border-color: var(--hc-blue);
                 color: #fff;
             }
 
@@ -184,8 +254,8 @@
 
         .bmi-seg {
             display: inline-flex;
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
             padding: 3px;
             gap: 3px;
@@ -194,7 +264,7 @@
             .bmi-seg button {
                 border: 0;
                 background: transparent;
-                color: var(--muted);
+                color: var(--hc-muted);
                 font-size: 12px;
                 font-weight: 700;
                 padding: 6px 12px;
@@ -203,7 +273,7 @@
             }
 
                 .bmi-seg button.is-active {
-                    background: var(--blue);
+                    background: var(--hc-blue);
                     color: #fff;
                 }
 
@@ -214,9 +284,9 @@
         }
 
         .bmi-preset-btn {
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--ink);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-ink);
             border-radius: 999px;
             padding: 6px 12px;
             font-size: 12px;
@@ -225,9 +295,9 @@
         }
 
             .bmi-preset-btn:hover, .bmi-preset-btn.is-active {
-                background: var(--soft);
-                border-color: var(--blue);
-                color: var(--blue);
+                background: var(--hc-soft-bg);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
             }
 
         .bmi-body {
@@ -241,8 +311,8 @@
             display: grid;
             grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 12px;
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 16px;
             padding: 16px;
         }
@@ -251,7 +321,7 @@
             display: block;
             font-size: 11.5px;
             font-weight: 800;
-            color: var(--muted);
+            color: var(--hc-muted);
             margin-bottom: 5px;
         }
 
@@ -259,29 +329,30 @@
             display: flex;
             align-items: center;
             height: 42px;
-            border: 1px solid var(--line);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
-            background: var(--surface);
+            background: var(--hc-surface);
             padding: 0 11px;
             gap: 6px;
         }
 
             .bmi-input-wrap:focus-within {
-                border-color: var(--blue);
+                border-color: var(--hc-blue);
+                box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.16);
             }
 
         .bmi-suffix {
             font-size: 13px;
             font-weight: 800;
-            color: var(--muted);
+            color: var(--hc-muted);
             user-select: none;
         }
 
         .bmi-input-wrap input {
             width: 100%;
             border: 0;
-            background: transparent;
-            color: var(--ink);
+            background: var(--hc-surface) !important;
+            color: var(--hc-ink);
             font-size: 14.5px;
             font-weight: 700;
             font-variant-numeric: tabular-nums;
@@ -295,8 +366,8 @@
         }
 
         .bmi-hero {
-            background: linear-gradient(135deg, rgba(36, 87, 214, 0.08), rgba(22, 163, 74, 0.09));
-            border: 1px solid rgba(36, 87, 214, 0.24);
+            background: linear-gradient(135deg, rgba(29, 78, 216, 0.08), rgba(21, 128, 61, 0.09));
+            border: 1px solid rgba(29, 78, 216, 0.25);
             border-radius: 16px;
             padding: 16px;
         }
@@ -312,13 +383,13 @@
         .bmi-hero span {
             font-size: 12px;
             font-weight: 700;
-            color: var(--muted);
+            color: var(--hc-muted);
         }
 
         .bmi-hero strong {
             font-size: clamp(28px, 3.4vw, 36px);
             font-weight: 800;
-            color: var(--blue);
+            color: var(--hc-blue-dark);
             font-variant-numeric: tabular-nums;
         }
 
@@ -327,20 +398,20 @@
             margin-top: 8px;
             font-size: 12px;
             font-weight: 800;
-            color: #15803d;
-            background: rgba(22, 163, 74, 0.14);
+            color: #14532d;
+            background: rgba(21, 128, 61, 0.16);
             padding: 4px 10px;
             border-radius: 999px;
         }
 
             .bmi-cat-pill.warn {
-                color: #b45309;
-                background: rgba(245, 158, 11, 0.16);
+                color: #78350f;
+                background: rgba(245, 158, 11, 0.2);
             }
 
             .bmi-cat-pill.alert {
-                color: #b91c1c;
-                background: rgba(220, 38, 38, 0.14);
+                color: #7f1d1d;
+                background: rgba(220, 38, 38, 0.18);
             }
 
         .bmi-scale-wrap {
@@ -372,7 +443,7 @@
             display: flex;
             justify-content: space-between;
             font-size: 10.5px;
-            color: var(--muted);
+            color: var(--hc-muted);
             margin-top: 6px;
             font-weight: 700;
         }
@@ -384,8 +455,8 @@
         }
 
         .bmi-kpi {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 14px;
             padding: 12px 14px;
         }
@@ -394,7 +465,7 @@
                 display: block;
                 font-size: 11px;
                 font-weight: 700;
-                color: var(--muted);
+                color: var(--hc-muted);
             }
 
             .bmi-kpi strong {
@@ -402,13 +473,13 @@
                 margin-top: 3px;
                 font-size: 16px;
                 font-weight: 800;
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-variant-numeric: tabular-nums;
             }
 
         .bmi-formula-box {
             background: #0f172a;
-            color: #bfdbfe;
+            color: #e0f2fe;
             border-radius: 14px;
             padding: 14px 16px;
             font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -424,8 +495,8 @@
         }
 
         .bmi-card {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
             padding: 14px 16px;
         }
@@ -433,14 +504,14 @@
             .bmi-card strong {
                 display: block;
                 margin-bottom: 4px;
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-size: 15px;
             }
 
             .bmi-card p {
                 margin: 0;
                 font-size: 14px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 line-height: 1.55;
             }
 
@@ -457,18 +528,18 @@
 
             .bmi-table th, .bmi-table td {
                 padding: 9px 12px;
-                border-bottom: 1px solid var(--line);
+                border-bottom: 1px solid var(--hc-line);
                 text-align: left;
             }
 
             .bmi-table th {
-                background: var(--paper);
-                color: var(--ink);
+                background: var(--hc-paper);
+                color: var(--hc-ink);
                 font-weight: 700;
             }
 
         .bmi-faq-item {
-            border-top: 1px solid var(--line);
+            border-top: 1px solid var(--hc-line);
             padding: 14px 0;
         }
 
@@ -480,13 +551,13 @@
             .bmi-faq-item h3 {
                 margin: 0 0 6px;
                 font-size: 16px;
-                color: var(--ink);
+                color: var(--hc-ink);
             }
 
             .bmi-faq-item p {
                 margin: 0;
                 font-size: 15px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 line-height: 1.6;
             }
 
@@ -494,10 +565,10 @@
             margin-top: 14px;
             padding: 12px 14px;
             border-radius: 12px;
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             font-size: 13px;
-            color: var(--muted);
+            color: var(--hc-muted);
         }
 
         @media (max-width: 960px) {
@@ -561,7 +632,7 @@
             <strong>Recent calculations</strong>
             <button id="history-clear" type="button">Clear history</button>
         </div>
-        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div>
+        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--hc-muted)">No saved calculations yet.</div>
     </aside>
 
     <main id="main-content" class="container">
@@ -571,7 +642,7 @@
                 <a href="../categories/health">Health</a> <span aria-hidden="true">/</span>
                 <span aria-current="page">BMI (Body Mass Index) Calculator</span>
             </nav>
-            <h1>BMI (Body Mass Index) Calculator</h1>
+            <h1>BMI Calculator (Body Mass Index) – U.S. Imperial &amp; CDC Range</h1>
             <p>Calculate adult Body Mass Index in U.S. Imperial (lbs, ft/in) or Metric (kg, cm) units with CDC weight categories and healthy weight range.</p>
         </section>
 
@@ -689,12 +760,12 @@
                     <h2>Worked Examples</h2>
                     <div class="bmi-grid-2">
                         <div class="bmi-card">
-                            <h3>5′10″ Adult Weighing 170 lbs</h3>
-                            <p>Height is <strong>70 in</strong>. BMI = (170 ÷ 4,900) × 703 = <strong>24.4</strong> (Normal Weight).</p>
+                            <strong>5′10″ Adult Weighing 170 lbs</strong>
+                            <p>Height is <code>70 in</code>. BMI = (170 ÷ 4,900) × 703 = <code>24.4</code> (Normal Weight).</p>
                         </div>
                         <div class="bmi-card">
-                            <h3>5′5″ Adult Weighing 140 lbs</h3>
-                            <p>Height is <strong>65 in</strong>. BMI = (140 ÷ 4,225) × 703 = <strong>23.3</strong> (Normal Weight).</p>
+                            <strong>5′5″ Adult Weighing 140 lbs</strong>
+                            <p>Height is <code>65 in</code>. BMI = (140 ÷ 4,225) × 703 = <code>23.3</code> (Normal Weight).</p>
                         </div>
                     </div>
                 </section>
@@ -703,7 +774,7 @@
                     <h2 id="bmi-faq-heading">Frequently Asked Questions</h2>
                     <div class="bmi-faq-item">
                         <h3>What is the CDC normal BMI range for adults?</h3>
-                        <p>For adults age 20 and older, a BMI from <strong>18.5 to 24.9</strong> falls in the Normal or Healthy Weight range.</p>
+                        <p>For adults age 20 and older, a BMI from <code>18.5 to 24.9</code> falls in the Normal or Healthy Weight range.</p>
                     </div>
                     <div class="bmi-faq-item">
                         <h3>Does BMI separate muscle from body fat?</h3>
@@ -711,7 +782,7 @@
                     </div>
                     <div class="bmi-faq-item">
                         <h3>How is BMI calculated in U.S. Imperial units?</h3>
-                        <p>Divide weight in pounds by height in inches squared, then multiply by <strong>703</strong>.</p>
+                        <p>Divide weight in pounds by height in inches squared, then multiply by <code>703</code>.</p>
                     </div>
                     <div class="bmi-faq-item">
                         <h3>What else matters alongside BMI?</h3>

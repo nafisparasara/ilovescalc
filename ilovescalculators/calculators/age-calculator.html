@@ -3,6 +3,7 @@
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <meta content="light" name="color-scheme" />
     <title>Age Calculator (MM-DD-YYYY) – Exact Age, Time Difference &amp; U.S. Retirement | iLovesCalc</title>
     <meta content="Free exact age calculator in U.S. MM-DD-YYYY format. Find your age in years, months, days, weeks, next birthday countdown, watch-based time difference, leap-year birthdays, and U.S. retirement FAQs." name="description" />
     <meta content="age calculator, exact age calculator, chronological age calculator, how old am I, age in years months days, MM-DD-YYYY age calculator, next birthday calculator, time difference calculator, leap year birthday calculator, Medicare age 65, Social Security FRA" name="keywords" />
@@ -106,6 +107,83 @@
     </script>
 
     <style>
+        /* High-Contrast Tokens & Mobile Light-Mode Hardening */
+        :root {
+            --hc-ink: #0f172a;
+            --hc-body: #1e293b;
+            --hc-muted: #334155;
+            --hc-blue: #1d4ed8;
+            --hc-blue-dark: #1e3a8a;
+            --hc-soft-bg: #dbeafe;
+            --hc-soft-border: #93c5fd;
+            --hc-line: #cbd5e1;
+            --hc-surface: #ffffff;
+            --hc-paper: #f1f5f9;
+        }
+
+        html, body {
+            color-scheme: light !important;
+        }
+
+        body {
+            color: var(--hc-ink);
+        }
+
+        .site-header,
+        .category-nav {
+            color-scheme: light !important;
+            background: var(--hc-surface) !important;
+            border-color: var(--hc-line) !important;
+            backdrop-filter: none !important;
+        }
+
+            .site-header .header-actions a,
+            .site-header .header-actions button,
+            .site-header #history-toggle,
+            .site-header #theme-toggle,
+            .category-nav .category-pill {
+                color: var(--hc-blue-dark);
+            }
+
+        .ag-input-wrap,
+        .watch-controls > div {
+            background-color: var(--hc-surface) !important;
+            border-color: var(--hc-line) !important;
+        }
+
+            input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=button]):not([type=submit]):not([type=reset]),
+            select,
+            textarea,
+            .site-header #site-search,
+            .ag-input-wrap input,
+            .ag-input-wrap select,
+            .watch-controls input,
+            .watch-controls select {
+                color-scheme: light !important;
+                background-color: var(--hc-surface) !important;
+                color: var(--hc-ink) !important;
+                -webkit-text-fill-color: var(--hc-ink) !important;
+                caret-color: var(--hc-ink) !important;
+                opacity: 1 !important;
+            }
+
+        input[type="date"]::-webkit-datetime-edit,
+        input[type="date"]::-webkit-datetime-edit-fields-wrapper,
+        input[type="time"]::-webkit-datetime-edit,
+        input[type="time"]::-webkit-datetime-edit-fields-wrapper {
+            color: var(--hc-ink) !important;
+            -webkit-text-fill-color: var(--hc-ink) !important;
+            background-color: transparent !important;
+        }
+
+        input::placeholder,
+        textarea::placeholder,
+        .site-header #site-search::placeholder {
+            color: var(--hc-muted) !important;
+            -webkit-text-fill-color: var(--hc-muted) !important;
+            opacity: 1 !important;
+        }
+
         .sc-layout {
             display: grid;
             grid-template-columns: minmax(0, 1fr) 336px;
@@ -118,15 +196,16 @@
             min-width: 0;
             font-size: 16px;
             line-height: 1.65;
+            color: var(--hc-body);
         }
 
         .ag-shell, .tm-card {
             position: relative;
-            background: var(--surface);
-            border: 1px solid var(--line);
+            background: var(--hc-surface);
+            border: 1px solid var(--hc-line);
             border-radius: 22px;
             padding: 24px;
-            box-shadow: var(--shadow), 0 18px 40px -28px rgba(36, 87, 214, 0.35);
+            box-shadow: var(--shadow), 0 18px 40px -28px rgba(30, 58, 138, 0.3);
             margin-bottom: 20px;
             overflow: hidden;
         }
@@ -136,8 +215,8 @@
                 position: absolute;
                 inset: 0 0 auto 0;
                 height: 3px;
-                background: linear-gradient(90deg, var(--blue), #0ea5e9, #38bdf8);
-                opacity: 0.9;
+                background: linear-gradient(90deg, var(--hc-blue), #0284c7, #38bdf8);
+                opacity: 0.95;
             }
 
         .ag-head, .tm-head {
@@ -147,7 +226,7 @@
             align-items: center;
             gap: 12px;
             padding-bottom: 14px;
-            border-bottom: 1px solid var(--line);
+            border-bottom: 1px solid var(--hc-line);
         }
 
         .ag-badge {
@@ -156,8 +235,9 @@
             font-weight: 800;
             text-transform: uppercase;
             letter-spacing: 0.06em;
-            color: var(--blue);
-            background: var(--soft);
+            color: var(--hc-blue-dark);
+            background: var(--hc-soft-bg);
+            border: 1px solid var(--hc-soft-border);
             padding: 4px 10px;
             border-radius: 999px;
             margin-bottom: 6px;
@@ -167,13 +247,13 @@
             margin: 0;
             font-size: clamp(19px, 2.2vw, 23px);
             font-weight: 800;
-            color: var(--ink);
+            color: var(--hc-ink);
         }
 
         .ag-sub {
             margin: 4px 0 0;
             font-size: 13px;
-            color: var(--muted);
+            color: var(--hc-muted);
         }
 
         .ag-toolbar {
@@ -190,22 +270,22 @@
             font-size: 12px;
             font-weight: 700;
             cursor: pointer;
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--ink);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-ink);
             transition: all 0.15s ease;
         }
 
             .ag-btn:hover {
-                border-color: var(--blue);
-                color: var(--blue);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
                 transform: translateY(-1px);
             }
 
             .ag-btn.primary {
-                background: linear-gradient(135deg, var(--blue), #1d4ed8);
-                border-color: var(--blue);
-                color: #fff;
+                background: linear-gradient(135deg, var(--hc-blue), var(--hc-blue-dark));
+                border-color: var(--hc-blue-dark);
+                color: #ffffff;
             }
 
         .ag-presets {
@@ -216,9 +296,9 @@
         }
 
         .ag-chip {
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--muted);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-muted);
             font-size: 11.5px;
             font-weight: 700;
             padding: 5px 11px;
@@ -228,9 +308,9 @@
         }
 
             .ag-chip:hover, .ag-chip.is-active {
-                border-color: var(--blue);
-                color: var(--blue);
-                background: var(--soft);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
+                background: var(--hc-soft-bg);
             }
 
         .ag-body {
@@ -244,8 +324,8 @@
             display: grid;
             grid-template-columns: 1fr;
             gap: 12px;
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 16px;
             padding: 16px;
         }
@@ -256,16 +336,21 @@
             align-items: center;
             font-size: 11.5px;
             font-weight: 800;
-            color: var(--muted);
+            color: var(--hc-muted);
             margin-bottom: 5px;
+        }
+
+        .ag-help {
+            color: var(--hc-muted);
         }
 
         .ag-date-pill {
             font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
             font-size: 11px;
             font-weight: 700;
-            color: var(--blue);
-            background: var(--soft);
+            color: var(--hc-blue-dark);
+            background: var(--hc-soft-bg);
+            border: 1px solid var(--hc-soft-border);
             padding: 2px 7px;
             border-radius: 6px;
         }
@@ -274,24 +359,24 @@
             display: flex;
             align-items: center;
             height: 44px;
-            border: 1px solid var(--line);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
-            background: var(--surface);
+            background: var(--hc-surface);
             padding: 0 11px;
             gap: 8px;
             transition: border-color 0.15s ease, box-shadow 0.15s ease;
         }
 
             .ag-input-wrap:focus-within {
-                border-color: var(--blue);
-                box-shadow: 0 0 0 3px rgba(36, 87, 214, 0.12);
+                border-color: var(--hc-blue);
+                box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.16);
             }
 
             .ag-input-wrap input, .ag-input-wrap select {
                 width: 100%;
                 border: 0;
                 background: transparent;
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-size: 14px;
                 font-weight: 700;
                 font-variant-numeric: tabular-nums;
@@ -299,9 +384,9 @@
             }
 
         .ag-watch-btn {
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--ink);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-ink);
             border-radius: 8px;
             padding: 5px 10px;
             font-size: 11.5px;
@@ -311,9 +396,9 @@
         }
 
             .ag-watch-btn:hover {
-                border-color: var(--blue);
-                color: var(--blue);
-                background: var(--soft);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
+                background: var(--hc-soft-bg);
             }
 
         .ag-results {
@@ -323,8 +408,8 @@
         }
 
         .ag-hero {
-            background: linear-gradient(135deg, rgba(36, 87, 214, 0.1), rgba(14, 165, 233, 0.08));
-            border: 1px solid rgba(36, 87, 214, 0.25);
+            background: linear-gradient(135deg, rgba(219, 234, 254, 0.7), rgba(241, 245, 249, 0.9));
+            border: 1px solid var(--hc-soft-border);
             border-radius: 16px;
             padding: 16px 18px;
         }
@@ -333,7 +418,7 @@
                 display: block;
                 font-size: 12px;
                 font-weight: 700;
-                color: var(--muted);
+                color: var(--hc-muted);
             }
 
             .ag-hero strong {
@@ -341,7 +426,7 @@
                 margin-top: 4px;
                 font-size: clamp(24px, 3vw, 32px);
                 font-weight: 800;
-                color: var(--blue);
+                color: var(--hc-blue-dark);
                 font-variant-numeric: tabular-nums;
             }
 
@@ -352,8 +437,8 @@
         }
 
         .ag-kpi {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 14px;
             padding: 11px 12px;
         }
@@ -362,7 +447,7 @@
                 display: block;
                 font-size: 11px;
                 font-weight: 700;
-                color: var(--muted);
+                color: var(--hc-muted);
             }
 
             .ag-kpi strong {
@@ -370,7 +455,7 @@
                 margin-top: 3px;
                 font-size: 13.5px;
                 font-weight: 800;
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-variant-numeric: tabular-nums;
             }
 
@@ -395,9 +480,9 @@
             gap: 6px;
             font-size: 12px;
             font-weight: 700;
-            color: var(--ink);
-            background: var(--paper);
-            border: 1px solid var(--line);
+            color: var(--hc-ink);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 999px;
             padding: 5px 12px;
             cursor: pointer;
@@ -407,8 +492,8 @@
             display: grid;
             grid-template-columns: repeat(3, minmax(0, 1fr));
             gap: 10px;
-            background: linear-gradient(135deg, rgba(36, 87, 214, 0.05), rgba(14, 165, 233, 0.05));
-            border: 1px solid var(--line);
+            background: linear-gradient(135deg, rgba(219, 234, 254, 0.35), rgba(241, 245, 249, 0.8));
+            border: 1px solid var(--hc-line);
             border-radius: 16px;
             padding: 14px;
         }
@@ -420,7 +505,7 @@
             display: none;
             align-items: center;
             justify-content: center;
-            background: rgba(15, 23, 42, 0.58);
+            background: rgba(15, 23, 42, 0.6);
             backdrop-filter: blur(4px);
             padding: 16px;
         }
@@ -431,9 +516,9 @@
 
         .watch-card {
             width: min(360px, 100%);
-            background: var(--surface);
-            color: var(--ink);
-            border: 1px solid var(--line);
+            background: var(--hc-surface);
+            color: var(--hc-ink);
+            border: 1px solid var(--hc-line);
             border-radius: 22px;
             padding: 18px;
             box-shadow: var(--shadow);
@@ -456,9 +541,9 @@
             height: 210px;
             margin: 8px auto 14px;
             border-radius: 50%;
-            background: radial-gradient(circle at center, var(--surface) 60%, var(--paper) 100%);
-            border: 2px solid var(--line);
-            box-shadow: inset 0 0 0 6px var(--soft);
+            background: radial-gradient(circle at center, var(--hc-surface) 60%, var(--hc-paper) 100%);
+            border: 2px solid var(--hc-line);
+            box-shadow: inset 0 0 0 6px var(--hc-soft-bg);
         }
 
         .watch-center {
@@ -468,7 +553,7 @@
             width: 11px;
             height: 11px;
             border-radius: 50%;
-            background: var(--blue);
+            background: var(--hc-blue);
             transform: translate(-50%, -50%);
             z-index: 4;
         }
@@ -484,7 +569,7 @@
             .watch-hand.hour {
                 width: 5px;
                 height: 54px;
-                background: var(--ink);
+                background: var(--hc-ink);
                 margin-left: -2.5px;
                 z-index: 2;
             }
@@ -492,7 +577,7 @@
             .watch-hand.min {
                 width: 3.5px;
                 height: 76px;
-                background: var(--blue);
+                background: var(--hc-blue);
                 margin-left: -1.75px;
                 z-index: 3;
             }
@@ -500,7 +585,7 @@
             .watch-hand.sec {
                 width: 2px;
                 height: 86px;
-                background: #ef4444;
+                background: #dc2626;
                 margin-left: -1px;
                 z-index: 3;
             }
@@ -515,7 +600,7 @@
             .watch-controls label {
                 font-size: 11px;
                 font-weight: 700;
-                color: var(--muted);
+                color: var(--hc-muted);
                 display: block;
                 margin-bottom: 4px;
             }
@@ -523,17 +608,17 @@
             .watch-controls input, .watch-controls select {
                 width: 100%;
                 height: 36px;
-                border: 1px solid var(--line);
+                border: 1px solid var(--hc-line);
                 border-radius: 10px;
-                background: var(--paper);
-                color: var(--ink);
+                background: var(--hc-paper);
+                color: var(--hc-ink);
                 font-weight: 700;
                 padding: 0 8px;
             }
 
         .ag-formula-box {
             background: #0f172a;
-            color: #bfdbfe;
+            color: #e0f2fe;
             border-radius: 14px;
             padding: 14px 16px;
             font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -549,8 +634,8 @@
         }
 
         .ag-card {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
             padding: 14px 16px;
         }
@@ -558,19 +643,19 @@
             .ag-card strong {
                 display: block;
                 margin-bottom: 4px;
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-size: 15px;
             }
 
             .ag-card p {
                 margin: 0;
                 font-size: 14px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 line-height: 1.55;
             }
 
         .ag-faq-item {
-            border-top: 1px solid var(--line);
+            border-top: 1px solid var(--hc-line);
             padding: 14px 0;
         }
 
@@ -582,13 +667,13 @@
             .ag-faq-item h3 {
                 margin: 0 0 6px;
                 font-size: 16px;
-                color: var(--ink);
+                color: var(--hc-ink);
             }
 
             .ag-faq-item p {
                 margin: 0;
                 font-size: 15px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 line-height: 1.6;
             }
 
@@ -653,7 +738,7 @@
             <strong>Recent calculations</strong>
             <button id="history-clear" type="button">Clear history</button>
         </div>
-        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div>
+        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--hc-muted)">No saved calculations yet.</div>
     </aside>
 
     <main id="main-content" class="container">
@@ -905,231 +990,231 @@
     <script src="../assets/js/calculators-data.js"></script>
     <script src="../assets/js/app.js"></script>
     <script>
-                        window.PAGE_TYPE = 'calculator';
-                        window.ACTIVE_CATEGORY = 'Other';
+                                window.PAGE_TYPE = 'calculator';
+                                window.ACTIVE_CATEGORY = 'Other';
 
-                        (function () {
-                          let activeWatchTarget = null;
+                                (function () {
+                                  let activeWatchTarget = null;
 
-                          function pad2(n) { return String(n).padStart(2, '0'); }
+                                  function pad2(n) { return String(n).padStart(2, '0'); }
 
-                          function isoToUS(iso) {
-                            const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec((iso || '').trim());
-                            return m ? `${m[2]}-${m[3]}-${m[1]}` : '';
-                          }
+                                  function isoToUS(iso) {
+                                    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec((iso || '').trim());
+                                    return m ? `${m[2]}-${m[3]}-${m[1]}` : '';
+                                  }
 
-                          function parseISO(iso) {
-                            const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec((iso || '').trim());
-                            if (!m) return null;
-                            const dt = new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
-                            return Number.isNaN(dt.getTime()) ? null : dt;
-                          }
+                                  function parseISO(iso) {
+                                    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec((iso || '').trim());
+                                    if (!m) return null;
+                                    const dt = new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+                                    return Number.isNaN(dt.getTime()) ? null : dt;
+                                  }
 
-                          function addMonthsSafe(dob, totalMonths) {
-                            const y = dob.getFullYear() + Math.floor(totalMonths / 12);
-                            const m = dob.getMonth() + (totalMonths % 12);
-                            const lastDay = new Date(y, m + 1, 0).getDate();
-                            return new Date(y, m, Math.min(dob.getDate(), lastDay));
-                          }
+                                  function addMonthsSafe(dob, totalMonths) {
+                                    const y = dob.getFullYear() + Math.floor(totalMonths / 12);
+                                    const m = dob.getMonth() + (totalMonths % 12);
+                                    const lastDay = new Date(y, m + 1, 0).getDate();
+                                    return new Date(y, m, Math.min(dob.getDate(), lastDay));
+                                  }
 
-                          function getFraMonths(dob, mode) {
-                            let y = dob.getFullYear();
-                            if (mode === 'ssa' && dob.getMonth() === 0 && dob.getDate() === 1) y -= 1;
-                            if (y <= 1954) return 66 * 12;
-                            if (y === 1955) return 66 * 12 + 2;
-                            if (y === 1956) return 66 * 12 + 4;
-                            if (y === 1957) return 66 * 12 + 6;
-                            if (y === 1958) return 66 * 12 + 8;
-                            if (y === 1959) return 66 * 12 + 10;
-                            return 67 * 12;
-                          }
+                                  function getFraMonths(dob, mode) {
+                                    let y = dob.getFullYear();
+                                    if (mode === 'ssa' && dob.getMonth() === 0 && dob.getDate() === 1) y -= 1;
+                                    if (y <= 1954) return 66 * 12;
+                                    if (y === 1955) return 66 * 12 + 2;
+                                    if (y === 1956) return 66 * 12 + 4;
+                                    if (y === 1957) return 66 * 12 + 6;
+                                    if (y === 1958) return 66 * 12 + 8;
+                                    if (y === 1959) return 66 * 12 + 10;
+                                    return 67 * 12;
+                                  }
 
-                          function recalculateAge() {
-                            const dobIso = document.getElementById('ag-dob')?.value || '1995-06-15';
-                            const tgtIso = document.getElementById('ag-target')?.value || '2026-12-27';
-                            document.getElementById('ag-dob-us').textContent = isoToUS(dobIso);
-                            document.getElementById('ag-target-us').textContent = isoToUS(tgtIso);
+                                  function recalculateAge() {
+                                    const dobIso = document.getElementById('ag-dob')?.value || '1995-06-15';
+                                    const tgtIso = document.getElementById('ag-target')?.value || '2026-12-27';
+                                    document.getElementById('ag-dob-us').textContent = isoToUS(dobIso);
+                                    document.getElementById('ag-target-us').textContent = isoToUS(tgtIso);
 
-                            const dob = parseISO(dobIso);
-                            const tgt = parseISO(tgtIso);
-                            if (!dob || !tgt || tgt < dob) return;
+                                    const dob = parseISO(dobIso);
+                                    const tgt = parseISO(tgtIso);
+                                    if (!dob || !tgt || tgt < dob) return;
 
-                            const mode = document.getElementById('ag-fra-mode')?.value || 'ssa';
-                            let years = tgt.getFullYear() - dob.getFullYear();
-                            let months = tgt.getMonth() - dob.getMonth();
-                            let days = tgt.getDate() - dob.getDate();
-                            if (days < 0) { days += new Date(tgt.getFullYear(), tgt.getMonth(), 0).getDate(); months -= 1; }
-                            if (months < 0) { months += 12; years -= 1; }
+                                    const mode = document.getElementById('ag-fra-mode')?.value || 'ssa';
+                                    let years = tgt.getFullYear() - dob.getFullYear();
+                                    let months = tgt.getMonth() - dob.getMonth();
+                                    let days = tgt.getDate() - dob.getDate();
+                                    if (days < 0) { days += new Date(tgt.getFullYear(), tgt.getMonth(), 0).getDate(); months -= 1; }
+                                    if (months < 0) { months += 12; years -= 1; }
 
-                            const diffDays = Math.floor((tgt - dob) / 86400000);
-                            let nextBday = new Date(tgt.getFullYear(), dob.getMonth(), dob.getDate());
-                            if (nextBday < tgt) nextBday = new Date(tgt.getFullYear() + 1, dob.getMonth(), dob.getDate());
+                                    const diffDays = Math.floor((tgt - dob) / 86400000);
+                                    let nextBday = new Date(tgt.getFullYear(), dob.getMonth(), dob.getDate());
+                                    if (nextBday < tgt) nextBday = new Date(tgt.getFullYear() + 1, dob.getMonth(), dob.getDate());
 
-                            const fraMonths = getFraMonths(dob, mode);
-                            const medDate = addMonthsSafe(dob, 65 * 12);
-                            const iraDate = addMonthsSafe(dob, 59 * 12 + 6);
+                                    const fraMonths = getFraMonths(dob, mode);
+                                    const medDate = addMonthsSafe(dob, 65 * 12);
+                                    const iraDate = addMonthsSafe(dob, 59 * 12 + 6);
 
-                            document.getElementById('ag-out').textContent = `${years} yrs, ${months} mos, ${days} days`;
-                            document.getElementById('ag-k-weeks').textContent = `${Math.floor(diffDays / 7).toLocaleString('en-US')} wks`;
-                            document.getElementById('ag-k-days').textContent = `${diffDays.toLocaleString('en-US')} days`;
-                            document.getElementById('ag-k-next').textContent = `${Math.round((nextBday - tgt) / 86400000)} days`;
-                            document.getElementById('ag-k-fra').textContent = `${Math.floor(fraMonths / 12)}y ${fraMonths % 12}m`;
-                            document.getElementById('ag-k-med').textContent = `${pad2(medDate.getMonth() + 1)}-${pad2(medDate.getDate())}-${medDate.getFullYear()}`;
-                            document.getElementById('ag-k-ira').textContent = `${pad2(iraDate.getMonth() + 1)}-${pad2(iraDate.getDate())}-${iraDate.getFullYear()}`;
-                          }
+                                    document.getElementById('ag-out').textContent = `${years} yrs, ${months} mos, ${days} days`;
+                                    document.getElementById('ag-k-weeks').textContent = `${Math.floor(diffDays / 7).toLocaleString('en-US')} wks`;
+                                    document.getElementById('ag-k-days').textContent = `${diffDays.toLocaleString('en-US')} days`;
+                                    document.getElementById('ag-k-next').textContent = `${Math.round((nextBday - tgt) / 86400000)} days`;
+                                    document.getElementById('ag-k-fra').textContent = `${Math.floor(fraMonths / 12)}y ${fraMonths % 12}m`;
+                                    document.getElementById('ag-k-med').textContent = `${pad2(medDate.getMonth() + 1)}-${pad2(medDate.getDate())}-${medDate.getFullYear()}`;
+                                    document.getElementById('ag-k-ira').textContent = `${pad2(iraDate.getMonth() + 1)}-${pad2(iraDate.getDate())}-${iraDate.getFullYear()}`;
+                                  }
 
-                          function parseHMS(val) {
-                            const p = (val || '00:00:00').split(':').map(Number);
-                            return ((p[0] || 0) * 3600) + ((p[1] || 0) * 60) + (p[2] || 0);
-                          }
+                                  function parseHMS(val) {
+                                    const p = (val || '00:00:00').split(':').map(Number);
+                                    return ((p[0] || 0) * 3600) + ((p[1] || 0) * 60) + (p[2] || 0);
+                                  }
 
-                          function fmtSecClock(totalSec, fmt12) {
-                            const sNorm = ((totalSec % 86400) + 86400) % 86400;
-                            const hh = Math.floor(sNorm / 3600);
-                            const mm = Math.floor((sNorm % 3600) / 60);
-                            const ss = sNorm % 60;
-                            if (!fmt12) return `${pad2(hh)}:${pad2(mm)}:${pad2(ss)}`;
-                            return `${hh % 12 || 12}:${pad2(mm)}:${pad2(ss)} ${hh >= 12 ? 'PM' : 'AM'}`;
-                          }
+                                  function fmtSecClock(totalSec, fmt12) {
+                                    const sNorm = ((totalSec % 86400) + 86400) % 86400;
+                                    const hh = Math.floor(sNorm / 3600);
+                                    const mm = Math.floor((sNorm % 3600) / 60);
+                                    const ss = sNorm % 60;
+                                    if (!fmt12) return `${pad2(hh)}:${pad2(mm)}:${pad2(ss)}`;
+                                    return `${hh % 12 || 12}:${pad2(mm)}:${pad2(ss)} ${hh >= 12 ? 'PM' : 'AM'}`;
+                                  }
 
-                          function recalculateTime() {
-                            const fromSec = parseHMS(document.getElementById('tm-from-time')?.value);
-                            const toSec = parseHMS(document.getElementById('tm-to-time')?.value);
-                            const overnight = Boolean(document.getElementById('tm-overnight')?.checked);
-                            const fmt12 = (document.getElementById('tm-clock-fmt')?.value || '12') === '12';
+                                  function recalculateTime() {
+                                    const fromSec = parseHMS(document.getElementById('tm-from-time')?.value);
+                                    const toSec = parseHMS(document.getElementById('tm-to-time')?.value);
+                                    const overnight = Boolean(document.getElementById('tm-overnight')?.checked);
+                                    const fmt12 = (document.getElementById('tm-clock-fmt')?.value || '12') === '12';
 
-                            let diff = toSec - fromSec;
-                            if (diff < 0 || overnight) diff += 86400;
-                            diff %= 86400;
+                                    let diff = toSec - fromSec;
+                                    if (diff < 0 || overnight) diff += 86400;
+                                    diff %= 86400;
 
-                            const hrs = Math.floor(diff / 3600);
-                            const mins = Math.floor((diff % 3600) / 60);
-                            const secs = diff % 60;
+                                    const hrs = Math.floor(diff / 3600);
+                                    const mins = Math.floor((diff % 3600) / 60);
+                                    const secs = diff % 60;
 
-                            document.getElementById('tm-elapsed').textContent = `${hrs}h ${pad2(mins)}m ${pad2(secs)}s`;
-                            document.getElementById('tm-dec-hrs').textContent = `${(diff / 3600).toFixed(2)} hrs`;
-                            document.getElementById('tm-window').textContent = `${fmtSecClock(fromSec, fmt12)} → ${fmtSecClock(toSec, fmt12)}`;
-                          }
+                                    document.getElementById('tm-elapsed').textContent = `${hrs}h ${pad2(mins)}m ${pad2(secs)}s`;
+                                    document.getElementById('tm-dec-hrs').textContent = `${(diff / 3600).toFixed(2)} hrs`;
+                                    document.getElementById('tm-window').textContent = `${fmtSecClock(fromSec, fmt12)} → ${fmtSecClock(toSec, fmt12)}`;
+                                  }
 
-                          function renderWatchHands() {
-                            const h12 = Math.min(12, Math.max(1, Number(document.getElementById('wm-hour').value) || 12));
-                            const min = Math.min(59, Math.max(0, Number(document.getElementById('wm-min').value) || 0));
-                            document.getElementById('wh-hour').style.transform = `rotate(${((h12 % 12) + min / 60) * 30}deg)`;
-                            document.getElementById('wh-min').style.transform = `rotate(${min * 6}deg)`;
-                            document.getElementById('wh-sec').style.transform = 'rotate(0deg)';
-                          }
+                                  function renderWatchHands() {
+                                    const h12 = Math.min(12, Math.max(1, Number(document.getElementById('wm-hour').value) || 12));
+                                    const min = Math.min(59, Math.max(0, Number(document.getElementById('wm-min').value) || 0));
+                                    document.getElementById('wh-hour').style.transform = `rotate(${((h12 % 12) + min / 60) * 30}deg)`;
+                                    document.getElementById('wh-min').style.transform = `rotate(${min * 6}deg)`;
+                                    document.getElementById('wh-sec').style.transform = 'rotate(0deg)';
+                                  }
 
-                          function openWatch(targetId) {
-                            activeWatchTarget = targetId;
-                            const parts = (document.getElementById(targetId)?.value || '09:00:00').split(':').map(Number);
-                            const hh24 = parts[0] || 0;
-                            document.getElementById('wm-ampm').value = hh24 >= 12 ? 'PM' : 'AM';
-                            document.getElementById('wm-hour').value = hh24 % 12 || 12;
-                            document.getElementById('wm-min').value = parts[1] || 0;
-                            renderWatchHands();
-                            document.getElementById('watch-modal').classList.add('is-open');
-                          }
+                                  function openWatch(targetId) {
+                                    activeWatchTarget = targetId;
+                                    const parts = (document.getElementById(targetId)?.value || '09:00:00').split(':').map(Number);
+                                    const hh24 = parts[0] || 0;
+                                    document.getElementById('wm-ampm').value = hh24 >= 12 ? 'PM' : 'AM';
+                                    document.getElementById('wm-hour').value = hh24 % 12 || 12;
+                                    document.getElementById('wm-min').value = parts[1] || 0;
+                                    renderWatchHands();
+                                    document.getElementById('watch-modal').classList.add('is-open');
+                                  }
 
-                          window.addEventListener('DOMContentLoaded', () => {
-                            ['ag-dob', 'ag-target', 'ag-fra-mode'].forEach((id) => {
-                              document.getElementById(id)?.addEventListener('input', recalculateAge);
-                              document.getElementById(id)?.addEventListener('change', recalculateAge);
-                            });
+                                  window.addEventListener('DOMContentLoaded', () => {
+                                    ['ag-dob', 'ag-target', 'ag-fra-mode'].forEach((id) => {
+                                      document.getElementById(id)?.addEventListener('input', recalculateAge);
+                                      document.getElementById(id)?.addEventListener('change', recalculateAge);
+                                    });
 
-                            document.querySelectorAll('[data-dob]').forEach((chip) => {
-                              chip.addEventListener('click', () => {
-                                document.querySelectorAll('[data-dob]').forEach((c) => c.classList.remove('is-active'));
-                                chip.classList.add('is-active');
-                                document.getElementById('ag-dob').value = chip.dataset.dob || '1995-06-15';
-                                recalculateAge();
-                              });
-                            });
+                                    document.querySelectorAll('[data-dob]').forEach((chip) => {
+                                      chip.addEventListener('click', () => {
+                                        document.querySelectorAll('[data-dob]').forEach((c) => c.classList.remove('is-active'));
+                                        chip.classList.add('is-active');
+                                        document.getElementById('ag-dob').value = chip.dataset.dob || '1995-06-15';
+                                        recalculateAge();
+                                      });
+                                    });
 
-                            document.getElementById('ag-today')?.addEventListener('click', () => {
-                              const now = new Date();
-                              document.getElementById('ag-target').value = `${now.getFullYear()}-${pad2(now.getMonth() + 1)}-${pad2(now.getDate())}`;
-                              recalculateAge();
-                            });
+                                    document.getElementById('ag-today')?.addEventListener('click', () => {
+                                      const now = new Date();
+                                      document.getElementById('ag-target').value = `${now.getFullYear()}-${pad2(now.getMonth() + 1)}-${pad2(now.getDate())}`;
+                                      recalculateAge();
+                                    });
 
-                            document.getElementById('ag-reset')?.addEventListener('click', () => {
-                              document.getElementById('ag-dob').value = '1995-06-15';
-                              document.getElementById('ag-target').value = '2026-12-27';
-                              document.getElementById('ag-fra-mode').value = 'ssa';
-                              recalculateAge();
-                            });
+                                    document.getElementById('ag-reset')?.addEventListener('click', () => {
+                                      document.getElementById('ag-dob').value = '1995-06-15';
+                                      document.getElementById('ag-target').value = '2026-12-27';
+                                      document.getElementById('ag-fra-mode').value = 'ssa';
+                                      recalculateAge();
+                                    });
 
-                            document.getElementById('ag-save')?.addEventListener('click', () => {
-                              const entry = `Age: ${document.getElementById('ag-out').textContent} | DOB ${isoToUS(document.getElementById('ag-dob').value)}`;
-                              try {
-                                const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
-                                list.unshift(entry);
-                                localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
-                              } catch (e) {}
-                              const btn = document.getElementById('ag-save');
-                              const prev = btn.textContent;
-                              btn.textContent = 'Saved!';
-                              setTimeout(() => { btn.textContent = prev; }, 1200);
-                            });
+                                    document.getElementById('ag-save')?.addEventListener('click', () => {
+                                      const entry = `Age: ${document.getElementById('ag-out').textContent} | DOB ${isoToUS(document.getElementById('ag-dob').value)}`;
+                                      try {
+                                        const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
+                                        list.unshift(entry);
+                                        localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
+                                      } catch (e) {}
+                                      const btn = document.getElementById('ag-save');
+                                      const prev = btn.textContent;
+                                      btn.textContent = 'Saved!';
+                                      setTimeout(() => { btn.textContent = prev; }, 1200);
+                                    });
 
-                            document.getElementById('ag-copy')?.addEventListener('click', () => {
-                              const text = `${document.getElementById('ag-out').textContent} | Time Δ: ${document.getElementById('tm-elapsed').textContent}`;
-                              if (!navigator.clipboard) return;
-                              navigator.clipboard.writeText(text).then(() => {
-                                const btn = document.getElementById('ag-copy');
-                                const prev = btn.textContent;
-                                btn.textContent = 'Copied!';
-                                setTimeout(() => { btn.textContent = prev; }, 1200);
-                              }).catch(() => {});
-                            });
+                                    document.getElementById('ag-copy')?.addEventListener('click', () => {
+                                      const text = `${document.getElementById('ag-out').textContent} | Time Δ: ${document.getElementById('tm-elapsed').textContent}`;
+                                      if (!navigator.clipboard) return;
+                                      navigator.clipboard.writeText(text).then(() => {
+                                        const btn = document.getElementById('ag-copy');
+                                        const prev = btn.textContent;
+                                        btn.textContent = 'Copied!';
+                                        setTimeout(() => { btn.textContent = prev; }, 1200);
+                                      }).catch(() => {});
+                                    });
 
-                            ['tm-from-time', 'tm-to-time', 'tm-overnight', 'tm-clock-fmt'].forEach((id) => {
-                              document.getElementById(id)?.addEventListener('input', recalculateTime);
-                              document.getElementById(id)?.addEventListener('change', recalculateTime);
-                            });
+                                    ['tm-from-time', 'tm-to-time', 'tm-overnight', 'tm-clock-fmt'].forEach((id) => {
+                                      document.getElementById(id)?.addEventListener('input', recalculateTime);
+                                      document.getElementById(id)?.addEventListener('change', recalculateTime);
+                                    });
 
-                            document.querySelectorAll('[data-watch]').forEach((btn) => {
-                              btn.addEventListener('click', () => openWatch(btn.dataset.watch));
-                            });
+                                    document.querySelectorAll('[data-watch]').forEach((btn) => {
+                                      btn.addEventListener('click', () => openWatch(btn.dataset.watch));
+                                    });
 
-                            ['wm-hour', 'wm-min', 'wm-ampm'].forEach((id) => {
-                              document.getElementById(id)?.addEventListener('input', renderWatchHands);
-                              document.getElementById(id)?.addEventListener('change', renderWatchHands);
-                            });
+                                    ['wm-hour', 'wm-min', 'wm-ampm'].forEach((id) => {
+                                      document.getElementById(id)?.addEventListener('input', renderWatchHands);
+                                      document.getElementById(id)?.addEventListener('change', renderWatchHands);
+                                    });
 
-                            document.getElementById('watch-close')?.addEventListener('click', () => {
-                              document.getElementById('watch-modal').classList.remove('is-open');
-                            });
+                                    document.getElementById('watch-close')?.addEventListener('click', () => {
+                                      document.getElementById('watch-modal').classList.remove('is-open');
+                                    });
 
-                            document.getElementById('watch-apply')?.addEventListener('click', () => {
-                              if (!activeWatchTarget) return;
-                              const h12 = Math.min(12, Math.max(1, Number(document.getElementById('wm-hour').value) || 12));
-                              const ampm = document.getElementById('wm-ampm').value;
-                              const hh24 = ampm === 'PM' ? (h12 === 12 ? 12 : h12 + 12) : (h12 === 12 ? 0 : h12);
-                              const mm = Math.min(59, Math.max(0, Number(document.getElementById('wm-min').value) || 0));
-                              document.getElementById(activeWatchTarget).value = `${pad2(hh24)}:${pad2(mm)}:00`;
-                              document.getElementById('watch-modal').classList.remove('is-open');
-                              recalculateTime();
-                            });
+                                    document.getElementById('watch-apply')?.addEventListener('click', () => {
+                                      if (!activeWatchTarget) return;
+                                      const h12 = Math.min(12, Math.max(1, Number(document.getElementById('wm-hour').value) || 12));
+                                      const ampm = document.getElementById('wm-ampm').value;
+                                      const hh24 = ampm === 'PM' ? (h12 === 12 ? 12 : h12 + 12) : (h12 === 12 ? 0 : h12);
+                                      const mm = Math.min(59, Math.max(0, Number(document.getElementById('wm-min').value) || 0));
+                                      document.getElementById(activeWatchTarget).value = `${pad2(hh24)}:${pad2(mm)}:00`;
+                                      document.getElementById('watch-modal').classList.remove('is-open');
+                                      recalculateTime();
+                                    });
 
-                            document.getElementById('tm-now')?.addEventListener('click', () => {
-                              const now = new Date();
-                              document.getElementById('tm-from-time').value = `${pad2(now.getHours())}:${pad2(now.getMinutes())}:${pad2(now.getSeconds())}`;
-                              recalculateTime();
-                            });
+                                    document.getElementById('tm-now')?.addEventListener('click', () => {
+                                      const now = new Date();
+                                      document.getElementById('tm-from-time').value = `${pad2(now.getHours())}:${pad2(now.getMinutes())}:${pad2(now.getSeconds())}`;
+                                      recalculateTime();
+                                    });
 
-                            document.querySelectorAll('[data-shift]').forEach((btn) => {
-                              btn.addEventListener('click', () => {
-                                const fromSec = parseHMS(document.getElementById('tm-from-time')?.value);
-                                const toSec = (fromSec + Number(btn.dataset.shift || 0) * 3600) % 86400;
-                                document.getElementById('tm-to-time').value = `${pad2(Math.floor(toSec / 3600))}:${pad2(Math.floor((toSec % 3600) / 60))}:${pad2(toSec % 60)}`;
-                                recalculateTime();
-                              });
-                            });
+                                    document.querySelectorAll('[data-shift]').forEach((btn) => {
+                                      btn.addEventListener('click', () => {
+                                        const fromSec = parseHMS(document.getElementById('tm-from-time')?.value);
+                                        const toSec = (fromSec + Number(btn.dataset.shift || 0) * 3600) % 86400;
+                                        document.getElementById('tm-to-time').value = `${pad2(Math.floor(toSec / 3600))}:${pad2(Math.floor((toSec % 3600) / 60))}:${pad2(toSec % 60)}`;
+                                        recalculateTime();
+                                      });
+                                    });
 
-                            recalculateAge();
-                            recalculateTime();
-                          });
-                        })();
+                                    recalculateAge();
+                                    recalculateTime();
+                                  });
+                                })();
     </script>
 
     <footer class="ilc-footer" aria-label="Site footer">

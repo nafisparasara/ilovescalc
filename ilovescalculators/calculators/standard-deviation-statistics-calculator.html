@@ -3,11 +3,15 @@
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <meta content="light" name="color-scheme" />
     <title>Mean, Median &amp; Standard Deviation Calculator – Free Online Calc | iLovesCalc</title>
     <meta content="Free US statistics calculator for arithmetic mean, median, sample &amp; population standard deviation, variance, range, worked examples, and FAQs." name="description" />
-    <meta content="index,follow,max-image-preview:large" name="robots" />
+    <meta content="standard deviation calculator, mean median mode calculator, statistics calc, sample standard deviation, population standard deviation, mean median standard deviation calculator sample population USA, bessel correction N minus 1 statistics calculator, SAT scores mean median variance calculator, skewed data median vs mean household income" name="keywords" />
+    <meta content="index,follow,max-image-preview:large,max-snippet:-1" name="robots" />
     <meta content="#2457d6" name="theme-color" />
     <link href="https://ilovescalc.com/calculators/standard-deviation-statistics-calculator" rel="canonical" />
+    <link href="https://ilovescalc.com/calculators/standard-deviation-statistics-calculator" hreflang="en-US" rel="alternate" />
+    <link href="https://ilovescalc.com/calculators/standard-deviation-statistics-calculator" hreflang="x-default" rel="alternate" />
     <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
     <link href="../assets/css/style.css" rel="stylesheet" />
     <link href="../assets/css/common.css" rel="stylesheet" />
@@ -18,6 +22,7 @@
     <meta content="Mean, Median &amp; Standard Deviation Calculator" property="og:title" />
     <meta content="Compute arithmetic mean, median, sample standard deviation, and sum from any list of numbers." property="og:description" />
     <meta content="https://ilovescalc.com/calculators/standard-deviation-statistics-calculator" property="og:url" />
+    <meta content="en_US" property="og:locale" />
     <meta content="summary_large_image" name="twitter:card" />
 
     <script type="application/ld+json">
@@ -27,6 +32,12 @@
             {
               "@type": "WebApplication",
               "name": "Mean, Median & Standard Deviation Calculator",
+              "alternateName": [
+                "Statistics Calc",
+                "Sample & Population Std Dev Calculator",
+                "Mean Median Variance Solver USA",
+                "Bessel Correction Statistics Calculator"
+              ],
               "applicationCategory": "MathApplication",
               "operatingSystem": "Any",
               "inLanguage": "en-US",
@@ -84,6 +95,66 @@
     </script>
 
     <style>
+        /* High-Contrast Tokens & Mobile Light-Mode Hardening */
+        :root {
+            --hc-ink: #0f172a;
+            --hc-body: #1e293b;
+            --hc-muted: #334155;
+            --hc-blue: #1d4ed8;
+            --hc-blue-dark: #1e3a8a;
+            --hc-green: #15803d;
+            --hc-soft-bg: #dbeafe;
+            --hc-soft-border: #93c5fd;
+            --hc-line: #cbd5e1;
+            --hc-surface: #ffffff;
+            --hc-paper: #f1f5f9;
+        }
+
+        html, body {
+            color-scheme: light !important;
+        }
+
+        body {
+            color: var(--hc-ink);
+        }
+
+        .site-header,
+        .category-nav {
+            color-scheme: light !important;
+            background: var(--hc-surface) !important;
+            border-color: var(--hc-line) !important;
+            backdrop-filter: none !important;
+        }
+
+            .site-header .header-actions a,
+            .site-header .header-actions button,
+            .site-header #history-toggle,
+            .site-header #theme-toggle,
+            .category-nav .category-pill {
+                color: var(--hc-blue-dark);
+            }
+
+            input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=button]):not([type=submit]):not([type=reset]),
+            select,
+            textarea,
+            .site-header #site-search,
+            .st-field input {
+                color-scheme: light !important;
+                background-color: var(--hc-surface) !important;
+                color: var(--hc-ink) !important;
+                -webkit-text-fill-color: var(--hc-ink) !important;
+                caret-color: var(--hc-ink) !important;
+                opacity: 1 !important;
+            }
+
+                input::placeholder,
+                textarea::placeholder,
+                .site-header #site-search::placeholder {
+                    color: var(--hc-muted) !important;
+                    -webkit-text-fill-color: var(--hc-muted) !important;
+                    opacity: 1 !important;
+                }
+
         .sc-layout {
             display: grid;
             grid-template-columns: minmax(0, 1fr) 336px;
@@ -96,11 +167,12 @@
             min-width: 0;
             font-size: 16px;
             line-height: 1.65;
+            color: var(--hc-body);
         }
 
         .st-shell {
-            background: var(--surface);
-            border: 1px solid var(--line);
+            background: var(--hc-surface);
+            border: 1px solid var(--hc-line);
             border-radius: 20px;
             padding: 20px;
             box-shadow: var(--shadow);
@@ -122,9 +194,9 @@
         }
 
         .st-preset-btn {
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--ink);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-ink);
             border-radius: 999px;
             padding: 6px 12px;
             font-size: 12px;
@@ -134,9 +206,9 @@
 
             .st-preset-btn:hover,
             .st-preset-btn.is-active {
-                background: var(--soft);
-                border-color: var(--blue);
-                color: var(--blue);
+                background: var(--hc-soft-bg);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
             }
 
         .st-actions {
@@ -146,9 +218,9 @@
         }
 
         .st-sec-btn {
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--ink);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-ink);
             border-radius: 10px;
             padding: 8px 12px;
             font-size: 12px;
@@ -157,9 +229,20 @@
         }
 
             .st-sec-btn:hover {
-                border-color: var(--blue);
-                color: var(--blue);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
             }
+
+        .st-error {
+            margin-bottom: 12px;
+            padding: 10px 14px;
+            border-radius: 12px;
+            background: #fef2f2;
+            border: 1px solid #fecaca;
+            color: #991b1b;
+            font-size: 13px;
+            font-weight: 700;
+        }
 
         .st-field label {
             display: block;
@@ -167,17 +250,17 @@
             font-weight: 800;
             text-transform: uppercase;
             letter-spacing: 0.04em;
-            color: var(--muted);
+            color: var(--hc-muted);
             margin-bottom: 6px;
         }
 
         .st-field input {
             width: 100%;
             height: 46px;
-            border: 1px solid var(--line);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
-            background: var(--paper);
-            color: var(--ink);
+            background: var(--hc-surface);
+            color: var(--hc-ink);
             padding: 0 14px;
             font-size: 15px;
             font-weight: 700;
@@ -185,8 +268,8 @@
         }
 
             .st-field input:focus {
-                border-color: var(--blue);
-                background: var(--surface);
+                border-color: var(--hc-blue);
+                box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.16);
                 outline: none;
             }
 
@@ -198,8 +281,8 @@
         }
 
         .st-kpi {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 14px;
             padding: 12px;
             text-align: center;
@@ -208,7 +291,7 @@
             .st-kpi span {
                 display: block;
                 font-size: 11px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 font-weight: 700;
             }
 
@@ -217,16 +300,16 @@
                 margin-top: 4px;
                 font-size: 19px;
                 font-weight: 800;
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-variant-numeric: tabular-nums;
             }
 
             .st-kpi.blue strong {
-                color: var(--blue);
+                color: var(--hc-blue-dark);
             }
 
             .st-kpi.green strong {
-                color: var(--green);
+                color: var(--hc-green);
             }
 
         .st-extra-strip {
@@ -237,25 +320,25 @@
         }
 
         .st-meta-card {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
             padding: 10px 12px;
             font-size: 12px;
-            color: var(--muted);
+            color: var(--hc-muted);
         }
 
             .st-meta-card strong {
                 display: block;
                 font-size: 14px;
-                color: var(--ink);
+                color: var(--hc-ink);
                 margin-top: 2px;
                 font-variant-numeric: tabular-nums;
             }
 
         .st-formula-box {
             background: #0f172a;
-            color: #bfdbfe;
+            color: #e0f2fe;
             border-radius: 14px;
             padding: 14px 16px;
             font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -272,8 +355,8 @@
         }
 
         .st-card {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
             padding: 14px 16px;
         }
@@ -281,14 +364,14 @@
             .st-card strong {
                 display: block;
                 margin-bottom: 4px;
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-size: 15px;
             }
 
             .st-card p {
                 margin: 0;
                 font-size: 14px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 line-height: 1.55;
             }
 
@@ -306,18 +389,18 @@
             .st-table th,
             .st-table td {
                 padding: 9px 12px;
-                border-bottom: 1px solid var(--line);
+                border-bottom: 1px solid var(--hc-line);
                 text-align: left;
             }
 
             .st-table th {
-                background: var(--paper);
-                color: var(--ink);
+                background: var(--hc-paper);
+                color: var(--hc-ink);
                 font-weight: 700;
             }
 
         .st-faq-item {
-            border-top: 1px solid var(--line);
+            border-top: 1px solid var(--hc-line);
             padding: 14px 0;
         }
 
@@ -329,14 +412,14 @@
             .st-faq-item h3 {
                 margin: 0 0 6px;
                 font-size: 16px;
-                color: var(--ink);
+                color: var(--hc-ink);
             }
 
             .st-faq-item p {
                 margin: 0;
                 font-size: 15px;
                 line-height: 1.6;
-                color: var(--muted);
+                color: var(--hc-muted);
             }
 
         @media (max-width: 960px) {
@@ -396,7 +479,7 @@
             <strong>Recent calculations</strong>
             <button id="history-clear" type="button">Clear history</button>
         </div>
-        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div>
+        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--hc-muted)">No saved calculations yet.</div>
     </aside>
 
     <main id="main-content" class="container">
@@ -406,7 +489,7 @@
                 <a href="../categories/math">Math</a> <span aria-hidden="true">/</span>
                 <span aria-current="page">Mean, Median &amp; Standard Deviation Calculator</span>
             </nav>
-            <h1>Mean, Median &amp; Standard Deviation Calculator</h1>
+            <h1>Mean, Median &amp; Standard Deviation Calculator – Stats Calc</h1>
             <p>Calculate the mean, median, sample and population standard deviation, variance, min/max range, and sum from any list of numbers.</p>
         </section>
 
@@ -545,139 +628,141 @@
     <script src="../assets/js/app.js"></script>
     <script defer="" src="../assets/js/special-tools.js"></script>
     <script>
-                        window.PAGE_TYPE = 'calculator';
-                        window.ACTIVE_CATEGORY = 'Math';
+                window.PAGE_TYPE = 'calculator';
+                window.ACTIVE_CATEGORY = 'Math';
 
-                        (function () {
-                          const HISTORY_KEY_V1 = 'ilovescalc_history_v1';
-                          const HISTORY_KEY_V2 = 'ilovescalc_history_v2';
+                (function () {
+                  const HISTORY_KEY_V1 = 'ilovescalc_history_v1';
+                  const HISTORY_KEY_V2 = 'ilovescalc_history_v2';
 
-                          function saveHistory(summaryText) {
-                            try {
-                              const v1 = JSON.parse(localStorage.getItem(HISTORY_KEY_V1) || '[]');
-                              if (v1[0] !== summaryText) {
-                                v1.unshift(summaryText);
-                                localStorage.setItem(HISTORY_KEY_V1, JSON.stringify(v1.slice(0, 10)));
-                              }
-                              const v2 = JSON.parse(localStorage.getItem(HISTORY_KEY_V2) || '[]');
-                              v2.unshift({
-                                tool: 'Mean, Median & Standard Deviation Calculator',
-                                summary: summaryText,
-                                time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
-                              });
-                              localStorage.setItem(HISTORY_KEY_V2, JSON.stringify(v2.slice(0, 10)));
-                            } catch (e) {}
-                          }
+                  function saveHistory(summaryText) {
+                    try {
+                      const v1 = JSON.parse(localStorage.getItem(HISTORY_KEY_V1) || '[]');
+                      if (v1[0] !== summaryText) {
+                        v1.unshift(summaryText);
+                        localStorage.setItem(HISTORY_KEY_V1, JSON.stringify(v1.slice(0, 10)));
+                      }
+                      const v2 = JSON.parse(localStorage.getItem(HISTORY_KEY_V2) || '[]');
+                      v2.unshift({
+                        tool: 'Mean, Median & Standard Deviation Calculator',
+                        summary: summaryText,
+                        time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
+                      });
+                      localStorage.setItem(HISTORY_KEY_V2, JSON.stringify(v2.slice(0, 10)));
+                    } catch (e) {}
+                  }
 
-                          function renderStatsShell() {
-                            const slot = document.getElementById('calculator-interactive-slot');
-                            if (!slot) return;
-                            slot.innerHTML = `
-                              <div class="st-field">
-                                <label for="st-input">Comma- or Space-Separated Numbers</label>
-                                <input type="text" id="st-input" value="580, 620, 640, 660, 700" />
-                              </div>
-                              <div class="st-kpis" aria-live="polite">
-                                <div class="st-kpi blue"><span>Mean (Average)</span><strong id="st-mean" data-primary-result>640</strong></div>
-                                <div class="st-kpi"><span>Median</span><strong id="st-med">640</strong></div>
-                                <div class="st-kpi green"><span>Sample Std Dev (s)</span><strong id="st-sd">44.72</strong></div>
-                                <div class="st-kpi"><span>Sum / Count</span><strong id="st-sum">3200 (5)</strong></div>
-                              </div>
-                              <div class="st-extra-strip">
-                                <div class="st-meta-card"><span>Population Std Dev (σ)</span><strong id="st-pop-sd">40.00</strong></div>
-                                <div class="st-meta-card"><span>Sample Variance (s²)</span><strong id="st-var">2000.00</strong></div>
-                                <div class="st-meta-card"><span>Min / Max / Range</span><strong id="st-range">580 / 700 (120)</strong></div>
-                              </div>
-                            `;
+                  function renderStatsShell() {
+                    const slot = document.getElementById('calculator-interactive-slot');
+                    if (!slot) return;
+                    slot.innerHTML = `
+                      <div class="st-field">
+                        <label for="st-input">Comma- or Space-Separated Numbers</label>
+                        <input type="text" id="st-input" value="580, 620, 640, 660, 700" />
+                      </div>
+                      <div class="st-kpis" aria-live="polite">
+                        <div class="st-kpi blue"><span>Mean (Average)</span><strong id="st-mean" data-primary-result>640</strong></div>
+                        <div class="st-kpi"><span>Median</span><strong id="st-med">640</strong></div>
+                        <div class="st-kpi green"><span>Sample Std Dev (s)</span><strong id="st-sd">44.72</strong></div>
+                        <div class="st-kpi"><span>Sum / Count</span><strong id="st-sum">3200 (5)</strong></div>
+                      </div>
+                      <div class="st-extra-strip">
+                        <div class="st-meta-card"><span>Population Std Dev (σ)</span><strong id="st-pop-sd">40.00</strong></div>
+                        <div class="st-meta-card"><span>Sample Variance (s²)</span><strong id="st-var">2000.00</strong></div>
+                        <div class="st-meta-card"><span>Min / Max / Range</span><strong id="st-range">580 / 700 (120)</strong></div>
+                      </div>
+                    `;
 
-                            const inpEl = document.getElementById('st-input');
-                            const errEl = document.getElementById('engine-error');
+                    const inpEl = document.getElementById('st-input');
+                    const errEl = document.getElementById('engine-error');
 
-                            function updateExtras() {
-                              const nums = inpEl.value.split(/[,\s]+/).filter(Boolean).map(Number);
-                              const popEl = document.getElementById('st-pop-sd');
-                              const varEl = document.getElementById('st-var');
-                              const rngEl = document.getElementById('st-range');
-                              if (!popEl || !varEl || !rngEl) return;
-                              if (!nums.length || nums.some((n) => !Number.isFinite(n))) {
-                                popEl.textContent = '—';
-                                varEl.textContent = '—';
-                                rngEl.textContent = '—';
-                                return;
-                              }
-                              const mean = nums.reduce((a, b) => a + b, 0) / nums.length;
-                              const ss = nums.reduce((a, b) => a + Math.pow(b - mean, 2), 0);
-                              const popSd = Math.sqrt(ss / nums.length);
-                              const sampleVar = nums.length > 1 ? ss / (nums.length - 1) : 0;
-                              const min = Math.min(...nums);
-                              const max = Math.max(...nums);
-                              popEl.textContent = popSd.toFixed(2);
-                              varEl.textContent = sampleVar.toFixed(2);
-                              rngEl.textContent = `${min} / ${max} (${Number((max - min).toFixed(4))})`;
-                            }
+                    function updateExtras() {
+                      const nums = inpEl.value.split(/[,\s]+/).filter(Boolean).map(Number);
+                      const popEl = document.getElementById('st-pop-sd');
+                      const varEl = document.getElementById('st-var');
+                      const rngEl = document.getElementById('st-range');
+                      if (!popEl || !varEl || !rngEl) return;
+                      if (!nums.length || nums.some((n) => !Number.isFinite(n))) {
+                        popEl.textContent = '—';
+                        varEl.textContent = '—';
+                        rngEl.textContent = '—';
+                        return;
+                      }
+                      const mean = nums.reduce((a, b) => a + b, 0) / nums.length;
+                      const ss = nums.reduce((a, b) => a + Math.pow(b - mean, 2), 0);
+                      const popSd = Math.sqrt(ss / nums.length);
+                      const sampleVar = nums.length > 1 ? ss / (nums.length - 1) : 0;
+                      const min = Math.min(...nums);
+                      const max = Math.max(...nums);
+                      popEl.textContent = popSd.toFixed(2);
+                      varEl.textContent = sampleVar.toFixed(2);
+                      rngEl.textContent = `${min} / ${max} (${Number((max - min).toFixed(4))})`;
+                    }
 
-                            function syncErrorVisibility() {
-                              if (!errEl) return;
-                              errEl.style.display = errEl.textContent.trim() ? 'block' : 'none';
-                            }
+                    function syncErrorVisibility() {
+                      if (!errEl) return;
+                      const hasErr = Boolean(errEl.textContent.trim());
+                      errEl.hidden = !hasErr;
+                      errEl.style.display = hasErr ? 'block' : 'none';
+                    }
 
-                            function computeAndRecord(record) {
-                              if (typeof runStats === 'function') runStats();
-                              updateExtras();
-                              syncErrorVisibility();
-                              if (record && errEl && !errEl.textContent.trim()) {
-                                const mean = document.getElementById('st-mean')?.textContent || '';
-                                const med = document.getElementById('st-med')?.textContent || '';
-                                const sd = document.getElementById('st-sd')?.textContent || '';
-                                if (mean) saveHistory(`Mean ${mean}, Median ${med}, s=${sd}`);
-                              }
-                            }
+                    function computeAndRecord(record) {
+                      if (typeof runStats === 'function') runStats();
+                      updateExtras();
+                      syncErrorVisibility();
+                      if (record && errEl && !errEl.textContent.trim()) {
+                        const mean = document.getElementById('st-mean')?.textContent || '';
+                        const med = document.getElementById('st-med')?.textContent || '';
+                        const sd = document.getElementById('st-sd')?.textContent || '';
+                        if (mean) saveHistory(`Mean ${mean}, Median ${med}, s=${sd}`);
+                      }
+                    }
 
-                            inpEl.addEventListener('input', () => computeAndRecord(true));
-                            computeAndRecord(false);
+                    inpEl.addEventListener('input', () => computeAndRecord(true));
+                    computeAndRecord(false);
 
-                            document.querySelectorAll('.st-preset-btn').forEach((btn) => {
-                              btn.addEventListener('click', () => {
-                                document.querySelectorAll('.st-preset-btn').forEach((b) => b.classList.remove('is-active'));
-                                btn.classList.add('is-active');
-                                inpEl.value = btn.dataset.vals;
-                                computeAndRecord(true);
-                              });
-                            });
+                    document.querySelectorAll('.st-preset-btn').forEach((btn) => {
+                      btn.addEventListener('click', () => {
+                        document.querySelectorAll('.st-preset-btn').forEach((b) => b.classList.remove('is-active'));
+                        btn.classList.add('is-active');
+                        inpEl.value = btn.dataset.vals;
+                        computeAndRecord(true);
+                      });
+                    });
 
-                            document.getElementById('st-sort')?.addEventListener('click', () => {
-                              const nums = inpEl.value.split(/[,\s]+/).filter(Boolean).map(Number);
-                              if (!nums.length || nums.some((n) => !Number.isFinite(n))) return;
-                              nums.sort((a, b) => a - b);
-                              inpEl.value = nums.join(', ');
-                              computeAndRecord(true);
-                            });
+                    document.getElementById('st-sort')?.addEventListener('click', () => {
+                      const nums = inpEl.value.split(/[,\s]+/).filter(Boolean).map(Number);
+                      if (!nums.length || nums.some((n) => !Number.isFinite(n))) return;
+                      nums.sort((a, b) => a - b);
+                      inpEl.value = nums.join(', ');
+                      computeAndRecord(true);
+                    });
 
-                            document.getElementById('st-copy')?.addEventListener('click', () => {
-                              const text = [
-                                `Mean: ${document.getElementById('st-mean')?.textContent || ''}`,
-                                `Median: ${document.getElementById('st-med')?.textContent || ''}`,
-                                `Sample Std Dev (s): ${document.getElementById('st-sd')?.textContent || ''}`,
-                                `Population Std Dev (σ): ${document.getElementById('st-pop-sd')?.textContent || ''}`,
-                                `Sum / Count: ${document.getElementById('st-sum')?.textContent || ''}`
-                              ].join('\n');
-                              if (!navigator.clipboard) return;
-                              navigator.clipboard.writeText(text).then(() => {
-                                const copyBtn = document.getElementById('st-copy');
-                                if (!copyBtn) return;
-                                const prev = copyBtn.textContent;
-                                copyBtn.textContent = 'Copied!';
-                                setTimeout(() => { copyBtn.textContent = prev; }, 1200);
-                              }).catch(() => {});
-                            });
-                          }
+                    document.getElementById('st-copy')?.addEventListener('click', () => {
+                      const text = [
+                        `Mean: ${document.getElementById('st-mean')?.textContent || ''}`,
+                        `Median: ${document.getElementById('st-med')?.textContent || ''}`,
+                        `Sample Std Dev (s): ${document.getElementById('st-sd')?.textContent || ''}`,
+                        `Population Std Dev (σ): ${document.getElementById('st-pop-sd')?.textContent || ''}`,
+                        `Sum / Count: ${document.getElementById('st-sum')?.textContent || ''}`
+                      ].join('\n');
+                      if (!navigator.clipboard) return;
+                      navigator.clipboard.writeText(text).then(() => {
+                        const copyBtn = document.getElementById('st-copy');
+                        if (!copyBtn) return;
+                        const prev = copyBtn.textContent;
+                        copyBtn.textContent = 'Copied!';
+                        setTimeout(() => { copyBtn.textContent = prev; }, 1200);
+                      }).catch(() => {});
+                    });
+                  }
 
-                          if (document.readyState === 'loading') {
-                            document.addEventListener('DOMContentLoaded', renderStatsShell);
-                          } else {
-                            renderStatsShell();
-                          }
-                        })();
+                  if (document.readyState === 'loading') {
+                    document.addEventListener('DOMContentLoaded', renderStatsShell);
+                  } else {
+                    renderStatsShell();
+                  }
+                })();
     </script>
 
     <footer class="ilc-footer" aria-label="Site footer">

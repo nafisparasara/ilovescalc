@@ -3,9 +3,10 @@
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <meta content="light" name="color-scheme" />
     <title>Sales Tax &amp; Reverse VAT/GST Calculator (U.S. State &amp; Local) | iLovesCalc</title>
-    <meta content="Free U.S. sales tax and reverse VAT/GST calculator. Add state and local rates at checkout or extract pre-tax subtotal from receipts with charts and FAQs." name="description" />
-    <meta content="sales tax calculator, reverse sales tax, VAT GST calculator, US state sales tax rates, receipt tax calculator, combined tax rate" name="keywords" />
+    <meta content="Free U.S. sales tax and reverse VAT/GST calculator. Add state and local rates at checkout or extract pre-tax subtotals from receipts with USA long-tail guides and charts." name="description" />
+    <meta content="sales tax calculator, reverse sales tax, VAT GST calculator, US state sales tax rates, receipt tax calculator, combined tax rate, reverse sales tax calculator from receipt total USA, combined state and local sales tax calculator NYC Seattle, 0 percent sales tax states calculator AK DE MT NH OR, pre tax subtotal calculator from tax inclusive receipt USD, destination based online sales tax estimator USA" name="keywords" />
     <meta content="index,follow,max-image-preview:large,max-snippet:-1" name="robots" />
     <meta content="#2457d6" name="theme-color" />
     <link href="https://ilovescalc.com/calculators/sales-tax-gst-calculator" rel="canonical" />
@@ -33,7 +34,13 @@
             {
               "@type": "WebApplication",
               "name": "Sales Tax & Reverse VAT/GST Calculator",
-              "alternateName": ["Sales Tax Calc", "Reverse VAT Calculator", "GST Receipt Calculator"],
+              "alternateName": [
+                "Sales Tax Calc",
+                "Reverse VAT Calculator",
+                "GST Receipt Calculator",
+                "US State and Local Combined Sales Tax Calculator",
+                "Receipt Pre-Tax Subtotal Reverse Calculator"
+              ],
               "applicationCategory": "FinanceApplication",
               "operatingSystem": "Any",
               "inLanguage": "en-US",
@@ -105,6 +112,70 @@
     </script>
 
     <style>
+        /* High-Contrast Tokens & Mobile Light-Mode Hardening */
+        :root {
+            --hc-ink: #0f172a;
+            --hc-body: #1e293b;
+            --hc-muted: #334155;
+            --hc-blue: #1d4ed8;
+            --hc-blue-dark: #1e3a8a;
+            --hc-soft-bg: #dbeafe;
+            --hc-soft-border: #93c5fd;
+            --hc-line: #cbd5e1;
+            --hc-surface: #ffffff;
+            --hc-paper: #f1f5f9;
+        }
+
+        html, body {
+            color-scheme: light !important;
+        }
+
+        body {
+            color: var(--hc-ink);
+        }
+
+        .site-header,
+        .category-nav {
+            color-scheme: light !important;
+            background: var(--hc-surface) !important;
+            border-color: var(--hc-line) !important;
+            backdrop-filter: none !important;
+        }
+
+            .site-header .header-actions a,
+            .site-header .header-actions button,
+            .site-header #history-toggle,
+            .site-header #theme-toggle,
+            .category-nav .category-pill {
+                color: var(--hc-blue-dark);
+            }
+
+        .tx-input-wrap {
+            background-color: var(--hc-surface) !important;
+            border-color: var(--hc-line) !important;
+        }
+
+            input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=button]):not([type=submit]):not([type=reset]),
+            select,
+            textarea,
+            .site-header #site-search,
+            .tx-input-wrap input {
+                color-scheme: light !important;
+                background-color: var(--hc-surface) !important;
+                color: var(--hc-ink) !important;
+                -webkit-text-fill-color: var(--hc-ink) !important;
+                caret-color: var(--hc-ink) !important;
+                opacity: 1 !important;
+            }
+
+                input::placeholder,
+                textarea::placeholder,
+                .site-header #site-search::placeholder {
+                    color: var(--hc-muted) !important;
+                    -webkit-text-fill-color: var(--hc-muted) !important;
+                    opacity: 1 !important;
+                }
+
         .sc-layout {
             display: grid;
             grid-template-columns: minmax(0, 1fr) 336px;
@@ -117,11 +188,12 @@
             min-width: 0;
             font-size: 16px;
             line-height: 1.65;
+            color: var(--hc-body);
         }
 
         .tx-shell {
-            background: var(--surface);
-            border: 1px solid var(--line);
+            background: var(--hc-surface);
+            border: 1px solid var(--hc-line);
             border-radius: 20px;
             padding: 22px;
             box-shadow: var(--shadow);
@@ -135,7 +207,7 @@
             align-items: flex-start;
             gap: 12px;
             padding-bottom: 14px;
-            border-bottom: 1px solid var(--line);
+            border-bottom: 1px solid var(--hc-line);
         }
 
         .tx-badge {
@@ -144,8 +216,9 @@
             font-weight: 800;
             text-transform: uppercase;
             letter-spacing: 0.06em;
-            color: var(--blue);
-            background: var(--soft);
+            color: var(--hc-blue-dark);
+            background: var(--hc-soft-bg);
+            border: 1px solid var(--hc-soft-border);
             padding: 4px 10px;
             border-radius: 999px;
             margin-bottom: 6px;
@@ -155,13 +228,13 @@
             margin: 0;
             font-size: clamp(20px, 2.4vw, 24px);
             font-weight: 800;
-            color: var(--ink);
+            color: var(--hc-ink);
         }
 
         .tx-sub {
             margin: 4px 0 0;
             font-size: 13.5px;
-            color: var(--muted);
+            color: var(--hc-muted);
         }
 
         .tx-toolbar {
@@ -178,20 +251,20 @@
             font-size: 12px;
             font-weight: 700;
             cursor: pointer;
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--ink);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-ink);
         }
 
             .tx-btn:hover {
-                border-color: var(--blue);
-                color: var(--blue);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
             }
 
             .tx-btn.primary {
-                background: var(--blue);
-                border-color: var(--blue);
-                color: #fff;
+                background: var(--hc-blue);
+                border-color: var(--hc-blue-dark);
+                color: #ffffff;
             }
 
         .tx-mode-row {
@@ -205,8 +278,8 @@
 
         .tx-seg {
             display: inline-flex;
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
             padding: 3px;
             gap: 3px;
@@ -215,7 +288,7 @@
             .tx-seg button {
                 border: 0;
                 background: transparent;
-                color: var(--muted);
+                color: var(--hc-muted);
                 font-size: 12px;
                 font-weight: 700;
                 padding: 6px 12px;
@@ -224,8 +297,8 @@
             }
 
                 .tx-seg button.is-active {
-                    background: var(--blue);
-                    color: #fff;
+                    background: var(--hc-blue);
+                    color: #ffffff;
                 }
 
         .tx-presets {
@@ -235,9 +308,9 @@
         }
 
         .tx-preset-btn {
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--ink);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-ink);
             border-radius: 999px;
             padding: 6px 12px;
             font-size: 12px;
@@ -246,9 +319,9 @@
         }
 
             .tx-preset-btn:hover, .tx-preset-btn.is-active {
-                background: var(--soft);
-                border-color: var(--blue);
-                color: var(--blue);
+                background: var(--hc-soft-bg);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
             }
 
         .tx-body {
@@ -262,17 +335,21 @@
             display: grid;
             grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 12px;
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 16px;
             padding: 16px;
+        }
+
+        .tx-field-full {
+            grid-column: 1 / -1;
         }
 
         .tx-field label {
             display: block;
             font-size: 11.5px;
             font-weight: 800;
-            color: var(--muted);
+            color: var(--hc-muted);
             margin-bottom: 5px;
         }
 
@@ -280,21 +357,22 @@
             display: flex;
             align-items: center;
             height: 42px;
-            border: 1px solid var(--line);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
-            background: var(--surface);
+            background: var(--hc-surface);
             padding: 0 11px;
             gap: 6px;
         }
 
             .tx-input-wrap:focus-within {
-                border-color: var(--blue);
+                border-color: var(--hc-blue);
+                box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.16);
             }
 
         .tx-prefix, .tx-suffix {
             font-size: 13px;
             font-weight: 800;
-            color: var(--muted);
+            color: var(--hc-muted);
             user-select: none;
         }
 
@@ -302,7 +380,7 @@
             width: 100%;
             border: 0;
             background: transparent;
-            color: var(--ink);
+            color: var(--hc-ink);
             font-size: 14.5px;
             font-weight: 700;
             font-variant-numeric: tabular-nums;
@@ -316,8 +394,8 @@
         }
 
         .tx-hero {
-            background: linear-gradient(135deg, rgba(36, 87, 214, 0.08), rgba(22, 163, 74, 0.09));
-            border: 1px solid rgba(36, 87, 214, 0.24);
+            background: linear-gradient(135deg, rgba(219, 234, 254, 0.7), rgba(241, 245, 249, 0.9));
+            border: 1px solid var(--hc-soft-border);
             border-radius: 16px;
             padding: 16px;
         }
@@ -326,7 +404,7 @@
                 display: block;
                 font-size: 12px;
                 font-weight: 700;
-                color: var(--muted);
+                color: var(--hc-muted);
             }
 
             .tx-hero strong {
@@ -334,7 +412,7 @@
                 margin-top: 4px;
                 font-size: clamp(26px, 3.2vw, 34px);
                 font-weight: 800;
-                color: var(--blue);
+                color: var(--hc-blue-dark);
                 font-variant-numeric: tabular-nums;
             }
 
@@ -345,8 +423,8 @@
         }
 
         .tx-kpi {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 14px;
             padding: 12px 14px;
         }
@@ -355,7 +433,7 @@
                 display: block;
                 font-size: 11px;
                 font-weight: 700;
-                color: var(--muted);
+                color: var(--hc-muted);
             }
 
             .tx-kpi strong {
@@ -363,17 +441,17 @@
                 margin-top: 3px;
                 font-size: 17px;
                 font-weight: 800;
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-variant-numeric: tabular-nums;
             }
 
             .tx-kpi.blue strong {
-                color: var(--blue);
+                color: var(--hc-blue-dark);
             }
 
         .tx-chart-card {
-            background: var(--surface);
-            border: 1px solid var(--line);
+            background: var(--hc-surface);
+            border: 1px solid var(--hc-line);
             border-radius: 20px;
             padding: 20px;
             box-shadow: var(--shadow);
@@ -392,15 +470,20 @@
             .tx-chart-head h2 {
                 margin: 0;
                 font-size: 18px;
-                color: var(--ink);
+                color: var(--hc-ink);
             }
+
+        .tx-chart-sub {
+            font-size: 12.5px;
+            color: var(--hc-muted);
+        }
 
         .tx-canvas-wrap {
             position: relative;
             width: 100%;
             height: 220px;
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 14px;
             padding: 10px;
         }
@@ -430,7 +513,7 @@
 
         .tx-formula-box {
             background: #0f172a;
-            color: #bfdbfe;
+            color: #e0f2fe;
             border-radius: 14px;
             padding: 14px 16px;
             font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -446,8 +529,8 @@
         }
 
         .tx-card {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
             padding: 14px 16px;
         }
@@ -455,14 +538,14 @@
             .tx-card strong {
                 display: block;
                 margin-bottom: 4px;
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-size: 15px;
             }
 
             .tx-card p {
                 margin: 0;
                 font-size: 14px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 line-height: 1.55;
             }
 
@@ -479,19 +562,19 @@
 
             .tx-table th, .tx-table td {
                 padding: 9px 12px;
-                border-bottom: 1px solid var(--line);
+                border-bottom: 1px solid var(--hc-line);
                 text-align: left;
                 font-variant-numeric: tabular-nums;
             }
 
             .tx-table th {
-                background: var(--paper);
-                color: var(--ink);
+                background: var(--hc-paper);
+                color: var(--hc-ink);
                 font-weight: 700;
             }
 
         .tx-faq-item {
-            border-top: 1px solid var(--line);
+            border-top: 1px solid var(--hc-line);
             padding: 14px 0;
         }
 
@@ -503,13 +586,13 @@
             .tx-faq-item h3 {
                 margin: 0 0 6px;
                 font-size: 16px;
-                color: var(--ink);
+                color: var(--hc-ink);
             }
 
             .tx-faq-item p {
                 margin: 0;
                 font-size: 15px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 line-height: 1.6;
             }
 
@@ -574,7 +657,7 @@
             <strong>Recent calculations</strong>
             <button id="history-clear" type="button">Clear history</button>
         </div>
-        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div>
+        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--hc-muted)">No saved calculations yet.</div>
     </aside>
 
     <main id="main-content" class="container">
@@ -584,8 +667,8 @@
                 <a href="../categories/finance">Finance</a> <span aria-hidden="true">/</span>
                 <span aria-current="page">Sales Tax Calculator</span>
             </nav>
-            <h1>Sales Tax &amp; Reverse VAT/GST Calculator</h1>
-            <p>Add US state and local sales tax at checkout, or pull the pre-tax subtotal and tax amount out of a tax-inclusive receipt.</p>
+            <h1>Sales Tax &amp; Reverse VAT/GST Calculator (U.S. State &amp; Local)</h1>
+            <p>Add U.S. state and local combined sales tax at checkout, or reverse-calculate the pre-tax subtotal from any tax-inclusive receipt in USD.</p>
         </section>
 
         <div class="sc-layout">
@@ -779,190 +862,190 @@
     <script src="../assets/js/calculators-data.js"></script>
     <script src="../assets/js/app.js"></script>
     <script>
-                                window.PAGE_TYPE = 'calculator';
-                                window.ACTIVE_CATEGORY = 'Finance';
+                window.PAGE_TYPE = 'calculator';
+                window.ACTIVE_CATEGORY = 'Finance';
 
-                                (function () {
-                                  const DEFAULTS = { amount: 1200, state: 6.25, local: 2.0, mode: 'add' };
-                                  let currentMode = 'add';
-                                  let barsMeta = [];
+                (function () {
+                  const DEFAULTS = { amount: 1200, state: 6.25, local: 2.0, mode: 'add' };
+                  let currentMode = 'add';
+                  let barsMeta = [];
 
-                                  const fmtUSD = (n) => new Intl.NumberFormat('en-US', {
-                                    style: 'currency', currency: 'USD', minimumFractionDigits: 2, maximumFractionDigits: 2
-                                  }).format(Math.max(0, Number.isFinite(n) ? n : 0));
+                  const fmtUSD = (n) => new Intl.NumberFormat('en-US', {
+                    style: 'currency', currency: 'USD', minimumFractionDigits: 2, maximumFractionDigits: 2
+                  }).format(Math.max(0, Number.isFinite(n) ? n : 0));
 
-                                  const fmtShort = (n) => new Intl.NumberFormat('en-US', {
-                                    style: 'currency', currency: 'USD', maximumFractionDigits: 0
-                                  }).format(Math.max(0, Number.isFinite(n) ? n : 0));
+                  const fmtShort = (n) => new Intl.NumberFormat('en-US', {
+                    style: 'currency', currency: 'USD', maximumFractionDigits: 0
+                  }).format(Math.max(0, Number.isFinite(n) ? n : 0));
 
-                                  function drawBars(items) {
-                                    const canvas = document.getElementById('tx-chart');
-                                    if (!canvas) return;
-                                    const ctx = canvas.getContext('2d');
-                                    const rect = canvas.getBoundingClientRect();
-                                    const dpr = window.devicePixelRatio || 1;
-                                    canvas.width = Math.max(1, Math.floor(rect.width * dpr));
-                                    canvas.height = Math.max(1, Math.floor(rect.height * dpr));
-                                    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+                  function drawBars(items) {
+                    const canvas = document.getElementById('tx-chart');
+                    if (!canvas) return;
+                    const ctx = canvas.getContext('2d');
+                    const rect = canvas.getBoundingClientRect();
+                    const dpr = window.devicePixelRatio || 1;
+                    canvas.width = Math.max(1, Math.floor(rect.width * dpr));
+                    canvas.height = Math.max(1, Math.floor(rect.height * dpr));
+                    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-                                    const w = rect.width, h = rect.height;
-                                    ctx.clearRect(0, 0, w, h);
+                    const w = rect.width, h = rect.height;
+                    ctx.clearRect(0, 0, w, h);
 
-                                    const maxVal = Math.max(...items.map((x) => x.value), 10);
-                                    const padL = 18, padR = 18, padT = 20, padB = 32;
-                                    const plotW = Math.max(40, w - padL - padR);
-                                    const plotH = Math.max(40, h - padT - padB);
-                                    const slotW = plotW / items.length;
-                                    const barW = Math.min(96, slotW * 0.56);
+                    const maxVal = Math.max(...items.map((x) => x.value), 10);
+                    const padL = 18, padR = 18, padT = 20, padB = 32;
+                    const plotW = Math.max(40, w - padL - padR);
+                    const plotH = Math.max(40, h - padT - padB);
+                    const slotW = plotW / items.length;
+                    const barW = Math.min(96, slotW * 0.56);
 
-                                    barsMeta = [];
-                                    ctx.font = '700 12px Inter, system-ui, sans-serif';
-                                    ctx.textAlign = 'center';
+                    barsMeta = [];
+                    ctx.font = '700 12px Inter, system-ui, sans-serif';
+                    ctx.textAlign = 'center';
 
-                                    items.forEach((item, i) => {
-                                      const bh = (Math.max(0, item.value) / maxVal) * plotH;
-                                      const x = padL + i * slotW + (slotW - barW) / 2;
-                                      const y = padT + (plotH - bh);
+                    items.forEach((item, i) => {
+                      const bh = (Math.max(0, item.value) / maxVal) * plotH;
+                      const x = padL + i * slotW + (slotW - barW) / 2;
+                      const y = padT + (plotH - bh);
 
-                                      ctx.fillStyle = item.color;
-                                      ctx.beginPath();
-                                      ctx.roundRect(x, y, barW, bh, [8, 8, 0, 0]);
-                                      ctx.fill();
+                      ctx.fillStyle = item.color;
+                      ctx.beginPath();
+                      ctx.roundRect(x, y, barW, bh, [8, 8, 0, 0]);
+                      ctx.fill();
 
-                                      ctx.fillStyle = '#0f172a';
-                                      ctx.fillText(fmtUSD(item.value), x + barW / 2, Math.max(12, y - 6));
+                      ctx.fillStyle = '#0f172a';
+                      ctx.fillText(fmtUSD(item.value), x + barW / 2, Math.max(12, y - 6));
 
-                                      ctx.fillStyle = '#64748b';
-                                      ctx.fillText(item.label, x + barW / 2, padT + plotH + 10);
+                      ctx.fillStyle = '#334155';
+                      ctx.fillText(item.label, x + barW / 2, padT + plotH + 10);
 
-                                      barsMeta.push({ x, y, w: barW, h: bh, item });
-                                    });
-                                  }
+                      barsMeta.push({ x, y, w: barW, h: bh, item });
+                    });
+                  }
 
-                                  function bindHover() {
-                                    const canvas = document.getElementById('tx-chart');
-                                    const tip = document.getElementById('tx-tooltip');
-                                    if (!canvas || !tip) return;
-                                    canvas.addEventListener('mousemove', (e) => {
-                                      const rect = canvas.getBoundingClientRect();
-                                      const mx = e.clientX - rect.left;
-                                      const my = e.clientY - rect.top;
-                                      const hit = barsMeta.find((b) => mx >= b.x && mx <= b.x + b.w && my >= 0 && my <= rect.height);
-                                      if (!hit) { tip.style.display = 'none'; return; }
-                                      tip.innerHTML = `<strong>${hit.item.label}</strong><br>${fmtUSD(hit.item.value)}`;
-                                      tip.style.display = 'block';
-                                      tip.style.left = `${Math.min(rect.width - 130, Math.max(8, mx + 10))}px`;
-                                      tip.style.top = '10px';
-                                    });
-                                    canvas.addEventListener('mouseleave', () => { tip.style.display = 'none'; });
-                                  }
+                  function bindHover() {
+                    const canvas = document.getElementById('tx-chart');
+                    const tip = document.getElementById('tx-tooltip');
+                    if (!canvas || !tip) return;
+                    canvas.addEventListener('mousemove', (e) => {
+                      const rect = canvas.getBoundingClientRect();
+                      const mx = e.clientX - rect.left;
+                      const my = e.clientY - rect.top;
+                      const hit = barsMeta.find((b) => mx >= b.x && mx <= b.x + b.w && my >= 0 && my <= rect.height);
+                      if (!hit) { tip.style.display = 'none'; return; }
+                      tip.innerHTML = `<strong>${hit.item.label}</strong><br>${fmtUSD(hit.item.value)}`;
+                      tip.style.display = 'block';
+                      tip.style.left = `${Math.min(rect.width - 130, Math.max(8, mx + 10))}px`;
+                      tip.style.top = '10px';
+                    });
+                    canvas.addEventListener('mouseleave', () => { tip.style.display = 'none'; });
+                  }
 
-                                  function recalculate() {
-                                    const amt = Math.max(0, parseFloat(document.getElementById('tx-amount')?.value) || 0);
-                                    const statePct = Math.max(0, parseFloat(document.getElementById('tx-state')?.value) || 0);
-                                    const localPct = Math.max(0, parseFloat(document.getElementById('tx-local')?.value) || 0);
-                                    const totalRate = statePct + localPct;
-                                    const factor = 1 + totalRate / 100;
+                  function recalculate() {
+                    const amt = Math.max(0, parseFloat(document.getElementById('tx-amount')?.value) || 0);
+                    const statePct = Math.max(0, parseFloat(document.getElementById('tx-state')?.value) || 0);
+                    const localPct = Math.max(0, parseFloat(document.getElementById('tx-local')?.value) || 0);
+                    const totalRate = statePct + localPct;
+                    const factor = 1 + totalRate / 100;
 
-                                    let net, tax, total;
-                                    if (currentMode === 'reverse') {
-                                      total = amt;
-                                      net = factor > 0 ? total / factor : total;
-                                      tax = total - net;
-                                      document.getElementById('tx-amount-label').textContent = 'Tax-Inclusive Receipt Total';
-                                      document.getElementById('tx-hero-label').textContent = 'Pre-Tax Subtotal (Net)';
-                                      document.getElementById('tx-total').textContent = fmtUSD(net);
-                                    } else {
-                                      net = amt;
-                                      tax = net * (totalRate / 100);
-                                      total = net + tax;
-                                      document.getElementById('tx-amount-label').textContent = 'Pre-Tax Subtotal (Net)';
-                                      document.getElementById('tx-hero-label').textContent = 'Final Total (With Tax)';
-                                      document.getElementById('tx-total').textContent = fmtUSD(total);
-                                    }
+                    let net, tax, total;
+                    if (currentMode === 'reverse') {
+                      total = amt;
+                      net = factor > 0 ? total / factor : total;
+                      tax = total - net;
+                      document.getElementById('tx-amount-label').textContent = 'Tax-Inclusive Receipt Total';
+                      document.getElementById('tx-hero-label').textContent = 'Pre-Tax Subtotal (Net)';
+                      document.getElementById('tx-total').textContent = fmtUSD(net);
+                    } else {
+                      net = amt;
+                      tax = net * (totalRate / 100);
+                      total = net + tax;
+                      document.getElementById('tx-amount-label').textContent = 'Pre-Tax Subtotal (Net)';
+                      document.getElementById('tx-hero-label').textContent = 'Final Total (With Tax)';
+                      document.getElementById('tx-total').textContent = fmtUSD(total);
+                    }
 
-                                    const stateTax = totalRate > 0 ? tax * (statePct / totalRate) : 0;
-                                    const localTax = totalRate > 0 ? tax * (localPct / totalRate) : 0;
+                    const stateTax = totalRate > 0 ? tax * (statePct / totalRate) : 0;
+                    const localTax = totalRate > 0 ? tax * (localPct / totalRate) : 0;
 
-                                    document.getElementById('tx-tax').textContent = fmtUSD(tax);
-                                    document.getElementById('tx-rate').textContent = `${totalRate.toFixed(2)}%`;
-                                    document.getElementById('tx-net').textContent = fmtUSD(net);
-                                    document.getElementById('tx-split').textContent = `${fmtShort(stateTax)} / ${fmtShort(localTax)}`;
+                    document.getElementById('tx-tax').textContent = fmtUSD(tax);
+                    document.getElementById('tx-rate').textContent = `${totalRate.toFixed(2)}%`;
+                    document.getElementById('tx-net').textContent = fmtUSD(net);
+                    document.getElementById('tx-split').textContent = `${fmtShort(stateTax)} / ${fmtShort(localTax)}`;
 
-                                    drawBars([
-                                      { label: 'Pre-Tax Net', value: net, color: '#94a3b8' },
-                                      { label: 'Sales Tax', value: tax, color: '#2457d6' },
-                                      { label: 'Total', value: total, color: '#16a34a' }
-                                    ]);
-                                  }
+                    drawBars([
+                      { label: 'Pre-Tax Net', value: net, color: '#64748b' },
+                      { label: 'Sales Tax', value: tax, color: '#1d4ed8' },
+                      { label: 'Total', value: total, color: '#16a34a' }
+                    ]);
+                  }
 
-                                  window.addEventListener('DOMContentLoaded', () => {
-                                    bindHover();
-                                    ['tx-amount', 'tx-state', 'tx-local'].forEach((id) => {
-                                      document.getElementById(id)?.addEventListener('input', recalculate);
-                                    });
+                  window.addEventListener('DOMContentLoaded', () => {
+                    bindHover();
+                    ['tx-amount', 'tx-state', 'tx-local'].forEach((id) => {
+                      document.getElementById(id)?.addEventListener('input', recalculate);
+                    });
 
-                                    document.querySelectorAll('.tx-seg button').forEach((btn) => {
-                                      btn.addEventListener('click', () => {
-                                        document.querySelectorAll('.tx-seg button').forEach((b) => b.classList.remove('is-active'));
-                                        btn.classList.add('is-active');
-                                        currentMode = btn.dataset.mode || 'add';
-                                        recalculate();
-                                      });
-                                    });
+                    document.querySelectorAll('.tx-seg button').forEach((btn) => {
+                      btn.addEventListener('click', () => {
+                        document.querySelectorAll('.tx-seg button').forEach((b) => b.classList.remove('is-active'));
+                        btn.classList.add('is-active');
+                        currentMode = btn.dataset.mode || 'add';
+                        recalculate();
+                      });
+                    });
 
-                                    document.querySelectorAll('.tx-preset-btn').forEach((btn) => {
-                                      btn.addEventListener('click', () => {
-                                        document.querySelectorAll('.tx-preset-btn').forEach((b) => b.classList.remove('is-active'));
-                                        btn.classList.add('is-active');
-                                        document.getElementById('tx-state').value = btn.dataset.state;
-                                        document.getElementById('tx-local').value = btn.dataset.local;
-                                        recalculate();
-                                      });
-                                    });
+                    document.querySelectorAll('.tx-preset-btn').forEach((btn) => {
+                      btn.addEventListener('click', () => {
+                        document.querySelectorAll('.tx-preset-btn').forEach((b) => b.classList.remove('is-active'));
+                        btn.classList.add('is-active');
+                        document.getElementById('tx-state').value = btn.dataset.state;
+                        document.getElementById('tx-local').value = btn.dataset.local;
+                        recalculate();
+                      });
+                    });
 
-                                    document.getElementById('tx-reset')?.addEventListener('click', () => {
-                                      document.getElementById('tx-amount').value = DEFAULTS.amount;
-                                      document.getElementById('tx-state').value = DEFAULTS.state;
-                                      document.getElementById('tx-local').value = DEFAULTS.local;
-                                      currentMode = DEFAULTS.mode;
-                                      document.querySelectorAll('.tx-seg button').forEach((b) => b.classList.toggle('is-active', b.dataset.mode === 'add'));
-                                      recalculate();
-                                    });
+                    document.getElementById('tx-reset')?.addEventListener('click', () => {
+                      document.getElementById('tx-amount').value = DEFAULTS.amount;
+                      document.getElementById('tx-state').value = DEFAULTS.state;
+                      document.getElementById('tx-local').value = DEFAULTS.local;
+                      currentMode = DEFAULTS.mode;
+                      document.querySelectorAll('.tx-seg button').forEach((b) => b.classList.toggle('is-active', b.dataset.mode === 'add'));
+                      recalculate();
+                    });
 
-                                    document.getElementById('tx-save')?.addEventListener('click', () => {
-                                      const entry = `Tax (${document.getElementById('tx-rate').textContent}): ${document.getElementById('tx-total').textContent} (Tax ${document.getElementById('tx-tax').textContent})`;
-                                      try {
-                                        const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
-                                        list.unshift(entry);
-                                        localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
-                                      } catch (e) {}
-                                      const btn = document.getElementById('tx-save');
-                                      const prev = btn.textContent;
-                                      btn.textContent = 'Saved!';
-                                      setTimeout(() => { btn.textContent = prev; }, 1200);
-                                    });
+                    document.getElementById('tx-save')?.addEventListener('click', () => {
+                      const entry = `Tax (${document.getElementById('tx-rate').textContent}): ${document.getElementById('tx-total').textContent} (Tax ${document.getElementById('tx-tax').textContent})`;
+                      try {
+                        const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
+                        list.unshift(entry);
+                        localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
+                      } catch (e) {}
+                      const btn = document.getElementById('tx-save');
+                      const prev = btn.textContent;
+                      btn.textContent = 'Saved!';
+                      setTimeout(() => { btn.textContent = prev; }, 1200);
+                    });
 
-                                    document.getElementById('tx-copy')?.addEventListener('click', () => {
-                                      const text = [
-                                        `Net: ${document.getElementById('tx-net').textContent}`,
-                                        `Tax: ${document.getElementById('tx-tax').textContent}`,
-                                        `Rate: ${document.getElementById('tx-rate').textContent}`,
-                                        `Result: ${document.getElementById('tx-total').textContent}`
-                                      ].join(' | ');
-                                      if (!navigator.clipboard) return;
-                                      navigator.clipboard.writeText(text).then(() => {
-                                        const btn = document.getElementById('tx-copy');
-                                        const prev = btn.textContent;
-                                        btn.textContent = 'Copied!';
-                                        setTimeout(() => { btn.textContent = prev; }, 1200);
-                                      }).catch(() => {});
-                                    });
+                    document.getElementById('tx-copy')?.addEventListener('click', () => {
+                      const text = [
+                        `Net: ${document.getElementById('tx-net').textContent}`,
+                        `Tax: ${document.getElementById('tx-tax').textContent}`,
+                        `Rate: ${document.getElementById('tx-rate').textContent}`,
+                        `Result: ${document.getElementById('tx-total').textContent}`
+                      ].join(' | ');
+                      if (!navigator.clipboard) return;
+                      navigator.clipboard.writeText(text).then(() => {
+                        const btn = document.getElementById('tx-copy');
+                        const prev = btn.textContent;
+                        btn.textContent = 'Copied!';
+                        setTimeout(() => { btn.textContent = prev; }, 1200);
+                      }).catch(() => {});
+                    });
 
-                                    window.addEventListener('resize', recalculate);
-                                    recalculate();
-                                  });
-                                })();
+                    window.addEventListener('resize', recalculate);
+                    recalculate();
+                  });
+                })();
     </script>
 
     <footer class="ilc-footer" aria-label="Site footer">

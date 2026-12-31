@@ -3,11 +3,15 @@
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <meta content="light" name="color-scheme" />
     <title>Road Trip Gas &amp; Fuel Cost Calculator – Free Online Calc | iLovesCalc</title>
     <meta content="Calculate gallons of gas, total fuel cost, cost per mile, and passenger splits for U.S. road trips. Includes round-trip toggle, MPG presets, and FAQs." name="description" />
-    <meta content="index,follow,max-image-preview:large" name="robots" />
+    <meta content="fuel cost calculator, gas mileage calculator, road trip gas fuel cost calculator mpg round trip USA, cost per mile gas calculator, passenger fuel split" name="keywords" />
+    <meta content="index,follow,max-image-preview:large,max-snippet:-1" name="robots" />
     <meta content="#2457d6" name="theme-color" />
     <link href="https://ilovescalc.com/calculators/trip-fuel-cost-calculator" rel="canonical" />
+    <link href="https://ilovescalc.com/calculators/trip-fuel-cost-calculator" hreflang="en-US" rel="alternate" />
+    <link href="https://ilovescalc.com/calculators/trip-fuel-cost-calculator" hreflang="x-default" rel="alternate" />
     <link href="../assets/favicon.svg" rel="icon" type="image/svg+xml" />
     <link href="../assets/css/style.css" rel="stylesheet" />
     <link href="../assets/css/common.css" rel="stylesheet" />
@@ -18,6 +22,7 @@
     <meta content="Road Trip Gas &amp; Fuel Cost Calculator" property="og:title" />
     <meta content="Estimate U.S. road trip gas gallons, total fuel budget, cost per mile, and passenger splits." property="og:description" />
     <meta content="https://ilovescalc.com/calculators/trip-fuel-cost-calculator" property="og:url" />
+    <meta content="en_US" property="og:locale" />
     <meta content="summary_large_image" name="twitter:card" />
 
     <script type="application/ld+json">
@@ -27,6 +32,12 @@
             {
               "@type": "WebApplication",
               "name": "Road Trip Gas & Fuel Cost Calculator",
+              "alternateName": [
+                "Fuel Cost Calculator",
+                "Gas Mileage Calculator",
+                "U.S. Road Trip MPG & Cost Per Mile Calc",
+                "Passenger Gas Split Calculator"
+              ],
               "applicationCategory": "UtilitiesApplication",
               "operatingSystem": "Any",
               "inLanguage": "en-US",
@@ -84,6 +95,73 @@
     </script>
 
     <style>
+        /* High-Contrast Tokens & Mobile Light-Mode Hardening */
+        :root {
+            --hc-ink: #0f172a;
+            --hc-body: #1e293b;
+            --hc-muted: #334155;
+            --hc-blue: #1d4ed8;
+            --hc-blue-dark: #1e3a8a;
+            --hc-soft-bg: #dbeafe;
+            --hc-line: #cbd5e1;
+            --hc-surface: #ffffff;
+            --hc-paper: #f1f5f9;
+        }
+
+        html, body {
+            color-scheme: light !important;
+        }
+
+        body {
+            color: var(--hc-ink);
+        }
+
+        .site-header,
+        .category-nav {
+            color-scheme: light !important;
+            background: var(--hc-surface) !important;
+            border-color: var(--hc-line) !important;
+            backdrop-filter: none !important;
+        }
+
+            .site-header .header-actions a,
+            .site-header .header-actions button,
+            .site-header #history-toggle,
+            .site-header #theme-toggle,
+            .category-nav .category-pill {
+                color: var(--hc-blue-dark);
+            }
+
+            input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=button]):not([type=submit]):not([type=reset]),
+            select,
+            textarea,
+            .site-header #site-search,
+            .fl-input-wrap input {
+                color-scheme: light !important;
+                background-color: var(--hc-surface) !important;
+                color: var(--hc-ink) !important;
+                -webkit-text-fill-color: var(--hc-ink) !important;
+                caret-color: var(--hc-ink) !important;
+                opacity: 1 !important;
+            }
+
+                input::placeholder,
+                textarea::placeholder,
+                .site-header #site-search::placeholder {
+                    color: var(--hc-muted) !important;
+                    -webkit-text-fill-color: var(--hc-muted) !important;
+                    opacity: 1 !important;
+                }
+
+        .fl-prefix,
+        .fl-suffix {
+            font-size: 12.5px;
+            font-weight: 800;
+            color: var(--hc-muted);
+            user-select: none;
+            white-space: nowrap;
+        }
+
         .sc-layout {
             display: grid;
             grid-template-columns: minmax(0, 1fr) 336px;
@@ -96,15 +174,16 @@
             min-width: 0;
             font-size: 16px;
             line-height: 1.65;
+            color: var(--hc-body);
         }
 
         .fl-shell {
             position: relative;
-            background: var(--surface);
-            border: 1px solid var(--line);
+            background: var(--hc-surface);
+            border: 1px solid var(--hc-line);
             border-radius: 22px;
             padding: 24px;
-            box-shadow: var(--shadow), 0 18px 40px -28px rgba(36, 87, 214, 0.35);
+            box-shadow: var(--shadow), 0 18px 40px -28px rgba(29, 78, 216, 0.35);
             margin-bottom: 20px;
             overflow: hidden;
         }
@@ -114,7 +193,7 @@
                 position: absolute;
                 inset: 0 0 auto 0;
                 height: 3px;
-                background: linear-gradient(90deg, var(--blue), #0ea5e9, #10b981);
+                background: linear-gradient(90deg, var(--hc-blue), #0284c7, #15803d);
             }
 
         .fl-head {
@@ -124,7 +203,7 @@
             align-items: flex-start;
             gap: 12px;
             padding-bottom: 14px;
-            border-bottom: 1px solid var(--line);
+            border-bottom: 1px solid var(--hc-line);
         }
 
         .fl-badge {
@@ -133,8 +212,8 @@
             font-weight: 800;
             text-transform: uppercase;
             letter-spacing: 0.06em;
-            color: var(--blue);
-            background: var(--soft);
+            color: var(--hc-blue-dark);
+            background: var(--hc-soft-bg);
             padding: 4px 10px;
             border-radius: 999px;
             margin-bottom: 6px;
@@ -144,13 +223,13 @@
             margin: 0;
             font-size: clamp(20px, 2.4vw, 24px);
             font-weight: 800;
-            color: var(--ink);
+            color: var(--hc-ink);
         }
 
         .fl-sub {
             margin: 4px 0 0;
             font-size: 13px;
-            color: var(--muted);
+            color: var(--hc-muted);
         }
 
         .fl-toolbar {
@@ -167,21 +246,21 @@
             font-size: 12px;
             font-weight: 700;
             cursor: pointer;
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--ink);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-ink);
             transition: all 0.15s ease;
         }
 
             .fl-btn:hover {
-                border-color: var(--blue);
-                color: var(--blue);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
                 transform: translateY(-1px);
             }
 
             .fl-btn.primary {
-                background: linear-gradient(135deg, var(--blue), #1d4ed8);
-                border-color: var(--blue);
+                background: linear-gradient(135deg, var(--hc-blue), var(--hc-blue-dark));
+                border-color: var(--hc-blue);
                 color: #fff;
             }
 
@@ -193,9 +272,9 @@
         }
 
         .fl-chip {
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--muted);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-muted);
             font-size: 12px;
             font-weight: 700;
             padding: 5px 12px;
@@ -204,9 +283,9 @@
         }
 
             .fl-chip:hover, .fl-chip.is-active {
-                border-color: var(--blue);
-                color: var(--blue);
-                background: var(--soft);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
+                background: var(--hc-soft-bg);
             }
 
         .fl-body {
@@ -220,8 +299,8 @@
             display: grid;
             grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 12px;
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 16px;
             padding: 16px;
         }
@@ -230,7 +309,7 @@
             display: block;
             font-size: 11.5px;
             font-weight: 800;
-            color: var(--muted);
+            color: var(--hc-muted);
             margin-bottom: 5px;
         }
 
@@ -238,34 +317,28 @@
             display: flex;
             align-items: center;
             height: 42px;
-            border: 1px solid var(--line);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
-            background: var(--surface);
+            background: var(--hc-surface);
             padding: 0 11px;
             gap: 6px;
         }
 
             .fl-input-wrap:focus-within {
-                border-color: var(--blue);
-                box-shadow: 0 0 0 3px rgba(36, 87, 214, 0.12);
+                border-color: var(--hc-blue);
+                box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.16);
             }
 
-        .fl-prefix {
-            font-size: 12.5px;
-            font-weight: 800;
-            color: var(--muted);
-        }
-
-        .fl-input-wrap input {
-            width: 100%;
-            border: 0;
-            background: transparent;
-            color: var(--ink);
-            font-size: 14.5px;
-            font-weight: 700;
-            font-variant-numeric: tabular-nums;
-            outline: none;
-        }
+            .fl-input-wrap input {
+                width: 100%;
+                border: 0;
+                background: var(--hc-surface) !important;
+                color: var(--hc-ink);
+                font-size: 14.5px;
+                font-weight: 700;
+                font-variant-numeric: tabular-nums;
+                outline: none;
+            }
 
         .fl-toggles {
             grid-column: 1 / -1;
@@ -280,9 +353,9 @@
             gap: 6px;
             font-size: 12px;
             font-weight: 700;
-            color: var(--ink);
-            background: var(--surface);
-            border: 1px solid var(--line);
+            color: var(--hc-ink);
+            background: var(--hc-surface);
+            border: 1px solid var(--hc-line);
             border-radius: 999px;
             padding: 5px 11px;
             cursor: pointer;
@@ -295,8 +368,8 @@
         }
 
         .fl-hero {
-            background: linear-gradient(135deg, rgba(36, 87, 214, 0.1), rgba(14, 165, 233, 0.08));
-            border: 1px solid rgba(36, 87, 214, 0.25);
+            background: linear-gradient(135deg, rgba(29, 78, 216, 0.1), rgba(2, 132, 199, 0.08));
+            border: 1px solid rgba(29, 78, 216, 0.25);
             border-radius: 16px;
             padding: 16px 18px;
         }
@@ -305,7 +378,7 @@
                 display: block;
                 font-size: 12px;
                 font-weight: 700;
-                color: var(--muted);
+                color: var(--hc-muted);
             }
 
             .fl-hero strong {
@@ -313,7 +386,7 @@
                 margin-top: 4px;
                 font-size: clamp(24px, 3vw, 32px);
                 font-weight: 800;
-                color: var(--blue);
+                color: var(--hc-blue-dark);
                 font-variant-numeric: tabular-nums;
             }
 
@@ -324,8 +397,8 @@
         }
 
         .fl-kpi {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 14px;
             padding: 11px 12px;
         }
@@ -334,7 +407,7 @@
                 display: block;
                 font-size: 11px;
                 font-weight: 700;
-                color: var(--muted);
+                color: var(--hc-muted);
             }
 
             .fl-kpi strong {
@@ -342,35 +415,37 @@
                 margin-top: 3px;
                 font-size: 14px;
                 font-weight: 800;
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-variant-numeric: tabular-nums;
             }
 
         .fl-table-wrap {
             overflow-x: auto;
-            border: 1px solid var(--line);
+            border: 1px solid var(--hc-line);
             border-radius: 14px;
             margin-top: 14px;
+            background: var(--hc-surface);
         }
 
         .fl-table {
             width: 100%;
             border-collapse: collapse;
             font-size: 13px;
+            color: var(--hc-ink);
         }
 
             .fl-table th, .fl-table td {
                 padding: 9px 12px;
-                border-bottom: 1px solid var(--line);
+                border-bottom: 1px solid var(--hc-line);
                 text-align: left;
                 font-variant-numeric: tabular-nums;
             }
 
             .fl-table th {
-                background: var(--paper);
+                background: var(--hc-paper);
                 font-size: 11.5px;
                 text-transform: uppercase;
-                color: var(--muted);
+                color: var(--hc-muted);
                 font-weight: 800;
             }
 
@@ -380,7 +455,7 @@
 
         .fl-formula-box {
             background: #0f172a;
-            color: #bfdbfe;
+            color: #e0f2fe;
             border-radius: 14px;
             padding: 14px 16px;
             font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -396,8 +471,8 @@
         }
 
         .fl-card {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
             padding: 14px 16px;
         }
@@ -405,19 +480,19 @@
             .fl-card strong {
                 display: block;
                 margin-bottom: 4px;
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-size: 15px;
             }
 
             .fl-card p {
                 margin: 0;
                 font-size: 14px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 line-height: 1.55;
             }
 
         .fl-faq-item {
-            border-top: 1px solid var(--line);
+            border-top: 1px solid var(--hc-line);
             padding: 14px 0;
         }
 
@@ -429,13 +504,13 @@
             .fl-faq-item h3 {
                 margin: 0 0 6px;
                 font-size: 16px;
-                color: var(--ink);
+                color: var(--hc-ink);
             }
 
             .fl-faq-item p {
                 margin: 0;
                 font-size: 15px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 line-height: 1.6;
             }
 
@@ -500,7 +575,7 @@
             <strong>Recent calculations</strong>
             <button id="history-clear" type="button">Clear history</button>
         </div>
-        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div>
+        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--hc-muted)">No saved calculations yet.</div>
     </aside>
 
     <main id="main-content" class="container">
@@ -510,7 +585,7 @@
                 <a href="../categories/other">Other Calculators</a> <span aria-hidden="true">/</span>
                 <span aria-current="page">Road Trip Fuel Cost Calculator</span>
             </nav>
-            <h1>Road Trip Gas &amp; Fuel Cost Calculator</h1>
+            <h1>Road Trip Gas &amp; Fuel Cost Calculator (MPG &amp; Cost Per Mile – USA)</h1>
             <p>Estimate gallons of gas, total fuel cost, cost per mile, and passenger splits for US highway and interstate trips.</p>
         </section>
 
@@ -664,110 +739,110 @@
     <script src="../assets/js/calculators-data.js"></script>
     <script src="../assets/js/app.js"></script>
     <script>
-                        window.PAGE_TYPE = 'calculator';
-                        window.ACTIVE_CATEGORY = 'Other';
+                window.PAGE_TYPE = 'calculator';
+                window.ACTIVE_CATEGORY = 'Other';
 
-                        (function () {
-                          function fmtUSD(n) {
-                            if (!Number.isFinite(n)) return '$0.00';
-                            if (Math.abs(n) >= 1e12) return `$${n.toExponential(2)}`;
-                            return n.toLocaleString('en-US', { style: 'currency', currency: 'USD' });
-                          }
+                (function () {
+                  function fmtUSD(n) {
+                    if (!Number.isFinite(n)) return '$0.00';
+                    if (Math.abs(n) >= 1e12) return `$${n.toExponential(2)}`;
+                    return n.toLocaleString('en-US', { style: 'currency', currency: 'USD' });
+                  }
 
-                          function fmtNum(n, dec = 2) {
-                            if (!Number.isFinite(n)) return '0';
-                            if (Math.abs(n) >= 1e12) return n.toExponential(2);
-                            return n.toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec });
-                          }
+                  function fmtNum(n, dec = 2) {
+                    if (!Number.isFinite(n)) return '0';
+                    if (Math.abs(n) >= 1e12) return n.toExponential(2);
+                    return n.toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+                  }
 
-                          function recalculate() {
-                            const baseMiles = Math.max(0, Number(document.getElementById('fl-miles')?.value) || 0);
-                            const roundTrip = Boolean(document.getElementById('fl-roundtrip')?.checked);
-                            const miles = roundTrip ? baseMiles * 2 : baseMiles;
-                            const mpg = Math.max(1, Number(document.getElementById('fl-mpg')?.value) || 28);
-                            const price = Math.max(0, Number(document.getElementById('fl-price')?.value) || 0);
-                            const riders = Math.max(1, Math.floor(Number(document.getElementById('fl-riders')?.value) || 1));
+                  function recalculate() {
+                    const baseMiles = Math.max(0, Number(document.getElementById('fl-miles')?.value) || 0);
+                    const roundTrip = Boolean(document.getElementById('fl-roundtrip')?.checked);
+                    const miles = roundTrip ? baseMiles * 2 : baseMiles;
+                    const mpg = Math.max(1, Number(document.getElementById('fl-mpg')?.value) || 28);
+                    const price = Math.max(0, Number(document.getElementById('fl-price')?.value) || 0);
+                    const riders = Math.max(1, Math.floor(Number(document.getElementById('fl-riders')?.value) || 1));
 
-                            const gallons = miles / mpg;
-                            const cost = gallons * price;
-                            const cpm = miles > 0 ? cost / miles : 0;
-                            const perRider = cost / riders;
+                    const gallons = miles / mpg;
+                    const cost = gallons * price;
+                    const cpm = miles > 0 ? cost / miles : 0;
+                    const perRider = cost / riders;
 
-                            document.getElementById('fl-cost').textContent = fmtUSD(cost);
-                            document.getElementById('fl-gallons').textContent = `${fmtNum(gallons, 2)} gal`;
-                            document.getElementById('fl-cpm').textContent = `${fmtUSD(cpm)}/mi`;
-                            document.getElementById('fl-rider').textContent = fmtUSD(perRider);
+                    document.getElementById('fl-cost').textContent = fmtUSD(cost);
+                    document.getElementById('fl-gallons').textContent = `${fmtNum(gallons, 2)} gal`;
+                    document.getElementById('fl-cpm').textContent = `${fmtUSD(cpm)}/mi`;
+                    document.getElementById('fl-rider').textContent = fmtUSD(perRider);
 
-                            const tbody = document.getElementById('fl-table-body');
-                            if (tbody) {
-                              const rows = [
-                                ['Wind / Mountain (-15%)', mpg * 0.85],
-                                ['Rated Economy (100%)', mpg],
-                                ['Steady Cruise (+10%)', mpg * 1.1]
-                              ];
-                              tbody.innerHTML = rows.map(([label, eff]) => {
-                                const g = miles / Math.max(1, eff);
-                                return `<tr>
-                                  <td>${label}</td>
-                                  <td>${fmtNum(eff, 1)} MPG</td>
-                                  <td>${fmtNum(g, 2)} gal</td>
-                                  <td><strong>${fmtUSD(g * price)}</strong></td>
-                                </tr>`;
-                              }).join('');
-                            }
-                          }
+                    const tbody = document.getElementById('fl-table-body');
+                    if (tbody) {
+                      const rows = [
+                        ['Wind / Mountain (-15%)', mpg * 0.85],
+                        ['Rated Economy (100%)', mpg],
+                        ['Steady Cruise (+10%)', mpg * 1.1]
+                      ];
+                      tbody.innerHTML = rows.map(([label, eff]) => {
+                        const g = miles / Math.max(1, eff);
+                        return `<tr>
+                          <td>${label}</td>
+                          <td>${fmtNum(eff, 1)} MPG</td>
+                          <td>${fmtNum(g, 2)} gal</td>
+                          <td><strong>${fmtUSD(g * price)}</strong></td>
+                        </tr>`;
+                      }).join('');
+                    }
+                  }
 
-                          window.addEventListener('DOMContentLoaded', () => {
-                            ['fl-miles', 'fl-mpg', 'fl-price', 'fl-riders', 'fl-roundtrip'].forEach((id) => {
-                              document.getElementById(id)?.addEventListener('input', recalculate);
-                              document.getElementById(id)?.addEventListener('change', recalculate);
-                            });
+                  window.addEventListener('DOMContentLoaded', () => {
+                    ['fl-miles', 'fl-mpg', 'fl-price', 'fl-riders', 'fl-roundtrip'].forEach((id) => {
+                      document.getElementById(id)?.addEventListener('input', recalculate);
+                      document.getElementById(id)?.addEventListener('change', recalculate);
+                    });
 
-                            document.querySelectorAll('[data-mpg]').forEach((chip) => {
-                              chip.addEventListener('click', () => {
-                                document.querySelectorAll('[data-mpg]').forEach((c) => c.classList.remove('is-active'));
-                                chip.classList.add('is-active');
-                                document.getElementById('fl-mpg').value = chip.dataset.mpg || '28';
-                                recalculate();
-                              });
-                            });
+                    document.querySelectorAll('[data-mpg]').forEach((chip) => {
+                      chip.addEventListener('click', () => {
+                        document.querySelectorAll('[data-mpg]').forEach((c) => c.classList.remove('is-active'));
+                        chip.classList.add('is-active');
+                        document.getElementById('fl-mpg').value = chip.dataset.mpg || '28';
+                        recalculate();
+                      });
+                    });
 
-                            document.getElementById('fl-reset')?.addEventListener('click', () => {
-                              document.getElementById('fl-miles').value = '450';
-                              document.getElementById('fl-mpg').value = '28';
-                              document.getElementById('fl-price').value = '3.45';
-                              document.getElementById('fl-riders').value = '2';
-                              document.getElementById('fl-roundtrip').checked = false;
-                              recalculate();
-                            });
+                    document.getElementById('fl-reset')?.addEventListener('click', () => {
+                      document.getElementById('fl-miles').value = '450';
+                      document.getElementById('fl-mpg').value = '28';
+                      document.getElementById('fl-price').value = '3.45';
+                      document.getElementById('fl-riders').value = '2';
+                      document.getElementById('fl-roundtrip').checked = false;
+                      recalculate();
+                    });
 
-                            document.getElementById('fl-save')?.addEventListener('click', () => {
-                              const entry = `Fuel: ${document.getElementById('fl-cost').textContent} (${document.getElementById('fl-gallons').textContent})`;
-                              try {
-                                const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
-                                list.unshift(entry);
-                                localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
-                              } catch (e) {}
-                              const btn = document.getElementById('fl-save');
-                              const prev = btn.textContent;
-                              btn.textContent = 'Saved!';
-                              setTimeout(() => { btn.textContent = prev; }, 1200);
-                            });
+                    document.getElementById('fl-save')?.addEventListener('click', () => {
+                      const entry = `Fuel: ${document.getElementById('fl-cost').textContent} (${document.getElementById('fl-gallons').textContent})`;
+                      try {
+                        const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
+                        list.unshift(entry);
+                        localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
+                      } catch (e) {}
+                      const btn = document.getElementById('fl-save');
+                      const prev = btn.textContent;
+                      btn.textContent = 'Saved!';
+                      setTimeout(() => { btn.textContent = prev; }, 1200);
+                    });
 
-                            document.getElementById('fl-copy')?.addEventListener('click', () => {
-                              const text = `Trip Fuel: ${document.getElementById('fl-cost').textContent} | ${document.getElementById('fl-gallons').textContent} | Per Rider: ${document.getElementById('fl-rider').textContent}`;
-                              if (!navigator.clipboard) return;
-                              navigator.clipboard.writeText(text).then(() => {
-                                const btn = document.getElementById('fl-copy');
-                                const prev = btn.textContent;
-                                btn.textContent = 'Copied!';
-                                setTimeout(() => { btn.textContent = prev; }, 1200);
-                              }).catch(() => {});
-                            });
+                    document.getElementById('fl-copy')?.addEventListener('click', () => {
+                      const text = `Trip Fuel: ${document.getElementById('fl-cost').textContent} | ${document.getElementById('fl-gallons').textContent} | Per Rider: ${document.getElementById('fl-rider').textContent}`;
+                      if (!navigator.clipboard) return;
+                      navigator.clipboard.writeText(text).then(() => {
+                        const btn = document.getElementById('fl-copy');
+                        const prev = btn.textContent;
+                        btn.textContent = 'Copied!';
+                        setTimeout(() => { btn.textContent = prev; }, 1200);
+                      }).catch(() => {});
+                    });
 
-                            recalculate();
-                          });
-                        })();
+                    recalculate();
+                  });
+                })();
     </script>
 
     <footer class="ilc-footer" aria-label="Site footer">

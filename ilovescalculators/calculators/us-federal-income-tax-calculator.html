@@ -3,9 +3,10 @@
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <meta content="light" name="color-scheme" />
     <title>2026 US Federal Income Tax Calculator (W-2 Paycheck &amp; FICA) | iLovesCalc</title>
     <meta content="Free 2026 U.S. federal income tax calculator for W-2 paychecks. Estimate brackets, FICA payroll taxes, effective rate, 401(k) impact, and take-home pay." name="description" />
-    <meta content="2026 federal income tax calculator, US tax brackets 2026, W-2 paycheck calculator, FICA tax calculator, take-home pay estimator, effective tax rate" name="keywords" />
+    <meta content="2026 federal income tax calculator, US tax brackets 2026, W-2 paycheck calculator, FICA tax calculator, take-home pay estimator, effective tax rate, 2026 federal income tax brackets single vs married filing jointly, W-2 biweekly paycheck calculator with 401k deduction, Social Security wage base 184500 FICA calculator, marginal vs effective tax rate calculator USA, 2026 standard deduction single 16100 married 32200 tax estimator, how much federal tax on 100k salary USA 2026" name="keywords" />
     <meta content="index,follow,max-image-preview:large,max-snippet:-1" name="robots" />
     <meta content="#2457d6" name="theme-color" />
     <link href="https://ilovescalc.com/calculators/us-federal-income-tax-calculator" rel="canonical" />
@@ -33,7 +34,13 @@
             {
               "@type": "WebApplication",
               "name": "2026 US Federal Income Tax & Take-Home Pay Estimate",
-              "alternateName": ["2026 US Tax Calculator", "W-2 Paycheck Calculator", "Federal Income Tax Estimator"],
+              "alternateName": [
+                "2026 US Tax Calculator",
+                "W-2 Paycheck Calculator",
+                "Federal Income Tax Estimator",
+                "2026 Federal Tax Brackets Single vs Married Filing Jointly Calculator",
+                "Biweekly Take-Home Pay Calculator with 401k Deduction"
+              ],
               "applicationCategory": "FinanceApplication",
               "operatingSystem": "Any",
               "inLanguage": "en-US",
@@ -105,6 +112,66 @@
     </script>
 
     <style>
+        /* High-Contrast Tokens & Mobile Light-Mode Hardening */
+        :root {
+            --hc-ink: #0f172a;
+            --hc-body: #1e293b;
+            --hc-muted: #334155;
+            --hc-blue: #1d4ed8;
+            --hc-blue-dark: #1e3a8a;
+            --hc-soft-bg: #dbeafe;
+            --hc-soft-border: #93c5fd;
+            --hc-line: #cbd5e1;
+            --hc-surface: #ffffff;
+            --hc-paper: #f1f5f9;
+        }
+
+        html, body {
+            color-scheme: light !important;
+        }
+
+        body {
+            color: var(--hc-ink);
+        }
+
+        .site-header,
+        .category-nav {
+            color-scheme: light !important;
+            background: var(--hc-surface) !important;
+            border-color: var(--hc-line) !important;
+            backdrop-filter: none !important;
+        }
+
+            .site-header .header-actions a,
+            .site-header .header-actions button,
+            .site-header #history-toggle,
+            .site-header #theme-toggle,
+            .category-nav .category-pill {
+                color: var(--hc-blue-dark);
+            }
+
+            input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=button]):not([type=submit]):not([type=reset]),
+            select,
+            textarea,
+            .site-header #site-search,
+            .ilc-field input,
+            .ilc-field select {
+                color-scheme: light !important;
+                background-color: var(--hc-surface) !important;
+                color: var(--hc-ink) !important;
+                -webkit-text-fill-color: var(--hc-ink) !important;
+                caret-color: var(--hc-ink) !important;
+                opacity: 1 !important;
+            }
+
+                input::placeholder,
+                textarea::placeholder,
+                .site-header #site-search::placeholder {
+                    color: var(--hc-muted) !important;
+                    -webkit-text-fill-color: var(--hc-muted) !important;
+                    opacity: 1 !important;
+                }
+
         .sc-layout {
             display: grid;
             grid-template-columns: minmax(0, 1fr) 336px;
@@ -117,11 +184,12 @@
             min-width: 0;
             font-size: 16px;
             line-height: 1.65;
+            color: var(--hc-body);
         }
 
         .tx-shell {
-            background: var(--surface, #ffffff);
-            border: 1px solid var(--line, #dbe2f0);
+            background: var(--hc-surface);
+            border: 1px solid var(--hc-line);
             border-radius: 20px;
             padding: 20px;
             box-shadow: var(--shadow, 0 10px 30px rgba(15, 23, 42, 0.06));
@@ -135,7 +203,7 @@
             gap: 10px;
             margin-bottom: 16px;
             padding-bottom: 14px;
-            border-bottom: 1px solid var(--line, #e2e8f0);
+            border-bottom: 1px solid var(--hc-line);
         }
 
         .tx-presets {
@@ -145,9 +213,9 @@
         }
 
         .tx-preset-btn {
-            border: 1px solid var(--line, #cbd5e1);
-            background: var(--paper, #f8fafc);
-            color: var(--ink, #0f172a);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-ink);
             border-radius: 999px;
             padding: 6px 12px;
             font-size: 12px;
@@ -157,9 +225,9 @@
 
             .tx-preset-btn:hover,
             .tx-preset-btn.is-active {
-                background: var(--soft, #eff6ff);
-                border-color: var(--blue, #2457d6);
-                color: var(--blue, #2457d6);
+                background: var(--hc-soft-bg);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
             }
 
         .tx-actions {
@@ -175,8 +243,9 @@
             font-weight: 800;
             text-transform: uppercase;
             letter-spacing: 0.06em;
-            color: var(--blue, #2457d6);
-            background: rgba(36, 87, 214, 0.1);
+            color: var(--hc-blue-dark);
+            background: var(--hc-soft-bg);
+            border: 1px solid var(--hc-soft-border);
             padding: 4px 10px;
             border-radius: 999px;
             margin-bottom: 8px;
@@ -186,19 +255,19 @@
             margin: 0;
             font-size: clamp(20px, 2.5vw, 24px);
             font-weight: 800;
-            color: var(--ink, #0f172a);
+            color: var(--hc-ink);
         }
 
         .ilc-tax-sub {
             margin: 6px 0 0;
             font-size: 14px;
-            color: var(--muted, #475569);
+            color: var(--hc-muted);
         }
 
         .ilc-tax-save {
-            border: 1px solid var(--blue, #2457d6);
-            background: var(--blue, #2457d6);
-            color: #fff;
+            border: 1px solid var(--hc-blue-dark);
+            background: var(--hc-blue);
+            color: #ffffff;
             border-radius: 10px;
             padding: 8px 14px;
             font-size: 12.5px;
@@ -207,9 +276,9 @@
         }
 
         .ilc-tax-copy {
-            border: 1px solid var(--line, #cbd5e1);
-            background: var(--paper, #f8fafc);
-            color: var(--ink, #0f172a);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-ink);
             border-radius: 10px;
             padding: 8px 14px;
             font-size: 12.5px;
@@ -218,8 +287,8 @@
         }
 
             .ilc-tax-copy:hover {
-                border-color: var(--blue, #2457d6);
-                color: var(--blue, #2457d6);
+                border-color: var(--hc-blue);
+                color: var(--hc-blue-dark);
             }
 
         .ilc-tax-body {
@@ -233,8 +302,8 @@
             display: flex;
             flex-direction: column;
             gap: 14px;
-            background: var(--paper, #f8fafc);
-            border: 1px solid var(--line, #e2e8f0);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 16px;
             padding: 16px;
         }
@@ -243,7 +312,7 @@
             display: block;
             font-size: 12px;
             font-weight: 700;
-            color: var(--ink, #0f172a);
+            color: var(--hc-ink);
             margin-bottom: 6px;
         }
 
@@ -251,10 +320,10 @@
         .ilc-field select {
             width: 100%;
             height: 44px;
-            border: 1px solid var(--line, #cbd5e1);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
-            background: var(--surface, #fff);
-            color: var(--ink, #0f172a);
+            background: var(--hc-surface);
+            color: var(--hc-ink);
             padding: 0 12px;
             font-size: 15px;
             font-weight: 700;
@@ -264,7 +333,8 @@
             .ilc-field input:focus,
             .ilc-field select:focus {
                 outline: none;
-                border-color: var(--blue, #2457d6);
+                border-color: var(--hc-blue);
+                box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.16);
             }
 
         .ilc-tax-results {
@@ -274,8 +344,8 @@
         }
 
         .ilc-hero-kpi {
-            background: linear-gradient(135deg, rgba(36, 87, 214, 0.08), rgba(22, 163, 74, 0.08));
-            border: 1px solid rgba(36, 87, 214, 0.25);
+            background: linear-gradient(135deg, rgba(219, 234, 254, 0.7), rgba(241, 245, 249, 0.9));
+            border: 1px solid var(--hc-soft-border);
             border-radius: 16px;
             padding: 16px 18px;
         }
@@ -284,7 +354,7 @@
                 display: block;
                 font-size: 12px;
                 font-weight: 700;
-                color: var(--muted, #475569);
+                color: var(--hc-muted);
             }
 
             .ilc-hero-kpi strong {
@@ -292,7 +362,7 @@
                 margin-top: 4px;
                 font-size: clamp(28px, 3.6vw, 36px);
                 font-weight: 800;
-                color: var(--blue, #2457d6);
+                color: var(--hc-blue-dark);
                 font-variant-numeric: tabular-nums;
             }
 
@@ -303,8 +373,8 @@
         }
 
         .ilc-kpi-tile {
-            background: var(--paper, #f8fafc);
-            border: 1px solid var(--line, #e2e8f0);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 14px;
             padding: 12px 14px;
         }
@@ -313,7 +383,7 @@
                 display: block;
                 font-size: 11.5px;
                 font-weight: 700;
-                color: var(--muted, #475569);
+                color: var(--hc-muted);
             }
 
             .ilc-kpi-tile strong {
@@ -321,7 +391,7 @@
                 margin-top: 4px;
                 font-size: 18px;
                 font-weight: 800;
-                color: var(--ink, #0f172a);
+                color: var(--hc-ink);
                 font-variant-numeric: tabular-nums;
             }
 
@@ -332,12 +402,12 @@
         .ilc-tax-note {
             margin-top: 12px;
             font-size: 12px;
-            color: var(--muted, #64748b);
+            color: var(--hc-muted);
         }
 
         .tx-chart-card {
-            background: var(--surface);
-            border: 1px solid var(--line);
+            background: var(--hc-surface);
+            border: 1px solid var(--hc-line);
             border-radius: 20px;
             padding: 20px;
             box-shadow: var(--shadow);
@@ -356,7 +426,7 @@
             .tx-chart-head h2 {
                 margin: 0;
                 font-size: 18px;
-                color: var(--ink);
+                color: var(--hc-ink);
             }
 
         .tx-mode-pills {
@@ -365,9 +435,9 @@
         }
 
         .tx-mode-btn {
-            border: 1px solid var(--line);
-            background: var(--paper);
-            color: var(--ink);
+            border: 1px solid var(--hc-line);
+            background: var(--hc-paper);
+            color: var(--hc-ink);
             border-radius: 999px;
             padding: 5px 11px;
             font-size: 12px;
@@ -376,17 +446,17 @@
         }
 
             .tx-mode-btn.is-active {
-                background: var(--blue);
-                color: #fff;
-                border-color: var(--blue);
+                background: var(--hc-blue);
+                color: #ffffff;
+                border-color: var(--hc-blue-dark);
             }
 
         .tx-canvas-wrap {
             position: relative;
             width: 100%;
             height: 255px;
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 14px;
             padding: 10px;
         }
@@ -403,7 +473,7 @@
             gap: 12px;
             margin-top: 10px;
             font-size: 12px;
-            color: var(--muted);
+            color: var(--hc-muted);
         }
 
             .tx-legend span {
@@ -420,6 +490,22 @@
             display: inline-block;
         }
 
+        .tx-dot--net {
+            background: #16a34a;
+        }
+
+        .tx-dot--fed {
+            background: #1d4ed8;
+        }
+
+        .tx-dot--fica {
+            background: #d97706;
+        }
+
+        .tx-dot--401k {
+            background: #4f46e5;
+        }
+
         .tx-paycheck-grid {
             display: grid;
             grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -428,8 +514,8 @@
         }
 
         .tx-pc-card {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
             padding: 10px 12px;
         }
@@ -437,7 +523,7 @@
             .tx-pc-card span {
                 display: block;
                 font-size: 11px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 font-weight: 700;
             }
 
@@ -445,7 +531,7 @@
                 display: block;
                 margin-top: 2px;
                 font-size: 15px;
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-variant-numeric: tabular-nums;
             }
 
@@ -457,7 +543,7 @@
 
         .tx-formula-box {
             background: #0f172a;
-            color: #bfdbfe;
+            color: #e0f2fe;
             border-radius: 14px;
             padding: 14px 16px;
             font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -467,8 +553,8 @@
         }
 
         .tx-card {
-            background: var(--paper);
-            border: 1px solid var(--line);
+            background: var(--hc-paper);
+            border: 1px solid var(--hc-line);
             border-radius: 12px;
             padding: 14px 16px;
         }
@@ -476,19 +562,19 @@
             .tx-card strong {
                 display: block;
                 margin-bottom: 4px;
-                color: var(--ink);
+                color: var(--hc-ink);
                 font-size: 15px;
             }
 
             .tx-card p {
                 margin: 0;
                 font-size: 14px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 line-height: 1.55;
             }
 
         .tx-faq-item {
-            border-top: 1px solid var(--line);
+            border-top: 1px solid var(--hc-line);
             padding: 14px 0;
         }
 
@@ -500,13 +586,13 @@
             .tx-faq-item h3 {
                 margin: 0 0 6px;
                 font-size: 16px;
-                color: var(--ink);
+                color: var(--hc-ink);
             }
 
             .tx-faq-item p {
                 margin: 0;
                 font-size: 15px;
-                color: var(--muted);
+                color: var(--hc-muted);
                 line-height: 1.6;
             }
 
@@ -577,7 +663,7 @@
             <strong>Recent calculations</strong>
             <button id="history-clear" type="button">Clear history</button>
         </div>
-        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--muted)">No saved calculations yet.</div>
+        <div id="history-items" style="margin-top:12px;font-size:12px;color:var(--hc-muted)">No saved calculations yet.</div>
     </aside>
 
     <main id="main-content" class="container">
@@ -588,7 +674,7 @@
                 <span aria-current="page">2026 US Federal Income Tax Calculator</span>
             </nav>
             <h1>2026 US Federal Income Tax &amp; W-2 Paycheck Calculator</h1>
-            <p>Estimate 2026 federal income tax, FICA payroll taxes, effective tax rate, and W-2 take-home pay by paycheck frequency.</p>
+            <p>Estimate 2026 federal income tax brackets (Single vs. Married Filing Jointly), FICA payroll taxes, effective tax rate, and biweekly or monthly take-home pay with 401(k) deductions.</p>
         </section>
 
         <div class="sc-layout">
@@ -771,171 +857,171 @@
     <script src="../assets/js/calculators-data.js"></script>
     <script src="../assets/js/app.js"></script>
     <script>
-                                window.PAGE_TYPE = 'calculator';
-                                window.ACTIVE_CATEGORY = 'Finance';
+                window.PAGE_TYPE = 'calculator';
+                window.ACTIVE_CATEGORY = 'Finance';
 
-                                (function () {
-                                  const grossEl = document.getElementById('tax-gross');
-                                  const statusEl = document.getElementById('tax-status');
-                                  const k401El = document.getElementById('tax-401k');
-                                  const saveBtn = document.getElementById('ilc-tax-save-btn');
-                                  const copyBtn = document.getElementById('ilc-tax-copy-btn');
-                                  let activePeriod = 'annual';
-                                  let latest = { gross: 95000, k401: 6000, fed: 0, fica: 0, annualNet: 0, eff: 0, marg: 0 };
+                (function () {
+                  const grossEl = document.getElementById('tax-gross');
+                  const statusEl = document.getElementById('tax-status');
+                  const k401El = document.getElementById('tax-401k');
+                  const saveBtn = document.getElementById('ilc-tax-save-btn');
+                  const copyBtn = document.getElementById('ilc-tax-copy-btn');
+                  let activePeriod = 'annual';
+                  let latest = { gross: 95000, k401: 6000, fed: 0, fica: 0, annualNet: 0, eff: 0, marg: 0 };
 
-                                  const fmtUSD = (n) => new Intl.NumberFormat('en-US', {
-                                    style: 'currency', currency: 'USD', maximumFractionDigits: 0
-                                  }).format(Math.max(0, n || 0));
+                  const fmtUSD = (n) => new Intl.NumberFormat('en-US', {
+                    style: 'currency', currency: 'USD', maximumFractionDigits: 0
+                  }).format(Math.max(0, n || 0));
 
-                                  function calcFedTax2026(taxable, status) {
-                                    const brackets = status === 'married'
-                                      ? [[24800, 0.10], [100800, 0.12], [211400, 0.22], [403550, 0.24], [512450, 0.32], [768700, 0.35], [Infinity, 0.37]]
-                                      : [[12400, 0.10], [50400, 0.12], [105700, 0.22], [201775, 0.24], [256225, 0.32], [640600, 0.35], [Infinity, 0.37]];
-                                    let prev = 0, tax = 0, marg = 0.10;
-                                    for (const [cap, rate] of brackets) {
-                                      if (taxable <= prev) break;
-                                      marg = rate;
-                                      tax += (Math.min(taxable, cap) - prev) * rate;
-                                      prev = cap;
-                                    }
-                                    return { tax, marg };
-                                  }
+                  function calcFedTax2026(taxable, status) {
+                    const brackets = status === 'married'
+                      ? [[24800, 0.10], [100800, 0.12], [211400, 0.22], [403550, 0.24], [512450, 0.32], [768700, 0.35], [Infinity, 0.37]]
+                      : [[12400, 0.10], [50400, 0.12], [105700, 0.22], [201775, 0.24], [256225, 0.32], [640600, 0.35], [Infinity, 0.37]];
+                    let prev = 0, tax = 0, marg = 0.10;
+                    for (const [cap, rate] of brackets) {
+                      if (taxable <= prev) break;
+                      marg = rate;
+                      tax += (Math.min(taxable, cap) - prev) * rate;
+                      prev = cap;
+                    }
+                    return { tax, marg };
+                  }
 
-                                  function drawChart() {
-                                    const canvas = document.getElementById('tx-chart');
-                                    if (!canvas) return;
-                                    const ctx = canvas.getContext('2d');
-                                    const rect = canvas.getBoundingClientRect();
-                                    const dpr = window.devicePixelRatio || 1;
-                                    canvas.width = Math.max(1, Math.floor(rect.width * dpr));
-                                    canvas.height = Math.max(1, Math.floor(rect.height * dpr));
-                                    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+                  function drawChart() {
+                    const canvas = document.getElementById('tx-chart');
+                    if (!canvas) return;
+                    const ctx = canvas.getContext('2d');
+                    const rect = canvas.getBoundingClientRect();
+                    const dpr = window.devicePixelRatio || 1;
+                    canvas.width = Math.max(1, Math.floor(rect.width * dpr));
+                    canvas.height = Math.max(1, Math.floor(rect.height * dpr));
+                    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-                                    const w = rect.width;
-                                    const h = rect.height;
-                                    ctx.clearRect(0, 0, w, h);
+                    const w = rect.width;
+                    const h = rect.height;
+                    ctx.clearRect(0, 0, w, h);
 
-                                    const div = activePeriod === 'monthly' ? 12 : activePeriod === 'biweekly' ? 26 : 1;
-                                    const parts = [
-                                      { label: 'Take-Home', val: latest.annualNet / div, color: '#16a34a' },
-                                      { label: 'Fed Tax', val: latest.fed / div, color: '#2457d6' },
-                                      { label: 'FICA', val: latest.fica / div, color: '#f59e0b' },
-                                      { label: '401(k)', val: latest.k401 / div, color: '#6366f1' }
-                                    ];
-                                    const total = Math.max(1, latest.gross / div);
+                    const div = activePeriod === 'monthly' ? 12 : activePeriod === 'biweekly' ? 26 : 1;
+                    const parts = [
+                      { label: 'Take-Home', val: latest.annualNet / div, color: '#16a34a' },
+                      { label: 'Fed Tax', val: latest.fed / div, color: '#1d4ed8' },
+                      { label: 'FICA', val: latest.fica / div, color: '#d97706' },
+                      { label: '401(k)', val: latest.k401 / div, color: '#4f46e5' }
+                    ];
+                    const total = Math.max(1, latest.gross / div);
 
-                                    const padL = 18;
-                                    const padR = 18;
-                                    const barY = 24;
-                                    const barH = 42;
-                                    const barW = Math.max(40, w - padL - padR);
+                    const padL = 18;
+                    const padR = 18;
+                    const barY = 24;
+                    const barH = 42;
+                    const barW = Math.max(40, w - padL - padR);
 
-                                    let x = padL;
-                                    parts.forEach((p) => {
-                                      const segW = (p.val / total) * barW;
-                                      ctx.fillStyle = p.color;
-                                      ctx.fillRect(x, barY, segW, barH);
-                                      x += segW;
-                                    });
+                    let x = padL;
+                    parts.forEach((p) => {
+                      const segW = (p.val / total) * barW;
+                      ctx.fillStyle = p.color;
+                      ctx.fillRect(x, barY, segW, barH);
+                      x += segW;
+                    });
 
-                                    const maxVal = Math.max(...parts.map((p) => p.val), 1);
-                                    parts.forEach((p, idx) => {
-                                      const y = 94 + idx * 34;
-                                      ctx.fillStyle = '#334155';
-                                      ctx.font = '600 12px Inter, system-ui, sans-serif';
-                                      ctx.fillText(p.label, padL, y + 13);
+                    const maxVal = Math.max(...parts.map((p) => p.val), 1);
+                    parts.forEach((p, idx) => {
+                      const y = 94 + idx * 34;
+                      ctx.fillStyle = '#334155';
+                      ctx.font = '600 12px Inter, system-ui, sans-serif';
+                      ctx.fillText(p.label, padL, y + 13);
 
-                                      const trackX = padL + 84;
-                                      const trackW = Math.max(60, w - trackX - 104);
-                                      ctx.fillStyle = '#e2e8f0';
-                                      ctx.fillRect(trackX, y + 2, trackW, 14);
+                      const trackX = padL + 84;
+                      const trackW = Math.max(60, w - trackX - 104);
+                      ctx.fillStyle = '#cbd5e1';
+                      ctx.fillRect(trackX, y + 2, trackW, 14);
 
-                                      ctx.fillStyle = p.color;
-                                      ctx.fillRect(trackX, y + 2, (p.val / maxVal) * trackW, 14);
+                      ctx.fillStyle = p.color;
+                      ctx.fillRect(trackX, y + 2, (p.val / maxVal) * trackW, 14);
 
-                                      ctx.fillStyle = '#0f172a';
-                                      ctx.font = '700 12px Inter, system-ui, sans-serif';
-                                      ctx.fillText(fmtUSD(p.val), trackX + trackW + 10, y + 13);
-                                    });
-                                  }
+                      ctx.fillStyle = '#0f172a';
+                      ctx.font = '700 12px Inter, system-ui, sans-serif';
+                      ctx.fillText(fmtUSD(p.val), trackX + trackW + 10, y + 13);
+                    });
+                  }
 
-                                  function updateTaxCard() {
-                                    const gross = Math.max(0, parseFloat(grossEl.value) || 0);
-                                    const status = statusEl.value;
-                                    const k401 = Math.max(0, Math.min(gross, parseFloat(k401El.value) || 0));
-                                    const stdDed = status === 'married' ? 32200 : 16100;
-                                    const taxable = Math.max(0, gross - stdDed - k401);
-                                    const { tax: fed, marg } = calcFedTax2026(taxable, status);
-                                    const ss = Math.min(gross, 184500) * 0.062;
-                                    const med = gross * 0.0145 + Math.max(0, gross - 200000) * 0.009;
-                                    const fica = ss + med;
-                                    const annualNet = Math.max(0, gross - k401 - fed - fica);
-                                    const eff = gross > 0 ? ((fed + fica) / gross) * 100 : 0;
+                  function updateTaxCard() {
+                    const gross = Math.max(0, parseFloat(grossEl.value) || 0);
+                    const status = statusEl.value;
+                    const k401 = Math.max(0, Math.min(gross, parseFloat(k401El.value) || 0));
+                    const stdDed = status === 'married' ? 32200 : 16100;
+                    const taxable = Math.max(0, gross - stdDed - k401);
+                    const { tax: fed, marg } = calcFedTax2026(taxable, status);
+                    const ss = Math.min(gross, 184500) * 0.062;
+                    const med = gross * 0.0145 + Math.max(0, gross - 200000) * 0.009;
+                    const fica = ss + med;
+                    const annualNet = Math.max(0, gross - k401 - fed - fica);
+                    const eff = gross > 0 ? ((fed + fica) / gross) * 100 : 0;
 
-                                    latest = { gross, k401, fed, fica, annualNet, eff, marg };
+                    latest = { gross, k401, fed, fica, annualNet, eff, marg };
 
-                                    document.getElementById('tax-net-monthly').textContent = `${fmtUSD(annualNet / 12)}/mo`;
-                                    document.getElementById('tax-fed').textContent = fmtUSD(fed);
-                                    document.getElementById('tax-fica').textContent = fmtUSD(fica);
-                                    document.getElementById('tax-eff').textContent = `${eff.toFixed(1)}%`;
-                                    document.getElementById('tax-net-annual').textContent = fmtUSD(annualNet);
+                    document.getElementById('tax-net-monthly').textContent = `${fmtUSD(annualNet / 12)}/mo`;
+                    document.getElementById('tax-fed').textContent = fmtUSD(fed);
+                    document.getElementById('tax-fica').textContent = fmtUSD(fica);
+                    document.getElementById('tax-eff').textContent = `${eff.toFixed(1)}%`;
+                    document.getElementById('tax-net-annual').textContent = fmtUSD(annualNet);
 
-                                    document.getElementById('pc-annual').textContent = fmtUSD(annualNet);
-                                    document.getElementById('pc-monthly').textContent = fmtUSD(annualNet / 12);
-                                    document.getElementById('pc-biweekly').textContent = fmtUSD(annualNet / 26);
-                                    document.getElementById('pc-marg').textContent = taxable > 0 ? `${(marg * 100).toFixed(0)}%` : '0%';
+                    document.getElementById('pc-annual').textContent = fmtUSD(annualNet);
+                    document.getElementById('pc-monthly').textContent = fmtUSD(annualNet / 12);
+                    document.getElementById('pc-biweekly').textContent = fmtUSD(annualNet / 26);
+                    document.getElementById('pc-marg').textContent = taxable > 0 ? `${(marg * 100).toFixed(0)}%` : '0%';
 
-                                    drawChart();
-                                  }
+                    drawChart();
+                  }
 
-                                  [grossEl, k401El].forEach((el) => el.addEventListener('input', updateTaxCard));
-                                  statusEl.addEventListener('change', updateTaxCard);
+                  [grossEl, k401El].forEach((el) => el.addEventListener('input', updateTaxCard));
+                  statusEl.addEventListener('change', updateTaxCard);
 
-                                  document.querySelectorAll('.tx-mode-btn').forEach((btn) => {
-                                    btn.addEventListener('click', () => {
-                                      document.querySelectorAll('.tx-mode-btn').forEach((b) => b.classList.remove('is-active'));
-                                      btn.classList.add('is-active');
-                                      activePeriod = btn.dataset.period || 'annual';
-                                      drawChart();
-                                    });
-                                  });
+                  document.querySelectorAll('.tx-mode-btn').forEach((btn) => {
+                    btn.addEventListener('click', () => {
+                      document.querySelectorAll('.tx-mode-btn').forEach((b) => b.classList.remove('is-active'));
+                      btn.classList.add('is-active');
+                      activePeriod = btn.dataset.period || 'annual';
+                      drawChart();
+                    });
+                  });
 
-                                  document.querySelectorAll('.tx-preset-btn').forEach((btn) => {
-                                    btn.addEventListener('click', () => {
-                                      document.querySelectorAll('.tx-preset-btn').forEach((b) => b.classList.remove('is-active'));
-                                      btn.classList.add('is-active');
-                                      grossEl.value = btn.dataset.inc;
-                                      k401El.value = btn.dataset.k;
-                                      statusEl.value = btn.dataset.status;
-                                      updateTaxCard();
-                                    });
-                                  });
+                  document.querySelectorAll('.tx-preset-btn').forEach((btn) => {
+                    btn.addEventListener('click', () => {
+                      document.querySelectorAll('.tx-preset-btn').forEach((b) => b.classList.remove('is-active'));
+                      btn.classList.add('is-active');
+                      grossEl.value = btn.dataset.inc;
+                      k401El.value = btn.dataset.k;
+                      statusEl.value = btn.dataset.status;
+                      updateTaxCard();
+                    });
+                  });
 
-                                  saveBtn?.addEventListener('click', () => {
-                                    const summary = `2026 Tax (${statusEl.value}): Gross ${fmtUSD(latest.gross)} → Net ${fmtUSD(latest.annualNet)}/yr`;
-                                    try {
-                                      const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
-                                      list.unshift(summary);
-                                      localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
-                                    } catch (e) {}
-                                    const prev = saveBtn.textContent;
-                                    saveBtn.textContent = 'Saved!';
-                                    setTimeout(() => { saveBtn.textContent = prev; }, 1200);
-                                  });
+                  saveBtn?.addEventListener('click', () => {
+                    const summary = `2026 Tax (${statusEl.value}): Gross ${fmtUSD(latest.gross)} → Net ${fmtUSD(latest.annualNet)}/yr`;
+                    try {
+                      const list = JSON.parse(localStorage.getItem('ilovescalc_history_v1') || '[]');
+                      list.unshift(summary);
+                      localStorage.setItem('ilovescalc_history_v1', JSON.stringify(list.slice(0, 10)));
+                    } catch (e) {}
+                    const prev = saveBtn.textContent;
+                    saveBtn.textContent = 'Saved!';
+                    setTimeout(() => { saveBtn.textContent = prev; }, 1200);
+                  });
 
-                                  copyBtn?.addEventListener('click', () => {
-                                    const text = `Gross: ${fmtUSD(latest.gross)} | Fed Tax: ${fmtUSD(latest.fed)} | FICA: ${fmtUSD(latest.fica)} | Effective: ${latest.eff.toFixed(1)}% | Net: ${fmtUSD(latest.annualNet)}/yr (${fmtUSD(latest.annualNet / 12)}/mo)`;
-                                    if (!navigator.clipboard) return;
-                                    navigator.clipboard.writeText(text).then(() => {
-                                      const prev = copyBtn.textContent;
-                                      copyBtn.textContent = 'Copied!';
-                                      setTimeout(() => { copyBtn.textContent = prev; }, 1200);
-                                    }).catch(() => {});
-                                  });
+                  copyBtn?.addEventListener('click', () => {
+                    const text = `Gross: ${fmtUSD(latest.gross)} | Fed Tax: ${fmtUSD(latest.fed)} | FICA: ${fmtUSD(latest.fica)} | Effective: ${latest.eff.toFixed(1)}% | Net: ${fmtUSD(latest.annualNet)}/yr (${fmtUSD(latest.annualNet / 12)}/mo)`;
+                    if (!navigator.clipboard) return;
+                    navigator.clipboard.writeText(text).then(() => {
+                      const prev = copyBtn.textContent;
+                      copyBtn.textContent = 'Copied!';
+                      setTimeout(() => { copyBtn.textContent = prev; }, 1200);
+                    }).catch(() => {});
+                  });
 
-                                  window.addEventListener('resize', drawChart);
-                                  updateTaxCard();
-                                })();
+                  window.addEventListener('resize', drawChart);
+                  updateTaxCard();
+                })();
     </script>
 
     <footer class="ilc-footer" aria-label="Site footer">
